@@ -1,0 +1,38 @@
+[
+  {
+    "path": "vendor/DRAMBench.tar.gz",
+    "sha256": "7518b2ed44fa49001bd8747272102f1d7d72735fb22a284d3516c5e5e17807be",
+    "size": 103850,
+    "origin": "https://github.com/normal-computing-oss/DRAMBench",
+    "revision": "4ab21b554022d7965ddd722cdcf8976499a81017",
+    "url": "https://codeload.github.com/normal-computing-oss/DRAMBench/tar.gz/4ab21b554022d7965ddd722cdcf8976499a81017",
+    "tree": "18f22374a9d588bea1de76b8b46b0f9a80697c54662327b3c7e1cc01986d6863"
+  },
+  {
+    "path": "vendor/ramulator2.tar.gz",
+    "sha256": "13085ead38025b0045572d9dca05ea4168f1edfb175d2438f294691f82fc33b1",
+    "size": 579369,
+    "origin": "https://github.com/CMU-SAFARI/ramulator2",
+    "revision": "7bead6cb7c4b03e095c6d4769ae3181a8e0bf6da",
+    "url": "https://codeload.github.com/CMU-SAFARI/ramulator2/tar.gz/7bead6cb7c4b03e095c6d4769ae3181a8e0bf6da",
+    "tree": "4d472b84ee95d7df5a4d5369ff41adf7cdb0ee449aa84687513e020ffd7d6bd1"
+  },
+  {
+    "path": "vendor/DRAMPower.tar.gz",
+    "sha256": "5db1c8d5d0ce37a2593b6c0fc719c9c476c5dc96f5c3b6eb078f5586413c728e",
+    "size": 295511,
+    "origin": "https://github.com/tukl-msd/DRAMPower",
+    "revision": "a2068bc58411ff36abb2f6aab74b1a5fbe98e93d",
+    "url": "https://codeload.github.com/tukl-msd/DRAMPower/tar.gz/a2068bc58411ff36abb2f6aab74b1a5fbe98e93d",
+    "tree": "55c0f9d7719aa8acc386ca0f40075f90c363ceb62a667cad2ef5c086919a2b6a"
+  },
+  {
+    "path": "vault/SGAnalog.tar.gz",
+    "sha256": "f0d647e33f580d2fd1fd60ecdd1cbfa674baea384cde52a799fc6f0ac62d1322",
+    "size": 143774518,
+    "origin": "https://github.com/Li-Yueting/SGAnalog",
+    "revision": "ebd7e694b79cbe8475c42bd41cf4620c5d537a0f",
+    "url": "https://codeload.github.com/Li-Yueting/SGAnalog/tar.gz/ebd7e694b79cbe8475c42bd41cf4620c5d537a0f",
+    "tree": "61dc2615a34671515dbee1fdc4aa7a75a510a9af6fdb29c8b401ad91811b3816"
+  }
+]

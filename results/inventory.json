@@ -1,0 +1,142 @@
+{
+  "sources": 72,
+  "files": 267,
+  "bytes": 8190250059,
+  "volumes": 20,
+  "volume_bytes": 6516877062,
+  "verified": true,
+  "rows": {
+    "hf/lcb/test.jsonl": [
+      400,
+      "2023-05-07",
+      "2024-03-02",
+      {
+        "codeforces": 9,
+        "leetcode": 181,
+        "atcoder": 210
+      }
+    ],
+    "hf/lcb/test2.jsonl": [
+      111,
+      "2024-03-09",
+      "2024-05-25",
+      {
+        "atcoder": 57,
+        "leetcode": 54
+      }
+    ],
+    "hf/lcb/test3.jsonl": [
+      101,
+      "2024-06-01",
+      "2024-08-10",
+      {
+        "atcoder": 53,
+        "leetcode": 48
+      }
+    ],
+    "hf/lcb/test4.jsonl": [
+      101,
+      "2023-08-26",
+      "2024-10-05",
+      {
+        "atcoder": 65,
+        "leetcode": 36
+      }
+    ],
+    "hf/lcb/test5.jsonl": [
+      167,
+      "2024-09-22",
+      "2025-01-04",
+      {
+        "atcoder": 105,
+        "leetcode": 62
+      }
+    ],
+    "hf/lcb/test6.jsonl": [
+      175,
+      "2025-01-04",
+      "2025-04-06",
+      {
+        "atcoder": 112,
+        "leetcode": 63
+      }
+    ],
+    "hf/swepro/data/default/test-00000-of-00001.parquet": 642,
+    "hf/swepro/data/hard/test-00000-of-00001.parquet": 51,
+    "hf/swepro/data/v1/test-00000-of-00001.parquet": 731,
+    "hf/verified/data/test-00000-of-00001.parquet": 500,
+    "hf/swemulti/data/test-00000-of-00001.parquet": 300,
+    "hf/feature/data/fast-00000-of-00001.parquet": 100,
+    "hf/feature/data/full-00000-of-00001.parquet": 200,
+    "hf/feature/data/lite-00000-of-00001.parquet": 30,
+    "hf/gso/data/test-00000-of-00001.parquet": 102,
+    "hf/big/data/train-00000-of-00001.parquet": 1140,
+    "hf/big/data/v0.1.0-00000-of-00001.parquet": 1140,
+    "hf/big/data/v0.1.0_hf-00000-of-00001.parquet": 1140,
+    "hf/big/data/v0.1.1-00000-of-00001.parquet": 1140,
+    "hf/big/data/v0.1.2-00000-of-00001.parquet": 1140,
+    "hf/big/data/v0.1.3-00000-of-00001.parquet": 1140,
+    "hf/big/data/v0.1.4-00000-of-00001.parquet": 1140,
+    "hf/bighard/data/v0.1.0_hf-00000-of-00001.parquet": 148,
+    "hf/bighard/data/v0.1.1-00000-of-00001.parquet": 148,
+    "hf/bighard/data/v0.1.2-00000-of-00001.parquet": 148,
+    "hf/bighard/data/v0.1.3-00000-of-00001.parquet": 148,
+    "hf/bighard/data/v0.1.4-00000-of-00001.parquet": 148,
+    "hf/atlas/data/test-00000-of-00001.parquet": 124,
+    "hf/ifbench/data/train-00000-of-00001.parquet": 300,
+    "hf/repo/data/test-00000-of-00001.parquet": 1174,
+    "hf/repo/data/train-00000-of-00001.parquet": 2924,
+    "hf/science/data/verified-00000-of-00001.parquet": 102,
+    "hf/ifmulti/ifbench_constraints/test-00000-of-00001.parquet": 1387,
+    "hf/ifmulti/ifeval_constraints/test-00000-of-00001.parquet": 1774,
+    "hf/cvdp/cvdp_v1.0.2_agentic_code_generation_commercial.jsonl": 68,
+    "hf/cvdp/cvdp_v1.0.2_agentic_code_generation_no_commercial.jsonl": 92,
+    "hf/cvdp/cvdp_v1.0.2_nonagentic_code_comprehension.jsonl": 123,
+    "hf/cvdp/cvdp_v1.0.2_nonagentic_code_generation_commercial.jsonl": 187,
+    "hf/cvdp/cvdp_v1.0.2_nonagentic_code_generation_no_commercial.jsonl": 302,
+    "hf/cvdp/cvdp_v1.0.3_agentic_code_generation_commercial.jsonl": 68,
+    "hf/cvdp/cvdp_v1.0.3_agentic_code_generation_no_commercial.jsonl": 92,
+    "hf/cvdp/cvdp_v1.0.3_nonagentic_code_comprehension.jsonl": 123,
+    "hf/cvdp/cvdp_v1.0.3_nonagentic_code_generation_commercial.jsonl": 187,
+    "hf/cvdp/cvdp_v1.0.3_nonagentic_code_generation_no_commercial.jsonl": 302,
+    "hf/cvdp/cvdp_v1.0.4_agentic_code_generation_commercial.jsonl": 68,
+    "hf/cvdp/cvdp_v1.0.4_agentic_code_generation_no_commercial.jsonl": 92,
+    "hf/cvdp/cvdp_v1.0.4_nonagentic_code_comprehension.jsonl": 123,
+    "hf/cvdp/cvdp_v1.0.4_nonagentic_code_generation_commercial.jsonl": 187,
+    "hf/cvdp/cvdp_v1.0.4_nonagentic_code_generation_no_commercial.jsonl": 302,
+    "hf/cvdp/cvdp_v1.1.0_agentic_code_generation_commercial.jsonl": 68,
+    "hf/cvdp/cvdp_v1.1.0_agentic_code_generation_no_commercial.jsonl": 92,
+    "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_commercial.jsonl": 25,
+    "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_no_commercial.jsonl": 75,
+    "hf/cvdp/cvdp_v1.1.0_nonagentic_code_comprehension.jsonl": 123,
+    "hf/cvdp/cvdp_v1.1.0_nonagentic_code_generation_commercial.jsonl": 187,
+    "hf/cvdp/cvdp_v1.1.0_nonagentic_code_generation_no_commercial.jsonl": 302,
+    "hf/sci/problems_dev.jsonl": 15,
+    "hf/sci/problems_test.jsonl": 65,
+    "hf/bird/baseline_inference/mini_dev_mysql.jsonl": 500,
+    "hf/bird/baseline_inference/mini_dev_postgresql.jsonl": 500,
+    "hf/bird/baseline_inference/mini_dev_sqlite.jsonl": 500,
+    "hf/bird/data/mini_dev_mysql.jsonl": 500,
+    "hf/bird/data/mini_dev_postgresql.jsonl": 500,
+    "hf/bird/data/mini_dev_sqlite.jsonl": 500,
+    "hf/ifeval/ifeval_input_data.jsonl": 541,
+    "codeif/data/L_1_part_1.jsonl": 50,
+    "codeif/data/L_1_part_2.jsonl": 20,
+    "codeif/data/L_2.jsonl": 40,
+    "codeif/data/L_3.jsonl": 14,
+    "cf/data/cfbench_data.json": 1000,
+    "chipvqa/benchmark_example/analog/analog.jsonl": 44,
+    "chipvqa/benchmark_example/digital/digital.jsonl": 24,
+    "chipvqa/benchmark_example/manufacture/manufacture.jsonl": 6,
+    "chipvqa/benchmark_example/physical/physical.jsonl": 1,
+    "ifbench/data/IFBench_test.jsonl": 300,
+    "ifbench/ifbench/data/IFBench_test.jsonl": 300,
+    "ds/data/codex002-answers.jsonl": 1000,
+    "ds/data/gpt-3.5-turbo-0125-answers.jsonl": 1000,
+    "ds/data/gpt-3.5-turbo-0613-answers.jsonl": 1000,
+    "ds/data/gpt-4-0613-answers.jsonl": 1000,
+    "ds/data/gpt-4-turbo-2024-04-09-answers.jsonl": 1000,
+    "ds/data/gpt-4o-2024-08-06-answers.jsonl": 1000,
+    "longbench": 503
+  }
+}

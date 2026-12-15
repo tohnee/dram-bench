@@ -1,0 +1,2280 @@
+[
+ {
+  "key": "gh/analog",
+  "origin": "https://github.com/CODA-Team/AnalogGym",
+  "revision": "0a9d1390ade361e2b4a2d33181e22367edbb8afc",
+  "files": [
+   {
+    "path": "gh/analog.tar.gz",
+    "sha256": "2a1bf63e4890078fb0237f9e053c44f0c118b366006b3a1fc2774196250abf57",
+    "size": 48797133,
+    "url": "https://codeload.github.com/CODA-Team/AnalogGym/tar.gz/0a9d1390ade361e2b4a2d33181e22367edbb8afc",
+    "tree": "66e52ce1cf9acccd5fc9111a7ed0662b9d08986be585c8a1e7ec8038c1bb1da4"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 227
+ },
+ {
+  "key": "gh/app",
+  "origin": "https://github.com/StonyBrookNLP/appworld",
+  "revision": "42b5bcf3cd334fee33f0c37c02070a9f5807add5",
+  "files": [
+   {
+    "path": "gh/app.tar.gz",
+    "sha256": "7675c55a04b928785ef818bda62c3969c7fde2476a895593c83ff28fbd319043",
+    "size": 2132525,
+    "url": "https://codeload.github.com/StonyBrookNLP/appworld/tar.gz/42b5bcf3cd334fee33f0c37c02070a9f5807add5",
+    "tree": "52b6665974093986082a14941163212fbedb7624083c138eae1c851739fb27e0"
+   },
+   {
+    "path": "lfs/app/generate/.source/data.bundle",
+    "size": 1508806,
+    "url": "https://media.githubusercontent.com/media/StonyBrookNLP/appworld/42b5bcf3cd334fee33f0c37c02070a9f5807add5/generate/.source/data.bundle",
+    "sha256": "42c2a3c929c60cc891c94e8924d8ce39c2ffd779bd51ca819b26944483de6106"
+   },
+   {
+    "path": "lfs/app/generate/.source/tasks.bundle",
+    "size": 163959,
+    "url": "https://media.githubusercontent.com/media/StonyBrookNLP/appworld/42b5bcf3cd334fee33f0c37c02070a9f5807add5/generate/.source/tasks.bundle",
+    "sha256": "471f225cf4d85db1ba61d24e2fef881afb68f4f9ca0b8bf76cde712745d60433"
+   },
+   {
+    "path": "lfs/app/src/appworld/.source/apps.bundle",
+    "size": 193950,
+    "url": "https://media.githubusercontent.com/media/StonyBrookNLP/appworld/42b5bcf3cd334fee33f0c37c02070a9f5807add5/src/appworld/.source/apps.bundle",
+    "sha256": "88d21fc526c1655bb3eee4adfca78ccac793921e4506f28f734ecdb19af77a62"
+   },
+   {
+    "path": "lfs/app/src/appworld/.source/tests.bundle",
+    "size": 204701,
+    "url": "https://media.githubusercontent.com/media/StonyBrookNLP/appworld/42b5bcf3cd334fee33f0c37c02070a9f5807add5/src/appworld/.source/tests.bundle",
+    "sha256": "7b93343db5efd81b542e68e68150dd5ea5d59d8dcd64137d41bde4027b235dc9"
+   }
+  ],
+  "lfs_pointers": 4,
+  "entries": 567
+ },
+ {
+  "key": "gh/auto",
+  "origin": "https://github.com/AutoBench/AutoBench",
+  "revision": "2c1d73c1188222c2bf0e323b87d64e2385c401fa",
+  "files": [
+   {
+    "path": "gh/auto.tar.gz",
+    "sha256": "bd46a430784b92c9bca94164dc438fb9dfc4512d16e6fc96880c1be55abba41c",
+    "size": 1596143,
+    "url": "https://codeload.github.com/AutoBench/AutoBench/tar.gz/2c1d73c1188222c2bf0e323b87d64e2385c401fa",
+    "tree": "e315dae40b5a34c70a8b658a737b57cb49f8fbe1bafd39b2814f69e79683f4e7"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 373
+ },
+ {
+  "key": "gh/bfcl",
+  "origin": "https://github.com/ShishirPatil/gorilla",
+  "revision": "6ea57973c7a6097fd7c5915698c54c17c5b1b6c8",
+  "files": [
+   {
+    "path": "gh/bfcl.tar.gz",
+    "sha256": "9553cebe1423c8e218368562db04ec5abcc4e03a60ae103427e0e61ddbd699ed",
+    "size": 44724003,
+    "url": "https://codeload.github.com/ShishirPatil/gorilla/tar.gz/6ea57973c7a6097fd7c5915698c54c17c5b1b6c8",
+    "tree": "84271ec8a5fd3576b2678157c74f500dc0912058bda81d0fc69003c9fbf79826"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 534
+ },
+ {
+  "key": "gh/big",
+  "origin": "https://github.com/bigcode-project/bigcodebench",
+  "revision": "09dd993f46c3fbf3a799465bb96d524edcb0b199",
+  "files": [
+   {
+    "path": "gh/big.tar.gz",
+    "sha256": "9e8f8c872b9f7fc4a120b4a86f9b798a4846dd7300a20ac98d0235d64dcb01f8",
+    "size": 70595,
+    "url": "https://codeload.github.com/bigcode-project/bigcodebench/tar.gz/09dd993f46c3fbf3a799465bb96d524edcb0b199",
+    "tree": "0dd2dfbe9be8b1f42b546fd4a8f2d3ee3ce9f657a71ccaa0cf305d7cea091533"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 72
+ },
+ {
+  "key": "gh/bright",
+  "origin": "https://github.com/xlang-ai/BRIGHT",
+  "revision": "d99e8391d967d4c2b3a74732530d2309e2fc92b6",
+  "files": [
+   {
+    "path": "gh/bright.tar.gz",
+    "sha256": "deee1ea106d02a3b7e1ee49a091f760e9192677ac34043d2f54fde5361f9733e",
+    "size": 517875,
+    "url": "https://codeload.github.com/xlang-ai/BRIGHT/tar.gz/d99e8391d967d4c2b3a74732530d2309e2fc92b6",
+    "tree": "5f5b09a411b91bef976cda90038fbc3596dd1d56201db20be2f8b6adb586718c"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 187
+ },
+ {
+  "key": "gh/cf",
+  "origin": "https://github.com/PKU-Baichuan-MLSystemLab/CFBench",
+  "revision": "0bcbf9b0bcf21113a9813f86ed51a2135b328e41",
+  "files": [
+   {
+    "path": "gh/cf.tar.gz",
+    "sha256": "648798f06fe38eaeb68e62c76041ca56524da3228b0010594901d1adabc8d9f3",
+    "size": 9784785,
+    "url": "https://codeload.github.com/PKU-Baichuan-MLSystemLab/CFBench/tar.gz/0bcbf9b0bcf21113a9813f86ed51a2135b328e41",
+    "tree": "57a8db77bc6c6c02baba044cb7f35c1dc486e0855d5f6190b536b9093a528b10"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 67
+ },
+ {
+  "key": "gh/chipvqa",
+  "origin": "https://github.com/phdyang007/chipvqa",
+  "revision": "2f325f56dc9924f637f139d0a53c84c9163c8611",
+  "files": [
+   {
+    "path": "gh/chipvqa.tar.gz",
+    "sha256": "9501ed86472649b620ef6a8301a3c33dc1304affb69b8b9779718c733bb9060c",
+    "size": 3493034,
+    "url": "https://codeload.github.com/phdyang007/chipvqa/tar.gz/2f325f56dc9924f637f139d0a53c84c9163c8611",
+    "tree": "80a46d63b204ae0b9f78a724698d84267b0d0ffef778746b686fe7eb746fe95f"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 81
+ },
+ {
+  "key": "gh/codeif",
+  "origin": "https://github.com/zhu-zhu-ding/CodeIF-Bench",
+  "revision": "7ee7e02b0e2686304a389809d08679f1fef74228",
+  "files": [
+   {
+    "path": "gh/codeif.tar.gz",
+    "sha256": "98f1e7ecc3043b86f852c79b0edd210ffe29535722e6247e485dc7b8f4d3b10a",
+    "size": 788848,
+    "url": "https://codeload.github.com/zhu-zhu-ding/CodeIF-Bench/tar.gz/7ee7e02b0e2686304a389809d08679f1fef74228",
+    "tree": "58f97700f5fc0e8641d7b8aadc3b2c0a1912d6335743384a7dd5086ccb295600"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 22
+ },
+ {
+  "key": "gh/company",
+  "origin": "https://github.com/TheAgentCompany/TheAgentCompany",
+  "revision": "98b68ef82a47690c316f42fddb05baafaab56851",
+  "files": [
+   {
+    "path": "gh/company.tar.gz",
+    "sha256": "466c01fcb155f1e7f0e0235dabd318d4e857fff7fc8dee4eb60a3a3f6914ae99",
+    "size": 4525529,
+    "url": "https://codeload.github.com/TheAgentCompany/TheAgentCompany/tar.gz/98b68ef82a47690c316f42fddb05baafaab56851",
+    "tree": "c87eb98ce01e1095783783a3b74175d585bba6e3021dc1606d36f60c281d1f96"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 1285
+ },
+ {
+  "key": "gh/correct",
+  "origin": "https://github.com/AutoBench/CorrectBench",
+  "revision": "a2dcd36097b9416fd48dece8c2801401425dfcd1",
+  "files": [
+   {
+    "path": "gh/correct.tar.gz",
+    "sha256": "d2853b9dde6bfdda9d9b976d73e0326370fcba8d04b29e30f8572f8167ad435f",
+    "size": 958261,
+    "url": "https://codeload.github.com/AutoBench/CorrectBench/tar.gz/a2dcd36097b9416fd48dece8c2801401425dfcd1",
+    "tree": "9f5ed6847472dd9385a474cb2619edb259af6e7d6df96e618c17a031e78f79e2"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 306
+ },
+ {
+  "key": "gh/crud",
+  "origin": "https://github.com/IAAR-Shanghai/CRUD_RAG",
+  "revision": "1aace383994e1f68efa12cf2a8e2dadfb4102ceb",
+  "files": [
+   {
+    "path": "gh/crud.tar.gz",
+    "sha256": "ccc38b32cf826c1e32db38d049800a79bc6c8745403b2d953be0cacfdfc54f4c",
+    "size": 178386032,
+    "url": "https://codeload.github.com/IAAR-Shanghai/CRUD_RAG/tar.gz/1aace383994e1f68efa12cf2a8e2dadfb4102ceb",
+    "tree": "5aecc5280ecb228d3eda75ea8caf674938c58d1f4d144f4bf6a94e6f9b91a7d5"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 95
+ },
+ {
+  "key": "gh/cvdp",
+  "origin": "https://github.com/NVlabs/cvdp_benchmark",
+  "revision": "b78edfa428e055dfd9795bb81e8e53792f603588",
+  "files": [
+   {
+    "path": "gh/cvdp.tar.gz",
+    "sha256": "89d9d966edd88632fb336b1ae02a74aa4da024c8208c3eaa4d854fc4549eb011",
+    "size": 405560,
+    "url": "https://codeload.github.com/NVlabs/cvdp_benchmark/tar.gz/b78edfa428e055dfd9795bb81e8e53792f603588",
+    "tree": "3016d5c2dcd2926398490421274018259e3d461ed1f4ab77402e6508579530cb"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 147
+ },
+ {
+  "key": "gh/deep",
+  "origin": "https://github.com/datacurve-ai/deep-swe",
+  "revision": "0b9fabbb63b9104d678fe965e1632f2dd9eaa2ea",
+  "files": [
+   {
+    "path": "gh/deep.tar.gz",
+    "sha256": "0458ce0a88b34ec01fb9a0d1482c438a887af59277e849f89168c931f816e347",
+    "size": 3815897,
+    "url": "https://codeload.github.com/datacurve-ai/deep-swe/tar.gz/0b9fabbb63b9104d678fe965e1632f2dd9eaa2ea",
+    "tree": "9deb51ca0ab83e17b6aff97343a115a6b664fee805272c482e28722db99079ba"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 1137
+ },
+ {
+  "key": "gh/ds",
+  "origin": "https://github.com/xlang-ai/DS-1000",
+  "revision": "cddd24520f374c6cdf3497adf058467394f3cf0b",
+  "files": [
+   {
+    "path": "gh/ds.tar.gz",
+    "sha256": "9cf063f74c7935c87282e7193ed370f85a0ce7f62ebe3bbb3d0e1c9f7d2f2234",
+    "size": 795423,
+    "url": "https://codeload.github.com/xlang-ai/DS-1000/tar.gz/cddd24520f374c6cdf3497adf058467394f3cf0b",
+    "tree": "6f1512c785e567a9027f20b0214cd9bf06ee23418124137134d00299437fbe5b"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 22
+ },
+ {
+  "key": "gh/eda",
+  "origin": "https://github.com/OpenROAD-Assistant/EDA-Corpus",
+  "revision": "473daeb20677758b612e1a9e30246231c02d133c",
+  "files": [
+   {
+    "path": "gh/eda.tar.gz",
+    "sha256": "667ee0fb4227eac581af3baf6b86757cabb8878c3d9cc8b0bd65a1d4246e01dc",
+    "size": 1125200,
+    "url": "https://codeload.github.com/OpenROAD-Assistant/EDA-Corpus/tar.gz/473daeb20677758b612e1a9e30246231c02d133c",
+    "tree": "17610e1115cd2891482949dac3cb05e330e7876c4959f85534ce3a21f6c1a90b"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 25
+ },
+ {
+  "key": "gh/evalplus",
+  "origin": "https://github.com/evalplus/evalplus",
+  "revision": "26d6d00bb1fd0fa37f39c99d5290da67891d1c5e",
+  "files": [
+   {
+    "path": "gh/evalplus.tar.gz",
+    "sha256": "a916cef9338e327cfbd5af6fe99415c1501a61bca83eb968827e81e175f604f3",
+    "size": 603593,
+    "url": "https://codeload.github.com/evalplus/evalplus/tar.gz/26d6d00bb1fd0fa37f39c99d5290da67891d1c5e",
+    "tree": "7cf7b0066b4ba3ea058411de096d9dfbd8f2c24dfcb0362651ac9cce85451098"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 126
+ },
+ {
+  "key": "gh/feature",
+  "origin": "https://github.com/LiberCoders/FeatureBench",
+  "revision": "08b25d95421f65d4600d387c5cf74e5bb3756a20",
+  "files": [
+   {
+    "path": "gh/feature.tar.gz",
+    "sha256": "3cd4d9d1da4ae2cf9387815b1ef681b3628b8ad54f209a97b8b3f6709f081fde",
+    "size": 1327850,
+    "url": "https://codeload.github.com/LiberCoders/FeatureBench/tar.gz/08b25d95421f65d4600d387c5cf74e5bb3756a20",
+    "tree": "814f2972bc7d07a65a6dcbac6ac3f02c28608e2198b77369ece7259270cb92d0"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 354
+ },
+ {
+  "key": "gh/gso",
+  "origin": "https://github.com/gso-bench/gso",
+  "revision": "32d78b331d59ed689b1238789dc20d36576951c0",
+  "files": [
+   {
+    "path": "gh/gso.tar.gz",
+    "sha256": "7f862314ecb206eceb9d117ea6b996edba2bd8bcef7e28fef06ab31c75568871",
+    "size": 253550,
+    "url": "https://codeload.github.com/gso-bench/gso/tar.gz/32d78b331d59ed689b1238789dc20d36576951c0",
+    "tree": "f687c6d7b8dfc54caa8b95d54afd76ace8c5b0fc864c0cfb3125ffc787f06280"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 98
+ },
+ {
+  "key": "gh/harbor",
+  "origin": "https://github.com/harbor-framework/harbor",
+  "revision": "6b3b66fc9ee9fd28523931a008284630bd07d635",
+  "files": [
+   {
+    "path": "gh/harbor.tar.gz",
+    "sha256": "1a67184fa4277e543be267274c881c34ea4fa0ae5fb4ced93616d38f4eca97cb",
+    "size": 53238992,
+    "url": "https://codeload.github.com/harbor-framework/harbor/tar.gz/6b3b66fc9ee9fd28523931a008284630bd07d635",
+    "tree": "3bda86ba4331cf46ee2a92be085b07a27feaaf3c229de790a023abd6ca237382"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 3866
+ },
+ {
+  "key": "gh/he",
+  "origin": "https://github.com/openai/human-eval",
+  "revision": "b9453e8f1865df0a0057a1383767caa400acfbcf",
+  "files": [
+   {
+    "path": "gh/he.tar.gz",
+    "sha256": "6048a164632894aae7b1fa0ce042e32b839759ddfb38b729e2535f99abe39ea2",
+    "size": 54241,
+    "url": "https://codeload.github.com/openai/human-eval/tar.gz/b9453e8f1865df0a0057a1383767caa400acfbcf",
+    "tree": "258558432e88822afa7222fc9057a52cdac0f76ff08fe4013a2cf4decac50198"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 12
+ },
+ {
+  "key": "gh/helmet",
+  "origin": "https://github.com/princeton-nlp/HELMET",
+  "revision": "aeadacc6593e9a222a84b0660b186a4e23d2efda",
+  "files": [
+   {
+    "path": "gh/helmet.tar.gz",
+    "sha256": "a6a1e1c5ded87f768d2d77907bb2de3444e96d031577e4fd8e7041da73e39334",
+    "size": 10400130,
+    "url": "https://codeload.github.com/princeton-nlp/HELMET/tar.gz/aeadacc6593e9a222a84b0660b186a4e23d2efda",
+    "tree": "b28d1cfef8c001841182647c0188c20d508d9b7d2c1f4061b514c3c5d6b518fd"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 70
+ },
+ {
+  "key": "gh/icl",
+  "origin": "https://github.com/lizhangmai/ICLayout-Bench",
+  "revision": "1f11ef9109a191ef121a2a6ac168eb86b7c4fd75",
+  "files": [
+   {
+    "path": "gh/icl.tar.gz",
+    "sha256": "b7f4812c13093292b0bf8653f822f7a0850ef66b182dc0a49ad5ac1ddf95ddfc",
+    "size": 990154,
+    "url": "https://codeload.github.com/lizhangmai/ICLayout-Bench/tar.gz/1f11ef9109a191ef121a2a6ac168eb86b7c4fd75",
+    "tree": "bbd255ce9a89058e4fc204c7acfba3e9637cecd4919f7081358c3abc502d5d70"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 341
+ },
+ {
+  "key": "gh/ifbench",
+  "origin": "https://github.com/allenai/IFBench",
+  "revision": "36e538d6c7fd293a810c662db36f2e359f87855d",
+  "files": [
+   {
+    "path": "gh/ifbench.tar.gz",
+    "sha256": "fee7eb1e6918c83a29fe1bbc25a9e4d551379db60c12f06ccb5af3bbccfbcd18",
+    "size": 3174395,
+    "url": "https://codeload.github.com/allenai/IFBench/tar.gz/36e538d6c7fd293a810c662db36f2e359f87855d",
+    "tree": "3d57eade4cb503d0dce6d130acf7d364d19be7947ec83d4732b062607b2c19ce"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 32
+ },
+ {
+  "key": "gh/json",
+  "origin": "https://github.com/guidance-ai/jsonschemabench",
+  "revision": "9a94995b9279ae3af3aed4b2629172790b968d14",
+  "files": [
+   {
+    "path": "gh/json.tar.gz",
+    "sha256": "3c078b15f1508601ef2c4a0b4ac59522c29d50ebf1d2d78d1743581176848ab2",
+    "size": 26619819,
+    "url": "https://codeload.github.com/guidance-ai/jsonschemabench/tar.gz/9a94995b9279ae3af3aed4b2629172790b968d14",
+    "tree": "56f4703a53f16311aaf8dc515b8b4f842ff904f00aa16e2bf330397ca052b943"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 20899
+ },
+ {
+  "key": "gh/kernel",
+  "origin": "https://github.com/ScalingIntelligence/KernelBench",
+  "revision": "423217d9fda91e0c2d67e4a43bf62f96f6d104f1",
+  "files": [
+   {
+    "path": "gh/kernel.tar.gz",
+    "sha256": "e48de8a871a8f7ff8048168a96f7dfb7c400af92c188c1e4217f18eaf95bd025",
+    "size": 1635557,
+    "url": "https://codeload.github.com/ScalingIntelligence/KernelBench/tar.gz/423217d9fda91e0c2d67e4a43bf62f96f6d104f1",
+    "tree": "c0a84e86f604c3a2009e74c8471f025f69d8f7614e9c5608a65d4f6f089195bb"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 358
+ },
+ {
+  "key": "gh/kicad",
+  "origin": "https://github.com/EDA-bench/eda-bench",
+  "revision": "5d65bfffd6975f44f42914ec15a917d3aacb0298",
+  "files": [
+   {
+    "path": "gh/kicad.tar.gz",
+    "sha256": "35f59aec7407d1886bed28c623986a9946bfd1ae4324a47905ac40695ddd17c1",
+    "size": 36494656,
+    "url": "https://codeload.github.com/EDA-bench/eda-bench/tar.gz/5d65bfffd6975f44f42914ec15a917d3aacb0298",
+    "tree": "60c3f53230f63a4cf36a72ebafbe350cc0a146128645432399d3592a7f8f9e8a"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 386
+ },
+ {
+  "key": "gh/lancer",
+  "origin": "https://github.com/openai/SWELancer-Benchmark",
+  "revision": "4afbde31ba075992ffd96209f6533de8e450becd",
+  "files": [
+   {
+    "path": "gh/lancer.tar.gz",
+    "sha256": "56b846c18908e87ccc6564d1d4a541e1ee7bd59e2581c22fe02bdbc45ddfc75e",
+    "size": 357,
+    "url": "https://codeload.github.com/openai/SWELancer-Benchmark/tar.gz/4afbde31ba075992ffd96209f6533de8e450becd",
+    "tree": "5059ab52d829abe4d9e2a18a97aa2b303822680b6ed31aafd6342d7e7cee44ae"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 1
+ },
+ {
+  "key": "gh/lancers",
+  "origin": "https://github.com/openai/preparedness",
+  "revision": "b78dab1da774a6456b1ed9c48c9ff194ee3ff36d",
+  "files": [
+   {
+    "path": "gh/lancers.tar.gz",
+    "sha256": "31161573b8515efcb5a6a771a3b508061109106082bbc5b909cc2225690f887e",
+    "size": 29326452,
+    "url": "https://codeload.github.com/openai/preparedness/tar.gz/b78dab1da774a6456b1ed9c48c9ff194ee3ff36d",
+    "tree": "10b89552d292ed89919c0ba9c91ecd2d59b330fbe7020123b461a54ca8b4ffd7"
+   }
+  ],
+  "lfs_pointers": 442,
+  "entries": 3274
+ },
+ {
+  "key": "gh/live",
+  "origin": "https://github.com/LiveCodeBench/LiveCodeBench",
+  "revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+  "files": [
+   {
+    "path": "gh/live.tar.gz",
+    "sha256": "1c9b3c4cfb48b542ab61ece0677822d8ceef5fe77048a4c431fbd6dec210ff18",
+    "size": 3361746,
+    "url": "https://codeload.github.com/LiveCodeBench/LiveCodeBench/tar.gz/28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+    "tree": "fadc3ccc491e7cc22ba2e0a4a6ecc4c72fcf340d595de7a2edcb52e4aaef75f9"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 56
+ },
+ {
+  "key": "gh/long",
+  "origin": "https://github.com/THUDM/LongBench",
+  "revision": "2e00731f8d0bff23dc4325161044d0ed8af94c1e",
+  "files": [
+   {
+    "path": "gh/long.tar.gz",
+    "sha256": "9ec02f230e672a2866f44a330af05a29162b702212ba8f5f4c950e7db9ade97d",
+    "size": 7742716,
+    "url": "https://codeload.github.com/THUDM/LongBench/tar.gz/2e00731f8d0bff23dc4325161044d0ed8af94c1e",
+    "tree": "343c5984f59cdc632f0ea9d3bdd1e8c3a7092b1c6e0ecd185c1d57e8aa01a77b"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 54
+ },
+ {
+  "key": "gh/ml",
+  "origin": "https://github.com/MIRALab-USTC/ChiPBench",
+  "revision": "ea28bebab06977b348a74d3fd07275bb828ca68e",
+  "files": [
+   {
+    "path": "gh/ml.tar.gz",
+    "sha256": "51411ac40ed457cf8a50aab499d9bc2b9c45febb3dc5febcb6c0a3f2613066e3",
+    "size": 23122092,
+    "url": "https://codeload.github.com/MIRALab-USTC/ChiPBench/tar.gz/ea28bebab06977b348a74d3fd07275bb828ca68e",
+    "tree": "c7cadbac8526fb3c7a9b1b80dd27369b24ea5f207052dd619cd2b6604aba43a7"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 1278
+ },
+ {
+  "key": "gh/mle",
+  "origin": "https://github.com/openai/mle-bench",
+  "revision": "3f3a50b15ed3a7362562dd3153bae373dde8f4d5",
+  "files": [
+   {
+    "path": "gh/mle.tar.gz",
+    "sha256": "bddca915c0981548c534cc50fec0855f2e14b31fb00d354216ea261f6efa94fd",
+    "size": 5175345,
+    "url": "https://codeload.github.com/openai/mle-bench/tar.gz/3f3a50b15ed3a7362562dd3153bae373dde8f4d5",
+    "tree": "0f5ac1e9c9fafac63d96ccfe69cfaeb80558ec6365b9826956b261ea44d0085f"
+   }
+  ],
+  "lfs_pointers": 1,
+  "entries": 1015
+ },
+ {
+  "key": "gh/nolima",
+  "origin": "https://github.com/adobe-research/NoLiMa",
+  "revision": "cb14780b249fecf2851127b2101a062c1b2c6430",
+  "files": [
+   {
+    "path": "gh/nolima.tar.gz",
+    "sha256": "8615840f222ef68ab9e40e28ee8445a53c8d1f7c57ad06d85a93ac0bddf47a46",
+    "size": 28369,
+    "url": "https://codeload.github.com/adobe-research/NoLiMa/tar.gz/cb14780b249fecf2851127b2101a062c1b2c6430",
+    "tree": "aefa2d3fa1fd2b08032c580c0e52e6936d7f14befc6aedfa4b2def4c0a499886"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 37
+ },
+ {
+  "key": "gh/rag",
+  "origin": "https://github.com/amazon-science/RAGChecker",
+  "revision": "6091f08c00e676e87a970f2aeb4a23a484746348",
+  "files": [
+   {
+    "path": "gh/rag.tar.gz",
+    "sha256": "09f7218fc9cf559fbb4edf697ef16ddfdeab56b6b0615f228d89507c7edbdd27",
+    "size": 32032596,
+    "url": "https://codeload.github.com/amazon-science/RAGChecker/tar.gz/6091f08c00e676e87a970f2aeb4a23a484746348",
+    "tree": "914d0a6fde90a34b3fd85b52c0ad2955c48b605e7f2129e60b1d1ae5ed7a5bec"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 74
+ },
+ {
+  "key": "gh/repo",
+  "origin": "https://github.com/AUCOHL/RTL-Repo",
+  "revision": "7d10aa175afa56e500f58eacb7f5183b5f56ba25",
+  "files": [
+   {
+    "path": "gh/repo.tar.gz",
+    "sha256": "a333593d336df67d4657ef7b28cdc704f40886820a857aefa628f1a0f42c7f16",
+    "size": 54008,
+    "url": "https://codeload.github.com/AUCOHL/RTL-Repo/tar.gz/7d10aa175afa56e500f58eacb7f5183b5f56ba25",
+    "tree": "b11d6ade802bedea79dddae54f45f4afed384c48dba3cf9a100ea96abe1ff149"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 8
+ },
+ {
+  "key": "gh/rtl",
+  "origin": "https://github.com/hkust-zhiyao/RTLLM",
+  "revision": "51ed553d0ffd32797a1a0a13e051656bf302c81f",
+  "files": [
+   {
+    "path": "gh/rtl.tar.gz",
+    "sha256": "3ffe4c9d6c197d95a1ec9979209d5b57bb9fec80c99af4cf198b07f03a919c0f",
+    "size": 2570251,
+    "url": "https://codeload.github.com/hkust-zhiyao/RTLLM/tar.gz/51ed553d0ffd32797a1a0a13e051656bf302c81f",
+    "tree": "eca026091315c934668ec69515ced6fcc5722bf89fb923c8e5abeb866b2d03cd"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 507
+ },
+ {
+  "key": "gh/ruler",
+  "origin": "https://github.com/NVIDIA/RULER",
+  "revision": "db43f92ff634bbce1c33d1fb15858aec4bba509a",
+  "files": [
+   {
+    "path": "gh/ruler.tar.gz",
+    "sha256": "96f98d27bd595d72422833809909abd2b7ab31e35bdc346572a72224eca60856",
+    "size": 40658,
+    "url": "https://codeload.github.com/NVIDIA/RULER/tar.gz/db43f92ff634bbce1c33d1fb15858aec4bba509a",
+    "tree": "b9e1899b146a1f853a563a4cc04407b3907f832b639c3c99f7f361409b26a88a"
+   },
+   {
+    "path": "lfs/ruler/scripts/data/synthetic/json/english_words.json",
+    "size": 8564991,
+    "url": "https://media.githubusercontent.com/media/NVIDIA/RULER/db43f92ff634bbce1c33d1fb15858aec4bba509a/scripts/data/synthetic/json/english_words.json",
+    "sha256": "affcd6d45fdf3cc843d585c99c97ad615094e760e6c4756b654bab6c73bc2eca"
+   }
+  ],
+  "lfs_pointers": 1,
+  "entries": 31
+ },
+ {
+  "key": "gh/sab",
+  "origin": "https://github.com/OSU-NLP-Group/ScienceAgentBench",
+  "revision": "cc87b58cddf3954673c8ed29ac0d5a4a081b5d00",
+  "files": [
+   {
+    "path": "gh/sab.tar.gz",
+    "sha256": "1183101f749080b28c3cf9e9aea66b6529ca2d2aeae459058cca46f5f6385fd3",
+    "size": 53184,
+    "url": "https://codeload.github.com/OSU-NLP-Group/ScienceAgentBench/tar.gz/cc87b58cddf3954673c8ed29ac0d5a4a081b5d00",
+    "tree": "8d0217960f5c1c48ee3d34e39fc878294b3129546112f0711e04fbb0559ec9fe"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 31
+ },
+ {
+  "key": "gh/sci",
+  "origin": "https://github.com/scicode-bench/SciCode",
+  "revision": "e3158ea011d4235245a547460d3688d7ccbf9900",
+  "files": [
+   {
+    "path": "gh/sci.tar.gz",
+    "sha256": "18fe74908c996e5936d722f3f1024a6e20c4d5d522f9504709a505f98ccc2045",
+    "size": 33697,
+    "url": "https://codeload.github.com/scicode-bench/SciCode/tar.gz/e3158ea011d4235245a547460d3688d7ccbf9900",
+    "tree": "73862991262322192c99ab86207c92d63bea1693c42155442295d45edd48e4ba"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 26
+ },
+ {
+  "key": "gh/spider",
+  "origin": "https://github.com/xlang-ai/Spider2",
+  "revision": "cafb867313aab4e674652054198f383cf4018943",
+  "files": [
+   {
+    "path": "gh/spider.tar.gz",
+    "sha256": "0863f1ca9ac3f6590814163d367bdabbfc75243c7736f13eae10f00be8758af2",
+    "size": 327530768,
+    "url": "https://codeload.github.com/xlang-ai/Spider2/tar.gz/cafb867313aab4e674652054198f383cf4018943",
+    "tree": "6111a20acec71f0b5d69c57cd3c2b08b27492ed525dd5ec2753960e3414e9a39"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 40312
+ },
+ {
+  "key": "gh/swe",
+  "origin": "https://github.com/SWE-bench/SWE-bench",
+  "revision": "02e7a74ffd0b707aab73d203fe87bdc7c76afc8e",
+  "files": [
+   {
+    "path": "gh/swe.tar.gz",
+    "sha256": "f159a933642ed53a4dd8c002b4824cd44f3a859280c11bafe8941aaf6b5050a9",
+    "size": 1320863,
+    "url": "https://codeload.github.com/SWE-bench/SWE-bench/tar.gz/02e7a74ffd0b707aab73d203fe87bdc7c76afc8e",
+    "tree": "a8798d093dfce8ec15f2f3334ce9ef0564a03979daab305fec65c26218843894"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 679
+ },
+ {
+  "key": "gh/swepro",
+  "origin": "https://github.com/scaleapi/SWE-bench_Pro-os",
+  "revision": "66f92766bba642462d4bbe5479e83f91f9211862",
+  "files": [
+   {
+    "path": "gh/swepro.tar.gz",
+    "sha256": "bd751ea7519eda11af5059d0e45210fa44e94baecfd8105e05cb44abad8c5c6f",
+    "size": 15837993,
+    "url": "https://codeload.github.com/scaleapi/SWE-bench_Pro-os/tar.gz/66f92766bba642462d4bbe5479e83f91f9211862",
+    "tree": "7735506def819958d50542a1b9476bf6a41c7331fb47140992c6db9deb0ad7d6"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 11023
+ },
+ {
+  "key": "gh/tau",
+  "origin": "https://github.com/sierra-research/tau2-bench",
+  "revision": "ac0d50e8897c12788a52b16cf57cc1d148715637",
+  "files": [
+   {
+    "path": "gh/tau.tar.gz",
+    "sha256": "90e547fc609f63ec2d3f44162f6884662986fd7f79a2a8d4e5be91ec21d2e11f",
+    "size": 117573540,
+    "url": "https://codeload.github.com/sierra-research/tau2-bench/tar.gz/ac0d50e8897c12788a52b16cf57cc1d148715637",
+    "tree": "af587b1bf480146cf6c3d658caf11620cf9646f809ea96217e3ead26ebeb9833"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 2284
+ },
+ {
+  "key": "gh/tb20",
+  "origin": "https://github.com/harbor-framework/terminal-bench-2",
+  "revision": "2fd12b88aafdd04a52c298e3940bcb189f9766d6",
+  "files": [
+   {
+    "path": "gh/tb20.tar.gz",
+    "sha256": "6710dc88b6990c5de2f71bc7d906db57186cdf3e580be4af5432696e9bd19cee",
+    "size": 40357036,
+    "url": "https://codeload.github.com/harbor-framework/terminal-bench-2/tar.gz/2fd12b88aafdd04a52c298e3940bcb189f9766d6",
+    "tree": "6dd017e6b8763e3d9215f34f29eadbe8f8450f98fe82c1859661c08e000dce41"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 1038
+ },
+ {
+  "key": "gh/tb21",
+  "origin": "https://github.com/harbor-framework/terminal-bench-2-1",
+  "revision": "12b7565679ce5006230b820666353673a133db93",
+  "files": [
+   {
+    "path": "gh/tb21.tar.gz",
+    "sha256": "262ed3922b48fd0ff4ec3896c75b5d98b227a11fe10bed0023752c7491d26082",
+    "size": 52668785,
+    "url": "https://codeload.github.com/harbor-framework/terminal-bench-2-1/tar.gz/12b7565679ce5006230b820666353673a133db93",
+    "tree": "4463cc76b3a793031d752af9fcbefc93d584bd2d656f98a1913ccdd1687edc87"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 1102
+ },
+ {
+  "key": "gh/tb41",
+  "origin": "https://github.com/harbor-framework/terminal-bench",
+  "revision": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+  "files": [
+   {
+    "path": "gh/tb41.tar.gz",
+    "sha256": "b1c3e8270c5b18f5f3c8c51dd7adca010c38cfe6b5d782b60898e1cb537c99f9",
+    "size": 511542882,
+    "url": "https://codeload.github.com/harbor-framework/terminal-bench/tar.gz/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+    "tree": "61ff3f04fb837c9473e1bc5d900efa735819ad9a364ad66a16cc86d9cc7df26b"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 4650
+ },
+ {
+  "key": "gh/tool",
+  "origin": "https://github.com/apple/ToolSandbox",
+  "revision": "c8571d7854316d2e1c5f288e59fe1e34e53f6dd1",
+  "files": [
+   {
+    "path": "gh/tool.tar.gz",
+    "sha256": "b2ed554edbd0ff456d5bff5a18e80395fb36f5ae015ebd04a1d9efaee2673340",
+    "size": 162903,
+    "url": "https://codeload.github.com/apple/ToolSandbox/tar.gz/c8571d7854316d2e1c5f288e59fe1e34e53f6dd1",
+    "tree": "685c5294994ef9eefbed91cc07d3f4b57ff7a63c0eb116990062603f758b60e3"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 77
+ },
+ {
+  "key": "gh/ve",
+  "origin": "https://github.com/NVlabs/verilog-eval",
+  "revision": "c498220d0a52248f8e3fdffe279075215bde2da6",
+  "files": [
+   {
+    "path": "gh/ve.tar.gz",
+    "sha256": "5b84ccba3c519d393f774774f6e01f0f5c76fe058973913fee92f0e4d4d9083e",
+    "size": 242989,
+    "url": "https://codeload.github.com/NVlabs/verilog-eval/tar.gz/c498220d0a52248f8e3fdffe279075215bde2da6",
+    "tree": "fac27d12f4cb498f4b710e75c826bbec19f6fac783532a9567bb0ceda90e90a6"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 1119
+ },
+ {
+  "key": "gh/work",
+  "origin": "https://github.com/ServiceNow/WorkArena",
+  "revision": "e885130962f61fb64ac305497996a46cfc7d18f0",
+  "files": [
+   {
+    "path": "gh/work.tar.gz",
+    "sha256": "02a661fc8958d5eac684d200c89c3ef7796fdbde75b51ee906faea168340aa74",
+    "size": 7082316,
+    "url": "https://codeload.github.com/ServiceNow/WorkArena/tar.gz/e885130962f61fb64ac305497996a46cfc7d18f0",
+    "tree": "9bbc5336f013743297294dfa83ddb86ac87b7093f0f03631b211cf268872bd74"
+   }
+  ],
+  "lfs_pointers": 0,
+  "entries": 174
+ },
+ {
+  "key": "hf/atlas",
+  "origin": "https://huggingface.co/datasets/ArtificialAnalysis/SWE-Atlas-QnA-AA",
+  "revision": "1f28d51b6e191e9f2bfdc22b09d92eecdab6654e",
+  "files": [
+   {
+    "path": "hf/atlas/LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "size": 11357,
+    "url": "https://huggingface.co/datasets/ArtificialAnalysis/SWE-Atlas-QnA-AA/resolve/1f28d51b6e191e9f2bfdc22b09d92eecdab6654e/LICENSE"
+   },
+   {
+    "path": "hf/atlas/NOTICE",
+    "sha256": "5ea9f8035f189adcc1e600caf813b9216ca68fc32fd9ef5aa3fc6e612e1b85a4",
+    "size": 1047,
+    "url": "https://huggingface.co/datasets/ArtificialAnalysis/SWE-Atlas-QnA-AA/resolve/1f28d51b6e191e9f2bfdc22b09d92eecdab6654e/NOTICE"
+   },
+   {
+    "path": "hf/atlas/README.md",
+    "sha256": "222220083f51659e3fce9be85063a65efa3663e8c6ba69112a710259dada2b52",
+    "size": 6565,
+    "url": "https://huggingface.co/datasets/ArtificialAnalysis/SWE-Atlas-QnA-AA/resolve/1f28d51b6e191e9f2bfdc22b09d92eecdab6654e/README.md"
+   },
+   {
+    "path": "hf/atlas/data/test-00000-of-00001.parquet",
+    "sha256": "c78b998726e9e7762807050adf79f18406f14dbf61a6fb87cc7dc0c0858f5d74",
+    "size": 1024215,
+    "url": "https://huggingface.co/datasets/ArtificialAnalysis/SWE-Atlas-QnA-AA/resolve/1f28d51b6e191e9f2bfdc22b09d92eecdab6654e/data/test-00000-of-00001.parquet"
+   },
+   {
+    "path": "hf/atlas/default_qa_config.yaml",
+    "sha256": "5e5153596daa831c6e2e3e9e0d31394f277f726abbc33653a587a9c9aec919ce",
+    "size": 3441,
+    "url": "https://huggingface.co/datasets/ArtificialAnalysis/SWE-Atlas-QnA-AA/resolve/1f28d51b6e191e9f2bfdc22b09d92eecdab6654e/default_qa_config.yaml"
+   },
+   {
+    "path": "hf/atlas/rubric_evaluation_config.yaml",
+    "sha256": "64aede9dccf2d60d9ecc50ae0bdfc8452028c2cdfd1e049bcfcf162569b85c91",
+    "size": 7030,
+    "url": "https://huggingface.co/datasets/ArtificialAnalysis/SWE-Atlas-QnA-AA/resolve/1f28d51b6e191e9f2bfdc22b09d92eecdab6654e/rubric_evaluation_config.yaml"
+   }
+  ],
+  "entries": 6
+ },
+ {
+  "key": "hf/bfcl",
+  "origin": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard",
+  "revision": "61fc0608cfd831fcfbbaa676ebdfef0ed963eeda",
+  "files": [
+   {
+    "path": "hf/bfcl/BFCL_v3_chatable.json",
+    "sha256": "bb119651f897dceaba2936633a0048a2acdf040be5cf2fd26fcfea3a6d69031a",
+    "size": 24980,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_chatable.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_exec_multiple.json",
+    "sha256": "180ccd36814856574a2a488e026ace22ef2631fe17f404a8a4168ceffaab4cb6",
+    "size": 82066,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_exec_multiple.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_exec_parallel.json",
+    "sha256": "67826cdd638e1416a3b9f0243872ce91b95f438b467faa3f8d9351e80d39153d",
+    "size": 56281,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_exec_parallel.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_exec_parallel_multiple.json",
+    "sha256": "e3134c946b215d34a79dbe3eef0fbfe78f9e3a18e67e9a9adf891f01b2e7977d",
+    "size": 73943,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_exec_parallel_multiple.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_exec_simple.json",
+    "sha256": "120eb383a8ec801b47e56d7337b61158944ae35b935c86e8d846948fa27215f6",
+    "size": 87953,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_exec_simple.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_irrelevance.json",
+    "sha256": "975f51c51f688649fd190078efd87081241e0a326f9114a2ea3c1ca2440d8690",
+    "size": 160114,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_irrelevance.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_java.json",
+    "sha256": "261d327d50c1bb505614dd5f75a29167d5bd9f938e5cefefef989c325cb67848",
+    "size": 85919,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_java.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_javascript.json",
+    "sha256": "b69b6a99548f72e151be7abed4beb0ed70873d3370d5b78feed75b66f33795d3",
+    "size": 46713,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_javascript.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_live_irrelevance.json",
+    "sha256": "0d259e1c3ab6ba06c2a51911e2f49ecaa2eac3723a4a14f183a7687955e61338",
+    "size": 2202715,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_live_irrelevance.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_live_multiple.json",
+    "sha256": "af2520ac5bb0b05aa9b8abe14a79b87198e5a3137a707d4f5633c792330f0cee",
+    "size": 3891342,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_live_multiple.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_live_parallel.json",
+    "sha256": "6c26e9fdc3350cf596e6d1ea9c179cbff834761bccf562f4141ed29a839ca421",
+    "size": 15649,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_live_parallel.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_live_parallel_multiple.json",
+    "sha256": "21d4b9319c1faac431e22757b367ea28917fe467364c3a4b17f16ec06d4f6e79",
+    "size": 82332,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_live_parallel_multiple.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_live_relevance.json",
+    "sha256": "294ef3f21909e6f84c735faf688f5cbd72226ad012b7ea53c1e177c40cbbf053",
+    "size": 54134,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_live_relevance.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_live_simple.json",
+    "sha256": "b398743e6c0dfd2a87cee97a3bc1b9b90b81edc228c3153a820a93b51186fc00",
+    "size": 260128,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_live_simple.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_multi_turn_base.json",
+    "sha256": "edaea7666e0089062c30f3ac511914d5c27414dbe9b8214488191980d873b145",
+    "size": 391058,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_multi_turn_base.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_multi_turn_composite.json",
+    "sha256": "1fda0310e176317af7184132ff5fb5daa8ee7984b1cfbf69ce4bfb58c3151ae1",
+    "size": 404501,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_multi_turn_composite.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_multi_turn_long_context.json",
+    "sha256": "a7c2b44cfe14e243e66acbb0737970f1085460fed5793bfa0137fb4782ff8fc4",
+    "size": 392651,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_multi_turn_long_context.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_multi_turn_miss_func.json",
+    "sha256": "e6cfbd225ac1182c82bfcd0a83410babd410a8cf2050942894017829e9a57e23",
+    "size": 401840,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_multi_turn_miss_func.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_multi_turn_miss_param.json",
+    "sha256": "21a850b8bb0b41aba63e0bbcd9b4af6c7997144180eadd4bcdf4bdfd98077c1a",
+    "size": 403181,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_multi_turn_miss_param.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_multiple.json",
+    "sha256": "aef168155ebd74b7ac2401198b201343bc7d16d7a3d7e0d4e6d8ee82c6969b2a",
+    "size": 316583,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_multiple.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_parallel.json",
+    "sha256": "fad375d68295776efb63e5aa331dd884f8635e7bb50e05908113c74f14281c3c",
+    "size": 172094,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_parallel.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_parallel_multiple.json",
+    "sha256": "8863ea8433239f55c5f016154cf0830853c89f693c6ea270396a2fa121960579",
+    "size": 347080,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_parallel_multiple.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_rest.json",
+    "sha256": "b064f9eefc257dba383227177f570fd9038588dd058e5a9e869007f81d5cc5f2",
+    "size": 208186,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_rest.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_simple.json",
+    "sha256": "fbc37b2ad252bf9af985582e0e07b456173fe627d957491472ea9cef5fb83158",
+    "size": 280474,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_simple.json"
+   },
+   {
+    "path": "hf/bfcl/BFCL_v3_sql.json",
+    "sha256": "2cf021e2e4f81f1097aab31763423b785b3aaa73df8203a4f4ae3900822b0d53",
+    "size": 152641,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_sql.json"
+   },
+   {
+    "path": "hf/bfcl/README.md",
+    "sha256": "22234ad32a0bb921809278d01ed65e932b4e611690dfa17d1e0eb6ba74ab4e27",
+    "size": 15282,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/README.md"
+   },
+   {
+    "path": "hf/bfcl/eval.yaml",
+    "sha256": "9ecc58567f275ca254542b4e888e25853df93d2d00b512213ec3f46fcba669b4",
+    "size": 736,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/eval.yaml"
+   },
+   {
+    "path": "hf/bfcl/multi_turn_func_doc/gorilla_file_system.json",
+    "sha256": "26c01bed25bf7affbc8d281cc8124ccdc220a64c374ac4a7a9181dea0a0468ee",
+    "size": 13951,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/multi_turn_func_doc/gorilla_file_system.json"
+   },
+   {
+    "path": "hf/bfcl/multi_turn_func_doc/math_api.json",
+    "sha256": "83fa31708c89442bdcf12ac4dfbe3be8663ec9183a1b1524a9fda98164bc7e0b",
+    "size": 9158,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/multi_turn_func_doc/math_api.json"
+   },
+   {
+    "path": "hf/bfcl/multi_turn_func_doc/message_api.json",
+    "sha256": "2855068a0e77c4f1861fb2c1aa581590af85eb4b56994c6ebf79e30afb83be24",
+    "size": 6097,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/multi_turn_func_doc/message_api.json"
+   },
+   {
+    "path": "hf/bfcl/multi_turn_func_doc/posting_api.json",
+    "sha256": "87f9fc404a06e4107d7c366f1399c596440e84c16cb119faf374b2f532d86e8b",
+    "size": 10573,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/multi_turn_func_doc/posting_api.json"
+   },
+   {
+    "path": "hf/bfcl/multi_turn_func_doc/ticket_api.json",
+    "sha256": "1d78a0bbc15ca2dca3a2228be690b8b929783b2715175cd05b80ee2106581897",
+    "size": 6577,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/multi_turn_func_doc/ticket_api.json"
+   },
+   {
+    "path": "hf/bfcl/multi_turn_func_doc/trading_bot.json",
+    "sha256": "c04b85e9ea0795a0fea1e1c3608795aa720edde52539b2e71897aa207976a25f",
+    "size": 14075,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/multi_turn_func_doc/trading_bot.json"
+   },
+   {
+    "path": "hf/bfcl/multi_turn_func_doc/travel_booking.json",
+    "sha256": "5247c1f4db044d4c18c30cc8e3a4e2a0c818aa122f4aae62f9b95d94dec065a3",
+    "size": 15930,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/multi_turn_func_doc/travel_booking.json"
+   },
+   {
+    "path": "hf/bfcl/multi_turn_func_doc/vehicle_control.json",
+    "sha256": "a0366b59ad6eabb10410eadf95aa5991262ad0bbc3f560ebba45d7fc3e4f2808",
+    "size": 17545,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/multi_turn_func_doc/vehicle_control.json"
+   },
+   {
+    "path": "hf/bfcl/possible_answer/BFCL_v3_java.json",
+    "sha256": "692c16dac988f24f41e26591b7c7ad9596d0d7f05d3c94d15dbf7de3f48025e5",
+    "size": 15707,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_java.json"
+   },
+   {
+    "path": "hf/bfcl/possible_answer/BFCL_v3_javascript.json",
+    "sha256": "0f5620f298eae6173f5f94d3006d068a2cce4cd7c960c2170d21904ce7b63790",
+    "size": 7529,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_javascript.json"
+   },
+   {
+    "path": "hf/bfcl/possible_answer/BFCL_v3_live_multiple.json",
+    "sha256": "97e90d59c5bd76c55a2920ce93e5566e9046307d3f558578f085f9d3a56c3084",
+    "size": 199668,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_live_multiple.json"
+   },
+   {
+    "path": "hf/bfcl/possible_answer/BFCL_v3_live_parallel.json",
+    "sha256": "5e3d26c9103dd25912003d3c5f681f30efc6fd2b5f8ba474450f2df21fdf6fcb",
+    "size": 4974,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_live_parallel.json"
+   },
+   {
+    "path": "hf/bfcl/possible_answer/BFCL_v3_live_parallel_multiple.json",
+    "sha256": "f5b5f360556c5feb51db46fb9f56ee4b304f4b45b161599bbb14161c98a2873f",
+    "size": 7420,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_live_parallel_multiple.json"
+   },
+   {
+    "path": "hf/bfcl/possible_answer/BFCL_v3_live_simple.json",
+    "sha256": "4a1988780cdd8a723967587614cb84a9f53aa5d6fd37f83c78a0dd7acc2f3d15",
+    "size": 46971,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_live_simple.json"
+   },
+   {
+    "path": "hf/bfcl/possible_answer/BFCL_v3_multi_turn_base.json",
+    "sha256": "d03b360939e3ca7fe537016349f84868971340393c3d43c1dd9527b8e43102f2",
+    "size": 80428,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_multi_turn_base.json"
+   },
+   {
+    "path": "hf/bfcl/possible_answer/BFCL_v3_multi_turn_composite.json",
+    "sha256": "c832f27baaa589b15e1612c7f48d6de169b9cee4cce7ec6c32e78f20c4be6f25",
+    "size": 115938,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_multi_turn_composite.json"
+   },
+   {
+    "path": "hf/bfcl/possible_answer/BFCL_v3_multi_turn_long_context.json",
+    "sha256": "07347ad66e4b304550b5f3b34e5b07864c0f1d738f8b59560fbd3c372255c504",
+    "size": 116024,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_multi_turn_long_context.json"
+   },
+   {
+    "path": "hf/bfcl/possible_answer/BFCL_v3_multi_turn_miss_func.json",
+    "sha256": "9f5a0ebb3627062be8ecfc0ffa375b4ca3cf15d9a899f3bdedea9588aa5b80eb",
+    "size": 82136,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_multi_turn_miss_func.json"
+   },
+   {
+    "path": "hf/bfcl/possible_answer/BFCL_v3_multi_turn_miss_param.json",
+    "sha256": "494068e24f5e821818040662efcbb88b15d5e34b98f5d08c62806f1463523dad",
+    "size": 82360,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_multi_turn_miss_param.json"
+   },
+   {
+    "path": "hf/bfcl/possible_answer/BFCL_v3_multiple.json",
+    "sha256": "244e00ce9395df948bcafc7bee64e8f9c87ef70887587d83cae45b13699f3047",
+    "size": 32254,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_multiple.json"
+   },
+   {
+    "path": "hf/bfcl/possible_answer/BFCL_v3_parallel.json",
+    "sha256": "3af54bf04e5b7640b03a9b6a82440f52474feb24b398f94435fd2b155c7727de",
+    "size": 65905,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_parallel.json"
+   },
+   {
+    "path": "hf/bfcl/possible_answer/BFCL_v3_parallel_multiple.json",
+    "sha256": "df4d2c16238c1465dc04697c273cf3ab4a450075fcd274e3dc86ad5bf0049b75",
+    "size": 74601,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_parallel_multiple.json"
+   },
+   {
+    "path": "hf/bfcl/possible_answer/BFCL_v3_simple.json",
+    "sha256": "2911a2bc00df82c4f999ffa64fedb0164cb88e96212ffa5972087eb91fd496ee",
+    "size": 60809,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_simple.json"
+   },
+   {
+    "path": "hf/bfcl/possible_answer/BFCL_v3_sql.json",
+    "sha256": "066ee73429e1d16e0a28ee7f9a7877f313892e94f6b68fb200b14253c8d7c154",
+    "size": 20541,
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_sql.json"
+   }
+  ],
+  "entries": 51
+ },
+ {
+  "key": "hf/big",
+  "origin": "https://huggingface.co/datasets/bigcode/bigcodebench",
+  "revision": "b74c0d0bf70d2c0bc459be537895cca163007f1a",
+  "files": [
+   {
+    "path": "hf/big/README.md",
+    "sha256": "ecf83775f5b479deb66704ddc7ea53df59a61468077d52037f21eee6450be932",
+    "size": 8828,
+    "url": "https://huggingface.co/datasets/bigcode/bigcodebench/resolve/b74c0d0bf70d2c0bc459be537895cca163007f1a/README.md"
+   },
+   {
+    "path": "hf/big/data/train-00000-of-00001.parquet",
+    "sha256": "ef54cbf5ba83d031029141f2d4efb990a54f95edcd96ca0c7808fe103822c8b6",
+    "size": 2385578,
+    "url": "https://huggingface.co/datasets/bigcode/bigcodebench/resolve/b74c0d0bf70d2c0bc459be537895cca163007f1a/data/train-00000-of-00001.parquet"
+   },
+   {
+    "path": "hf/big/data/v0.1.0-00000-of-00001.parquet",
+    "sha256": "ef54cbf5ba83d031029141f2d4efb990a54f95edcd96ca0c7808fe103822c8b6",
+    "size": 2385578,
+    "url": "https://huggingface.co/datasets/bigcode/bigcodebench/resolve/b74c0d0bf70d2c0bc459be537895cca163007f1a/data/v0.1.0-00000-of-00001.parquet"
+   },
+   {
+    "path": "hf/big/data/v0.1.0_hf-00000-of-00001.parquet",
+    "sha256": "db28e31fc730d38f1680685e20ad36d23ef9ddc579cd557e405b3fe91d0dfe93",
+    "size": 2361151,
+    "url": "https://huggingface.co/datasets/bigcode/bigcodebench/resolve/b74c0d0bf70d2c0bc459be537895cca163007f1a/data/v0.1.0_hf-00000-of-00001.parquet"
+   },
+   {
+    "path": "hf/big/data/v0.1.1-00000-of-00001.parquet",
+    "sha256": "5ac99814c06388246f210005a735ca3c5ca4622cd868a74f2e15e6543c4abcc9",
+    "size": 2361042,
+    "url": "https://huggingface.co/datasets/bigcode/bigcodebench/resolve/b74c0d0bf70d2c0bc459be537895cca163007f1a/data/v0.1.1-00000-of-00001.parquet"
+   },
+   {
+    "path": "hf/big/data/v0.1.2-00000-of-00001.parquet",
+    "sha256": "323b69f764a2f99992a84600f5ed0e7549e9fcad934f669b50915da4d09af87e",
+    "size": 2361787,
+    "url": "https://huggingface.co/datasets/bigcode/bigcodebench/resolve/b74c0d0bf70d2c0bc459be537895cca163007f1a/data/v0.1.2-00000-of-00001.parquet"
+   },
+   {
+    "path": "hf/big/data/v0.1.3-00000-of-00001.parquet",
+    "sha256": "ed5a3a39e011468f6309ea3277bf37698fb0753f52fc852a3aef8ce3a50ac512",
+    "size": 2361788,
+    "url": "https://huggingface.co/datasets/bigcode/bigcodebench/resolve/b74c0d0bf70d2c0bc459be537895cca163007f1a/data/v0.1.3-00000-of-00001.parquet"
+   },
+   {
+    "path": "hf/big/data/v0.1.4-00000-of-00001.parquet",
+    "sha256": "d9a4965821c9507ebdfb551c288656b2d5fe553234f5183044333ca8a4018267",
+    "size": 2362110,
+    "url": "https://huggingface.co/datasets/bigcode/bigcodebench/resolve/b74c0d0bf70d2c0bc459be537895cca163007f1a/data/v0.1.4-00000-of-00001.parquet"
+   }
+  ],
+  "entries": 8
+ },
+ {
+  "key": "hf/bighard",
+  "origin": "https://huggingface.co/datasets/bigcode/bigcodebench-hard",
+  "revision": "298d2cc7b96612e15e47313c3603ee124cee0c1f",
+  "files": [
+   {
+    "path": "hf/bighard/README.md",
+    "sha256": "a59f83c4c465688e309ccc6c577a28758797220aed061c2862620a894f36fd56",
+    "size": 1161,
+    "url": "https://huggingface.co/datasets/bigcode/bigcodebench-hard/resolve/298d2cc7b96612e15e47313c3603ee124cee0c1f/README.md"
+   },
+   {
+    "path": "hf/bighard/data/v0.1.0_hf-00000-of-00001.parquet",
+    "sha256": "cfc8f56e8a033ee12a423644d6097133a28369b1d0fd07907f3ba9e01315b9be",
+    "size": 551354,
+    "url": "https://huggingface.co/datasets/bigcode/bigcodebench-hard/resolve/298d2cc7b96612e15e47313c3603ee124cee0c1f/data/v0.1.0_hf-00000-of-00001.parquet"
+   },
+   {
+    "path": "hf/bighard/data/v0.1.1-00000-of-00001.parquet",
+    "sha256": "5717f7d7bd616f77986d635b069f443d90f018c9b290f6d3146aae3f1939f189",
+    "size": 551301,
+    "url": "https://huggingface.co/datasets/bigcode/bigcodebench-hard/resolve/298d2cc7b96612e15e47313c3603ee124cee0c1f/data/v0.1.1-00000-of-00001.parquet"
+   },
+   {
+    "path": "hf/bighard/data/v0.1.2-00000-of-00001.parquet",
+    "sha256": "4249a9c44eeac49d7fca73aa97c5ecf1f3561b99596399646b376bc127e3a34e",
+    "size": 551903,
+    "url": "https://huggingface.co/datasets/bigcode/bigcodebench-hard/resolve/298d2cc7b96612e15e47313c3603ee124cee0c1f/data/v0.1.2-00000-of-00001.parquet"
+   },
+   {
+    "path": "hf/bighard/data/v0.1.3-00000-of-00001.parquet",
+    "sha256": "4249a9c44eeac49d7fca73aa97c5ecf1f3561b99596399646b376bc127e3a34e",
+    "size": 551903,
+    "url": "https://huggingface.co/datasets/bigcode/bigcodebench-hard/resolve/298d2cc7b96612e15e47313c3603ee124cee0c1f/data/v0.1.3-00000-of-00001.parquet"
+   },
+   {
+    "path": "hf/bighard/data/v0.1.4-00000-of-00001.parquet",
+    "sha256": "73a4270b43feb81abefad7bb1b592937c768ea45c3263bedc1cabd30a9a6ce79",
+    "size": 551905,
+    "url": "https://huggingface.co/datasets/bigcode/bigcodebench-hard/resolve/298d2cc7b96612e15e47313c3603ee124cee0c1f/data/v0.1.4-00000-of-00001.parquet"
+   }
+  ],
+  "entries": 6
+ },
+ {
+  "key": "hf/bird",
+  "origin": "https://huggingface.co/datasets/birdsql/bird_mini_dev",
+  "revision": "5b256b5a9c17478f06ed6912612e9a14d17065c8",
+  "files": [
+   {
+    "path": "hf/bird/README.md",
+    "sha256": "ca606afa71af7ed78b6cb72dccb9108d28ff8e3eaefc521cec044337b5e2d639",
+    "size": 6442,
+    "url": "https://huggingface.co/datasets/birdsql/bird_mini_dev/resolve/5b256b5a9c17478f06ed6912612e9a14d17065c8/README.md"
+   },
+   {
+    "path": "hf/bird/baseline_inference/README.md",
+    "sha256": "dec14c3835fb08406e58312ba0eca13e00cea621c185bc3cf2852ab9c14726ca",
+    "size": 1613,
+    "url": "https://huggingface.co/datasets/birdsql/bird_mini_dev/resolve/5b256b5a9c17478f06ed6912612e9a14d17065c8/baseline_inference/README.md"
+   },
+   {
+    "path": "hf/bird/baseline_inference/mini_dev_mysql.jsonl",
+    "sha256": "0c40ce1a936f5348a4f30dc4c8f409bb811ab2c166f92434a4d7e4569271efc4",
+    "size": 4886629,
+    "url": "https://huggingface.co/datasets/birdsql/bird_mini_dev/resolve/5b256b5a9c17478f06ed6912612e9a14d17065c8/baseline_inference/mini_dev_mysql.jsonl"
+   },
+   {
+    "path": "hf/bird/baseline_inference/mini_dev_postgresql.jsonl",
+    "sha256": "f745c324fe3ddc6d1f683d9713e9afe480addf59d71e413dfbccc1333eb11dab",
+    "size": 5074946,
+    "url": "https://huggingface.co/datasets/birdsql/bird_mini_dev/resolve/5b256b5a9c17478f06ed6912612e9a14d17065c8/baseline_inference/mini_dev_postgresql.jsonl"
+   },
+   {
+    "path": "hf/bird/baseline_inference/mini_dev_sqlite.jsonl",
+    "sha256": "b060ee9cb69be62a052f5e40367afeb2cf08f345f15ca318fd9a0f9bf52d53ef",
+    "size": 4929463,
+    "url": "https://huggingface.co/datasets/birdsql/bird_mini_dev/resolve/5b256b5a9c17478f06ed6912612e9a14d17065c8/baseline_inference/mini_dev_sqlite.jsonl"
+   },
+   {
+    "path": "hf/bird/baseline_inference/prompt_template.txt",
+    "sha256": "62b75a140957583fb04f9cfa8962f704332f3e3cb437ddd2784783e9ee7b176a",
+    "size": 1071,
+    "url": "https://huggingface.co/datasets/birdsql/bird_mini_dev/resolve/5b256b5a9c17478f06ed6912612e9a14d17065c8/baseline_inference/prompt_template.txt"
+   },
+   {
+    "path": "hf/bird/baseline_inference/schemas/mysql.json",
+    "sha256": "5b02cc1dcef5d505687ed5e02964fe6c7708aa755e9abc70a17a1243f858e0ce",
+    "size": 76862,
+    "url": "https://huggingface.co/datasets/birdsql/bird_mini_dev/resolve/5b256b5a9c17478f06ed6912612e9a14d17065c8/baseline_inference/schemas/mysql.json"
+   },
+   {
+    "path": "hf/bird/baseline_inference/schemas/postgresql.json",
+    "sha256": "32b57c6e29601c6b6da629f38472c63b057279a14c4bb2678a20d4663a1d0799",
+    "size": 79957,
+    "url": "https://huggingface.co/datasets/birdsql/bird_mini_dev/resolve/5b256b5a9c17478f06ed6912612e9a14d17065c8/baseline_inference/schemas/postgresql.json"
+   },
+   {
+    "path": "hf/bird/baseline_inference/schemas/sqlite.json",
+    "sha256": "5176e324a72e80a8a37a12285596d123e0ba6c310dceaa9f13a1e413ee88ff5b",
+    "size": 77936,
+    "url": "https://huggingface.co/datasets/birdsql/bird_mini_dev/resolve/5b256b5a9c17478f06ed6912612e9a14d17065c8/baseline_inference/schemas/sqlite.json"
+   },
+   {
+    "path": "hf/bird/baseline_inference/validate_baseline_inference.py",
+    "sha256": "4bc633f61fc7048f7071080bdbdc9c0cae17b13d927406fcca2e9bfd1fc7478f",
+    "size": 3877,
+    "url": "https://huggingface.co/datasets/birdsql/bird_mini_dev/resolve/5b256b5a9c17478f06ed6912612e9a14d17065c8/baseline_inference/validate_baseline_inference.py"
+   },
+   {
+    "path": "hf/bird/data/manifest.json",
+    "sha256": "66ddb0e39e4ee6a443abff8e8f915674ec1602a36e9f1c763f4750414bcf4611",
+    "size": 2195,
+    "url": "https://huggingface.co/datasets/birdsql/bird_mini_dev/resolve/5b256b5a9c17478f06ed6912612e9a14d17065c8/data/manifest.json"
+   },
+   {
+    "path": "hf/bird/data/mini_dev_mysql.jsonl",
+    "sha256": "4012f6afbcbe12733e64ac563192ff80d87a2664d55f41fe55a3bc71e15cfdc6",
+    "size": 474422,
+    "url": "https://huggingface.co/datasets/birdsql/bird_mini_dev/resolve/5b256b5a9c17478f06ed6912612e9a14d17065c8/data/mini_dev_mysql.jsonl"
+   },
+   {
+    "path": "hf/bird/data/mini_dev_postgresql.jsonl",
+    "sha256": "ff8b561724d8e643bc906434e9e612cc43a782a385764f1c288ffe82c73cbc2c",
+    "size": 524715,
+    "url": "https://huggingface.co/datasets/birdsql/bird_mini_dev/resolve/5b256b5a9c17478f06ed6912612e9a14d17065c8/data/mini_dev_postgresql.jsonl"
+   },
+   {
+    "path": "hf/bird/data/mini_dev_sqlite.jsonl",
+    "sha256": "926af2a0d1b47e5d0d15a7aa8a34d4721007f4550a881555b6a89496b54a2606",
+    "size": 471159,
+    "url": "https://huggingface.co/datasets/birdsql/bird_mini_dev/resolve/5b256b5a9c17478f06ed6912612e9a14d17065c8/data/mini_dev_sqlite.jsonl"
+   }
+  ],
+  "entries": 14
+ },
+ {
+  "key": "hf/cvdp",
+  "origin": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset",
+  "revision": "5b807d945f6a99aa645f7e43a64a2115e281b4bf",
+  "files": [
+   {
+    "path": "hf/cvdp/CHANGELOG",
+    "sha256": "f8fe17ca9a38abcc83f46a1eef5ab38e4fe48d76327573c84be6cfeb1152c039",
+    "size": 2815,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/CHANGELOG"
+   },
+   {
+    "path": "hf/cvdp/LICENSE",
+    "sha256": "cedcd612607018ad841d87d7f1c877630778a50c71692610fe76acdc22700719",
+    "size": 11873,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/LICENSE"
+   },
+   {
+    "path": "hf/cvdp/NOTICE",
+    "sha256": "3d8753e57eab52910ccb61a1ee09113c43e9382ccd98d5860b5621aff8d932dd",
+    "size": 6813,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/NOTICE"
+   },
+   {
+    "path": "hf/cvdp/README.md",
+    "sha256": "4ef10d504dee6076ff94b5e1f1f95d7e837460044861bc5eb4ec829c4c0032d9",
+    "size": 1632,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/README.md"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.0.2_agentic_code_generation_commercial.jsonl",
+    "sha256": "076c634649f1ada9c8e72f8440bf0bfa19efba9e66554f70b943547e29f21d9f",
+    "size": 2154944,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.0.2_agentic_code_generation_commercial.jsonl"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.0.2_agentic_code_generation_no_commercial.jsonl",
+    "sha256": "9c6cb36bac3a8e2e8183a68f9304c49029fa48b7992d156d02b123c9ce1673a5",
+    "size": 3510243,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.0.2_agentic_code_generation_no_commercial.jsonl"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.0.2_nonagentic_code_comprehension.jsonl",
+    "sha256": "088cf60ded0ccccd87aaf48772ee43940cd0a685a7c652c5b3f2d1206449fbba",
+    "size": 1051367,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.0.2_nonagentic_code_comprehension.jsonl"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.0.2_nonagentic_code_generation_commercial.jsonl",
+    "sha256": "64085602411a46d423ae9e703ccfe89cfd51cdf718933ef5099a093cba133089",
+    "size": 3494260,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.0.2_nonagentic_code_generation_commercial.jsonl"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.0.2_nonagentic_code_generation_no_commercial.jsonl",
+    "sha256": "8b87b0c60a5f3b5f86c620de82a3057533e89c860438ab233250ddd4927d525b",
+    "size": 4917754,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.0.2_nonagentic_code_generation_no_commercial.jsonl"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.0.3_agentic_code_generation_commercial.jsonl",
+    "sha256": "076c634649f1ada9c8e72f8440bf0bfa19efba9e66554f70b943547e29f21d9f",
+    "size": 2154944,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.0.3_agentic_code_generation_commercial.jsonl"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.0.3_agentic_code_generation_no_commercial.jsonl",
+    "sha256": "9c6cb36bac3a8e2e8183a68f9304c49029fa48b7992d156d02b123c9ce1673a5",
+    "size": 3510243,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.0.3_agentic_code_generation_no_commercial.jsonl"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.0.3_nonagentic_code_comprehension.jsonl",
+    "sha256": "088cf60ded0ccccd87aaf48772ee43940cd0a685a7c652c5b3f2d1206449fbba",
+    "size": 1051367,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.0.3_nonagentic_code_comprehension.jsonl"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.0.3_nonagentic_code_generation_commercial.jsonl",
+    "sha256": "64085602411a46d423ae9e703ccfe89cfd51cdf718933ef5099a093cba133089",
+    "size": 3494260,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.0.3_nonagentic_code_generation_commercial.jsonl"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.0.3_nonagentic_code_generation_no_commercial.jsonl",
+    "sha256": "c4550910ab73a5ed515de5185ece63513d72342ea5644d51485ec6d23230481f",
+    "size": 4918615,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.0.3_nonagentic_code_generation_no_commercial.jsonl"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.0.4_agentic_code_generation_commercial.jsonl",
+    "sha256": "8a1ccf2e11631b5613ba5193cf0f629e4959448fff10ffaec7f174db894d236b",
+    "size": 2154989,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.0.4_agentic_code_generation_commercial.jsonl"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.0.4_agentic_code_generation_no_commercial.jsonl",
+    "sha256": "41584679210b2fd6372c595122ae7113a65632b6764822fa28347e898c50b659",
+    "size": 3510404,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.0.4_agentic_code_generation_no_commercial.jsonl"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.0.4_nonagentic_code_comprehension.jsonl",
+    "sha256": "088cf60ded0ccccd87aaf48772ee43940cd0a685a7c652c5b3f2d1206449fbba",
+    "size": 1051367,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.0.4_nonagentic_code_comprehension.jsonl"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.0.4_nonagentic_code_generation_commercial.jsonl",
+    "sha256": "49eebe733bb41c42e96ef5cac17c8d7640e2c24d8685674b5774eb48b1fc3ca6",
+    "size": 3494574,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.0.4_nonagentic_code_generation_commercial.jsonl"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.0.4_nonagentic_code_generation_no_commercial.jsonl",
+    "sha256": "f2725118a0de77698ec98030e1f2f95c88730dacdf0cf8589e94211f6e392979",
+    "size": 4918951,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.0.4_nonagentic_code_generation_no_commercial.jsonl"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_code_generation_commercial.jsonl",
+    "sha256": "a8af33913138329848f846af39ec04576e347cbc7289b0f2ee921aa4f73a252f",
+    "size": 2155365,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_code_generation_commercial.jsonl"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_code_generation_no_commercial.jsonl",
+    "sha256": "2007f4311ed731a985a4ed9187479ad2cfc2462bc4013eba0d72a9f35642fdcf",
+    "size": 3505834,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_code_generation_no_commercial.jsonl"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_commercial.jsonl",
+    "sha256": "a4f6e9e9a0928aa8d78fe513476d4541173fc6d3760d5dd6683265b3aa98aacf",
+    "size": 474250,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_commercial.jsonl"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_no_commercial.jsonl",
+    "sha256": "809916fa3248a4b2597b2a2ac364d3450d24936cad0e25bbe1bf0f1243ad1ea7",
+    "size": 1405895,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_no_commercial.jsonl"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/README.md",
+    "sha256": "c9a995e7073c0a264167ab729c6daceb7060c48363dfcdade04bb5ce8a6e1cde",
+    "size": 474,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/README.md"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_2dconv-FPGA.bundle",
+    "sha256": "3334c18095e6e9bfc2055b623c504bba271ec7a8a8bbc683b760f4163a59b79d",
+    "size": 15961825,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_2dconv-FPGA.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_802.11a.bundle",
+    "sha256": "a26ac271d966bbd1f9f1aba96e37de9787fa0053e8c98a59f250f2149c69d31b",
+    "size": 2333570,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_802.11a.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_I2SRV64.bundle",
+    "sha256": "4c29e846c28203a6e595b8b43bfeacba4bf458ba3daf439fc542d63e70b60d43",
+    "size": 5170349,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_I2SRV64.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_NoobsCpu-8bit.bundle",
+    "sha256": "56e05dc3fb07ccac09cefb15b16d060eb0ea760472b76c555de7ff5102fc34ef",
+    "size": 13407788,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_NoobsCpu-8bit.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_RISC-V.bundle",
+    "sha256": "234664613476c3d65b268b9f60d2ab3c0fd384caa2f297c18a31ab7002b89c3a",
+    "size": 6618935,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_RISC-V.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_SoomRV.bundle",
+    "sha256": "14c1ba68045cc151f1cd7407d24791e6dd24bcd616a6f8d1334b87d3ce85d648",
+    "size": 1034308434,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_SoomRV.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_ULX3S_FPGA_Camera_Streaming.bundle",
+    "sha256": "91cebc6767b128e4fee6a40a48f049f328fb733533caffa7bde874bb16b2df95",
+    "size": 137851,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_ULX3S_FPGA_Camera_Streaming.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_ULX3S_FPGA_Sobel_Edge_Detection_OV7670.bundle",
+    "sha256": "4511c5174635a4a7666aaa0a0cfa5e4870d49b6d935858323b862d854b668fc9",
+    "size": 209982,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_ULX3S_FPGA_Sobel_Edge_Detection_OV7670.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_async-fifo.bundle",
+    "sha256": "cdca16b076dba57a23d0bad06ddedcb6578234d3669d7068e7f33996187cc132",
+    "size": 1035758,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_async-fifo.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_axi4_lite.bundle",
+    "sha256": "a55aa65c6bc9c1e7e45d4e474d740027dc694537e49d06819c6edac1ff253dc3",
+    "size": 220180,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_axi4_lite.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_axis.bundle",
+    "sha256": "134898deb752820508c4788fce69553f722702239125eb74362506e8d0a9b2a1",
+    "size": 15883,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_axis.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_caliptra-rtl.bundle",
+    "sha256": "73bb5b5449571631174fc0c3d3c051df6a9d6ffc5df1b0a8620d09e70f1c80cd",
+    "size": 10195746,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_caliptra-rtl.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_corundum.bundle",
+    "sha256": "1951c80caa17f499d487c075c4fe7c4d6d4b8841bb2e948d9ba08408943d4e49",
+    "size": 2935390,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_corundum.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_cv32e40p_1.bundle",
+    "sha256": "f9d7c29a6b303d17e3ad16d1b478d2d4140bdf34e9ae8d745af3a5dddfabfc4f",
+    "size": 1806704,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_cv32e40p_1.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_cva6_riscv_core.bundle",
+    "sha256": "1c0aeb5e9edb322f65229d689939c7a64fa4cbe61d997d726430bd691bb2c6c5",
+    "size": 40075996,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_cva6_riscv_core.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_ddr4_controller.bundle",
+    "sha256": "a2dbc9827cdffda91ad9eb5ca0dce6bdfe2c98ebc912d7ee6548de193ec8d1dd",
+    "size": 1308888,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_ddr4_controller.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_deepfreeze.bundle",
+    "sha256": "d0a5d5e46a33b5fbba5024044a30323beb812332a8d11bec441deee7cfef6dd9",
+    "size": 23222946,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_deepfreeze.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_detect_human_faces.bundle",
+    "sha256": "22723d5400300f74ce03ef0a42a222758045c548dbf087c0bf2e27b68173c7ad",
+    "size": 5820569,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_detect_human_faces.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_dual_core.bundle",
+    "sha256": "f282352f15a2101cdd8c01bb5e97b5d4216a5e69f3a69c7686313de153450ef5",
+    "size": 2537447,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_dual_core.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_edma.bundle",
+    "sha256": "9202f04bb5996a06325d5a4a034c466bfeea3968a1fa26fe01c9344516b490a4",
+    "size": 31809,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_edma.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_enso.bundle",
+    "sha256": "2fdc7de30c4f7da59591d51ee26ff7127387f9065db4c967e352ea6285cc0bf1",
+    "size": 335068,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_enso.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_ext_cheriot-ibex.bundle",
+    "sha256": "42dec742704825e14b68bbe9a0e461cca9ed001cb88a8d00ec2f113ce48701aa",
+    "size": 2412529,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_ext_cheriot-ibex.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_fabulous_fabric.bundle",
+    "sha256": "73a5780be90441176d5eaf76f602f6f45b5480fa2dd5c5fb74162f9deb38fe55",
+    "size": 504021,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_fabulous_fabric.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_fpga_nes.bundle",
+    "sha256": "3119b8c47aa22ac6eb5714a4e869d014e8f85173cc746570d4d9029cc77d0de7",
+    "size": 1302283,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_fpga_nes.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_fpu_wrappers.bundle",
+    "sha256": "683159640ff464469ae3d2342c256ced7dd8f14edb0f5335e6cc9e7736ce8693",
+    "size": 463837,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_fpu_wrappers.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_friscv.bundle",
+    "sha256": "c0a690c0c93c22c47bb260421f200924f8ba59f99bfe78f4c11cf4c6f1eea6e7",
+    "size": 888766,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_friscv.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_i2c.bundle",
+    "sha256": "73dfcdabf2c484b3565daf8f2152d281fad8881152cf224cd5866a3c66c4cd61",
+    "size": 86965,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_i2c.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_learn_fpga.bundle",
+    "sha256": "e59d3a2c88b1b3fb1a3e79e5c5b94c2bd2578a83ce4c4fe279256599156d9cee",
+    "size": 114252748,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_learn_fpga.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_opene902.bundle",
+    "sha256": "48017b2b1195420cbeff34e909664f5352370cc4f8954a8e880dc41336fe46a6",
+    "size": 26817375,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_opene902.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_pequeno_riscv.bundle",
+    "sha256": "c270548d2dcc88905c844fe6970d1abafd540cd3be8581668c0dde1b24990d9c",
+    "size": 2977372,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_pequeno_riscv.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_polyphony.bundle",
+    "sha256": "add1dc2bcb03835b6d6529421864f67f58ee035937aa9d4cd1ef6d66db81035b",
+    "size": 22574536,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_polyphony.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_pulpino.bundle",
+    "sha256": "c42c3bb085d6f21b72e47ff910a38915ab8fa44bf1bbf990212cf026bc29f505",
+    "size": 112983,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_pulpino.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_rvx.bundle",
+    "sha256": "e07e08d6273faf276a2c4bc120b084a5289d9b1c82ff567b49d3dc63ec0e8d49",
+    "size": 544966,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_rvx.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_schoolMIPS.bundle",
+    "sha256": "6678ed1708d5b19954014f876091f5015b5d30c395976825792e41c07e9a76cb",
+    "size": 9848,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_schoolMIPS.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_usb_cdc.bundle",
+    "sha256": "984bbe04d15cc337ac77c5b8a3f3381cf443cd053a233213aa287b74b6e7a04a",
+    "size": 2774406,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_usb_cdc.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_verilog_axi.bundle",
+    "sha256": "76dbd89bbbb7cdc62c904f4ee397bd6c2e2f7a07fe28f9349628f13c8d9e04b3",
+    "size": 169877,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_verilog_axi.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_verilog_ethernet.bundle",
+    "sha256": "640a387df05b97dbab3a3c5907118d9c6ddb9f825c02b18206f10087b4ed7695",
+    "size": 314867,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_verilog_ethernet.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_verilog_pcie.bundle",
+    "sha256": "9cc2d27756b8bb20d93d76a9cba117532801956a57172cdf8ff592f335010d8f",
+    "size": 577226,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_verilog_pcie.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_vortexgpu.bundle",
+    "sha256": "5e7768165eb3224e17211e7f861d1da3905a3d8a59bc0ebb9fa022f3a60969db",
+    "size": 27292693,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_vortexgpu.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_wifi_ldpc_codec.bundle",
+    "sha256": "cb0d984910f42633b15334a4f2c37540da8d38e84fa8c4dcbf6e7ad301f9aa5d",
+    "size": 163843,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/cvdp_agentic_heavy_wifi_ldpc_codec.bundle"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_agentic_heavy_code_generation_public/manifest.txt",
+    "sha256": "90977fa56c94df56299d8607fcd480f3f90497d7fda58d3809d31c77093ba357",
+    "size": 22203,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_agentic_heavy_code_generation_public/manifest.txt"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_nonagentic_code_comprehension.jsonl",
+    "sha256": "1f150413ba2cbbdcd4e48b4c23e6ee6cd0dd91f9f5ead1c1447c39f8095ee054",
+    "size": 1051259,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_nonagentic_code_comprehension.jsonl"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_nonagentic_code_generation_commercial.jsonl",
+    "sha256": "4364c118036f65f0499d231033a28e0524ebb38db4d35fb51800210391ce9dda",
+    "size": 3494858,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_nonagentic_code_generation_commercial.jsonl"
+   },
+   {
+    "path": "hf/cvdp/cvdp_v1.1.0_nonagentic_code_generation_no_commercial.jsonl",
+    "sha256": "cbcd81295561ebb16e4d857e096f4d9908d042c33aff3b58abf236e868411857",
+    "size": 4913773,
+    "url": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/resolve/5b807d945f6a99aa645f7e43a64a2115e281b4bf/cvdp_v1.1.0_nonagentic_code_generation_no_commercial.jsonl"
+   }
+  ],
+  "entries": 68
+ },
+ {
+  "key": "hf/feature",
+  "origin": "https://huggingface.co/datasets/LiberCoders/FeatureBench",
+  "revision": "76b4a4566e04f4bcc13c35125d4f301791efa736",
+  "files": [
+   {
+    "path": "hf/feature/README.md",
+    "sha256": "e79a788c9619086aa0d1c6c616fada76c5f732e9f382c92fd9925596880978d9",
+    "size": 3366,
+    "url": "https://huggingface.co/datasets/LiberCoders/FeatureBench/resolve/76b4a4566e04f4bcc13c35125d4f301791efa736/README.md"
+   },
+   {
+    "path": "hf/feature/data/fast-00000-of-00001.parquet",
+    "sha256": "d775855a031b0fb5932ff7fdf4512ce733fbc6716528395bf15cbad22df5d2c3",
+    "size": 3137774,
+    "url": "https://huggingface.co/datasets/LiberCoders/FeatureBench/resolve/76b4a4566e04f4bcc13c35125d4f301791efa736/data/fast-00000-of-00001.parquet"
+   },
+   {
+    "path": "hf/feature/data/full-00000-of-00001.parquet",
+    "sha256": "1989012f1d7003bde5e79cb5d6f7b5580c1597ae36d533019a53a1da44b2c160",
+    "size": 5411152,
+    "url": "https://huggingface.co/datasets/LiberCoders/FeatureBench/resolve/76b4a4566e04f4bcc13c35125d4f301791efa736/data/full-00000-of-00001.parquet"
+   },
+   {
+    "path": "hf/feature/data/lite-00000-of-00001.parquet",
+    "sha256": "8740f33eb89e443e8e32b46c98508be05a2db2cbf65f856ff38e4e7730b1cc99",
+    "size": 775383,
+    "url": "https://huggingface.co/datasets/LiberCoders/FeatureBench/resolve/76b4a4566e04f4bcc13c35125d4f301791efa736/data/lite-00000-of-00001.parquet"
+   }
+  ],
+  "entries": 4
+ },
+ {
+  "key": "hf/gso",
+  "origin": "https://huggingface.co/datasets/gso-bench/gso",
+  "revision": "c2e4f1a58427cccd15e0e542f136bd204fb19284",
+  "files": [
+   {
+    "path": "hf/gso/README.md",
+    "sha256": "1bef0499295d578660ac19af59836d1211f9e6276c5856c586eeff687a414846",
+    "size": 3151,
+    "url": "https://huggingface.co/datasets/gso-bench/gso/resolve/c2e4f1a58427cccd15e0e542f136bd204fb19284/README.md"
+   },
+   {
+    "path": "hf/gso/data/test-00000-of-00001.parquet",
+    "sha256": "bda458a7b5437c252f6cefdbc896f5f2868de51479e7a221ceda3f3ab74879bc",
+    "size": 3843463,
+    "url": "https://huggingface.co/datasets/gso-bench/gso/resolve/c2e4f1a58427cccd15e0e542f136bd204fb19284/data/test-00000-of-00001.parquet"
+   }
+  ],
+  "entries": 2
+ },
+ {
+  "key": "hf/ifbench",
+  "origin": "https://huggingface.co/datasets/allenai/IFBench_test",
+  "revision": "ed7c12452594b7028b15807b86d3938150b663ae",
+  "files": [
+   {
+    "path": "hf/ifbench/README.md",
+    "sha256": "c50b4a9c37dcfb64092e83f13031852e1d24521125afc587e82a38805aa5c702",
+    "size": 2870,
+    "url": "https://huggingface.co/datasets/allenai/IFBench_test/resolve/ed7c12452594b7028b15807b86d3938150b663ae/README.md"
+   },
+   {
+    "path": "hf/ifbench/data/train-00000-of-00001.parquet",
+    "sha256": "80037e4d99c39a55c1e2e7d5a863d8d9edeb5ebe136ba8c1e849f8c015027c6a",
+    "size": 94446,
+    "url": "https://huggingface.co/datasets/allenai/IFBench_test/resolve/ed7c12452594b7028b15807b86d3938150b663ae/data/train-00000-of-00001.parquet"
+   },
+   {
+    "path": "hf/ifbench/eval.yaml",
+    "sha256": "be158740a5290bfd278851e9e68fc9b3a201db8347ae9a0bcb8238560f301b07",
+    "size": 770,
+    "url": "https://huggingface.co/datasets/allenai/IFBench_test/resolve/ed7c12452594b7028b15807b86d3938150b663ae/eval.yaml"
+   }
+  ],
+  "entries": 3
+ },
+ {
+  "key": "hf/ifeval",
+  "origin": "https://huggingface.co/datasets/google/IFEval",
+  "revision": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+  "files": [
+   {
+    "path": "hf/ifeval/README.md",
+    "sha256": "c3e2d7da8286ae27649f526e3153cc72f071c21a6a7702d06f09cef5f9c114f1",
+    "size": 5523,
+    "url": "https://huggingface.co/datasets/google/IFEval/resolve/966cd89545d6b6acfd7638bc708b98261ca58e84/README.md"
+   },
+   {
+    "path": "hf/ifeval/ifeval_input_data.jsonl",
+    "sha256": "6a85310ca8ce15eff755aa08a3a4ff931c7e273e7515ebb3c492ea85fd8288f2",
+    "size": 207111,
+    "url": "https://huggingface.co/datasets/google/IFEval/resolve/966cd89545d6b6acfd7638bc708b98261ca58e84/ifeval_input_data.jsonl"
+   }
+  ],
+  "entries": 2
+ },
+ {
+  "key": "hf/ifmulti",
+  "origin": "https://huggingface.co/datasets/allenai/IFBench_multi-turn",
+  "revision": "e1ea65c5178fbeac522a26d12b8c71a298e9846d",
+  "files": [
+   {
+    "path": "hf/ifmulti/README.md",
+    "sha256": "8f412406fc30344ac5b1626b0d072f406bf6e47bab7a58a7e3ea3ddde2602d3a",
+    "size": 3268,
+    "url": "https://huggingface.co/datasets/allenai/IFBench_multi-turn/resolve/e1ea65c5178fbeac522a26d12b8c71a298e9846d/README.md"
+   },
+   {
+    "path": "hf/ifmulti/ifbench_constraints/test-00000-of-00001.parquet",
+    "sha256": "7dde40dd598101968ea839792192032dd2cee92e95a501ed182237b306c99bd1",
+    "size": 3667524,
+    "url": "https://huggingface.co/datasets/allenai/IFBench_multi-turn/resolve/e1ea65c5178fbeac522a26d12b8c71a298e9846d/ifbench_constraints/test-00000-of-00001.parquet"
+   },
+   {
+    "path": "hf/ifmulti/ifeval_constraints/test-00000-of-00001.parquet",
+    "sha256": "60e5c7a4fcf57b4096297d07ac9ef8c295ba95a23c1255312196c01e2ee20b84",
+    "size": 4603270,
+    "url": "https://huggingface.co/datasets/allenai/IFBench_multi-turn/resolve/e1ea65c5178fbeac522a26d12b8c71a298e9846d/ifeval_constraints/test-00000-of-00001.parquet"
+   }
+  ],
+  "entries": 3
+ },
+ {
+  "key": "hf/lcb",
+  "origin": "https://huggingface.co/datasets/livecodebench/code_generation_lite",
+  "revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+  "files": [
+   {
+    "path": "hf/lcb/README.md",
+    "sha256": "fbf0df23c9fb430778f037691bd191ece41d49373c0695151d87549b6f45d809",
+    "size": 3390,
+    "url": "https://huggingface.co/datasets/livecodebench/code_generation_lite/resolve/0fe84c3912ea0c4d4a78037083943e8f0c4dd505/README.md"
+   },
+   {
+    "path": "hf/lcb/code_generation_lite.py",
+    "sha256": "973e37989fed0f069c8246776e918d0d96600d64a3730cd6242dd76bccf2f7bb",
+    "size": 5013,
+    "url": "https://huggingface.co/datasets/livecodebench/code_generation_lite/resolve/0fe84c3912ea0c4d4a78037083943e8f0c4dd505/code_generation_lite.py"
+   },
+   {
+    "path": "hf/lcb/images/lcb.png",
+    "sha256": "247f3c0a7d343a22056527cb38228202dce5f3dd6890351330ed26ea1af05955",
+    "size": 782284,
+    "url": "https://huggingface.co/datasets/livecodebench/code_generation_lite/resolve/0fe84c3912ea0c4d4a78037083943e8f0c4dd505/images/lcb.png"
+   },
+   {
+    "path": "hf/lcb/test.jsonl",
+    "sha256": "2bd02b38beb48e8c46b5b9987095d999ff38cd8efc255ea5d58974317c48f63f",
+    "size": 1252609773,
+    "url": "https://huggingface.co/datasets/livecodebench/code_generation_lite/resolve/0fe84c3912ea0c4d4a78037083943e8f0c4dd505/test.jsonl"
+   },
+   {
+    "path": "hf/lcb/test2.jsonl",
+    "sha256": "095df7c5daf15f882c51a9deb84085cff1e073495a5dbcf95015a564d485f3a3",
+    "size": 713377060,
+    "url": "https://huggingface.co/datasets/livecodebench/code_generation_lite/resolve/0fe84c3912ea0c4d4a78037083943e8f0c4dd505/test2.jsonl"
+   },
+   {
+    "path": "hf/lcb/test3.jsonl",
+    "sha256": "28ed26cc83363ce3f1fe2d5fad9f8393077beb1907b167a31bd3b32f80801b79",
+    "size": 623360766,
+    "url": "https://huggingface.co/datasets/livecodebench/code_generation_lite/resolve/0fe84c3912ea0c4d4a78037083943e8f0c4dd505/test3.jsonl"
+   },
+   {
+    "path": "hf/lcb/test4.jsonl",
+    "sha256": "d711138ddaebfcf5f8ec6a4283ee677298c0f5c5d374a235af92aaf0584510da",
+    "size": 1204644685,
+    "url": "https://huggingface.co/datasets/livecodebench/code_generation_lite/resolve/0fe84c3912ea0c4d4a78037083943e8f0c4dd505/test4.jsonl"
+   },
+   {
+    "path": "hf/lcb/test5.jsonl",
+    "sha256": "7f77571c2a6df0c2a72a3277650309f67e01e0008e18117e624633df53f81214",
+    "size": 557699297,
+    "url": "https://huggingface.co/datasets/livecodebench/code_generation_lite/resolve/0fe84c3912ea0c4d4a78037083943e8f0c4dd505/test5.jsonl"
+   },
+   {
+    "path": "hf/lcb/test6.jsonl",
+    "sha256": "bb4c364f71921c4495a6ad15abe1a927350b720009f4933e2e71f8af0f6fd1f5",
+    "size": 134303240,
+    "url": "https://huggingface.co/datasets/livecodebench/code_generation_lite/resolve/0fe84c3912ea0c4d4a78037083943e8f0c4dd505/test6.jsonl"
+   }
+  ],
+  "entries": 9
+ },
+ {
+  "key": "hf/long",
+  "origin": "https://huggingface.co/datasets/zai-org/LongBench-v2",
+  "revision": "2b48e494f2c7a2f0af81aae178e05c7e1dde0fe9",
+  "files": [
+   {
+    "path": "hf/long/README.md",
+    "sha256": "9fdd1a3ebe86507253c124a18e9f78c898ce6341c12990af17ab868b8f600c35",
+    "size": 4626,
+    "url": "https://huggingface.co/datasets/zai-org/LongBench-v2/resolve/2b48e494f2c7a2f0af81aae178e05c7e1dde0fe9/README.md"
+   },
+   {
+    "path": "hf/long/data.json",
+    "sha256": "15d61c22d92c96900b3c4948b6aeea218d3214b676a65df48e7b8555604c7fe2",
+    "size": 465490535,
+    "url": "https://huggingface.co/datasets/zai-org/LongBench-v2/resolve/2b48e494f2c7a2f0af81aae178e05c7e1dde0fe9/data.json"
+   }
+  ],
+  "entries": 2
+ },
+ {
+  "key": "hf/multi",
+  "origin": "https://huggingface.co/datasets/facebook/Multi-IF",
+  "revision": "0ab97ce0b45c7f57772e8ba2ac1616f4b00bd3aa",
+  "files": [
+   {
+    "path": "hf/multi/README.md",
+    "sha256": "edbd9522d290dba31897622d4499c2734c5204cc50f31dfb5690514ea953ef0c",
+    "size": 2615,
+    "url": "https://huggingface.co/datasets/facebook/Multi-IF/resolve/0ab97ce0b45c7f57772e8ba2ac1616f4b00bd3aa/README.md"
+   },
+   {
+    "path": "hf/multi/multiIF_20241018.csv",
+    "sha256": "6c588af031fe67b17c535b9ba0ccc14a1b9d77b4faf88c294f83aaa5a3000018",
+    "size": 7402992,
+    "url": "https://huggingface.co/datasets/facebook/Multi-IF/resolve/0ab97ce0b45c7f57772e8ba2ac1616f4b00bd3aa/multiIF_20241018.csv"
+   }
+  ],
+  "entries": 2
+ },
+ {
+  "key": "hf/repo",
+  "origin": "https://huggingface.co/datasets/ahmedallam/RTL-Repo",
+  "revision": "388b081701825b55cc8c729a775d1d1c1c23e0f4",
+  "files": [
+   {
+    "path": "hf/repo/README.md",
+    "sha256": "1acd80204a9621875040076a56a7a98a0e2754b446d31e82e32e31427afb9f75",
+    "size": 2004,
+    "url": "https://huggingface.co/datasets/ahmedallam/RTL-Repo/resolve/388b081701825b55cc8c729a775d1d1c1c23e0f4/README.md"
+   },
+   {
+    "path": "hf/repo/data/test-00000-of-00001.parquet",
+    "sha256": "dce245fb59a7e071ec418b3c9645b24cc1fa7a910567a4d178e1a6945b892884",
+    "size": 16593597,
+    "url": "https://huggingface.co/datasets/ahmedallam/RTL-Repo/resolve/388b081701825b55cc8c729a775d1d1c1c23e0f4/data/test-00000-of-00001.parquet"
+   },
+   {
+    "path": "hf/repo/data/train-00000-of-00001.parquet",
+    "sha256": "6ad1fccf9571eeeacc38e2ffbbdf2c9b64a958b5151f486c9c8c44fe53f366d7",
+    "size": 56619904,
+    "url": "https://huggingface.co/datasets/ahmedallam/RTL-Repo/resolve/388b081701825b55cc8c729a775d1d1c1c23e0f4/data/train-00000-of-00001.parquet"
+   }
+  ],
+  "entries": 3
+ },
+ {
+  "key": "hf/sci",
+  "origin": "https://huggingface.co/datasets/SciCode1/SciCode",
+  "revision": "4510f6a6aa27c43fad7b43da2c59602a86e88480",
+  "files": [
+   {
+    "path": "hf/sci/README.md",
+    "sha256": "f9349885a434d018008ddc95d079e00782c70fa7823d80214cb3ee3bd3e7827b",
+    "size": 333,
+    "url": "https://huggingface.co/datasets/SciCode1/SciCode/resolve/4510f6a6aa27c43fad7b43da2c59602a86e88480/README.md"
+   },
+   {
+    "path": "hf/sci/problems_dev.jsonl",
+    "sha256": "193968aff23b7ed931c8f6d196b611e2f6694adb49e6cc085444a60ad2fc4f7b",
+    "size": 279558,
+    "url": "https://huggingface.co/datasets/SciCode1/SciCode/resolve/4510f6a6aa27c43fad7b43da2c59602a86e88480/problems_dev.jsonl"
+   },
+   {
+    "path": "hf/sci/problems_test.jsonl",
+    "sha256": "38797fef78f434720be6d053b4f3a86839d6f8ea5fb9115450677cd3a6edf81d",
+    "size": 933500,
+    "url": "https://huggingface.co/datasets/SciCode1/SciCode/resolve/4510f6a6aa27c43fad7b43da2c59602a86e88480/problems_test.jsonl"
+   }
+  ],
+  "entries": 3
+ },
+ {
+  "key": "hf/science",
+  "origin": "https://huggingface.co/datasets/osunlp/ScienceAgentBench",
+  "revision": "9c6e96c9e74572e979b0930ee735041cef528cb7",
+  "files": [
+   {
+    "path": "hf/science/README.md",
+    "sha256": "e482e8a8662d84a991ea473bc7934e945364c489d2c49396bc5979a6f674c9d0",
+    "size": 5705,
+    "url": "https://huggingface.co/datasets/osunlp/ScienceAgentBench/resolve/9c6e96c9e74572e979b0930ee735041cef528cb7/README.md"
+   },
+   {
+    "path": "hf/science/ScienceAgentBench.csv",
+    "sha256": "7f490f17f721a9c7e9415d3608a1a37d1a5315a26862cf556e3096ac4062face",
+    "size": 278626,
+    "url": "https://huggingface.co/datasets/osunlp/ScienceAgentBench/resolve/9c6e96c9e74572e979b0930ee735041cef528cb7/ScienceAgentBench.csv"
+   },
+   {
+    "path": "hf/science/data/verified-00000-of-00001.parquet",
+    "sha256": "c6f937863a220bd1762a00c20a0f79cc8dfca900b819bdb552150310731ae147",
+    "size": 129086,
+    "url": "https://huggingface.co/datasets/osunlp/ScienceAgentBench/resolve/9c6e96c9e74572e979b0930ee735041cef528cb7/data/verified-00000-of-00001.parquet"
+   }
+  ],
+  "entries": 3
+ },
+ {
+  "key": "hf/swemulti",
+  "origin": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Multilingual",
+  "revision": "846e647b9f33c0b51b739d005d13d85493c9af09",
+  "files": [
+   {
+    "path": "hf/swemulti/README.md",
+    "sha256": "c8b96ca94b43344556c610bcc4e836ef6b5472e2e1f9ca561aebd5cc011e3a14",
+    "size": 4306,
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Multilingual/resolve/846e647b9f33c0b51b739d005d13d85493c9af09/README.md"
+   },
+   {
+    "path": "hf/swemulti/data/test-00000-of-00001.parquet",
+    "sha256": "92abca7cb527b41a9f66d03a26ce441ff7319e3a49f985998fd56be4bb9b08b2",
+    "size": 1875846,
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Multilingual/resolve/846e647b9f33c0b51b739d005d13d85493c9af09/data/test-00000-of-00001.parquet"
+   },
+   {
+    "path": "hf/swemulti/eval.yaml",
+    "sha256": "4c7e76ef3d281eb01e006c5d01a6db049e82fdd60776f935e14f353288d657fc",
+    "size": 521,
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Multilingual/resolve/846e647b9f33c0b51b739d005d13d85493c9af09/eval.yaml"
+   }
+  ],
+  "entries": 3
+ },
+ {
+  "key": "hf/swepro",
+  "origin": "https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro",
+  "revision": "2d52cb3df914a3fcf80c7f66738b3a88ae37fc50",
+  "files": [
+   {
+    "path": "hf/swepro/README.md",
+    "sha256": "243f51de326a4502f0e353eb3e25cb712c465e78d80e15cdaac4db70e5a9b83f",
+    "size": 9812,
+    "url": "https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro/resolve/2d52cb3df914a3fcf80c7f66738b3a88ae37fc50/README.md"
+   },
+   {
+    "path": "hf/swepro/data/default/test-00000-of-00001.parquet",
+    "sha256": "1067f72c1f43bbc578276888625db3b836cebb535546c9eaf824c5d5dd104a7f",
+    "size": 6511689,
+    "url": "https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro/resolve/2d52cb3df914a3fcf80c7f66738b3a88ae37fc50/data/default/test-00000-of-00001.parquet"
+   },
+   {
+    "path": "hf/swepro/data/hard/test-00000-of-00001.parquet",
+    "sha256": "abe9b2280ae470ae5742698979855e40ecc5c83c7aa6c679afb4ee964e951d3c",
+    "size": 799741,
+    "url": "https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro/resolve/2d52cb3df914a3fcf80c7f66738b3a88ae37fc50/data/hard/test-00000-of-00001.parquet"
+   },
+   {
+    "path": "hf/swepro/data/v1/test-00000-of-00001.parquet",
+    "sha256": "c8cd7115496ad4e9a8b21d088cef576a65bf821bb542b24336f13f714cef13f8",
+    "size": 7816820,
+    "url": "https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro/resolve/2d52cb3df914a3fcf80c7f66738b3a88ae37fc50/data/v1/test-00000-of-00001.parquet"
+   },
+   {
+    "path": "hf/swepro/eval.yaml",
+    "sha256": "ee254a61dc1778313087d49c2d74c0b4260443015fab8f9072d01d9ab2f2167c",
+    "size": 546,
+    "url": "https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro/resolve/2d52cb3df914a3fcf80c7f66738b3a88ae37fc50/eval.yaml"
+   }
+  ],
+  "entries": 5
+ },
+ {
+  "key": "hf/verified",
+  "origin": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified",
+  "revision": "78f471bf655a3137b2e8a75af1501690ec009ec3",
+  "files": [
+   {
+    "path": "hf/verified/README.md",
+    "sha256": "923e6b481ff75c709737251e602bdc311a9be49235b5c20107366747f5640fe4",
+    "size": 3485,
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified/resolve/78f471bf655a3137b2e8a75af1501690ec009ec3/README.md"
+   },
+   {
+    "path": "hf/verified/data/test-00000-of-00001.parquet",
+    "sha256": "030cfd7f2a704c4c0226e7f104c725a3b41230b1d3517f9c915ad7ea5be3fa25",
+    "size": 6304616,
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified/resolve/78f471bf655a3137b2e8a75af1501690ec009ec3/data/test-00000-of-00001.parquet"
+   },
+   {
+    "path": "hf/verified/eval.yaml",
+    "sha256": "c056bd89e8c63930d4a0cd7d935b19f41685f4c9e0a993c3f45513ec95637c4a",
+    "size": 523,
+    "url": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified/resolve/78f471bf655a3137b2e8a75af1501690ec009ec3/eval.yaml"
+   }
+  ],
+  "entries": 3
+ },
+ {
+  "key": "uci/secom",
+  "origin": "https://archive.ics.uci.edu/dataset/179/secom",
+  "revision": "eea568baf3c2229096d7d294cf0b096b5502bd96d92c0b80a65b84714059be8e",
+  "files": [
+   {
+    "path": "secom.zip",
+    "sha256": "eea568baf3c2229096d7d294cf0b096b5502bd96d92c0b80a65b84714059be8e",
+    "size": 1964989,
+    "url": "https://archive.ics.uci.edu/static/public/179/secom.zip"
+   }
+  ],
+  "entries": 3
+ },
+ {
+  "key": "gh/ifeval",
+  "origin": "https://github.com/google-research/google-research/tree/master/instruction_following_eval",
+  "revision": "4f8b1d34ffe4f6440b4ed5a14af16b22699e8546",
+  "files": [
+   {
+    "path": "google/LICENSE",
+    "size": 11358,
+    "url": "https://raw.githubusercontent.com/google-research/google-research/4f8b1d34ffe4f6440b4ed5a14af16b22699e8546/LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+   },
+   {
+    "path": "google/instruction_following_eval/README.md",
+    "size": 1457,
+    "url": "https://raw.githubusercontent.com/google-research/google-research/4f8b1d34ffe4f6440b4ed5a14af16b22699e8546/instruction_following_eval/README.md",
+    "sha256": "fef3c44408e4b39837af345095ccce7da798853fd60ea94a1de63afa9d3d67b3"
+   },
+   {
+    "path": "google/instruction_following_eval/data/input_data.jsonl",
+    "size": 207111,
+    "url": "https://raw.githubusercontent.com/google-research/google-research/4f8b1d34ffe4f6440b4ed5a14af16b22699e8546/instruction_following_eval/data/input_data.jsonl",
+    "sha256": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49"
+   },
+   {
+    "path": "google/instruction_following_eval/evaluation_lib.py",
+    "size": 6984,
+    "url": "https://raw.githubusercontent.com/google-research/google-research/4f8b1d34ffe4f6440b4ed5a14af16b22699e8546/instruction_following_eval/evaluation_lib.py",
+    "sha256": "35decc06000718487f44d7deafa6d3f48a8ec0886281edf40162c0265b7d248c"
+   },
+   {
+    "path": "google/instruction_following_eval/evaluation_main.py",
+    "size": 2449,
+    "url": "https://raw.githubusercontent.com/google-research/google-research/4f8b1d34ffe4f6440b4ed5a14af16b22699e8546/instruction_following_eval/evaluation_main.py",
+    "sha256": "e6df07a04d25a0e7134933ba2400c26e0129a243e449c88df55043e583fc4b4a"
+   },
+   {
+    "path": "google/instruction_following_eval/instructions.py",
+    "size": 55162,
+    "url": "https://raw.githubusercontent.com/google-research/google-research/4f8b1d34ffe4f6440b4ed5a14af16b22699e8546/instruction_following_eval/instructions.py",
+    "sha256": "60e086f5342a03ce8e18b64bbcccf86308f523c08aa826707a562150a52f3edf"
+   },
+   {
+    "path": "google/instruction_following_eval/instructions_registry.py",
+    "size": 7240,
+    "url": "https://raw.githubusercontent.com/google-research/google-research/4f8b1d34ffe4f6440b4ed5a14af16b22699e8546/instruction_following_eval/instructions_registry.py",
+    "sha256": "ec92d72c264f6d906978613085db262356174300370a3fffe6fefd5969ce9cfc"
+   },
+   {
+    "path": "google/instruction_following_eval/instructions_test.py",
+    "size": 48520,
+    "url": "https://raw.githubusercontent.com/google-research/google-research/4f8b1d34ffe4f6440b4ed5a14af16b22699e8546/instruction_following_eval/instructions_test.py",
+    "sha256": "e677c190c393162f7733e89ca3b47ae98b6d9e816d800681d6e14ad918128de5"
+   },
+   {
+    "path": "google/instruction_following_eval/instructions_util.py",
+    "size": 19538,
+    "url": "https://raw.githubusercontent.com/google-research/google-research/4f8b1d34ffe4f6440b4ed5a14af16b22699e8546/instruction_following_eval/instructions_util.py",
+    "sha256": "a73797261eee5bf447e279d82a2b700b1bdd3cb1193412dbab1270a85832bc6b"
+   },
+   {
+    "path": "google/instruction_following_eval/instructions_util_test.py",
+    "size": 4255,
+    "url": "https://raw.githubusercontent.com/google-research/google-research/4f8b1d34ffe4f6440b4ed5a14af16b22699e8546/instruction_following_eval/instructions_util_test.py",
+    "sha256": "e8e17d434e074c6e2ad997334f4d743b3cafe0abf15cca46d4cf97b94d67ccfe"
+   },
+   {
+    "path": "google/instruction_following_eval/requirements.txt",
+    "size": 35,
+    "url": "https://raw.githubusercontent.com/google-research/google-research/4f8b1d34ffe4f6440b4ed5a14af16b22699e8546/instruction_following_eval/requirements.txt",
+    "sha256": "1b1716c9ac21b9cc2bd0d7354ed8f7b6982ccf35598529601a7c08508acec94a"
+   }
+  ],
+  "entries": 11
+ }
+]
