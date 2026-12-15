@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env*
+*.local.json
+vault/
+runs/
+weights/
+*.gguf
+*.log
+.pytest_cache/
+.DS_Store
