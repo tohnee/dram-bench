@@ -1,0 +1,48 @@
+{"id": "code-ceil", "batch": "A1", "output": "{\"answer\":\"(n + d - 1) // d\"}"}
+{"id": "code-clamp", "batch": "A1", "output": "{\"answer\":\"max(-d, min(n, d))\"}"}
+{"id": "code-align", "batch": "A1", "output": "{\"answer\":\"((n + d - 1) // d) * d\"}"}
+{"id": "code-wrap", "batch": "A1", "output": "{\"answer\":\"n % d\"}"}
+{"id": "code-toggle", "batch": "A1", "output": "{\"answer\":\"n ^ (1 << d)\"}"}
+{"id": "code-distance", "batch": "A1", "output": "{\"answer\":\"min(n, d - n)\"}"}
+{"id": "code-sign", "batch": "A1", "output": "{\"answer\":\"n - (1 << d) if n >= (1 << (d - 1)) else n\"}"}
+{"id": "code-overlap", "batch": "A1", "output": "{\"answer\":\"max(0, min(10, n + d) - max(0, n))\"}"}
+{"id": "code-latest", "batch": "A1", "output": "{\"answer\":\"SELECT r.job, r.ok FROM runs AS r WHERE r.seq = (SELECT MAX(s.seq) FROM runs AS s WHERE s.job = r.job) ORDER BY r.job\"}"}
+{"id": "code-retry", "batch": "A1", "output": "{\"answer\":\"SELECT job FROM runs GROUP BY job HAVING MIN(ok) = 0 AND MAX(ok) = 1 ORDER BY job\"}"}
+{"id": "code-failcount", "batch": "A1", "output": "{\"answer\":\"SELECT job, SUM(1 - ok) FROM runs GROUP BY job ORDER BY job\"}"}
+{"id": "code-slow", "batch": "A1", "output": "{\"answer\":\"SELECT job, MAX(ms) AS ms FROM runs WHERE ok = 1 GROUP BY job ORDER BY MAX(ms) DESC, job ASC\"}"}
+{"id": "code-slice", "batch": "A1", "output": "{\"answer\":3}"}
+{"id": "code-alias", "batch": "A1", "output": "{\"answer\":3}"}
+{"id": "code-cache", "batch": "A1", "output": "{\"answer\":4}"}
+{"id": "code-bisect", "batch": "A1", "output": "{\"answer\":4}"}
+{"id": "semi-burst", "batch": "A1", "output": "{\"answer\":128}"}
+{"id": "semi-bank", "batch": "A1", "output": "{\"answer\":20}"}
+{"id": "semi-activation", "batch": "A1", "output": "{\"answer\":21}"}
+{"id": "semi-refresh", "batch": "A1", "output": "{\"answer\":0.024}"}
+{"id": "semi-hbm", "batch": "A1", "output": "{\"answer\":768}"}
+{"id": "semi-ecc", "batch": "A1", "output": "{\"answer\":8}"}
+{"id": "semi-cp", "batch": "A1", "output": "{\"answer\":0.95}"}
+{"id": "semi-shmoo", "batch": "A1", "output": "{\"answer\":860}"}
+{"id": "semi-bin", "batch": "A1", "output": "{\"answer\":1}"}
+{"id": "semi-trace", "batch": "A1", "output": "{\"answer\":\"channel\"}"}
+{"id": "semi-release", "batch": "A1", "output": "{\"answer\":\"hold\"}"}
+{"id": "semi-cause", "batch": "A1", "output": "{\"answer\":\"underdetermined\"}"}
+{"id": "semi-capability", "batch": "A1", "output": "{\"answer\":1}"}
+{"id": "semi-pareto", "batch": "A1", "output": "{\"answer\":\"X\"}"}
+{"id": "semi-missing", "batch": "A1", "output": "{\"answer\":10}"}
+{"id": "semi-imbalance", "batch": "A1", "output": "{\"answer\":4}"}
+{"id": "eda-parity", "batch": "A1", "output": "{\"answer\":\"a ^ b ^ c\"}"}
+{"id": "eda-mux", "batch": "A1", "output": "{\"answer\":\"(a & ~c) | (b & c)\"}"}
+{"id": "eda-majority", "batch": "A1", "output": "{\"answer\":\"(a & b) | (a & c) | (b & c)\"}"}
+{"id": "eda-grant", "batch": "A1", "output": "{\"answer\":\"a & b & ~c\"}"}
+{"id": "eda-isolate", "batch": "A1", "output": "{\"answer\":\"(a | b) & ~c\"}"}
+{"id": "eda-match", "batch": "A1", "output": "{\"answer\":\"c & ~(a ^ b)\"}"}
+{"id": "eda-rc1", "batch": "A1", "output": "{\"answer\":1000}"}
+{"id": "eda-rc2", "batch": "A1", "output": "{\"answer\":1500}"}
+{"id": "eda-setup", "batch": "A1", "output": "{\"answer\":-50}"}
+{"id": "eda-hold", "batch": "A1", "output": "{\"answer\":-7}"}
+{"id": "eda-tns", "batch": "A1", "output": "{\"answer\":-19}"}
+{"id": "eda-constraints", "batch": "A1", "output": "{\"answer\":\"investigate\"}"}
+{"id": "eda-ppa", "batch": "A1", "output": "{\"answer\":\"B\"}"}
+{"id": "eda-lvs", "batch": "A1", "output": "{\"answer\":\"fail\"}"}
+{"id": "eda-corner", "batch": "A1", "output": "{\"answer\":\"setup\"}"}
+{"id": "eda-units", "batch": "A1", "output": "{\"answer\":400}"}

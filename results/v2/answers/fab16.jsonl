@@ -1,0 +1,16 @@
+{"id": "INV-06-0", "batch": "G1", "output": "2.5"}
+{"id": "INV-06-1", "batch": "G1", "output": "2"}
+{"id": "INV-14-0", "batch": "G1", "output": "2.5"}
+{"id": "INV-14-1", "batch": "G1", "output": "2"}
+{"id": "INV-28-0", "batch": "G1", "output": "2.5"}
+{"id": "INV-28-1", "batch": "G1", "output": "2.5"}
+{"id": "INV-45-0", "batch": "G1", "output": "2.5"}
+{"id": "INV-45-1", "batch": "G1", "output": "2.5"}
+{"id": "FAB-01", "batch": "G1", "output": "SELECT substr(ts,1,7), COUNT(*), 100.0*AVG(fail) FROM s WHERE a IS NOT NULL AND b IS NOT NULL GROUP BY 1 ORDER BY 1"}
+{"id": "FAB-02", "batch": "G1", "output": "SELECT substr(ts,1,10), SUM(fail), AVG(fail) FROM s GROUP BY 1 HAVING COUNT(*)>=12 ORDER BY 3 DESC,1 ASC LIMIT 5"}
+{"id": "FAB-03", "batch": "G1", "output": "SELECT first_rid, COUNT(*) FROM (SELECT FIRST_VALUE(rid) OVER (PARTITION BY grp ORDER BY ts,rid) AS first_rid FROM (SELECT rid,ts,fail,SUM(1-fail) OVER (ORDER BY ts,rid) AS grp FROM s) WHERE fail=1) GROUP BY first_rid ORDER BY 2 DESC,1 ASC LIMIT 4"}
+{"id": "FAB-04", "batch": "G1", "output": "SELECT fail, COUNT(*)-COUNT(c), AVG(CASE WHEN rn IN ((n+1)/2,(n+2)/2) THEN c END) FROM (SELECT fail,c,ROW_NUMBER() OVER (PARTITION BY fail ORDER BY c IS NULL,c,rid) AS rn,COUNT(c) OVER (PARTITION BY fail) AS n FROM s) GROUP BY fail ORDER BY fail"}
+{"id": "FAB-05", "batch": "G1", "output": "SELECT rid, failures FROM (SELECT ts,rid,ROW_NUMBER() OVER (ORDER BY ts,rid) AS rn,SUM(fail) OVER (ORDER BY ts,rid ROWS BETWEEN 24 PRECEDING AND CURRENT ROW) AS failures FROM s) WHERE rn>=25 AND failures>=3 ORDER BY ts,rid LIMIT 6"}
+{"id": "FAB-06", "batch": "G1", "output": "SELECT CASE WHEN rid<=500 THEN 1 WHEN rid<=1000 THEN 2 ELSE 3 END, AVG(a IS NULL OR b IS NULL OR c IS NULL), SUM(fail=1 AND a IS NOT NULL AND b IS NOT NULL AND c IS NOT NULL) FROM s GROUP BY 1 ORDER BY 1"}
+{"id": "FAB-07", "batch": "G1", "output": "SELECT day, AVG(a), AVG((a-mu)*(a-mu)) FROM (SELECT substr(ts,1,10) AS day,a,AVG(a) OVER (PARTITION BY substr(ts,1,10)) AS mu FROM s WHERE a IS NOT NULL) GROUP BY day HAVING COUNT(*)>=2 ORDER BY 3 DESC,1 ASC LIMIT 6"}
+{"id": "FAB-08", "batch": "G1", "output": "SELECT f.rid,p.rid,ROUND(ABS(f.b-p.b),5) FROM s AS f JOIN s AS p ON p.rid=(SELECT r.rid FROM s AS r WHERE r.fail=0 AND r.b IS NOT NULL AND (r.ts,r.rid)<(f.ts,f.rid) ORDER BY r.ts DESC,r.rid DESC LIMIT 1) WHERE f.fail=1 AND f.b IS NOT NULL ORDER BY 3 DESC,1 ASC LIMIT 6"}

@@ -1,0 +1,343 @@
+{
+ "meta": {
+  "source": "blind-batch",
+  "model": "gpt-6.3-astra",
+  "label": "GPT-6.3 Astra Max",
+  "revision": "unreported",
+  "engine": "independent conversation",
+  "protocol": "blind-batch-v1",
+  "options": {
+   "reasoning_effort": "max"
+  },
+  "cap": null,
+  "dataset_hash": "86c3ff832a58bc4ccb462e882c690e1a2b5c68501d0fed8d34a5cfd3f39ab58d"
+ },
+ "served": [],
+ "flags": [],
+ "suite": "fab16",
+ "groups": {
+  "eda": {
+   "n": 8,
+   "passed": 8,
+   "pct": 100.0,
+   "ci": [
+    67.56,
+    100
+   ],
+   "failures": {
+    "pass": 8
+   },
+   "critical_n": 0,
+   "critical_nonpass": 0,
+   "cost": null,
+   "cps": null,
+   "median_s": null,
+   "p95_s": null
+  },
+  "semi": {
+   "n": 8,
+   "passed": 8,
+   "pct": 100.0,
+   "ci": [
+    67.56,
+    100
+   ],
+   "failures": {
+    "pass": 8
+   },
+   "critical_n": 0,
+   "critical_nonpass": 0,
+   "cost": null,
+   "cps": null,
+   "median_s": null,
+   "p95_s": null
+  }
+ },
+ "items": [
+  {
+   "id": "INV-06-0",
+   "family": "inverter",
+   "track": "eda",
+   "group": "SKY130",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "INV-06-1",
+   "family": "inverter",
+   "track": "eda",
+   "group": "SKY130",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "INV-14-0",
+   "family": "inverter",
+   "track": "eda",
+   "group": "SKY130",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "INV-14-1",
+   "family": "inverter",
+   "track": "eda",
+   "group": "SKY130",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "INV-28-0",
+   "family": "inverter",
+   "track": "eda",
+   "group": "SKY130",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "INV-28-1",
+   "family": "inverter",
+   "track": "eda",
+   "group": "SKY130",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "INV-45-0",
+   "family": "inverter",
+   "track": "eda",
+   "group": "SKY130",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "INV-45-1",
+   "family": "inverter",
+   "track": "eda",
+   "group": "SKY130",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "FAB-01",
+   "family": "secom",
+   "track": "semi",
+   "group": "SECOM",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "FAB-02",
+   "family": "secom",
+   "track": "semi",
+   "group": "SECOM",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "FAB-03",
+   "family": "secom",
+   "track": "semi",
+   "group": "SECOM",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "FAB-04",
+   "family": "secom",
+   "track": "semi",
+   "group": "SECOM",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "FAB-05",
+   "family": "secom",
+   "track": "semi",
+   "group": "SECOM",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "FAB-06",
+   "family": "secom",
+   "track": "semi",
+   "group": "SECOM",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "FAB-07",
+   "family": "secom",
+   "track": "semi",
+   "group": "SECOM",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "FAB-08",
+   "family": "secom",
+   "track": "semi",
+   "group": "SECOM",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  }
+ ],
+ "digest": "e1419d13b10da5b81ff561968d1f0f749edb4b7f2bc1bd9c16798428beba335f",
+ "official": false,
+ "execution": {
+  "INV-06-0": {
+   "state": "pass"
+  },
+  "INV-06-1": {
+   "state": "pass"
+  },
+  "INV-14-0": {
+   "state": "pass"
+  },
+  "INV-14-1": {
+   "state": "pass"
+  },
+  "INV-28-0": {
+   "state": "pass"
+  },
+  "INV-28-1": {
+   "state": "pass"
+  },
+  "INV-45-0": {
+   "state": "pass"
+  },
+  "INV-45-1": {
+   "state": "pass"
+  },
+  "FAB-01": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "FAB-02": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "FAB-03": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "FAB-04": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "FAB-05": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "FAB-06": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "FAB-07": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "FAB-08": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  }
+ },
+ "answer_sha256": "15557cf1daefc84f377329dc3c768db3e342a54bbe813b2a2a61c53e5047a3ff"
+}

@@ -1,0 +1,158 @@
+{"id": "L01-01", "batch": "F1", "output": "db.Region(top.begin_shapes_rec(iA)).merged().moved(-4,-3) & W"}
+{"id": "L01-02", "batch": "F1", "output": "db.Region(top.begin_shapes_rec(iA)).merged().moved(-3,0) & W"}
+{"id": "L01-03", "batch": "F1", "output": "db.Region(top.begin_shapes_rec(iB)).merged().moved(-2,3) & W"}
+{"id": "L01-04", "batch": "F1", "output": "db.Region(top.begin_shapes_rec(iB)).merged().moved(-1,-1) & W"}
+{"id": "L01-05", "batch": "F1", "output": "db.Region(top.begin_shapes_rec(iC)).merged().moved(0,2) & W"}
+{"id": "L01-06", "batch": "F1", "output": "db.Region(top.begin_shapes_rec(iC)).merged().moved(1,-2) & W"}
+{"id": "L01-07", "batch": "F1", "output": "db.Region(top.begin_shapes_rec(iA)).merged().moved(2,1) & W"}
+{"id": "L01-08", "batch": "F1", "output": "db.Region(top.begin_shapes_rec(iA)).merged().moved(3,-3) & W"}
+{"id": "L02-01", "batch": "F1", "output": "(db.Region(top.begin_shapes_rec(iA)) - db.Region(top.begin_shapes_rec(iC))) & W.moved(-4,-2)"}
+{"id": "L02-02", "batch": "F1", "output": "(db.Region(top.begin_shapes_rec(iB)) - db.Region(top.begin_shapes_rec(iA))) & W.moved(-3,1)"}
+{"id": "L02-03", "batch": "F1", "output": "(db.Region(top.begin_shapes_rec(iB)) - db.Region(top.begin_shapes_rec(iC))) & W.moved(-2,-3)"}
+{"id": "L02-04", "batch": "F1", "output": "(db.Region(top.begin_shapes_rec(iC)) - db.Region(top.begin_shapes_rec(iA))) & W.moved(-1,0)"}
+{"id": "L02-05", "batch": "F1", "output": "(db.Region(top.begin_shapes_rec(iC)) - db.Region(top.begin_shapes_rec(iB))) & W.moved(0,3)"}
+{"id": "L02-06", "batch": "F1", "output": "(db.Region(top.begin_shapes_rec(iA)) - db.Region(top.begin_shapes_rec(iB))) & W.moved(1,-1)"}
+{"id": "L02-07", "batch": "F1", "output": "(db.Region(top.begin_shapes_rec(iA)) - db.Region(top.begin_shapes_rec(iC))) & W.moved(2,2)"}
+{"id": "L02-08", "batch": "F1", "output": "(db.Region(top.begin_shapes_rec(iB)) - db.Region(top.begin_shapes_rec(iA))) & W.moved(3,-2)"}
+{"id": "L03-01", "batch": "F1", "output": "(B | A).moved(-4,-1) - C"}
+{"id": "L03-02", "batch": "F1", "output": "(B | C).moved(-3,2) - A"}
+{"id": "L03-03", "batch": "F1", "output": "(C | A).moved(-2,-2) - B"}
+{"id": "L03-04", "batch": "F1", "output": "(C | B).moved(-1,1) - A"}
+{"id": "L03-05", "batch": "F1", "output": "(A | B).moved(0,-3) - C"}
+{"id": "L03-06", "batch": "F1", "output": "(A | C).moved(1,0) - B"}
+{"id": "L03-07", "batch": "F1", "output": "(B | A).moved(2,3) - C"}
+{"id": "L03-08", "batch": "F1", "output": "(B | C).moved(3,-1) - A"}
+{"id": "L04-01", "batch": "F1", "output": "((B ^ C) - A) & W.moved(-4,0)"}
+{"id": "L04-02", "batch": "F1", "output": "((C ^ A) - B) & W.moved(-3,3)"}
+{"id": "L04-03", "batch": "F1", "output": "((C ^ B) - A) & W.moved(-2,-1)"}
+{"id": "L04-04", "batch": "F1", "output": "((A ^ B) - C) & W.moved(-1,2)"}
+{"id": "L04-05", "batch": "F1", "output": "((A ^ C) - B) & W.moved(0,-2)"}
+{"id": "L04-06", "batch": "F1", "output": "((B ^ A) - C) & W.moved(1,1)"}
+{"id": "L04-07", "batch": "F1", "output": "((B ^ C) - A) & W.moved(2,-3)"}
+{"id": "L04-08", "batch": "F1", "output": "((C ^ A) - B) & W.moved(3,0)"}
+{"id": "L05-01", "batch": "F1", "output": "(A | B | C) & W.moved(-4,1)"}
+{"id": "L05-02", "batch": "F1", "output": "(A | B | C) & W.moved(-3,-3)"}
+{"id": "L05-03", "batch": "F1", "output": "(A | B | C) & W.moved(-2,0)"}
+{"id": "L05-04", "batch": "F1", "output": "(A | B | C) & W.moved(-1,3)"}
+{"id": "L05-05", "batch": "F1", "output": "(A | B | C) & W.moved(0,-1)"}
+{"id": "L05-06", "batch": "F1", "output": "(A | B | C) & W.moved(1,2)"}
+{"id": "L05-07", "batch": "F1", "output": "(A | B | C) & W.moved(2,-2)"}
+{"id": "L05-08", "batch": "F1", "output": "(A | B | C) & W.moved(3,1)"}
+{"id": "L06-01", "batch": "F1", "output": "((A & B) | (A & C) | (B & C)) & W.moved(-4,2)"}
+{"id": "L06-02", "batch": "F1", "output": "((A & B) | (A & C) | (B & C)) & W.moved(-3,-2)"}
+{"id": "L06-03", "batch": "F1", "output": "((A & B) | (A & C) | (B & C)) & W.moved(-2,1)"}
+{"id": "L06-04", "batch": "F1", "output": "((A & B) | (A & C) | (B & C)) & W.moved(-1,-3)"}
+{"id": "L06-05", "batch": "F1", "output": "((A & B) | (A & C) | (B & C)) & W"}
+{"id": "L06-06", "batch": "F1", "output": "((A & B) | (A & C) | (B & C)) & W.moved(1,3)"}
+{"id": "L06-07", "batch": "F1", "output": "((A & B) | (A & C) | (B & C)) & W.moved(2,-1)"}
+{"id": "L06-08", "batch": "F1", "output": "((A & B) | (A & C) | (B & C)) & W.moved(3,2)"}
+{"id": "L07-01", "batch": "F1", "output": "A.sized(1) - A - B.moved(-4,3)"}
+{"id": "L07-02", "batch": "F1", "output": "A.sized(2) - A - C.moved(-3,-1)"}
+{"id": "L07-03", "batch": "F1", "output": "B.sized(3) - B - A.moved(-2,2)"}
+{"id": "L07-04", "batch": "F1", "output": "B.sized(1) - B - C.moved(-1,-2)"}
+{"id": "L07-05", "batch": "F1", "output": "C.sized(2) - C - A.moved(0,1)"}
+{"id": "L07-06", "batch": "F1", "output": "C.sized(3) - C - B.moved(1,-3)"}
+{"id": "L07-07", "batch": "F1", "output": "A.sized(1) - A - B.moved(2,0)"}
+{"id": "L07-08", "batch": "F1", "output": "A.sized(2) - A - C.moved(3,3)"}
+{"id": "L08-01", "batch": "F1", "output": "(A & C).sized(1) & B.moved(-4,-3)"}
+{"id": "L08-02", "batch": "F1", "output": "(B & A).sized(2) & C.moved(-3,0)"}
+{"id": "L08-03", "batch": "F1", "output": "(B & C).sized(3) & A.moved(-2,3)"}
+{"id": "L08-04", "batch": "F1", "output": "(C & A).sized(1) & B.moved(-1,-1)"}
+{"id": "L08-05", "batch": "F1", "output": "(C & B).sized(2) & A.moved(0,2)"}
+{"id": "L08-06", "batch": "F1", "output": "(A & B).sized(3) & C.moved(1,-2)"}
+{"id": "L08-07", "batch": "F1", "output": "(A & C).sized(1) & B.moved(2,1)"}
+{"id": "L08-08", "batch": "F1", "output": "(B & A).sized(2) & C.moved(3,-3)"}
+{"id": "L09-01", "batch": "F1", "output": "W - (B | A.moved(-4,-2) | C.sized(1))"}
+{"id": "L09-02", "batch": "F1", "output": "W - (B | C.moved(-3,1) | A.sized(2))"}
+{"id": "L09-03", "batch": "F1", "output": "W - (C | A.moved(-2,-3) | B.sized(3))"}
+{"id": "L09-04", "batch": "F1", "output": "W - (C | B.moved(-1,0) | A.sized(1))"}
+{"id": "L09-05", "batch": "F1", "output": "W - (A | B.moved(0,3) | C.sized(2))"}
+{"id": "L09-06", "batch": "F1", "output": "W - (A | C.moved(1,-1) | B.sized(3))"}
+{"id": "L09-07", "batch": "F1", "output": "W - (B | A.moved(2,2) | C.sized(1))"}
+{"id": "L09-08", "batch": "F1", "output": "W - (B | C.moved(3,-2) | A.sized(2))"}
+{"id": "L10-01", "batch": "F1", "output": "((B - C) | A.moved(-4,-1)) & W"}
+{"id": "L10-02", "batch": "F1", "output": "((C - A) | B.moved(-3,2)) & W"}
+{"id": "L10-03", "batch": "F1", "output": "((C - B) | A.moved(-2,-2)) & W"}
+{"id": "L10-04", "batch": "F1", "output": "((A - B) | C.moved(-1,1)) & W"}
+{"id": "L10-05", "batch": "F1", "output": "((A - C) | B.moved(0,-3)) & W"}
+{"id": "L10-06", "batch": "F1", "output": "((B - A) | C.moved(1,0)) & W"}
+{"id": "L10-07", "batch": "F1", "output": "((B - C) | A.moved(2,3)) & W"}
+{"id": "L10-08", "batch": "F1", "output": "((C - A) | B.moved(3,-1)) & W"}
+{"id": "L11-01", "batch": "F1", "output": "(C | C.moved(-4,0)) - (A | B)"}
+{"id": "L11-02", "batch": "F1", "output": "(C | C.moved(-3,3)) - (B | A)"}
+{"id": "L11-03", "batch": "F1", "output": "(A | A.moved(-2,-1)) - (B | C)"}
+{"id": "L11-04", "batch": "F1", "output": "(A | A.moved(-1,2)) - (C | B)"}
+{"id": "L11-05", "batch": "F1", "output": "(B | B.moved(0,-2)) - (A | C)"}
+{"id": "L11-06", "batch": "F1", "output": "(B | B.moved(1,1)) - (C | A)"}
+{"id": "L11-07", "batch": "F1", "output": "(C | C.moved(2,-3)) - (A | B)"}
+{"id": "L11-08", "batch": "F1", "output": "(C | C.moved(3,0)) - (B | A)"}
+{"id": "L12-01", "batch": "F1", "output": "(B & (C.sized(1) - C)) - A.moved(-4,1)"}
+{"id": "L12-02", "batch": "F1", "output": "(B & (A.sized(2) - A)) - C.moved(-3,-3)"}
+{"id": "L12-03", "batch": "F1", "output": "(C & (A.sized(3) - A)) - B.moved(-2,0)"}
+{"id": "L12-04", "batch": "F1", "output": "(A & (B.sized(1) - B)) - C.moved(-1,3)"}
+{"id": "L12-05", "batch": "F1", "output": "(C & (B.sized(2) - B)) - A.moved(0,-1)"}
+{"id": "L12-06", "batch": "F1", "output": "(A & (C.sized(3) - C)) - B.moved(1,2)"}
+{"id": "L12-07", "batch": "F1", "output": "(B & (C.sized(1) - C)) - A.moved(2,-2)"}
+{"id": "L12-08", "batch": "F1", "output": "(B & (A.sized(2) - A)) - C.moved(3,1)"}
+{"id": "L13-01", "batch": "F1", "output": "(A & B) ^ (A & C).moved(-4,2)"}
+{"id": "L13-02", "batch": "F1", "output": "(A & C) ^ (A & B).moved(-3,-2)"}
+{"id": "L13-03", "batch": "F1", "output": "(B & A) ^ (B & C).moved(-2,1)"}
+{"id": "L13-04", "batch": "F1", "output": "(B & C) ^ (B & A).moved(-1,-3)"}
+{"id": "L13-05", "batch": "F1", "output": "(C & A) ^ (C & B)"}
+{"id": "L13-06", "batch": "F1", "output": "(C & B) ^ (C & A).moved(1,3)"}
+{"id": "L13-07", "batch": "F1", "output": "(A & B) ^ (A & C).moved(2,-1)"}
+{"id": "L13-08", "batch": "F1", "output": "(A & C) ^ (A & B).moved(3,2)"}
+{"id": "L14-01", "batch": "F1", "output": "((A | C.moved(-4,3)) & W).area() * ly.dbu * ly.dbu"}
+{"id": "L14-02", "batch": "F1", "output": "((B | A.moved(-3,-1)) & W).area() * ly.dbu * ly.dbu"}
+{"id": "L14-03", "batch": "F1", "output": "((B | C.moved(-2,2)) & W).area() * ly.dbu * ly.dbu"}
+{"id": "L14-04", "batch": "F1", "output": "((C | A.moved(-1,-2)) & W).area() * ly.dbu * ly.dbu"}
+{"id": "L14-05", "batch": "F1", "output": "((C | B.moved(0,1)) & W).area() * ly.dbu * ly.dbu"}
+{"id": "L14-06", "batch": "F1", "output": "((A | B.moved(1,-3)) & W).area() * ly.dbu * ly.dbu"}
+{"id": "L14-07", "batch": "F1", "output": "((A | C.moved(2,0)) & W).area() * ly.dbu * ly.dbu"}
+{"id": "L14-08", "batch": "F1", "output": "((B | A.moved(3,3)) & W).area() * ly.dbu * ly.dbu"}
+{"id": "L15-01", "batch": "F1", "output": "((B - A.moved(-4,-3)) & W).perimeter() * ly.dbu"}
+{"id": "L15-02", "batch": "F1", "output": "((B - C.moved(-3,0)) & W).perimeter() * ly.dbu"}
+{"id": "L15-03", "batch": "F1", "output": "((C - A.moved(-2,3)) & W).perimeter() * ly.dbu"}
+{"id": "L15-04", "batch": "F1", "output": "((C - B.moved(-1,-1)) & W).perimeter() * ly.dbu"}
+{"id": "L15-05", "batch": "F1", "output": "((A - B.moved(0,2)) & W).perimeter() * ly.dbu"}
+{"id": "L15-06", "batch": "F1", "output": "((A - C.moved(1,-2)) & W).perimeter() * ly.dbu"}
+{"id": "L15-07", "batch": "F1", "output": "((B - A.moved(2,1)) & W).perimeter() * ly.dbu"}
+{"id": "L15-08", "batch": "F1", "output": "((B - C.moved(3,-3)) & W).perimeter() * ly.dbu"}
+{"id": "L16-01", "batch": "F1", "output": "100 * ((B & C) - A.moved(-4,-2)).area() / max(B.area(),1)"}
+{"id": "L16-02", "batch": "F1", "output": "100 * ((C & A) - B.moved(-3,1)).area() / max(C.area(),1)"}
+{"id": "L16-03", "batch": "F1", "output": "100 * ((C & B) - A.moved(-2,-3)).area() / max(C.area(),1)"}
+{"id": "L16-04", "batch": "F1", "output": "100 * ((A & B) - C.moved(-1,0)).area() / max(A.area(),1)"}
+{"id": "L16-05", "batch": "F1", "output": "100 * ((A & C) - B.moved(0,3)).area() / max(A.area(),1)"}
+{"id": "L16-06", "batch": "F1", "output": "100 * ((B & A) - C.moved(1,-1)).area() / max(B.area(),1)"}
+{"id": "L16-07", "batch": "F1", "output": "100 * ((B & C) - A.moved(2,2)).area() / max(B.area(),1)"}
+{"id": "L16-08", "batch": "F1", "output": "100 * ((C & A) - B.moved(3,-2)).area() / max(C.area(),1)"}
+{"id": "L17-01", "batch": "F1", "output": "(((C | A.moved(-4,-1)) ^ B) & W).area()"}
+{"id": "L17-02", "batch": "F1", "output": "(((C | B.moved(-3,2)) ^ A) & W).area()"}
+{"id": "L17-03", "batch": "F1", "output": "(((A | B.moved(-2,-2)) ^ C) & W).area()"}
+{"id": "L17-04", "batch": "F1", "output": "(((A | C.moved(-1,1)) ^ B) & W).area()"}
+{"id": "L17-05", "batch": "F1", "output": "(((B | A.moved(0,-3)) ^ C) & W).area()"}
+{"id": "L17-06", "batch": "F1", "output": "(((B | C.moved(1,0)) ^ A) & W).area()"}
+{"id": "L17-07", "batch": "F1", "output": "(((C | A.moved(2,3)) ^ B) & W).area()"}
+{"id": "L17-08", "batch": "F1", "output": "(((C | B.moved(3,-1)) ^ A) & W).area()"}
+{"id": "L18-01", "batch": "F1", "output": "min(t for t,v in trace if v >= 0.2)"}
+{"id": "L18-02", "batch": "F1", "output": "min(t for t,v in trace if v >= 0.28)"}
+{"id": "L18-03", "batch": "F1", "output": "min(t for t,v in trace if v >= 0.36)"}
+{"id": "L18-04", "batch": "F1", "output": "min(t for t,v in trace if v >= 0.44)"}
+{"id": "L18-05", "batch": "F1", "output": "min(t for t,v in trace if v >= 0.52)"}
+{"id": "L18-06", "batch": "F1", "output": "min(t for t,v in trace if v >= 0.6)"}
+{"id": "L18-07", "batch": "F1", "output": "min(t for t,v in trace if v >= 0.68)"}
+{"id": "L18-08", "batch": "F1", "output": "min(t for t,v in trace if v >= 0.76)"}
+{"id": "L19-01", "batch": "F1", "output": "sum((b-a)*(v+w)/2 for (a,v),(b,w) in zip(trace,trace[1:]) if 1.5 <= a <= b <= 15)"}
+{"id": "L19-02", "batch": "F1", "output": "sum((b-a)*(v+w)/2 for (a,v),(b,w) in zip(trace,trace[1:]) if 2.25 <= a <= b <= 15)"}
+{"id": "L19-03", "batch": "F1", "output": "sum((b-a)*(v+w)/2 for (a,v),(b,w) in zip(trace,trace[1:]) if 3.0 <= a <= b <= 15)"}
+{"id": "L19-04", "batch": "F1", "output": "sum((b-a)*(v+w)/2 for (a,v),(b,w) in zip(trace,trace[1:]) if 3.75 <= a <= b <= 15)"}
+{"id": "L19-05", "batch": "F1", "output": "sum((b-a)*(v+w)/2 for (a,v),(b,w) in zip(trace,trace[1:]) if 4.5 <= a <= b <= 15)"}
+{"id": "L19-06", "batch": "F1", "output": "sum((b-a)*(v+w)/2 for (a,v),(b,w) in zip(trace,trace[1:]) if 5.25 <= a <= b <= 15)"}
+{"id": "L19-07", "batch": "F1", "output": "sum((b-a)*(v+w)/2 for (a,v),(b,w) in zip(trace,trace[1:]) if 6.0 <= a <= b <= 15)"}
+{"id": "L20-01", "batch": "F1", "output": "min(t for t,v in trace if t > 15 and v <= 0.2) - min(t for t,v in trace if v >= 0.2)"}
+{"id": "L20-02", "batch": "F1", "output": "min(t for t,v in trace if t > 15 and v <= 0.28) - min(t for t,v in trace if v >= 0.28)"}
+{"id": "L20-03", "batch": "F1", "output": "min(t for t,v in trace if t > 15 and v <= 0.36) - min(t for t,v in trace if v >= 0.36)"}
+{"id": "L20-04", "batch": "F1", "output": "min(t for t,v in trace if t > 15 and v <= 0.44) - min(t for t,v in trace if v >= 0.44)"}
+{"id": "L20-05", "batch": "F1", "output": "min(t for t,v in trace if t > 15 and v <= 0.52) - min(t for t,v in trace if v >= 0.52)"}
+{"id": "L20-06", "batch": "F1", "output": "min(t for t,v in trace if t > 15 and v <= 0.6) - min(t for t,v in trace if v >= 0.6)"}
+{"id": "L20-07", "batch": "F1", "output": "min(t for t,v in trace if t > 15 and v <= 0.68) - min(t for t,v in trace if v >= 0.68)"}

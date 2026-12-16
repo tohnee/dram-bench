@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-16",
+ "model": "gpt-6.3-astra",
+ "reasoning_effort": "max",
+ "evidence": "conversation setting, no provider attestation",
+ "protocol": "blind-batch-v1",
+ "batches": [
+  "A1",
+  "A2",
+  "B1",
+  "C1",
+  "D1",
+  "E1",
+  "F1",
+  "G1",
+  "H1",
+  "I1"
+ ],
+ "sessions": 9,
+ "paid_api_calls": 0,
+ "total_answers": 699,
+ "scores": [
+  {
+   "suite": "dram72",
+   "track": "semi",
+   "passed": 71,
+   "tasks": 72,
+   "percentage": 98.61,
+   "failures": [
+    "dpb-d06-e-20d2e3a62e28"
+   ]
+  },
+  {
+   "suite": "fab16",
+   "track": "eda",
+   "passed": 8,
+   "tasks": 8,
+   "percentage": 100.0,
+   "failures": []
+  },
+  {
+   "suite": "fab16",
+   "track": "semi",
+   "passed": 8,
+   "tasks": 8,
+   "percentage": 100.0,
+   "failures": []
+  },
+  {
+   "suite": "layout158",
+   "track": "eda",
+   "passed": 158,
+   "tasks": 158,
+   "percentage": 100.0,
+   "failures": []
+  },
+  {
+   "suite": "pilot",
+   "track": "code",
+   "passed": 16,
+   "tasks": 16,
+   "percentage": 100.0,
+   "failures": []
+  },
+  {
+   "suite": "pilot",
+   "track": "eda",
+   "passed": 16,
+   "tasks": 16,
+   "percentage": 100.0,
+   "failures": []
+  },
+  {
+   "suite": "pilot",
+   "track": "semi",
+   "passed": 16,
+   "tasks": 16,
+   "percentage": 100.0,
+   "failures": []
+  },
+  {
+   "suite": "repair14",
+   "track": "code",
+   "passed": 11,
+   "tasks": 14,
+   "percentage": 78.57,
+   "failures": [
+    "macbre__sql-metadata-552",
+    "networkx__networkx-8105",
+    "networkx__networkx-8013"
+   ]
+  },
+  {
+   "suite": "rtllm39",
+   "track": "eda",
+   "passed": 37,
+   "tasks": 39,
+   "percentage": 94.87,
+   "failures": [
+    "freq_divbyodd",
+    "pulse_detect"
+   ]
+  },
+  {
+   "suite": "sample",
+   "track": "code",
+   "passed": 16,
+   "tasks": 16,
+   "percentage": 100.0,
+   "failures": []
+  },
+  {
+   "suite": "sample",
+   "track": "eda",
+   "passed": 15,
+   "tasks": 16,
+   "percentage": 93.75,
+   "failures": [
+    "Prob053_m2014_q4d"
+   ]
+  },
+  {
+   "suite": "semi320",
+   "track": "semi",
+   "passed": 320,
+   "tasks": 320,
+   "percentage": 100.0,
+   "failures": []
+  }
+ ],
+ "official": false
+}

@@ -1,0 +1,354 @@
+{
+ "meta": {
+  "source": "blind-batch",
+  "model": "gpt-6.3-astra",
+  "label": "GPT-6.3 Astra Max",
+  "revision": "unreported",
+  "engine": "independent conversation",
+  "protocol": "blind-batch-v1",
+  "options": {
+   "reasoning_effort": "max"
+  },
+  "cap": null,
+  "dataset_hash": "18b6017e0f57f617a43b7a65156a452c95055da0c76e5860ea7df036e4c3827d"
+ },
+ "served": [],
+ "flags": [],
+ "suite": "repair14",
+ "groups": {
+  "code": {
+   "n": 14,
+   "passed": 11,
+   "pct": 78.57,
+   "ci": [
+    52.41,
+    92.43
+   ],
+   "failures": {
+    "pass": 11,
+    "tests_failed": 3
+   },
+   "critical_n": 0,
+   "critical_nonpass": 0,
+   "cost": null,
+   "cps": null,
+   "median_s": null,
+   "p95_s": null
+  }
+ },
+ "items": [
+  {
+   "id": "tobymao__sqlglot-5233",
+   "family": "tobymao/sqlglot",
+   "track": "code",
+   "group": "rebro",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "tobymao__sqlglot-4563",
+   "family": "tobymao/sqlglot",
+   "track": "code",
+   "group": "rebro",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "Delgan__loguru-1306",
+   "family": "Delgan/loguru",
+   "track": "code",
+   "group": "rebro",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "tobymao__sqlglot-4696",
+   "family": "tobymao/sqlglot",
+   "track": "code",
+   "group": "rebro",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "tobymao__sqlglot-4941",
+   "family": "tobymao/sqlglot",
+   "track": "code",
+   "group": "rebro",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "Aunsiels__pyformlang-35",
+   "family": "Aunsiels/pyformlang",
+   "track": "code",
+   "group": "rebro",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "macbre__sql-metadata-552",
+   "family": "macbre/sql-metadata",
+   "track": "code",
+   "group": "rebro",
+   "critical": false,
+   "state": "tests_failed",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "macbre__sql-metadata-553",
+   "family": "macbre/sql-metadata",
+   "track": "code",
+   "group": "rebro",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "macbre__sql-metadata-583",
+   "family": "macbre/sql-metadata",
+   "track": "code",
+   "group": "rebro",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "tobymao__sqlglot-6556",
+   "family": "tobymao/sqlglot",
+   "track": "code",
+   "group": "rebro",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "networkx__networkx-8105",
+   "family": "networkx/networkx",
+   "track": "code",
+   "group": "benchlive",
+   "critical": false,
+   "state": "tests_failed",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "networkx__networkx-8013",
+   "family": "networkx/networkx",
+   "track": "code",
+   "group": "benchlive",
+   "critical": false,
+   "state": "tests_failed",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "networkx__networkx-8211",
+   "family": "networkx/networkx",
+   "track": "code",
+   "group": "benchlive",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  },
+  {
+   "id": "networkx__networkx-8196",
+   "family": "networkx/networkx",
+   "track": "code",
+   "group": "benchlive",
+   "critical": false,
+   "state": "pass",
+   "seconds": null,
+   "cost": null,
+   "finish": "end_turn",
+   "tokens": {}
+  }
+ ],
+ "digest": "e8dfa00497f99ab5cd74236e96322021e4c246e8893e49c3fdcfb04c7fafd412",
+ "official": false,
+ "execution": {
+  "tobymao__sqlglot-5233": {
+   "state": "pass",
+   "passed": 8,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 7,
+   "expected_f2p": 1,
+   "expected_p2p": 7,
+   "negative_detected": false
+  },
+  "tobymao__sqlglot-4563": {
+   "state": "pass",
+   "passed": 48,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 47,
+   "expected_f2p": 1,
+   "expected_p2p": 47,
+   "negative_detected": false
+  },
+  "Delgan__loguru-1306": {
+   "state": "pass",
+   "passed": 54,
+   "failed": 0,
+   "f2p": 10,
+   "p2p": 44,
+   "expected_f2p": 10,
+   "expected_p2p": 44,
+   "negative_detected": false
+  },
+  "tobymao__sqlglot-4696": {
+   "state": "pass",
+   "passed": 39,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 38,
+   "expected_f2p": 1,
+   "expected_p2p": 38,
+   "negative_detected": false
+  },
+  "tobymao__sqlglot-4941": {
+   "state": "pass",
+   "passed": 9,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 8,
+   "expected_f2p": 1,
+   "expected_p2p": 8,
+   "negative_detected": false
+  },
+  "Aunsiels__pyformlang-35": {
+   "state": "pass",
+   "passed": 47,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 46,
+   "expected_f2p": 1,
+   "expected_p2p": 46,
+   "negative_detected": false
+  },
+  "macbre__sql-metadata-552": {
+   "state": "tests_failed",
+   "passed": 9,
+   "failed": 1,
+   "f2p": 0,
+   "p2p": 9,
+   "expected_f2p": 1,
+   "expected_p2p": 9,
+   "negative_detected": true
+  },
+  "macbre__sql-metadata-553": {
+   "state": "pass",
+   "passed": 2,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 1,
+   "expected_f2p": 1,
+   "expected_p2p": 1,
+   "negative_detected": false
+  },
+  "macbre__sql-metadata-583": {
+   "state": "pass",
+   "passed": 24,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 23,
+   "expected_f2p": 1,
+   "expected_p2p": 23,
+   "negative_detected": false
+  },
+  "tobymao__sqlglot-6556": {
+   "state": "pass",
+   "passed": 12,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 11,
+   "expected_f2p": 1,
+   "expected_p2p": 11,
+   "negative_detected": false
+  },
+  "networkx__networkx-8105": {
+   "state": "tests_failed",
+   "passed": 15,
+   "failed": 1,
+   "f2p": 0,
+   "p2p": 15,
+   "expected_f2p": 1,
+   "expected_p2p": 15,
+   "negative_detected": true
+  },
+  "networkx__networkx-8013": {
+   "state": "tests_failed",
+   "passed": 17,
+   "failed": 1,
+   "f2p": 0,
+   "p2p": 17,
+   "expected_f2p": 1,
+   "expected_p2p": 17,
+   "negative_detected": true
+  },
+  "networkx__networkx-8211": {
+   "state": "pass",
+   "passed": 13,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 12,
+   "expected_f2p": 1,
+   "expected_p2p": 12,
+   "negative_detected": false
+  },
+  "networkx__networkx-8196": {
+   "state": "pass",
+   "passed": 26,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 25,
+   "expected_f2p": 1,
+   "expected_p2p": 25,
+   "negative_detected": false
+  }
+ },
+ "answer_sha256": "1479d88d778fcc6b885c595f5b3e4123d37e64139076b6d275ef49ebe10f1a3b"
+}
