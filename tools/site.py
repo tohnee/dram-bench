@@ -1,6 +1,7 @@
 """Build a single offline-capable HTML file, without credentials or private runs."""
 
 import hashlib
+import csv
 import json
 
 from export import jobs, root
@@ -85,7 +86,13 @@ def main():
                 count=len(files),
             )
         )
+    from v3.engine import validate
+
+    with (root / "results/v3/comparisons.csv").open(encoding="utf-8-sig") as f:
+        comps = list(csv.DictReader(f))
     payload = dict(
+        engineering=validate(),
+        comparisons=comps,
         frontier=frontier,
         v2=load("results/v2/inventory.json"),
         repair=load("results/repair.json"),
@@ -101,10 +108,12 @@ def main():
     src = (
         (root / "web/template.html")
         .read_text()
+        .replace("__ENGCSS__", (root / "web/engineering.css").read_text())
         .replace(
             "__JS__",
             (root / "web/app.js")
             .read_text()
+            .replace("/* ENGINEERING */", (root / "web/engineering.js").read_text())
             .replace("/* FRONT */", (root / "web/frontier.js").read_text()),
         )
         .replace(

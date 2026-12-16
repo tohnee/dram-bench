@@ -1,12 +1,47 @@
 # DRAM Bench
 
-**泛编程 · 半导体研发 · EDA 自动化**　｜　v0.2.0　｜　2026-12-16
+**泛编程 · 半导体研发 · EDA 自动化**　｜　v0.3.0　｜　2026-12-17
 
-公开题面、可重放的模型首答和独立判分。模型对比按任务和协议分开，不计算跨难度的总分。
+[**评测集介绍与选型方法**](docs/benchmark-catalog.zh.md) · [**GPT‑6.3 Astra 得分与能力报告**](docs/gpt-6.3-astra-max.zh.md) · [**复现与接入手册**](docs/reproduce-v3.zh.md) · [离线交互网页](web/index.html) · [逐题验收](results/v3/max.json) · [模型提交](results/v3/answers)
+
+v0.3 把 DRAMBench、SiliconBench、Semiconductor Agent、ICLayout-Bench 接到 DRAM-ProBench 的任务注册和 EvalForge 的离线计分流程。公开开发、第三方结果和企业封存结果分别保留。公开仓库不含企业客户数据。本版未调用付费模型 API。
+
+## 新增工程盲测
+
+| 任务组 | GPT‑6.3 Astra Max 首交 | 最终 | 范围 |
+|---|---:|---:|---|
+| 无定位提示的真实修复与功能开发 | 2/4 | 2/4 | SQLGlot、NetworkX，新增目标 3/6，指定旧回归 130/130 |
+| 跨文件小仓库 | 4/4 | 4/4 | 每题 36 个行为检查 |
+| RTL、DV、OpenSTA 时序 | 2/3 | 3/3 | RTL 与 DV 先探测。时序第二次提交收敛 |
+| KLayout 与 SQLite 工程修改 | 2/2 | 2/2 | GDS、回滚、重试、幂等与重新打开 |
+| DRAM 制造处置 | 6/6 | 6/6 | 合成场景，24 个批次两次决策 |
+| DRAMBench 派生时序 | 8/8 | 8/8 | 简化 DDR3 模型下 30 个发令查询 |
+| SiliconBench 原生 RTL | 1/1 | 1/1 | 仅 case_0013，两种子 |
+
+12 个独立对话会话，28 个工程计分单元。模型档位来自会话选择，无服务端认证。各组有不同的工具权限与统计分母，不合成总排名。Semiconductor Agent 的 197 题和 ICLayout-Bench 的 92 题已完成目录与判分接口核验，尚无本轮端到端模型分数。
+
+[第三方 SiliconBench 同题对照](results/v3/comparisons.csv)中 Astra **high** 通过 82/94。与 Gemini 4 Neon、Claude Opus 5.5 的差距在仓库聚类和多重比较校正后均未达显著。high 与本地 Max 分列。查看[逐题矩阵](results/v3/matrix.csv)与[逐仓库分歧](results/v3/by_repo.csv)。
+
+## 快速使用
+
+打开 `web/index.html` 可查看分项、按题展开证据、导出表格与导入同协议结果。仅做离线文件核验可运行 `python3 tools/probench.py audit`。按[手册](docs/reproduce-v3.zh.md)安装 Debian 系统依赖并激活 Python 虚拟环境后，执行以下命令可重放已保存答卷。
+
+```bash
+python3 -m pip install -r containers/v3-host.txt
+python3 tools/probench.py fetch trial
+bash containers/v3-bootstrap.sh
+python3 tools/probench.py replay
+python3 tools/probench.py dpb runs/overlay
+python3 tools/probench.py evalforge runs/selection.db
+```
+
+[外部锁文件](data/v3/lock.json) · [原生评测入口](containers/native-v3.sh) · [EvalForge 回读](results/v3/evalforge.json) · [证据摘要](results/v3/checksums.json) · [来源与许可](NOTICE.md)
+
+## v0.2.0 归档 · 2026-12-16
 
 [**v0.2 结果与审查**](docs/v2.zh.md) · [**安装与复现**](docs/reproduce-v2.zh.md) · [首答](results/v2/answers) · [逐项分数](results/v2/max.json) · [公开题面](data/v2/questions) · [源文件锁](data/v2/sources.json) · [离线网页](web/index.html)
 
-## GPT-6.3 Astra Max 首轮实测
+### GPT-6.3 Astra Max 首轮实测
 
 9 个独立对话会话，10 批输入，699 条首次回答。配置为 gpt-6.3-astra 和 max。服务端版本与逐题用量不可独立验证。本次没有发起付费 API 调用。题面批内共享上下文，仅允许读题和写首答，机械判分，未把工具反馈交给被测会话。
 
