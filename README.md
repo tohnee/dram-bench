@@ -1,12 +1,45 @@
 # DRAM Bench
 
-**泛编程 · 半导体研发 · EDA 自动化**　｜　v0.1.0　｜　2026-12-16
+**泛编程 · 半导体研发 · EDA 自动化**　｜　v0.2.0　｜　2026-12-16
 
-用同一批任务对比模型，保留能复查的题目、原始回答、执行结果和分母。首版是公开开发集与本地试验。适合检查模型接入、定位失败、验证评测方法。生产决策还需要独立封存的企业任务。
+公开题面、可重放的模型首答和独立判分。模型对比按任务和协议分开，不计算跨难度的总分。
 
-[评测设计与复现](docs/protocol.zh.md) · [评测集逐项审查](docs/datasets.zh.md) · [本地数据](results/local.json) · [可离线打开的完整网页](web/index.html) · [材料来源与许可](NOTICE.md)
+[**v0.2 结果与审查**](docs/v2.zh.md) · [**安装与复现**](docs/reproduce-v2.zh.md) · [首答](results/v2/answers) · [逐项分数](results/v2/max.json) · [公开题面](data/v2/questions) · [源文件锁](data/v2/sources.json) · [离线网页](web/index.html)
 
-## 实测摘要
+## GPT-6.3 Astra Max 首轮实测
+
+9 个独立对话会话，10 批输入，699 条首次回答。配置为 gpt-6.3-astra 和 max。服务端版本与逐题用量不可独立验证。本次没有发起付费 API 调用。题面批内共享上下文，仅允许读题和写首答，机械判分，未把工具反馈交给被测会话。
+
+| 领域 | 项目 | 通过 |
+|---|---|---:|
+| 泛编程 | 5 个 Python 项目的已定位仓库修复 | 11/14 |
+| 泛编程 | HumanEval 抽样 | 16/16 |
+| 半导体 | DRAM-ProBench 公开开发题 | 71/72 |
+| 半导体 | 3,899 道原创定量题中每组抽 20 题 | 320/320 |
+| 半导体 | SECOM 制程数据 SQL | 8/8 |
+| EDA | RTLLM 可执行子集 | 37/39 |
+| EDA | VerilogEval V2 抽样 | 15/16 |
+| EDA | KLayout 与 ngspice 短脚本 | 158/158 |
+| EDA | SKY130 反相器尺寸选择 | 8/8 |
+| 校准 | Pilot 三领域严格 JSON | 48/48 |
+
+半导体题来自 45 个参数化模板。EDA 脚本来自 20 个题型，不能外推到商业 PyAether 工程。DRAM 唯一未过项的操作顺序正确，原判题器对未明示的 JSON 层级敏感。7 个失败项详见[判分复核](docs/v2.zh.md)。公开资料与合成任务适合方法校准，企业决策还要独立封存工程题。
+
+SWE-bench-Live 与 SWE-rebench-leaderboard 的数据、上游脚本、14 个仓库快照及 SKY130 器件库共 63 个锁定文件。上游快照约 453 MB，按源许可与版本获取。repair14 只测带位置提示的补丁能力。官方任务镜像、无提示自主修复和维护者验收不在本轮成绩内。
+
+在无凭据的一次性 Debian 13 环境安装系统依赖后运行以下命令。详细前置条件和不依赖 Docker 的运行方式见[复现指南](docs/reproduce-v2.zh.md)。
+
+```bash
+python3 tools/external.py fetch
+bash containers/bootstrap.sh core
+python3 tools/verify_v2.py
+```
+
+仅查看结果无需安装依赖，直接打开 web/index.html。离线审计可用 python3 tools/freeze.py。已交付的执行适配及未验证的外部组件逐项见[外部适配状态](docs/reproduce-v2.zh.md#外部适配状态)。
+
+## 首版本地量化模型对照
+
+[首版协议](docs/protocol.zh.md) · [数据集逐项审查](docs/datasets.zh.md) · [本地数据](results/local.json) · [材料来源与许可](NOTICE.md)
 
 下表均为 CPU 上 Q4_K_M Instruct 权重，显示首次通过数。通过条件依次为 Python 单元测试、严格 JSON 专业题判分和 SystemVerilog 仿真。没有汇总排名。
 
@@ -20,7 +53,7 @@
 
 另有 [刷新控制器修复](results/repair.json) 一个固定案例，三个模型各两次选择。16 种补丁都能综合，4 种通过公开测试，仅 1 种再通过全部 40 种附加状态转移。三个模型都未完成修复。该实验与主实验分开。
 
-## 三种使用方式
+## 首版本地实验的三种使用方式
 
 **看结果**　克隆后直接打开 `web/index.html`，或在仓库执行以下命令后访问 <http://127.0.0.1:8080>。网页完全静态，切换对比组、点击柱形查题、筛失败、导出 CSV 或导入新的评分 JSON。浏览器不向模型发请求。
 
@@ -73,9 +106,9 @@ python3 tools/run.py --suite sample --only "GPT-6.3 Astra" "Claude Opus 5.5" "Cl
 python3 tools/score.py pilot results/predictions/pilot/*.jsonl > report.json
 ```
 
-前两行只进行本地预检，最后一行生成网页可导入文件。`configs/models.json` 覆盖四类协议，支持增加任意数量的模型配置。首版远端适配器已用离线响应样本验证，尚无线上模型成绩。新执行需要真实部署、明确的调用限额与显式运行参数。详见[操作手册](docs/protocol.zh.md)。
+前两行只进行本地预检，最后一行生成网页可导入文件。`configs/models.json` 覆盖四类协议，支持增加任意数量的模型配置。远端适配器通过离线响应样本验证。对话盲测记录与 API 协议分开。新执行需要真实部署、明确的调用限额与显式运行参数。详见[操作手册](docs/protocol.zh.md)。
 
-## 版本边界
+## 首版归档范围
 
 - 自带统一评分的题组为 `pilot`、`dram72`、`sample`、`human164`、`verilog155`。后三组含生成代码，应在隔离工作机运行。抽测与完整候选集重叠，不能累加。
 - Terminal-Bench 4.1 / 2.1、SWE-bench Pro v2、DeepSWE 提供 Harbor 目录核验与任务选择入口。其余外部项目保留原生脚本或数据，接入程度见清单。

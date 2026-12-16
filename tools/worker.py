@@ -1,6 +1,7 @@
 """Worker dispatch. Only candidate and grader input cross the process boundary."""
 
-import json, sys
+import json
+import sys
 
 
 def main():

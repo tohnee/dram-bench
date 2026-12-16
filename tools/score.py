@@ -10,7 +10,7 @@ import random
 import statistics
 from pathlib import Path
 
-from export import V2_SUITES, CODE_SUITES, SUITES, jobs, prompts
+from export import CODE_SUITES, SUITES, V2_SUITES, jobs, prompts
 from judge import grade
 
 
@@ -83,7 +83,7 @@ def stat(rows):
 
 
 def score(suite, path, external=None, *, boxed=False):
-    from dispatch import basic, v2, prepare
+    from dispatch import basic, prepare, v2
 
     if suite in V2_SUITES:
         external = prepare(suite)

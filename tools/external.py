@@ -1,9 +1,17 @@
 """Pinned public SWE data, scripts, model cards and SkyWater primitives."""
 
+import argparse
+import collections
+import json
+import os
+import shutil
+import subprocess
+import tarfile
+import tempfile
 from pathlib import Path
-import argparse, json, collections, tarfile, os, subprocess, shutil, tempfile
+
+from assets import fetch, valid
 from export import root
-from assets import valid, fetch
 
 FILES = json.loads((root / "data/v2/sources.json").read_text())
 BASE = Path(os.environ.get("BENCH_VAULT", root / "vault/v2"))

@@ -1,6 +1,9 @@
 """Reproducible external quantitative proxies, with paired languages and no internal task text."""
 
-import math, random, json, re
+import json
+import math
+import random
+import re
 from collections import Counter
 
 STRATA = "模拟电路 DRAM器件 存储架构 数字电路 射频 信号系统 CP基础 CP进阶 CP实务 器件设计 DRAM中文 DRAM英文 综合教材 制造工艺 模拟基础 半导体器件".split()
@@ -10,7 +13,6 @@ COUNTS = [105, 100, 100, 194, 133, 148, 328, 79, 282, 143, 400, 400, 406, 469, 1
 def example(g, k, r):
     n = r.randint
     a, b, c = n(16, 97), n(10, 89), n(4, 28)
-    p = math.pi
     en = g == 12
     if g == 1:
         if k == 0:

@@ -1,6 +1,8 @@
 """Disposable read-only SQLite evaluation."""
 
-import sqlite3, sys, json
+import json
+import sqlite3
+import sys
 
 
 def query(q, rows):

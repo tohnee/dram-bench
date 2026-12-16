@@ -1,0 +1,14 @@
+**
+!containers/
+!containers/worker-requirements.txt
+!data/
+!data/**
+!vendor/
+!vendor/**
+!configs/
+!configs/models.json
+!tools/
+!tools/*.py
+!results/
+!results/v2/
+!results/v2/**

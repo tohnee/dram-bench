@@ -1,0 +1,86 @@
+{
+ "long": {
+  "tasks": 503,
+  "digest": "6189bca71e4ebe0117499b50b6f78c56560a86afd136b2daf760f11ec4f18253",
+  "official": false,
+  "suite": "long"
+ },
+ "repo": {
+  "tasks": 1174,
+  "digest": "8a1224ffd141612c3d9eecdbd0e206f3c18a066e8541bfa6bb76bd5210e8b3aa",
+  "official": false,
+  "suite": "repo"
+ },
+ "bird": {
+  "tasks": 500,
+  "digest": "46a03f00529edc9e16910c8fe26b33f5823142cac02f3ff7ac3c393f24e63ccb",
+  "official": false,
+  "suite": "bird"
+ },
+ "big": {
+  "tasks": 1140,
+  "digest": "d3ef571f8792150cd497cf0601851427d6bd062295cf300609fd369a04e45e96",
+  "official": false,
+  "suite": "big"
+ },
+ "bighard": {
+  "tasks": 148,
+  "digest": "9f8115e8ac48df59b03c97c91c5a0b26256ed1d1ce8bf3c36a4852267679ff20",
+  "official": false,
+  "suite": "bighard"
+ },
+ "lcb1": {
+  "tasks": 400,
+  "digest": "802e3770262e307a844773e0928f16dfa36fdf5a177c3ca549ad6d7d83512621",
+  "official": false,
+  "suite": "lcb1",
+  "duplicate_ids": [],
+  "checks_decoded": 5060,
+  "skipped": []
+ },
+ "lcb2": {
+  "tasks": 111,
+  "digest": "0380dccfcdbe9798f699eaeda8530f09935019a1954695b2b400367242829c2f",
+  "official": false,
+  "suite": "lcb2",
+  "duplicate_ids": [],
+  "checks_decoded": 2337,
+  "skipped": []
+ },
+ "lcb3": {
+  "tasks": 101,
+  "digest": "0e28d009284c6bc3bfaeb9fd6d3273c3ce7d3fd279948902e3a223d64b9f62c4",
+  "official": false,
+  "suite": "lcb3",
+  "duplicate_ids": [],
+  "checks_decoded": 2701,
+  "skipped": []
+ },
+ "lcb4": {
+  "tasks": 101,
+  "digest": "586373f555e143ccd9882454087c428bac308717502c076bbb6e1fb0a08ea748",
+  "official": false,
+  "suite": "lcb4",
+  "duplicate_ids": [],
+  "checks_decoded": 2758,
+  "skipped": []
+ },
+ "lcb5": {
+  "tasks": 167,
+  "digest": "d7a6e4f9de9ea52bb9ca3ba89720b1fa43abc0d8dee76b1a25925297bd2e04df",
+  "official": false,
+  "suite": "lcb5",
+  "duplicate_ids": [],
+  "checks_decoded": 6099,
+  "skipped": []
+ },
+ "lcb6": {
+  "tasks": 175,
+  "digest": "1205fd673c4140225cd3e056c3d0b9fe5b793ccc8f0ce040dbb0ae7bf3c58080",
+  "official": false,
+  "suite": "lcb6",
+  "duplicate_ids": [],
+  "checks_decoded": 6537,
+  "skipped": []
+ }
+}

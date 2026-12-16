@@ -10,3 +10,9 @@ The root MIT license applies to original DRAM-Bench tools, documentation and ori
 * Benchmark results here are independent diagnostic measurements. No affiliation with Artificial Analysis, upstream maintainers, or model providers is implied.
 
 The optional upstream projects in `data/extensions.json` are separate from this project. `vendor/DRAMBench.tar.gz` is Normal Computing's DRAMBench (Apache-2.0), `vendor/DRAMPower.tar.gz` is DRAMPower (BSD-3-Clause), and `vendor/ramulator2.tar.gz` is Ramulator 2 (MIT). Licensing files are retained in the archives. SGAnalog is fetched at source. These resources are not included in the local model denominators.
+
+## v0.2
+
+The original generators and adapters follow the project license. The open repair panel is adapted from [SWE-bench-Live](https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live) (MIT) and [SWE-rebench-leaderboard](https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard) by Nebius ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Changes include selection, formatting, context extraction and targeted regression sets. See [source credits and license texts](data/v2/LICENSES.md) and [pinned metadata](data/v2/sources.json). Individual repository terms apply.
+
+[SkyWater SKY130 primitives](https://github.com/google/skywater-pdk-libs-sky130_fd_pr) are provided under Apache-2.0. The release contains measurements derived from selected MOS corner files. UCI SECOM (McCann & Johnston, 2008, [DOI](https://doi.org/10.24432/C54305)) provides historical process data. KLayout, ngspice, Icarus, Yosys, Bubblewrap and all other third-party dependencies retain their own licenses. The public tasks contain no PyAether SDK, internal questions, private customer traces or commercial DRAM process models. Product names denote their respective owners. No endorsement or affiliation is implied.

@@ -1,0 +1,49 @@
+{
+ "tb41": {
+  "suite": "tb41",
+  "selected": 66,
+  "steps": [
+   "install",
+   "reference"
+  ],
+  "docker_tested": false
+ },
+ "tb21": {
+  "suite": "tb21",
+  "selected": 89,
+  "steps": [
+   "install",
+   "reference"
+  ],
+  "docker_tested": false
+ },
+ "deep": {
+  "suite": "deep",
+  "selected": 113,
+  "steps": [
+   "install",
+   "reference"
+  ],
+  "docker_tested": false
+ },
+ "swepro": {
+  "suite": "swepro",
+  "selected": 642,
+  "steps": [
+   "install",
+   "reference"
+  ],
+  "docker_tested": false
+ },
+ "cvdp": {
+  "suite": "cvdp",
+  "selected": 302,
+  "steps": [
+   "build",
+   "export",
+   "grade",
+   "install"
+  ],
+  "docker_tested": false
+ }
+}

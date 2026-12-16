@@ -2,8 +2,15 @@
 The candidate sees the issue and numbered context from the defective source only.
 """
 
-import argparse, json, tarfile, tempfile, re, subprocess, sys
+import argparse
+import json
+import re
+import subprocess
+import sys
+import tarfile
+import tempfile
 from pathlib import Path
+
 import box
 from assets import valid
 from export import root

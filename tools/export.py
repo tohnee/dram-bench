@@ -20,8 +20,9 @@ def jobs(suite):
 
         return tasks(suite == "semi320")
     if suite == "repair14":
-        from repairs import PANEL, test
         import os
+
+        from repairs import PANEL, test
 
         vault = Path(os.environ.get("BENCH_VAULT", root / "vault/v2"))
         return [

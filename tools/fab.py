@@ -1,10 +1,23 @@
 """Public-foundry inverter characterization and SECOM yield analytics."""
 
-import re, tarfile, json, zipfile, math, os, statistics, datetime, itertools, functools, random, tempfile
+import datetime
+import functools
+import itertools
+import json
+import math
+import os
+import random
+import re
+import statistics
+import subprocess
+import tarfile
+import tempfile
+import zipfile
 from pathlib import Path
+
 import box
+from assets import LOCK, valid
 from export import root
-from assets import valid, LOCK
 
 SKY = "scripts/skypr.tar.gz"
 

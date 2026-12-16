@@ -1,5 +1,7 @@
 # 评测集代表性与交付清单
 
+本文保留 v0.1 入库时的状态。新增数据、工具验收和排除项以 [v0.2 清单](reproduce-v2.zh.md) 为准。
+
 审查截至 2026-12-16。来源 URL、版本、文件名与摘要见 [主清单](../data/sources.lock.json)、[行数](../results/inventory.json)、[扩展](../data/extensions.json) 与 [回放](../data/workload.json)。表内 ID 可以直接传给 `tools/assets.py`。GitHub 和 Hugging Face 常分别提供代码和数据。快照表示已获取上游文件，执行依赖和环境可能另需准备。行数按本地文件计算，不能将题目、子集、版本、语言或训练集相加作为样本量。
 
 ## 先选哪些

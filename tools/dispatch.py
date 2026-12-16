@@ -1,7 +1,11 @@
 """V2 scores are worker-only where the outputs are executable."""
 
-import os, json, re, subprocess
+import json
+import os
+import re
+import subprocess
 from pathlib import Path
+
 import box
 from export import root
 

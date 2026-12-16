@@ -1,6 +1,9 @@
 """Evaluate only the expression subset in an isolated process. No oracle enters this process."""
 
-import ast, json, sys
+import ast
+import json
+import sys
+
 import klayout.db as db
 
 

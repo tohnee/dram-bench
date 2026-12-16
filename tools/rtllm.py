@@ -1,10 +1,16 @@
 """Qualify public RTLLM testbenches under Icarus, then freeze the runnable set."""
 
-import json, re, tarfile, tempfile, subprocess, functools
+import functools
+import json
+import re
+import subprocess
+import tarfile
+import tempfile
 from pathlib import Path
+
+import box
 from assets import LOCK, valid
 from export import root
-import box
 
 
 @functools.cache
