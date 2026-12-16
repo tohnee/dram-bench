@@ -1,0 +1,79 @@
+{"id": "S08-001", "prompt": "无真失效。两次错误拒绝独立，首测误拒率4.8%，重测误拒率5.7%，仅失败才重测。最终误拒(ppm)？ A)2188 B)3558 C)2736 D)1914 Reply with the closest option letter only."}
+{"id": "S08-002", "prompt": "site A测720颗有9颗坏，site B测144颗有11颗坏，无重测。合并失效率(%)？ A)2.31481 B)2.19907 C)1.96759 D)2.08333 Reply with the closest option letter only."}
+{"id": "S08-003", "prompt": "独立随机抽样4265颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)737.26 B)596.83 C)842.583 D)702.153 Reply with the closest option letter only."}
+{"id": "S08-004", "prompt": "无真失效。两次错误拒绝独立，首测误拒率6.5%，重测误拒率5.2%，仅失败才重测。最终误拒(ppm)？ A)3042 B)3718 C)2704 D)3380 Reply with the closest option letter only."}
+{"id": "S08-005", "prompt": "site A测470颗有10颗坏，site B测540颗有12颗坏，无重测。合并失效率(%)？ A)2.17822 B)4.35644 C)2.06931 D)1.85149 Reply with the closest option letter only."}
+{"id": "S08-006", "prompt": "独立随机抽样1727颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)2599.71 B)1299.86 C)2079.77 D)1733.14 Reply with the closest option letter only."}
+{"id": "S08-007", "prompt": "无真失效。两次错误拒绝独立，首测误拒率9.5%，重测误拒率3.4%，仅失败才重测。最终误拒(ppm)？ A)3553 B)3230 C)2907 D)3876 Reply with the closest option letter only."}
+{"id": "S08-008", "prompt": "site A测460颗有15颗坏，site B测960颗有17颗坏，无重测。合并失效率(%)？ A)2.47887 B)2.25352 C)1.69014 D)1.91549 Reply with the closest option letter only."}
+{"id": "S08-009", "prompt": "独立随机抽样6429颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)395.984 B)465.863 C)931.726 D)512.45 Reply with the closest option letter only."}
+{"id": "S08-010", "prompt": "无真失效。两次错误拒绝独立，首测误拒率6.6%，重测误拒率5.6%，仅失败才重测。最终误拒(ppm)？ A)4806 B)5176 C)3326 D)3696 Reply with the closest option letter only."}
+{"id": "S08-011", "prompt": "site A测210颗有16颗坏，site B测756颗有18颗坏，无重测。合并失效率(%)？ A)3.51967 B)4.2236 C)2.63975 D)3.34369 Reply with the closest option letter only."}
+{"id": "S08-012", "prompt": "独立随机抽样2458颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)2436.05 B)1278.93 C)1218.03 D)1827.04 Reply with the closest option letter only."}
+{"id": "S08-013", "prompt": "无真失效。两次错误拒绝独立，首测误拒率5.3%，重测误拒率1.5%，仅失败才重测。最终误拒(ppm)？ A)875 B)955 C)795 D)1115 Reply with the closest option letter only."}
+{"id": "S08-014", "prompt": "site A测600颗有6颗坏，site B测516颗有8颗坏，无重测。合并失效率(%)？ A)2.50896 B)1.25448 C)1.50538 D)1.37993 Reply with the closest option letter only."}
+{"id": "S08-015", "prompt": "独立随机抽样2439颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)1166.13 B)1227.51 C)920.631 D)1043.38 Reply with the closest option letter only."}
+{"id": "S08-016", "prompt": "无真失效。两次错误拒绝独立，首测误拒率3.6%，重测误拒率4.9%，仅失败才重测。最终误拒(ppm)？ A)1588 B)1764 C)1940 D)2292 Reply with the closest option letter only."}
+{"id": "S08-017", "prompt": "site A测680颗有16颗坏，site B测492颗有18颗坏，无重测。合并失效率(%)？ A)2.90102 B)4.35154 C)5.80205 D)3.48123 Reply with the closest option letter only."}
+{"id": "S08-018", "prompt": "独立随机抽样2468颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)1091.78 B)606.547 C)1152.44 D)1213.09 Reply with the closest option letter only."}
+{"id": "S08-019", "prompt": "无真失效。两次错误拒绝独立，首测误拒率7.0%，重测误拒率1.2%，仅失败才重测。最终误拒(ppm)？ A)840 B)588 C)1008 D)672 Reply with the closest option letter only."}
+{"id": "S08-020", "prompt": "site A测330颗有26颗坏，site B测600颗有28颗坏，无重测。合并失效率(%)？ A)5.80645 B)5.22581 C)11.6129 D)6.96774 Reply with the closest option letter only."}
+{"id": "S08-021", "prompt": "独立随机抽样5975颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)526.315 B)501.252 C)476.19 D)451.127 Reply with the closest option letter only."}
+{"id": "S08-022", "prompt": "无真失效。两次错误拒绝独立，首测误拒率3.5%，重测误拒率7.5%，仅失败才重测。最终误拒(ppm)？ A)3411 B)2887 C)3673 D)2625 Reply with the closest option letter only."}
+{"id": "S08-023", "prompt": "site A测800颗有4颗坏，site B测1044颗有6颗坏，无重测。合并失效率(%)？ A)0.542299 B)0.27115 C)0.460954 D)0.650759 Reply with the closest option letter only."}
+{"id": "S08-024", "prompt": "独立随机抽样8913颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)403.262 B)336.052 C)302.447 D)168.026 Reply with the closest option letter only."}
+{"id": "S08-025", "prompt": "无真失效。两次错误拒绝独立，首测误拒率5.2%，重测误拒率2.0%，仅失败才重测。最终误拒(ppm)？ A)1040 B)832 C)1248 D)728 Reply with the closest option letter only."}
+{"id": "S08-026", "prompt": "site A测930颗有26颗坏，site B测720颗有28颗坏，无重测。合并失效率(%)？ A)4.90909 B)3.6 C)2.94545 D)3.27273 Reply with the closest option letter only."}
+{"id": "S08-027", "prompt": "独立随机抽样8589颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)348.726 B)418.472 C)331.29 D)366.163 Reply with the closest option letter only."}
+{"id": "S08-028", "prompt": "无真失效。两次错误拒绝独立，首测误拒率8.1%，重测误拒率8.8%，仅失败才重测。最终误拒(ppm)？ A)9980 B)7128 C)6415 D)9267 Reply with the closest option letter only."}
+{"id": "S08-029", "prompt": "site A测760颗有10颗坏，site B测888颗有12颗坏，无重测。合并失效率(%)？ A)0.667476 B)1.00121 C)2.00243 D)1.33495 Reply with the closest option letter only."}
+{"id": "S08-030", "prompt": "独立随机抽样5311颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)507.512 B)845.854 C)563.903 D)281.951 Reply with the closest option letter only."}
+{"id": "S08-031", "prompt": "无真失效。两次错误拒绝独立，首测误拒率7.6%，重测误拒率2.7%，仅失败才重测。最终误拒(ppm)？ A)2872 B)2667 C)2052 D)2257 Reply with the closest option letter only."}
+{"id": "S08-032", "prompt": "site A测640颗有12颗坏，site B测948颗有14颗坏，无重测。合并失效率(%)？ A)1.63728 B)1.55542 C)1.71914 D)1.47355 Reply with the closest option letter only."}
+{"id": "S08-033", "prompt": "独立随机抽样4189颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)714.887 B)857.864 C)357.443 D)786.376 Reply with the closest option letter only."}
+{"id": "S08-034", "prompt": "无真失效。两次错误拒绝独立，首测误拒率7.3%，重测误拒率3.8%，仅失败才重测。最终误拒(ppm)？ A)3882 B)2774 C)3605 D)1943 Reply with the closest option letter only."}
+{"id": "S08-035", "prompt": "site A测350颗有25颗坏，site B测780颗有27颗坏，无重测。合并失效率(%)？ A)2.30088 B)4.14159 C)4.60177 D)3.45133 Reply with the closest option letter only."}
+{"id": "S08-036", "prompt": "独立随机抽样5156颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)522.765 B)580.85 C)697.02 D)871.275 Reply with the closest option letter only."}
+{"id": "S08-037", "prompt": "无真失效。两次错误拒绝独立，首测误拒率2.3%，重测误拒率3.4%，仅失败才重测。最终误拒(ppm)？ A)782 B)704 C)626 D)1094 Reply with the closest option letter only."}
+{"id": "S08-038", "prompt": "site A测790颗有22颗坏，site B测540颗有24颗坏，无重测。合并失效率(%)？ A)3.80451 B)3.28571 C)3.45865 D)1.72932 Reply with the closest option letter only."}
+{"id": "S08-039", "prompt": "独立随机抽样2260颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)1192.2 B)1324.67 C)1457.13 D)1987 Reply with the closest option letter only."}
+{"id": "S08-040", "prompt": "无真失效。两次错误拒绝独立，首测误拒率2.6%，重测误拒率2.6%，仅失败才重测。最终误拒(ppm)？ A)676 B)812 C)880 D)948 Reply with the closest option letter only."}
+{"id": "S08-041", "prompt": "site A测930颗有4颗坏，site B测240颗有6颗坏，无重测。合并失效率(%)？ A)0.854701 B)0.940171 C)0.726496 D)0.769231 Reply with the closest option letter only."}
+{"id": "S08-042", "prompt": "独立随机抽样3253颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)966.514 B)1104.59 C)920.49 D)1840.98 Reply with the closest option letter only."}
+{"id": "S08-043", "prompt": "无真失效。两次错误拒绝独立，首测误拒率7.6%，重测误拒率6.4%，仅失败才重测。最终误拒(ppm)？ A)4378 B)3892 C)5350 D)4864 Reply with the closest option letter only."}
+{"id": "S08-044", "prompt": "site A测750颗有26颗坏，site B测228颗有28颗坏，无重测。合并失效率(%)？ A)5.52147 B)4.69325 C)4.1411 D)11.0429 Reply with the closest option letter only."}
+{"id": "S08-045", "prompt": "独立随机抽样8126颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)368.592 B)331.733 C)552.888 D)387.022 Reply with the closest option letter only."}
+{"id": "S08-046", "prompt": "无真失效。两次错误拒绝独立，首测误拒率8.2%，重测误拒率3.3%，仅失败才重测。最终误拒(ppm)？ A)2706 B)2435 C)3519 D)1893 Reply with the closest option letter only."}
+{"id": "S08-047", "prompt": "site A测880颗有22颗坏，site B测768颗有24颗坏，无重测。合并失效率(%)？ A)5.58252 B)2.79126 C)2.51214 D)2.09345 Reply with the closest option letter only."}
+{"id": "S08-048", "prompt": "独立随机抽样7572颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)791.109 B)395.555 C)296.666 D)336.221 Reply with the closest option letter only."}
+{"id": "S08-049", "prompt": "无真失效。两次错误拒绝独立，首测误拒率3.8%，重测误拒率8.7%，仅失败才重测。最终误拒(ppm)？ A)2975 B)4630 C)3306 D)3968 Reply with the closest option letter only."}
+{"id": "S08-050", "prompt": "site A测350颗有22颗坏，site B测588颗有24颗坏，无重测。合并失效率(%)？ A)4.90405 B)5.39446 C)4.41365 D)2.45203 Reply with the closest option letter only."}
+{"id": "S08-051", "prompt": "独立随机抽样7246颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)392.68 B)826.694 C)413.347 D)434.014 Reply with the closest option letter only."}
+{"id": "S08-052", "prompt": "无真失效。两次错误拒绝独立，首测误拒率6.2%，重测误拒率5.5%，仅失败才重测。最终误拒(ppm)？ A)3410 B)3751 C)3069 D)4433 Reply with the closest option letter only."}
+{"id": "S08-053", "prompt": "site A测300颗有17颗坏，site B测852颗有19颗坏，无重测。合并失效率(%)？ A)1.5625 B)3.75 C)3.125 D)6.25 Reply with the closest option letter only."}
+{"id": "S08-054", "prompt": "独立随机抽样8082颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)555.898 B)370.599 C)185.299 D)389.128 Reply with the closest option letter only."}
+{"id": "S08-055", "prompt": "无真失效。两次错误拒绝独立，首测误拒率3.2%，重测误拒率6.9%，仅失败才重测。最终误拒(ppm)？ A)2871 B)1987 C)2208 D)1545 Reply with the closest option letter only."}
+{"id": "S08-056", "prompt": "site A测270颗有18颗坏，site B测132颗有20颗坏，无重测。合并失效率(%)？ A)4.72637 B)8.9801 C)9.45274 D)9.92537 Reply with the closest option letter only."}
+{"id": "S08-057", "prompt": "独立随机抽样9121颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)328.389 B)295.551 C)279.131 D)656.779 Reply with the closest option letter only."}
+{"id": "S08-058", "prompt": "无真失效。两次错误拒绝独立，首测误拒率5.6%，重测误拒率3.6%，仅失败才重测。最终误拒(ppm)？ A)1612 B)1410 C)2016 D)2622 Reply with the closest option letter only."}
+{"id": "S08-059", "prompt": "site A测460颗有16颗坏，site B测288颗有18颗坏，无重测。合并失效率(%)？ A)4.09091 B)9.09091 C)4.54545 D)4.77273 Reply with the closest option letter only."}
+{"id": "S08-060", "prompt": "独立随机抽样7544颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)397.022 B)436.725 C)794.045 D)476.427 Reply with the closest option letter only."}
+{"id": "S08-061", "prompt": "无真失效。两次错误拒绝独立，首测误拒率4.4%，重测误拒率6.4%，仅失败才重测。最终误拒(ppm)？ A)2534 B)2816 C)3944 D)3380 Reply with the closest option letter only."}
+{"id": "S08-062", "prompt": "site A测810颗有5颗坏，site B测444颗有7颗坏，无重测。合并失效率(%)？ A)1.91388 B)1.05263 C)1.43541 D)0.956938 Reply with the closest option letter only."}
+{"id": "S08-063", "prompt": "独立随机抽样6452颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)696.304 B)464.203 C)557.043 D)232.101 Reply with the closest option letter only."}
+{"id": "S08-064", "prompt": "无真失效。两次错误拒绝独立，首测误拒率7.7%，重测误拒率6.9%，仅失败才重测。最终误拒(ppm)？ A)6375 B)5313 C)4251 D)5844 Reply with the closest option letter only."}
+{"id": "S08-065", "prompt": "site A测400颗有18颗坏，site B测192颗有20颗坏，无重测。合并失效率(%)？ A)3.20946 B)4.81419 C)7.7027 D)6.41892 Reply with the closest option letter only."}
+{"id": "S08-066", "prompt": "独立随机抽样6312颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)474.496 B)237.248 C)521.946 D)403.322 Reply with the closest option letter only."}
+{"id": "S08-067", "prompt": "无真失效。两次错误拒绝独立，首测误拒率7.7%，重测误拒率4.4%，仅失败才重测。最终误拒(ppm)？ A)4405 B)2371 C)3388 D)2710 Reply with the closest option letter only."}
+{"id": "S08-068", "prompt": "site A测720颗有10颗坏，site B测876颗有12颗坏，无重测。合并失效率(%)？ A)2.06767 B)1.2406 C)1.37845 D)1.44737 Reply with the closest option letter only."}
+{"id": "S08-069", "prompt": "独立随机抽样4610颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)649.622 B)682.103 C)487.217 D)1299.24 Reply with the closest option letter only."}
+{"id": "S08-070", "prompt": "无真失效。两次错误拒绝独立，首测误拒率2.1%，重测误拒率7.5%，仅失败才重测。最终误拒(ppm)？ A)1575 B)1891 C)1259 D)2049 Reply with the closest option letter only."}
+{"id": "S08-071", "prompt": "site A测670颗有27颗坏，site B测1032颗有29颗坏，无重测。合并失效率(%)？ A)3.29025 B)2.96122 C)3.61927 D)6.58049 Reply with the closest option letter only."}
+{"id": "S08-072", "prompt": "独立随机抽样1645颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)1546.54 B)1728.48 C)1819.46 D)909.728 Reply with the closest option letter only."}
+{"id": "S08-073", "prompt": "无真失效。两次错误拒绝独立，首测误拒率8.0%，重测误拒率7.1%，仅失败才重测。最终误拒(ppm)？ A)5112 B)7952 C)5680 D)7384 Reply with the closest option letter only."}
+{"id": "S08-074", "prompt": "site A测550颗有5颗坏，site B测528颗有7颗坏，无重测。合并失效率(%)？ A)1.22449 B)1.11317 C)1.16883 D)1.00186 Reply with the closest option letter only."}
+{"id": "S08-075", "prompt": "独立随机抽样7775颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)385.229 B)327.445 C)346.706 D)423.752 Reply with the closest option letter only."}
+{"id": "S08-076", "prompt": "无真失效。两次错误拒绝独立，首测误拒率9.7%，重测误拒率8.4%，仅失败才重测。最终误拒(ppm)？ A)5703 B)8148 C)6518 D)10593 Reply with the closest option letter only."}
+{"id": "S08-077", "prompt": "site A测320颗有25颗坏，site B测132颗有27颗坏，无重测。合并失效率(%)？ A)17.2566 B)11.5044 C)10.354 D)10.9292 Reply with the closest option letter only."}
+{"id": "S08-078", "prompt": "独立随机抽样9373颗零失效。二项分布单侧精确95%失效率上限(ppm)？ A)479.343 B)639.124 C)271.628 D)319.562 Reply with the closest option letter only."}
+{"id": "S08-079", "prompt": "无真失效。两次错误拒绝独立，首测误拒率4.7%，重测误拒率8.8%，仅失败才重测。最终误拒(ppm)？ A)4136 B)4964 C)3722 D)2894 Reply with the closest option letter only."}

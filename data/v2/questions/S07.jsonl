@@ -1,0 +1,328 @@
+{"id": "S07-001", "prompt": "CP实测5700颗，初测失败380颗，只有其中11颗复测合格。按每颗最终一次结论，良率(%)？ A)46.7632 B)70.1447 C)98.2026 D)93.5263 Reply with the closest option letter only."}
+{"id": "S07-002", "prompt": "有效die 7324颗，理想并测10颗，最后不足一组也用一次接触。最少touchdown次数？ A)660 B)1025 C)587 D)733 Reply with the closest option letter only."}
+{"id": "S07-003", "prompt": "探针台有效运行78min，期间共测821颗。按有效时间折算UPH？ A)631.538 B)599.962 C)536.808 D)568.385 Reply with the closest option letter only."}
+{"id": "S07-004", "prompt": "CP实测6500颗，初测失败130颗，只有其中12颗复测合格。按每颗最终一次结论，良率(%)？ A)98.1846 B)117.822 C)196.369 D)83.4569 Reply with the closest option letter only."}
+{"id": "S07-005", "prompt": "有效die 5634颗，理想并测19颗，最后不足一组也用一次接触。最少touchdown次数？ A)387 B)207 C)297 D)417 Reply with the closest option letter only."}
+{"id": "S07-006", "prompt": "探针台有效运行56min，期间共测610颗。按有效时间折算UPH？ A)653.571 B)718.929 C)784.286 D)686.25 Reply with the closest option letter only."}
+{"id": "S07-007", "prompt": "CP实测3400颗，初测失败135颗，只有其中21颗复测合格。按每颗最终一次结论，良率(%)？ A)96.6471 B)48.3235 C)193.294 D)144.971 Reply with the closest option letter only."}
+{"id": "S07-008", "prompt": "有效die 6547颗，理想并测14颗，最后不足一组也用一次接触。最少touchdown次数？ A)468 B)327 C)609 D)374 Reply with the closest option letter only."}
+{"id": "S07-009", "prompt": "探针台有效运行25min，期间共测833颗。按有效时间折算UPH？ A)3998.4 B)1899.24 C)2399.04 D)1999.2 Reply with the closest option letter only."}
+{"id": "S07-010", "prompt": "CP实测2500颗，初测失败320颗，只有其中18颗复测合格。按每颗最终一次结论，良率(%)？ A)83.524 B)87.92 C)74.732 D)65.94 Reply with the closest option letter only."}
+{"id": "S07-011", "prompt": "有效die 7468颗，理想并测20颗，最后不足一组也用一次接触。最少touchdown次数？ A)300 B)374 C)448 D)522 Reply with the closest option letter only."}
+{"id": "S07-012", "prompt": "探针台有效运行89min，期间共测365颗。按有效时间折算UPH？ A)246.067 B)258.371 C)369.101 D)492.135 Reply with the closest option letter only."}
+{"id": "S07-013", "prompt": "CP实测6100颗，初测失败175颗，只有其中23颗复测合格。按每颗最终一次结论，良率(%)？ A)97.5082 B)82.882 C)117.01 D)48.7541 Reply with the closest option letter only."}
+{"id": "S07-014", "prompt": "有效die 2430颗，理想并测24颗，最后不足一组也用一次接触。最少touchdown次数？ A)102 B)122 C)82 D)72 Reply with the closest option letter only."}
+{"id": "S07-015", "prompt": "探针台有效运行74min，期间共测581颗。按有效时间折算UPH？ A)471.081 B)706.622 C)400.419 D)942.162 Reply with the closest option letter only."}
+{"id": "S07-016", "prompt": "CP实测8200颗，初测失败265颗，只有其中12颗复测合格。按每颗最终一次结论，良率(%)？ A)101.76 B)96.9146 C)106.606 D)193.829 Reply with the closest option letter only."}
+{"id": "S07-017", "prompt": "有效die 8829颗，理想并测6颗，最后不足一组也用一次接触。最少touchdown次数？ A)1178 B)1325 C)1031 D)1472 Reply with the closest option letter only."}
+{"id": "S07-018", "prompt": "探针台有效运行65min，期间共测845颗。按有效时间折算UPH？ A)780 B)858 C)936 D)702 Reply with the closest option letter only."}
+{"id": "S07-019", "prompt": "CP实测4900颗，初测失败285颗，只有其中8颗复测合格。按每颗最终一次结论，良率(%)？ A)89.6296 B)113.216 C)94.3469 D)141.52 Reply with the closest option letter only."}
+{"id": "S07-020", "prompt": "有效die 5485颗，理想并测5颗，最后不足一组也用一次接触。最少touchdown次数？ A)1207 B)1097 C)767 D)1537 Reply with the closest option letter only."}
+{"id": "S07-021", "prompt": "探针台有效运行71min，期间共测650颗。按有效时间折算UPH？ A)494.366 B)274.648 C)604.225 D)549.296 Reply with the closest option letter only."}
+{"id": "S07-022", "prompt": "CP实测3400颗，初测失败135颗，只有其中10颗复测合格。按每颗最终一次结论，良率(%)？ A)48.1618 B)81.875 C)96.3235 D)101.14 Reply with the closest option letter only."}
+{"id": "S07-023", "prompt": "有效die 5710颗，理想并测14颗，最后不足一组也用一次接触。最少touchdown次数？ A)449 B)490 C)531 D)408 Reply with the closest option letter only."}
+{"id": "S07-024", "prompt": "探针台有效运行67min，期间共测461颗。按有效时间折算UPH？ A)350.91 B)371.552 C)825.672 D)412.836 Reply with the closest option letter only."}
+{"id": "S07-025", "prompt": "CP实测6200颗，初测失败115颗，只有其中7颗复测合格。按每颗最终一次结论，良率(%)？ A)196.516 B)93.3452 C)108.084 D)98.2581 Reply with the closest option letter only."}
+{"id": "S07-026", "prompt": "有效die 7353颗，理想并测23颗，最后不足一组也用一次接触。最少touchdown次数？ A)448 B)224 C)320 D)416 Reply with the closest option letter only."}
+{"id": "S07-027", "prompt": "探针台有效运行31min，期间共测515颗。按有效时间折算UPH？ A)847.258 B)498.387 C)747.581 D)996.774 Reply with the closest option letter only."}
+{"id": "S07-028", "prompt": "CP实测9100颗，初测失败160颗，只有其中19颗复测合格。按每颗最终一次结论，良率(%)？ A)147.676 B)93.528 C)118.141 D)98.4505 Reply with the closest option letter only."}
+{"id": "S07-029", "prompt": "有效die 5943颗，理想并测9颗，最后不足一组也用一次接触。最少touchdown次数？ A)661 B)793 C)463 D)727 Reply with the closest option letter only."}
+{"id": "S07-030", "prompt": "探针台有效运行34min，期间共测565颗。按有效时间折算UPH？ A)847.5 B)1196.47 C)498.529 D)997.059 Reply with the closest option letter only."}
+{"id": "S07-031", "prompt": "CP实测6800颗，初测失败430颗，只有其中22颗复测合格。按每颗最终一次结论，良率(%)？ A)121 B)76 C)94 D)112 Reply with the closest option letter only."}
+{"id": "S07-032", "prompt": "有效die 3875颗，理想并测10颗，最后不足一组也用一次接触。最少touchdown次数？ A)349 B)310 C)388 D)505 Reply with the closest option letter only."}
+{"id": "S07-033", "prompt": "探针台有效运行93min，期间共测842颗。按有效时间折算UPH？ A)570.387 B)543.226 C)814.839 D)461.742 Reply with the closest option letter only."}
+{"id": "S07-034", "prompt": "CP实测9600颗，初测失败295颗，只有其中15颗复测合格。按每颗最终一次结论，良率(%)？ A)92.2292 B)97.0833 C)145.625 D)82.5208 Reply with the closest option letter only."}
+{"id": "S07-035", "prompt": "有效die 8878颗，理想并测5颗，最后不足一组也用一次接触。最少touchdown次数？ A)1420 B)1776 C)2132 D)2310 Reply with the closest option letter only."}
+{"id": "S07-036", "prompt": "探针台有效运行30min，期间共测319颗。按有效时间折算UPH？ A)766 B)574 C)510 D)638 Reply with the closest option letter only."}
+{"id": "S07-037", "prompt": "CP实测3400颗，初测失败370颗，只有其中28颗复测合格。按每颗最终一次结论，良率(%)？ A)134.912 B)85.4441 C)80.9471 D)89.9412 Reply with the closest option letter only."}
+{"id": "S07-038", "prompt": "有效die 5515颗，理想并测20颗，最后不足一组也用一次接触。最少touchdown次数？ A)276 B)248 C)220 D)192 Reply with the closest option letter only."}
+{"id": "S07-039", "prompt": "探针台有效运行33min，期间共测171颗。按有效时间折算UPH？ A)233.182 B)342 C)310.909 D)466.364 Reply with the closest option letter only."}
+{"id": "S07-040", "prompt": "CP实测7600颗，初测失败260颗，只有其中27颗复测合格。按每颗最终一次结论，良率(%)？ A)96.9342 B)82.3941 C)145.401 D)193.868 Reply with the closest option letter only."}
+{"id": "S07-041", "prompt": "有效die 8835颗，理想并测27颗，最后不足一组也用一次接触。最少touchdown次数？ A)328 B)229 C)394 D)460 Reply with the closest option letter only."}
+{"id": "S07-042", "prompt": "探针台有效运行63min，期间共测606颗。按有效时间折算UPH？ A)432.857 B)865.714 C)577.143 D)519.429 Reply with the closest option letter only."}
+{"id": "S07-043", "prompt": "CP实测4300颗，初测失败135颗，只有其中24颗复测合格。按每颗最终一次结论，良率(%)？ A)107.16 B)146.128 C)97.4186 D)73.064 Reply with the closest option letter only."}
+{"id": "S07-044", "prompt": "有效die 6330颗，理想并测24颗，最后不足一组也用一次接触。最少touchdown次数？ A)342 B)264 C)212 D)290 Reply with the closest option letter only."}
+{"id": "S07-045", "prompt": "探针台有效运行18min，期间共测874颗。按有效时间折算UPH？ A)3204.67 B)4370 C)2913.33 D)2185 Reply with the closest option letter only."}
+{"id": "S07-046", "prompt": "CP实测5700颗，初测失败135颗，只有其中9颗复测合格。按每颗最终一次结论，良率(%)？ A)97.7895 B)102.679 C)48.8947 D)88.0105 Reply with the closest option letter only."}
+{"id": "S07-047", "prompt": "有效die 2380颗，理想并测19颗，最后不足一组也用一次接触。最少touchdown次数？ A)87 B)113 C)126 D)139 Reply with the closest option letter only."}
+{"id": "S07-048", "prompt": "探针台有效运行76min，期间共测355颗。按有效时间折算UPH？ A)294.276 B)210.197 C)420.395 D)280.263 Reply with the closest option letter only."}
+{"id": "S07-049", "prompt": "CP实测7500颗，初测失败155颗，只有其中21颗复测合格。按每颗最终一次结论，良率(%)？ A)108.035 B)88.392 C)83.4813 D)98.2133 Reply with the closest option letter only."}
+{"id": "S07-050", "prompt": "有效die 9045颗，理想并测21颗，最后不足一组也用一次接触。最少touchdown次数？ A)345 B)517 C)431 D)560 Reply with the closest option letter only."}
+{"id": "S07-051", "prompt": "探针台有效运行16min，期间共测674颗。按有效时间折算UPH？ A)2780.25 B)2653.88 C)2527.5 D)2401.12 Reply with the closest option letter only."}
+{"id": "S07-052", "prompt": "CP实测3500颗，初测失败215颗，只有其中16颗复测合格。按每颗最终一次结论，良率(%)？ A)89.5986 B)70.7357 C)94.3143 D)141.471 Reply with the closest option letter only."}
+{"id": "S07-053", "prompt": "有效die 6037颗，理想并测26颗，最后不足一组也用一次接触。最少touchdown次数？ A)233 B)187 C)210 D)302 Reply with the closest option letter only."}
+{"id": "S07-054", "prompt": "探针台有效运行30min，期间共测793颗。按有效时间折算UPH？ A)1268 B)1109 C)1586 D)2222 Reply with the closest option letter only."}
+{"id": "S07-055", "prompt": "CP实测8800颗，初测失败190颗，只有其中22颗复测合格。按每颗最终一次结论，良率(%)？ A)107.9 B)83.3773 C)196.182 D)98.0909 Reply with the closest option letter only."}
+{"id": "S07-056", "prompt": "有效die 5457颗，理想并测25颗，最后不足一组也用一次接触。最少touchdown次数？ A)197 B)153 C)175 D)219 Reply with the closest option letter only."}
+{"id": "S07-057", "prompt": "探针台有效运行75min，期间共测764颗。按有效时间折算UPH？ A)305.6 B)611.2 C)641.76 D)916.8 Reply with the closest option letter only."}
+{"id": "S07-058", "prompt": "CP实测5400颗，初测失败350颗，只有其中23颗复测合格。按每颗最终一次结论，良率(%)？ A)70.4583 B)93.9444 C)140.917 D)187.889 Reply with the closest option letter only."}
+{"id": "S07-059", "prompt": "有效die 4669颗，理想并测20颗，最后不足一组也用一次接触。最少touchdown次数？ A)303 B)234 C)165 D)257 Reply with the closest option letter only."}
+{"id": "S07-060", "prompt": "探针台有效运行46min，期间共测771颗。按有效时间折算UPH？ A)2011.3 B)1508.48 C)1005.65 D)955.37 Reply with the closest option letter only."}
+{"id": "S07-061", "prompt": "CP实测7700颗，初测失败95颗，只有其中9颗复测合格。按每颗最终一次结论，良率(%)？ A)148.325 B)98.8831 C)197.766 D)103.827 Reply with the closest option letter only."}
+{"id": "S07-062", "prompt": "有效die 8176颗，理想并测26颗，最后不足一组也用一次接触。最少touchdown次数？ A)443 B)251 C)411 D)315 Reply with the closest option letter only."}
+{"id": "S07-063", "prompt": "探针台有效运行38min，期间共测904颗。按有效时间折算UPH？ A)1427.37 B)1712.84 C)1570.11 D)713.684 Reply with the closest option letter only."}
+{"id": "S07-064", "prompt": "CP实测4200颗，初测失败140颗，只有其中22颗复测合格。按每颗最终一次结论，良率(%)？ A)97.1905 B)106.91 C)102.05 D)92.331 Reply with the closest option letter only."}
+{"id": "S07-065", "prompt": "有效die 2160颗，理想并测8颗，最后不足一组也用一次接触。最少touchdown次数？ A)189 B)351 C)216 D)270 Reply with the closest option letter only."}
+{"id": "S07-066", "prompt": "探针台有效运行87min，期间共测894颗。按有效时间折算UPH？ A)616.552 B)1233.1 C)585.724 D)647.379 Reply with the closest option letter only."}
+{"id": "S07-067", "prompt": "CP实测2900颗，初测失败205颗，只有其中25颗复测合格。按每颗最终一次结论，良率(%)？ A)89.1034 B)93.7931 C)187.586 D)98.4828 Reply with the closest option letter only."}
+{"id": "S07-068", "prompt": "有效die 8987颗，理想并测21颗，最后不足一组也用一次接触。最少touchdown次数？ A)428 B)514 C)600 D)385 Reply with the closest option letter only."}
+{"id": "S07-069", "prompt": "探针台有效运行17min，期间共测650颗。按有效时间折算UPH？ A)2294.12 B)4588.24 C)1950 D)2523.53 Reply with the closest option letter only."}
+{"id": "S07-070", "prompt": "CP实测2200颗，初测失败330颗，只有其中7颗复测合格。按每颗最终一次结论，良率(%)？ A)127.977 B)102.382 C)85.3182 D)72.5205 Reply with the closest option letter only."}
+{"id": "S07-071", "prompt": "有效die 3214颗，理想并测17颗，最后不足一组也用一次接触。最少touchdown次数？ A)133 B)247 C)190 D)152 Reply with the closest option letter only."}
+{"id": "S07-072", "prompt": "探针台有效运行81min，期间共测769颗。按有效时间折算UPH？ A)569.63 B)484.185 C)598.111 D)626.593 Reply with the closest option letter only."}
+{"id": "S07-073", "prompt": "CP实测3300颗，初测失败205颗，只有其中23颗复测合格。按每颗最终一次结论，良率(%)？ A)141.727 B)89.7606 C)94.4848 D)99.2091 Reply with the closest option letter only."}
+{"id": "S07-074", "prompt": "有效die 6322颗，理想并测7颗，最后不足一组也用一次接触。最少touchdown次数？ A)1264 B)1174 C)904 D)814 Reply with the closest option letter only."}
+{"id": "S07-075", "prompt": "探针台有效运行39min，期间共测690颗。按有效时间折算UPH？ A)1008.46 B)1167.69 C)530.769 D)1061.54 Reply with the closest option letter only."}
+{"id": "S07-076", "prompt": "CP实测1600颗，初测失败255颗，只有其中22颗复测合格。按每颗最终一次结论，良率(%)？ A)170.875 B)42.7188 C)85.4375 D)81.1656 Reply with the closest option letter only."}
+{"id": "S07-077", "prompt": "有效die 6078颗，理想并测7颗，最后不足一组也用一次接触。最少touchdown次数？ A)1130 B)869 C)782 D)1217 Reply with the closest option letter only."}
+{"id": "S07-078", "prompt": "探针台有效运行73min，期间共测122颗。按有效时间折算UPH？ A)50.137 B)85.2329 C)100.274 D)105.288 Reply with the closest option letter only."}
+{"id": "S07-079", "prompt": "CP实测9100颗，初测失败420颗，只有其中17颗复测合格。按每颗最终一次结论，良率(%)？ A)95.5714 B)86.0143 C)191.143 D)71.6786 Reply with the closest option letter only."}
+{"id": "S07-080", "prompt": "有效die 6913颗，理想并测17颗，最后不足一组也用一次接触。最少touchdown次数？ A)571 B)530 C)407 D)489 Reply with the closest option letter only."}
+{"id": "S07-081", "prompt": "探针台有效运行68min，期间共测607颗。按有效时间折算UPH？ A)535.588 B)562.368 C)642.706 D)267.794 Reply with the closest option letter only."}
+{"id": "S07-082", "prompt": "CP实测8300颗，初测失败185颗，只有其中15颗复测合格。按每颗最终一次结论，良率(%)？ A)93.0542 B)146.928 C)107.747 D)97.9518 Reply with the closest option letter only."}
+{"id": "S07-083", "prompt": "有效die 1983颗，理想并测7颗，最后不足一组也用一次接触。最少touchdown次数？ A)228 B)368 C)284 D)312 Reply with the closest option letter only."}
+{"id": "S07-084", "prompt": "探针台有效运行29min，期间共测704颗。按有效时间折算UPH？ A)1747.86 B)1529.38 C)1456.55 D)1310.9 Reply with the closest option letter only."}
+{"id": "S07-085", "prompt": "CP实测3000颗，初测失败245颗，只有其中23颗复测合格。按每颗最终一次结论，良率(%)？ A)101.86 B)78.71 C)92.6 D)138.9 Reply with the closest option letter only."}
+{"id": "S07-086", "prompt": "有效die 8731颗，理想并测21颗，最后不足一组也用一次接触。最少touchdown次数？ A)500 B)374 C)458 D)416 Reply with the closest option letter only."}
+{"id": "S07-087", "prompt": "探针台有效运行74min，期间共测794颗。按有效时间折算UPH？ A)643.784 B)772.541 C)547.216 D)1287.57 Reply with the closest option letter only."}
+{"id": "S07-088", "prompt": "CP实测7300颗，初测失败160颗，只有其中14颗复测合格。按每颗最终一次结论，良率(%)？ A)118 B)78 C)68 D)98 Reply with the closest option letter only."}
+{"id": "S07-089", "prompt": "有效die 4219颗，理想并测25颗，最后不足一组也用一次接触。最少touchdown次数？ A)152 B)169 C)220 D)203 Reply with the closest option letter only."}
+{"id": "S07-090", "prompt": "探针台有效运行67min，期间共测231颗。按有效时间折算UPH？ A)227.552 B)248.239 C)206.866 D)175.836 Reply with the closest option letter only."}
+{"id": "S07-091", "prompt": "CP实测3600颗，初测失败385颗，只有其中22颗复测合格。按每颗最终一次结论，良率(%)？ A)179.833 B)76.4292 C)89.9167 D)44.9583 Reply with the closest option letter only."}
+{"id": "S07-092", "prompt": "有效die 4928颗，理想并测22颗，最后不足一组也用一次接触。最少touchdown次数？ A)202 B)224 C)312 D)290 Reply with the closest option letter only."}
+{"id": "S07-093", "prompt": "探针台有效运行25min，期间共测862颗。按有效时间折算UPH？ A)2275.68 B)1965.36 C)2068.8 D)4137.6 Reply with the closest option letter only."}
+{"id": "S07-094", "prompt": "CP实测4400颗，初测失败80颗，只有其中17颗复测合格。按每颗最终一次结论，良率(%)？ A)108.425 B)83.783 C)98.5682 D)49.2841 Reply with the closest option letter only."}
+{"id": "S07-095", "prompt": "有效die 5281颗，理想并测22颗，最后不足一组也用一次接触。最少touchdown次数？ A)265 B)217 C)313 D)241 Reply with the closest option letter only."}
+{"id": "S07-096", "prompt": "探针台有效运行58min，期间共测615颗。按有效时间折算UPH？ A)668.017 B)699.828 C)1272.41 D)636.207 Reply with the closest option letter only."}
+{"id": "S07-097", "prompt": "CP实测9200颗，初测失败345颗，只有其中16颗复测合格。按每颗最终一次结论，良率(%)？ A)115.709 B)192.848 C)96.4239 D)86.7815 Reply with the closest option letter only."}
+{"id": "S07-098", "prompt": "有效die 8427颗，理想并测14颗，最后不足一组也用一次接触。最少touchdown次数？ A)722 B)602 C)782 D)542 Reply with the closest option letter only."}
+{"id": "S07-099", "prompt": "探针台有效运行84min，期间共测397颗。按有效时间折算UPH？ A)340.286 B)283.571 C)297.75 D)255.214 Reply with the closest option letter only."}
+{"id": "S07-100", "prompt": "CP实测5900颗，初测失败60颗，只有其中21颗复测合格。按每颗最终一次结论，良率(%)？ A)198.678 B)49.6695 C)99.339 D)74.5042 Reply with the closest option letter only."}
+{"id": "S07-101", "prompt": "有效die 7476颗，理想并测25颗，最后不足一组也用一次接触。最少touchdown次数？ A)300 B)210 C)420 D)270 Reply with the closest option letter only."}
+{"id": "S07-102", "prompt": "探针台有效运行40min，期间共测818颗。按有效时间折算UPH？ A)1473 B)1596 C)1104 D)1227 Reply with the closest option letter only."}
+{"id": "S07-103", "prompt": "CP实测2800颗，初测失败390颗，只有其中20颗复测合格。按每颗最终一次结论，良率(%)？ A)82.4464 B)73.7679 C)86.7857 D)104.143 Reply with the closest option letter only."}
+{"id": "S07-104", "prompt": "有效die 6281颗，理想并测28颗，最后不足一组也用一次接触。最少touchdown次数？ A)313 B)225 C)247 D)269 Reply with the closest option letter only."}
+{"id": "S07-105", "prompt": "探针台有效运行38min，期间共测712颗。按有效时间折算UPH？ A)843.158 B)1124.21 C)1686.32 D)1011.79 Reply with the closest option letter only."}
+{"id": "S07-106", "prompt": "CP实测1800颗，初测失败135颗，只有其中25颗复测合格。按每颗最终一次结论，良率(%)？ A)98.5833 B)79.8056 C)103.278 D)93.8889 Reply with the closest option letter only."}
+{"id": "S07-107", "prompt": "有效die 3248颗，理想并测8颗，最后不足一组也用一次接触。最少touchdown次数？ A)406 B)365 C)570 D)324 Reply with the closest option letter only."}
+{"id": "S07-108", "prompt": "探针台有效运行73min，期间共测746颗。按有效时间折算UPH？ A)1226.3 B)306.575 C)643.808 D)613.151 Reply with the closest option letter only."}
+{"id": "S07-109", "prompt": "CP实测3700颗，初测失败385颗，只有其中14颗复测合格。按每颗最终一次结论，良率(%)？ A)89.973 B)80.9757 C)44.9865 D)67.4797 Reply with the closest option letter only."}
+{"id": "S07-110", "prompt": "有效die 3585颗，理想并测19颗，最后不足一组也用一次接触。最少touchdown次数？ A)208 B)189 C)227 D)265 Reply with the closest option letter only."}
+{"id": "S07-111", "prompt": "探针台有效运行25min，期间共测793颗。按有效时间折算UPH？ A)1617.72 B)2093.52 C)1903.2 D)1808.04 Reply with the closest option letter only."}
+{"id": "S07-112", "prompt": "CP实测5700颗，初测失败380颗，只有其中6颗复测合格。按每颗最终一次结论，良率(%)？ A)93.4386 B)112.126 C)84.0947 D)70.0789 Reply with the closest option letter only."}
+{"id": "S07-113", "prompt": "有效die 9016颗，理想并测19颗，最后不足一组也用一次接触。最少touchdown次数？ A)475 B)379 C)331 D)571 Reply with the closest option letter only."}
+{"id": "S07-114", "prompt": "探针台有效运行81min，期间共测193颗。按有效时间折算UPH？ A)128.667 B)285.926 C)171.556 D)142.963 Reply with the closest option letter only."}
+{"id": "S07-115", "prompt": "CP实测2300颗，初测失败140颗，只有其中8颗复测合格。按每颗最终一次结论，良率(%)？ A)47.1304 B)141.391 C)84.8348 D)94.2609 Reply with the closest option letter only."}
+{"id": "S07-116", "prompt": "有效die 6869颗，理想并测28颗，最后不足一组也用一次接触。最少touchdown次数？ A)246 B)346 C)196 D)171 Reply with the closest option letter only."}
+{"id": "S07-117", "prompt": "探针台有效运行32min，期间共测831颗。按有效时间折算UPH？ A)3116.25 B)2337.19 C)1324.41 D)1558.12 Reply with the closest option letter only."}
+{"id": "S07-118", "prompt": "CP实测4300颗，初测失败370颗，只有其中26颗复测合格。按每颗最终一次结论，良率(%)？ A)92 B)65 C)128 D)74 Reply with the closest option letter only."}
+{"id": "S07-119", "prompt": "有效die 7225颗，理想并测13颗，最后不足一组也用一次接触。最少touchdown次数？ A)724 B)444 C)612 D)556 Reply with the closest option letter only."}
+{"id": "S07-120", "prompt": "探针台有效运行90min，期间共测530颗。按有效时间折算UPH？ A)353.333 B)318 C)706.667 D)530 Reply with the closest option letter only."}
+{"id": "S07-121", "prompt": "CP实测7600颗，初测失败280颗，只有其中23颗复测合格。按每颗最终一次结论，良率(%)？ A)193.237 B)101.449 C)96.6184 D)106.28 Reply with the closest option letter only."}
+{"id": "S07-122", "prompt": "有效die 7173颗，理想并测23颗，最后不足一组也用一次接触。最少touchdown次数？ A)312 B)436 C)374 D)250 Reply with the closest option letter only."}
+{"id": "S07-123", "prompt": "探针台有效运行58min，期间共测542颗。按有效时间折算UPH？ A)532.655 B)841.034 C)560.69 D)476.586 Reply with the closest option letter only."}
+{"id": "S07-124", "prompt": "CP实测6300颗，初测失败80颗，只有其中28颗复测合格。按每颗最终一次结论，良率(%)？ A)49.5873 B)148.762 C)99.1746 D)198.349 Reply with the closest option letter only."}
+{"id": "S07-125", "prompt": "有效die 3118颗，理想并测12颗，最后不足一组也用一次接触。最少touchdown次数？ A)260 B)182 C)364 D)338 Reply with the closest option letter only."}
+{"id": "S07-126", "prompt": "探针台有效运行59min，期间共测136颗。按有效时间折算UPH？ A)152.136 B)138.305 C)276.61 D)69.1525 Reply with the closest option letter only."}
+{"id": "S07-127", "prompt": "CP实测8600颗，初测失败60颗，只有其中19颗复测合格。按每颗最终一次结论，良率(%)？ A)149.285 B)109.476 C)99.5233 D)119.428 Reply with the closest option letter only."}
+{"id": "S07-128", "prompt": "有效die 9657颗，理想并测27颗，最后不足一组也用一次接触。最少touchdown次数？ A)286 B)358 C)502 D)250 Reply with the closest option letter only."}
+{"id": "S07-129", "prompt": "探针台有效运行81min，期间共测773颗。按有效时间折算UPH？ A)486.704 B)601.222 C)629.852 D)572.593 Reply with the closest option letter only."}
+{"id": "S07-130", "prompt": "CP实测9000颗，初测失败275颗，只有其中14颗复测合格。按每颗最终一次结论，良率(%)？ A)97.1 B)72.825 C)87.39 D)92.245 Reply with the closest option letter only."}
+{"id": "S07-131", "prompt": "有效die 2033颗，理想并测19颗，最后不足一组也用一次接触。最少touchdown次数？ A)74 B)107 C)96 D)140 Reply with the closest option letter only."}
+{"id": "S07-132", "prompt": "探针台有效运行72min，期间共测887颗。按有效时间折算UPH？ A)1108.75 B)776.125 C)702.208 D)739.167 Reply with the closest option letter only."}
+{"id": "S07-133", "prompt": "CP实测6600颗，初测失败375颗，只有其中26颗复测合格。按每颗最终一次结论，良率(%)？ A)47.3561 B)94.7121 C)71.0341 D)189.424 Reply with the closest option letter only."}
+{"id": "S07-134", "prompt": "有效die 8728颗，理想并测5颗，最后不足一组也用一次接触。最少touchdown次数？ A)1221 B)2096 C)2271 D)1746 Reply with the closest option letter only."}
+{"id": "S07-135", "prompt": "探针台有效运行48min，期间共测406颗。按有效时间折算UPH？ A)507.5 B)532.875 C)1015 D)456.75 Reply with the closest option letter only."}
+{"id": "S07-136", "prompt": "CP实测6700颗，初测失败325颗，只有其中22颗复测合格。按每颗最终一次结论，良率(%)？ A)105.025 B)95.4776 C)143.216 D)81.156 Reply with the closest option letter only."}
+{"id": "S07-137", "prompt": "有效die 8337颗，理想并测15颗，最后不足一组也用一次接触。最少touchdown次数？ A)612 B)724 C)668 D)556 Reply with the closest option letter only."}
+{"id": "S07-138", "prompt": "探针台有效运行47min，期间共测323颗。按有效时间折算UPH？ A)391.723 B)350.489 C)412.34 D)824.681 Reply with the closest option letter only."}
+{"id": "S07-139", "prompt": "CP实测5400颗，初测失败390颗，只有其中20颗复测合格。按每颗最终一次结论，良率(%)？ A)83.8333 B)88.4907 C)93.1481 D)69.8611 Reply with the closest option letter only."}
+{"id": "S07-140", "prompt": "有效die 8150颗，理想并测8颗，最后不足一组也用一次接触。最少touchdown次数？ A)1019 B)713 C)917 D)1427 Reply with the closest option letter only."}
+{"id": "S07-141", "prompt": "探针台有效运行93min，期间共测490颗。按有效时间折算UPH？ A)632.258 B)316.129 C)474.194 D)347.742 Reply with the closest option letter only."}
+{"id": "S07-142", "prompt": "CP实测2100颗，初测失败400颗，只有其中24颗复测合格。按每颗最终一次结论，良率(%)？ A)82.0952 B)164.19 C)41.0476 D)77.9905 Reply with the closest option letter only."}
+{"id": "S07-143", "prompt": "有效die 7436颗，理想并测9颗，最后不足一组也用一次接触。最少touchdown次数？ A)578 B)1076 C)744 D)827 Reply with the closest option letter only."}
+{"id": "S07-144", "prompt": "探针台有效运行65min，期间共测634颗。按有效时间折算UPH？ A)555.969 B)643.754 C)585.231 D)497.446 Reply with the closest option letter only."}
+{"id": "S07-145", "prompt": "CP实测7500颗，初测失败235颗，只有其中12颗复测合格。按每颗最终一次结论，良率(%)？ A)97.0267 B)87.324 C)48.5133 D)116.432 Reply with the closest option letter only."}
+{"id": "S07-146", "prompt": "有效die 3727颗，理想并测7颗，最后不足一组也用一次接触。最少touchdown次数？ A)427 B)533 C)480 D)639 Reply with the closest option letter only."}
+{"id": "S07-147", "prompt": "探针台有效运行20min，期间共测756颗。按有效时间折算UPH？ A)2495 B)1587 C)2268 D)2041 Reply with the closest option letter only."}
+{"id": "S07-148", "prompt": "CP实测6000颗，初测失败220颗，只有其中15颗复测合格。按每颗最终一次结论，良率(%)？ A)96.5833 B)86.925 C)106.242 D)144.875 Reply with the closest option letter only."}
+{"id": "S07-149", "prompt": "有效die 8038颗，理想并测26颗，最后不足一组也用一次接触。最少touchdown次数？ A)310 B)372 C)434 D)279 Reply with the closest option letter only."}
+{"id": "S07-150", "prompt": "探针台有效运行28min，期间共测338颗。按有效时间折算UPH？ A)362.143 B)651.857 C)615.643 D)724.286 Reply with the closest option letter only."}
+{"id": "S07-151", "prompt": "CP实测4800颗，初测失败275颗，只有其中5颗复测合格。按每颗最终一次结论，良率(%)？ A)70.7812 B)99.0938 C)94.375 D)89.6562 Reply with the closest option letter only."}
+{"id": "S07-152", "prompt": "有效die 3664颗，理想并测7颗，最后不足一组也用一次接触。最少touchdown次数？ A)420 B)472 C)368 D)524 Reply with the closest option letter only."}
+{"id": "S07-153", "prompt": "探针台有效运行90min，期间共测150颗。按有效时间折算UPH？ A)80 B)120 C)140 D)100 Reply with the closest option letter only."}
+{"id": "S07-154", "prompt": "CP实测5900颗，初测失败310颗，只有其中9颗复测合格。按每颗最终一次结论，良率(%)？ A)90.1534 B)94.8983 C)104.388 D)71.1737 Reply with the closest option letter only."}
+{"id": "S07-155", "prompt": "有效die 7338颗，理想并测7颗，最后不足一组也用一次接触。最少touchdown次数？ A)1049 B)1364 C)734 D)1154 Reply with the closest option letter only."}
+{"id": "S07-156", "prompt": "探针台有效运行70min，期间共测345颗。按有效时间折算UPH？ A)221.786 B)266.143 C)310.5 D)295.714 Reply with the closest option letter only."}
+{"id": "S07-157", "prompt": "CP实测6500颗，初测失败245颗，只有其中6颗复测合格。按每颗最终一次结论，良率(%)？ A)144.485 B)81.8746 C)96.3231 D)192.646 Reply with the closest option letter only."}
+{"id": "S07-158", "prompt": "有效die 2018颗，理想并测27颗，最后不足一组也用一次接触。最少touchdown次数？ A)59 B)75 C)67 D)91 Reply with the closest option letter only."}
+{"id": "S07-159", "prompt": "探针台有效运行96min，期间共测265颗。按有效时间折算UPH？ A)182.188 B)165.625 C)82.8125 D)248.438 Reply with the closest option letter only."}
+{"id": "S07-160", "prompt": "CP实测2900颗，初测失败275颗，只有其中27颗复测合格。按每颗最终一次结论，良率(%)？ A)68.5862 B)182.897 C)77.731 D)91.4483 Reply with the closest option letter only."}
+{"id": "S07-161", "prompt": "有效die 6157颗，理想并测9颗，最后不足一组也用一次接触。最少touchdown次数？ A)821 B)685 C)617 D)549 Reply with the closest option letter only."}
+{"id": "S07-162", "prompt": "探针台有效运行74min，期间共测854颗。按有效时间折算UPH？ A)692.432 B)1038.65 C)346.216 D)727.054 Reply with the closest option letter only."}
+{"id": "S07-163", "prompt": "CP实测9200颗，初测失败375颗，只有其中7颗复测合格。按每颗最终一次结论，良率(%)？ A)86 B)126 C)96 D)106 Reply with the closest option letter only."}
+{"id": "S07-164", "prompt": "有效die 5448颗，理想并测15颗，最后不足一组也用一次接触。最少touchdown次数？ A)508 B)256 C)400 D)364 Reply with the closest option letter only."}
+{"id": "S07-165", "prompt": "探针台有效运行86min，期间共测187颗。按有效时间折算UPH？ A)97.8488 B)130.465 C)143.512 D)110.895 Reply with the closest option letter only."}
+{"id": "S07-166", "prompt": "CP实测7100颗，初测失败380颗，只有其中13颗复测合格。按每颗最终一次结论，良率(%)？ A)113.797 B)99.5725 C)94.831 D)80.6063 Reply with the closest option letter only."}
+{"id": "S07-167", "prompt": "有效die 2776颗，理想并测24颗，最后不足一组也用一次接触。最少touchdown次数？ A)116 B)152 C)92 D)80 Reply with the closest option letter only."}
+{"id": "S07-168", "prompt": "探针台有效运行44min，期间共测771颗。按有效时间折算UPH？ A)1051.36 B)2102.73 C)1103.93 D)893.659 Reply with the closest option letter only."}
+{"id": "S07-169", "prompt": "CP实测2900颗，初测失败235颗，只有其中6颗复测合格。按每颗最终一次结论，良率(%)？ A)87.4983 B)46.0517 C)82.8931 D)92.1034 Reply with the closest option letter only."}
+{"id": "S07-170", "prompt": "有效die 4539颗，理想并测6颗，最后不足一组也用一次接触。最少touchdown次数？ A)757 B)1061 C)605 D)909 Reply with the closest option letter only."}
+{"id": "S07-171", "prompt": "探针台有效运行57min，期间共测666颗。按有效时间折算UPH？ A)771.158 B)701.053 C)736.105 D)525.789 Reply with the closest option letter only."}
+{"id": "S07-172", "prompt": "CP实测6600颗，初测失败200颗，只有其中22颗复测合格。按每颗最终一次结论，良率(%)？ A)97.303 B)194.606 C)145.955 D)116.764 Reply with the closest option letter only."}
+{"id": "S07-173", "prompt": "有效die 4583颗，理想并测17颗，最后不足一组也用一次接触。最少touchdown次数？ A)297 B)243 C)378 D)270 Reply with the closest option letter only."}
+{"id": "S07-174", "prompt": "探针台有效运行19min，期间共测465颗。按有效时间折算UPH？ A)1395 B)2936.84 C)1468.42 D)1615.26 Reply with the closest option letter only."}
+{"id": "S07-175", "prompt": "CP实测5900颗，初测失败170颗，只有其中4颗复测合格。按每颗最终一次结论，良率(%)？ A)116.624 B)145.78 C)97.1864 D)92.3271 Reply with the closest option letter only."}
+{"id": "S07-176", "prompt": "有效die 6856颗，理想并测12颗，最后不足一组也用一次接触。最少touchdown次数？ A)515 B)800 C)686 D)572 Reply with the closest option letter only."}
+{"id": "S07-177", "prompt": "探针台有效运行26min，期间共测643颗。按有效时间折算UPH？ A)1483.85 B)741.923 C)2967.69 D)1632.23 Reply with the closest option letter only."}
+{"id": "S07-178", "prompt": "CP实测5200颗，初测失败275颗，只有其中11颗复测合格。按每颗最终一次结论，良率(%)？ A)189.846 B)80.6846 C)142.385 D)94.9231 Reply with the closest option letter only."}
+{"id": "S07-179", "prompt": "有效die 6745颗，理想并测24颗，最后不足一组也用一次接触。最少touchdown次数？ A)226 B)366 C)282 D)394 Reply with the closest option letter only."}
+{"id": "S07-180", "prompt": "探针台有效运行20min，期间共测747颗。按有效时间折算UPH？ A)2689 B)2241 C)1569 D)3137 Reply with the closest option letter only."}
+{"id": "S07-181", "prompt": "CP实测5000颗，初测失败350颗，只有其中6颗复测合格。按每颗最终一次结论，良率(%)？ A)88.464 B)93.12 C)69.84 D)111.744 Reply with the closest option letter only."}
+{"id": "S07-182", "prompt": "有效die 3431颗，理想并测18颗，最后不足一组也用一次接触。最少touchdown次数？ A)229 B)191 C)248 D)267 Reply with the closest option letter only."}
+{"id": "S07-183", "prompt": "探针台有效运行20min，期间共测296颗。按有效时间折算UPH？ A)977 B)710 C)888 D)1244 Reply with the closest option letter only."}
+{"id": "S07-184", "prompt": "CP实测4600颗，初测失败145颗，只有其中13颗复测合格。按每颗最终一次结论，良率(%)？ A)97.1304 B)145.696 C)48.5652 D)116.557 Reply with the closest option letter only."}
+{"id": "S07-185", "prompt": "有效die 5221颗，理想并测24颗，最后不足一组也用一次接触。最少touchdown次数？ A)306 B)284 C)262 D)218 Reply with the closest option letter only."}
+{"id": "S07-186", "prompt": "探针台有效运行57min，期间共测677颗。按有效时间折算UPH？ A)356.316 B)1425.26 C)783.895 D)712.632 Reply with the closest option letter only."}
+{"id": "S07-187", "prompt": "CP实测6200颗，初测失败330颗，只有其中19颗复测合格。按每颗最终一次结论，良率(%)？ A)142.476 B)80.7363 C)94.9839 D)85.4855 Reply with the closest option letter only."}
+{"id": "S07-188", "prompt": "有效die 5944颗，理想并测4颗，最后不足一组也用一次接触。最少touchdown次数？ A)1039 B)2082 C)1486 D)1188 Reply with the closest option letter only."}
+{"id": "S07-189", "prompt": "探针台有效运行24min，期间共测342颗。按有效时间折算UPH？ A)855 B)941 C)1027 D)597 Reply with the closest option letter only."}
+{"id": "S07-190", "prompt": "CP实测3800颗，初测失败120颗，只有其中24颗复测合格。按每颗最终一次结论，良率(%)？ A)73.1053 B)194.947 C)87.7263 D)97.4737 Reply with the closest option letter only."}
+{"id": "S07-191", "prompt": "有效die 3036颗，理想并测16颗，最后不足一组也用一次接触。最少touchdown次数？ A)266 B)133 C)152 D)190 Reply with the closest option letter only."}
+{"id": "S07-192", "prompt": "探针台有效运行40min，期间共测874颗。按有效时间折算UPH？ A)1311 B)918 C)1704 D)1442 Reply with the closest option letter only."}
+{"id": "S07-193", "prompt": "CP实测2700颗，初测失败305颗，只有其中13颗复测合格。按每颗最终一次结论，良率(%)？ A)89.1852 B)107.022 C)66.8889 D)133.778 Reply with the closest option letter only."}
+{"id": "S07-194", "prompt": "有效die 4175颗，理想并测15颗，最后不足一组也用一次接触。最少touchdown次数？ A)195 B)251 C)279 D)223 Reply with the closest option letter only."}
+{"id": "S07-195", "prompt": "探针台有效运行21min，期间共测477颗。按有效时间折算UPH？ A)1294.71 B)1362.86 C)1499.14 D)1431 Reply with the closest option letter only."}
+{"id": "S07-196", "prompt": "CP实测5300颗，初测失败355颗，只有其中6颗复测合格。按每颗最终一次结论，良率(%)？ A)112.098 B)140.123 C)88.7443 D)93.4151 Reply with the closest option letter only."}
+{"id": "S07-197", "prompt": "有效die 2777颗，理想并测22颗，最后不足一组也用一次接触。最少touchdown次数？ A)127 B)114 C)166 D)88 Reply with the closest option letter only."}
+{"id": "S07-198", "prompt": "探针台有效运行93min，期间共测689颗。按有效时间折算UPH？ A)466.742 B)666.774 C)333.387 D)444.516 Reply with the closest option letter only."}
+{"id": "S07-199", "prompt": "CP实测2700颗，初测失败320颗，只有其中27颗复测合格。按每颗最终一次结论，良率(%)？ A)89.1481 B)80.2333 C)84.6907 D)75.7759 Reply with the closest option letter only."}
+{"id": "S07-200", "prompt": "有效die 5985颗，理想并测14颗，最后不足一组也用一次接触。最少touchdown次数？ A)385 B)471 C)428 D)299 Reply with the closest option letter only."}
+{"id": "S07-201", "prompt": "探针台有效运行96min，期间共测224颗。按有效时间折算UPH？ A)196 B)182 C)154 D)140 Reply with the closest option letter only."}
+{"id": "S07-202", "prompt": "CP实测4700颗，初测失败220颗，只有其中12颗复测合格。按每颗最终一次结论，良率(%)？ A)95.5745 B)86.017 C)47.7872 D)114.689 Reply with the closest option letter only."}
+{"id": "S07-203", "prompt": "有效die 5686颗，理想并测19颗，最后不足一组也用一次接触。最少touchdown次数？ A)270 B)360 C)210 D)300 Reply with the closest option letter only."}
+{"id": "S07-204", "prompt": "探针台有效运行45min，期间共测626颗。按有效时间折算UPH？ A)709.467 B)1669.33 C)751.2 D)834.667 Reply with the closest option letter only."}
+{"id": "S07-205", "prompt": "CP实测4600颗，初测失败275颗，只有其中12颗复测合格。按每颗最终一次结论，良率(%)？ A)103.711 B)141.424 C)94.2826 D)188.565 Reply with the closest option letter only."}
+{"id": "S07-206", "prompt": "有效die 7772颗，理想并测28颗，最后不足一组也用一次接触。最少touchdown次数？ A)306 B)390 C)222 D)278 Reply with the closest option letter only."}
+{"id": "S07-207", "prompt": "探针台有效运行26min，期间共测914颗。按有效时间折算UPH？ A)4218.46 B)1581.92 C)2109.23 D)1054.62 Reply with the closest option letter only."}
+{"id": "S07-208", "prompt": "CP实测8700颗，初测失败270颗，只有其中5颗复测合格。按每颗最终一次结论，良率(%)？ A)96.954 B)193.908 C)106.649 D)145.431 Reply with the closest option letter only."}
+{"id": "S07-209", "prompt": "有效die 2882颗，理想并测8颗，最后不足一组也用一次接触。最少touchdown次数？ A)289 B)505 C)361 D)433 Reply with the closest option letter only."}
+{"id": "S07-210", "prompt": "探针台有效运行27min，期间共测218颗。按有效时间折算UPH？ A)968.889 B)581.333 C)726.667 D)484.444 Reply with the closest option letter only."}
+{"id": "S07-211", "prompt": "CP实测2000颗，初测失败235颗，只有其中24颗复测合格。按每颗最终一次结论，良率(%)？ A)76.0325 B)134.175 C)89.45 D)84.9775 Reply with the closest option letter only."}
+{"id": "S07-212", "prompt": "有效die 6147颗，理想并测12颗，最后不足一组也用一次接触。最少touchdown次数？ A)513 B)615 C)666 D)564 Reply with the closest option letter only."}
+{"id": "S07-213", "prompt": "探针台有效运行77min，期间共测665颗。按有效时间折算UPH？ A)1036.36 B)518.182 C)259.091 D)492.273 Reply with the closest option letter only."}
+{"id": "S07-214", "prompt": "CP实测7000颗，初测失败135颗，只有其中5颗复测合格。按每颗最终一次结论，良率(%)？ A)98.1429 B)107.957 C)93.2357 D)73.6071 Reply with the closest option letter only."}
+{"id": "S07-215", "prompt": "有效die 8871颗，理想并测19颗，最后不足一组也用一次接触。最少touchdown次数？ A)420 B)561 C)467 D)326 Reply with the closest option letter only."}
+{"id": "S07-216", "prompt": "探针台有效运行52min，期间共测129颗。按有效时间折算UPH？ A)141.404 B)148.846 C)156.288 D)74.4231 Reply with the closest option letter only."}
+{"id": "S07-217", "prompt": "CP实测1800颗，初测失败310颗，只有其中22颗复测合格。按每颗最终一次结论，良率(%)？ A)76 B)84 C)92 D)108 Reply with the closest option letter only."}
+{"id": "S07-218", "prompt": "有效die 3781颗，理想并测20颗，最后不足一组也用一次接触。最少touchdown次数？ A)133 B)152 C)190 D)247 Reply with the closest option letter only."}
+{"id": "S07-219", "prompt": "探针台有效运行74min，期间共测467颗。按有效时间折算UPH？ A)378.649 B)283.986 C)359.716 D)454.378 Reply with the closest option letter only."}
+{"id": "S07-220", "prompt": "CP实测4800颗，初测失败130颗，只有其中4颗复测合格。按每颗最终一次结论，良率(%)？ A)82.7687 B)146.062 C)116.85 D)97.375 Reply with the closest option letter only."}
+{"id": "S07-221", "prompt": "有效die 6176颗，理想并测10颗，最后不足一组也用一次接触。最少touchdown次数？ A)618 B)742 C)556 D)866 Reply with the closest option letter only."}
+{"id": "S07-222", "prompt": "探针台有效运行22min，期间共测771颗。按有效时间折算UPH？ A)2313 B)2523.27 C)2102.73 D)3154.09 Reply with the closest option letter only."}
+{"id": "S07-223", "prompt": "CP实测7100颗，初测失败230颗，只有其中24颗复测合格。按每颗最终一次结论，良率(%)？ A)106.808 B)97.0986 C)194.197 D)145.648 Reply with the closest option letter only."}
+{"id": "S07-224", "prompt": "有效die 3268颗，理想并测7颗，最后不足一组也用一次接触。最少touchdown次数？ A)326 B)467 C)514 D)373 Reply with the closest option letter only."}
+{"id": "S07-225", "prompt": "探针台有效运行71min，期间共测222颗。按有效时间折算UPH？ A)375.211 B)187.606 C)225.127 D)196.986 Reply with the closest option letter only."}
+{"id": "S07-226", "prompt": "CP实测2400颗，初测失败130颗，只有其中9颗复测合格。按每颗最终一次结论，良率(%)？ A)142.438 B)80.7146 C)94.9583 D)189.917 Reply with the closest option letter only."}
+{"id": "S07-227", "prompt": "有效die 5875颗，理想并测21颗，最后不足一组也用一次接触。最少touchdown次数？ A)252 B)364 C)336 D)280 Reply with the closest option letter only."}
+{"id": "S07-228", "prompt": "探针台有效运行39min，期间共测316颗。按有效时间折算UPH？ A)972.308 B)486.154 C)534.769 D)437.538 Reply with the closest option letter only."}
+{"id": "S07-229", "prompt": "CP实测4700颗，初测失败265颗，只有其中17颗复测合格。按每颗最终一次结论，良率(%)？ A)94.7234 B)71.0426 C)89.9872 D)113.668 Reply with the closest option letter only."}
+{"id": "S07-230", "prompt": "有效die 2363颗，理想并测27颗，最后不足一组也用一次接触。最少touchdown次数？ A)88 B)79 C)70 D)106 Reply with the closest option letter only."}
+{"id": "S07-231", "prompt": "探针台有效运行31min，期间共测442颗。按有效时间折算UPH？ A)727.161 B)941.032 C)855.484 D)427.742 Reply with the closest option letter only."}
+{"id": "S07-232", "prompt": "CP实测3900颗，初测失败125颗，只有其中23颗复测合格。按每颗最终一次结论，良率(%)？ A)73.0385 B)107.123 C)97.3846 D)146.077 Reply with the closest option letter only."}
+{"id": "S07-233", "prompt": "有效die 9566颗，理想并测5颗，最后不足一组也用一次接触。最少touchdown次数？ A)1723 B)1532 C)1341 D)1914 Reply with the closest option letter only."}
+{"id": "S07-234", "prompt": "探针台有效运行88min，期间共测332颗。按有效时间折算UPH？ A)339.545 B)192.409 C)271.636 D)226.364 Reply with the closest option letter only."}
+{"id": "S07-235", "prompt": "CP实测9200颗，初测失败195颗，只有其中12颗复测合格。按每颗最终一次结论，良率(%)？ A)73.5082 B)83.3092 C)102.911 D)98.0109 Reply with the closest option letter only."}
+{"id": "S07-236", "prompt": "有效die 9050颗，理想并测4颗，最后不足一组也用一次接触。最少touchdown次数？ A)2263 B)2037 C)3167 D)2941 Reply with the closest option letter only."}
+{"id": "S07-237", "prompt": "探针台有效运行55min，期间共测255颗。按有效时间折算UPH？ A)417.273 B)236.455 C)292.091 D)278.182 Reply with the closest option letter only."}
+{"id": "S07-238", "prompt": "CP实测1600颗，初测失败425颗，只有其中21颗复测合格。按每颗最终一次结论，良率(%)？ A)67.275 B)71.0125 C)74.75 D)112.125 Reply with the closest option letter only."}
+{"id": "S07-239", "prompt": "有效die 5947颗，理想并测20颗，最后不足一组也用一次接触。最少touchdown次数？ A)418 B)328 C)298 D)208 Reply with the closest option letter only."}
+{"id": "S07-240", "prompt": "探针台有效运行86min，期间共测568颗。按有效时间折算UPH？ A)594.419 B)198.14 C)792.558 D)396.279 Reply with the closest option letter only."}
+{"id": "S07-241", "prompt": "CP实测2500颗，初测失败205颗，只有其中16颗复测合格。按每颗最终一次结论，良率(%)？ A)92.44 B)138.66 C)101.684 D)78.574 Reply with the closest option letter only."}
+{"id": "S07-242", "prompt": "有效die 3857颗，理想并测9颗，最后不足一组也用一次接触。最少touchdown次数？ A)558 B)515 C)386 D)429 Reply with the closest option letter only."}
+{"id": "S07-243", "prompt": "探针台有效运行39min，期间共测679颗。按有效时间折算UPH？ A)1253.54 B)992.385 C)1044.62 D)1149.08 Reply with the closest option letter only."}
+{"id": "S07-244", "prompt": "CP实测3400颗，初测失败350颗，只有其中9颗复测合格。按每颗最终一次结论，良率(%)？ A)179.941 B)67.4779 C)80.9735 D)89.9706 Reply with the closest option letter only."}
+{"id": "S07-245", "prompt": "有效die 5976颗，理想并测12颗，最后不足一组也用一次接触。最少touchdown次数？ A)498 B)698 C)648 D)548 Reply with the closest option letter only."}
+{"id": "S07-246", "prompt": "探针台有效运行74min，期间共测137颗。按有效时间折算UPH？ A)55.5405 B)122.189 C)111.081 D)133.297 Reply with the closest option letter only."}
+{"id": "S07-247", "prompt": "CP实测4200颗，初测失败300颗，只有其中21颗复测合格。按每颗最终一次结论，良率(%)？ A)93.3571 B)70.0179 C)79.3536 D)84.0214 Reply with the closest option letter only."}
+{"id": "S07-248", "prompt": "有效die 7019颗，理想并测10颗，最后不足一组也用一次接触。最少touchdown次数？ A)702 B)842 C)772 D)912 Reply with the closest option letter only."}
+{"id": "S07-249", "prompt": "探针台有效运行62min，期间共测908颗。按有效时间折算UPH？ A)878.71 B)746.903 C)834.774 D)966.581 Reply with the closest option letter only."}
+{"id": "S07-250", "prompt": "CP实测6900颗，初测失败125颗，只有其中26颗复测合格。按每颗最终一次结论，良率(%)？ A)83.7804 B)98.5652 C)108.422 D)93.637 Reply with the closest option letter only."}
+{"id": "S07-251", "prompt": "有效die 4787颗，理想并测6颗，最后不足一组也用一次接触。最少touchdown次数？ A)878 B)958 C)798 D)1038 Reply with the closest option letter only."}
+{"id": "S07-252", "prompt": "探针台有效运行55min，期间共测194颗。按有效时间折算UPH？ A)211.636 B)179.891 C)232.8 D)190.473 Reply with the closest option letter only."}
+{"id": "S07-253", "prompt": "CP实测9500颗，初测失败270颗，只有其中21颗复测合格。按每颗最终一次结论，良率(%)？ A)97.3789 B)102.248 C)146.068 D)107.117 Reply with the closest option letter only."}
+{"id": "S07-254", "prompt": "有效die 8658颗，理想并测26颗，最后不足一组也用一次接触。最少touchdown次数？ A)465 B)234 C)300 D)333 Reply with the closest option letter only."}
+{"id": "S07-255", "prompt": "探针台有效运行24min，期间共测853颗。按有效时间折算UPH？ A)2132.5 B)1812.62 C)1599.38 D)2239.12 Reply with the closest option letter only."}
+{"id": "S07-256", "prompt": "CP实测4400颗，初测失败245颗，只有其中6颗复测合格。按每颗最终一次结论，良率(%)？ A)80.383 B)94.5682 C)99.2966 D)70.9261 Reply with the closest option letter only."}
+{"id": "S07-257", "prompt": "有效die 5446颗，理想并测16颗，最后不足一组也用一次接触。最少touchdown次数？ A)239 B)375 C)409 D)341 Reply with the closest option letter only."}
+{"id": "S07-258", "prompt": "探针台有效运行72min，期间共测547颗。按有效时间折算UPH？ A)387.458 B)227.917 C)455.833 D)683.75 Reply with the closest option letter only."}
+{"id": "S07-259", "prompt": "CP实测4300颗，初测失败220颗，只有其中13颗复测合格。按每颗最终一次结论，良率(%)？ A)114.223 B)95.186 C)99.9453 D)80.9081 Reply with the closest option letter only."}
+{"id": "S07-260", "prompt": "有效die 5361颗，理想并测5颗，最后不足一组也用一次接触。最少touchdown次数？ A)859 B)1073 C)752 D)1501 Reply with the closest option letter only."}
+{"id": "S07-261", "prompt": "探针台有效运行76min，期间共测124颗。按有效时间折算UPH？ A)73.4211 B)102.789 C)93 D)97.8947 Reply with the closest option letter only."}
+{"id": "S07-262", "prompt": "CP实测7300颗，初测失败150颗，只有其中7颗复测合格。按每颗最终一次结论，良率(%)？ A)93.139 B)117.649 C)147.062 D)98.0411 Reply with the closest option letter only."}
+{"id": "S07-263", "prompt": "有效die 6836颗，理想并测11颗，最后不足一组也用一次接触。最少touchdown次数？ A)436 B)746 C)560 D)622 Reply with the closest option letter only."}
+{"id": "S07-264", "prompt": "探针台有效运行31min，期间共测480颗。按有效时间折算UPH？ A)975.484 B)1393.55 C)696.774 D)929.032 Reply with the closest option letter only."}
+{"id": "S07-265", "prompt": "CP实测8800颗，初测失败95颗，只有其中7颗复测合格。按每颗最终一次结论，良率(%)？ A)139 B)99 C)129 D)109 Reply with the closest option letter only."}
+{"id": "S07-266", "prompt": "有效die 3413颗，理想并测15颗，最后不足一组也用一次接触。最少touchdown次数？ A)205 B)274 C)182 D)228 Reply with the closest option letter only."}
+{"id": "S07-267", "prompt": "探针台有效运行31min，期间共测862颗。按有效时间折算UPH？ A)1584.97 B)1668.39 C)2502.58 D)1835.23 Reply with the closest option letter only."}
+{"id": "S07-268", "prompt": "CP实测9600颗，初测失败215颗，只有其中19颗复测合格。按每颗最终一次结论，良率(%)？ A)83.2646 B)146.938 C)97.9583 D)73.4688 Reply with the closest option letter only."}
+{"id": "S07-269", "prompt": "有效die 3025颗，理想并测25颗，最后不足一组也用一次接触。最少touchdown次数？ A)109 B)157 C)85 D)121 Reply with the closest option letter only."}
+{"id": "S07-270", "prompt": "探针台有效运行97min，期间共测378颗。按有效时间折算UPH？ A)350.722 B)233.814 C)116.907 D)222.124 Reply with the closest option letter only."}
+{"id": "S07-271", "prompt": "CP实测8300颗，初测失败380颗，只有其中22颗复测合格。按每颗最终一次结论，良率(%)？ A)90.9024 B)105.255 C)114.824 D)95.6867 Reply with the closest option letter only."}
+{"id": "S07-272", "prompt": "有效die 8352颗，理想并测6颗，最后不足一组也用一次接触。最少touchdown次数？ A)1809 B)1114 C)1253 D)1392 Reply with the closest option letter only."}
+{"id": "S07-273", "prompt": "探针台有效运行81min，期间共测195颗。按有效时间折算UPH？ A)144.444 B)288.889 C)72.2222 D)137.222 Reply with the closest option letter only."}
+{"id": "S07-274", "prompt": "CP实测8800颗，初测失败200颗，只有其中9颗复测合格。按每颗最终一次结论，良率(%)？ A)102.721 B)97.8295 C)83.1551 D)107.613 Reply with the closest option letter only."}
+{"id": "S07-275", "prompt": "有效die 4560颗，理想并测19颗，最后不足一组也用一次接触。最少touchdown次数？ A)288 B)336 C)240 D)216 Reply with the closest option letter only."}
+{"id": "S07-276", "prompt": "探针台有效运行56min，期间共测844颗。按有效时间折算UPH？ A)1808.57 B)994.714 C)904.286 D)452.143 Reply with the closest option letter only."}
+{"id": "S07-277", "prompt": "CP实测1700颗，初测失败380颗，只有其中13颗复测合格。按每颗最终一次结论，良率(%)？ A)74.4912 B)70.5706 C)78.4118 D)86.2529 Reply with the closest option letter only."}
+{"id": "S07-278", "prompt": "有效die 4160颗，理想并测21颗，最后不足一组也用一次接触。最少touchdown次数？ A)159 B)219 C)199 D)239 Reply with the closest option letter only."}
+{"id": "S07-279", "prompt": "探针台有效运行20min，期间共测594颗。按有效时间折算UPH？ A)1248 B)1782 C)2316 D)2494 Reply with the closest option letter only."}
+{"id": "S07-280", "prompt": "CP实测4400颗，初测失败400颗，只有其中27颗复测合格。按每颗最终一次结论，良率(%)？ A)183.045 B)82.3705 C)91.5227 D)77.7943 Reply with the closest option letter only."}
+{"id": "S07-281", "prompt": "有效die 9379颗，理想并测25颗，最后不足一组也用一次接触。最少touchdown次数？ A)452 B)528 C)376 D)490 Reply with the closest option letter only."}
+{"id": "S07-282", "prompt": "探针台有效运行49min，期间共测191颗。按有效时间折算UPH？ A)175.408 B)233.878 C)350.816 D)257.265 Reply with the closest option letter only."}
+{"id": "S07-283", "prompt": "CP实测4700颗，初测失败420颗，只有其中19颗复测合格。按每颗最终一次结论，良率(%)？ A)182.936 B)109.762 C)91.4681 D)77.7479 Reply with the closest option letter only."}
+{"id": "S07-284", "prompt": "有效die 2676颗，理想并测15颗，最后不足一组也用一次接触。最少touchdown次数？ A)179 B)251 C)143 D)197 Reply with the closest option letter only."}
+{"id": "S07-285", "prompt": "探针台有效运行18min，期间共测391颗。按有效时间折算UPH？ A)1303.33 B)2606.67 C)1955 D)1433.67 Reply with the closest option letter only."}
+{"id": "S07-286", "prompt": "CP实测7500颗，初测失败115颗，只有其中12颗复测合格。按每颗最终一次结论，良率(%)？ A)147.94 B)49.3133 C)83.8327 D)98.6267 Reply with the closest option letter only."}
+{"id": "S07-287", "prompt": "有效die 3215颗，理想并测20颗，最后不足一组也用一次接触。最少touchdown次数？ A)225 B)193 C)161 D)177 Reply with the closest option letter only."}
+{"id": "S07-288", "prompt": "探针台有效运行20min，期间共测758颗。按有效时间折算UPH？ A)2955 B)2274 C)2728 D)1820 Reply with the closest option letter only."}
+{"id": "S07-289", "prompt": "CP实测3000颗，初测失败310颗，只有其中15颗复测合格。按每颗最终一次结论，良率(%)？ A)45.0833 B)90.1667 C)108.2 D)94.675 Reply with the closest option letter only."}
+{"id": "S07-290", "prompt": "有效die 1887颗，理想并测11颗，最后不足一组也用一次接触。最少touchdown次数？ A)172 B)206 C)189 D)138 Reply with the closest option letter only."}
+{"id": "S07-291", "prompt": "探针台有效运行96min，期间共测118颗。按有效时间折算UPH？ A)66.375 B)55.3125 C)73.75 D)110.625 Reply with the closest option letter only."}
+{"id": "S07-292", "prompt": "CP实测6300颗，初测失败300颗，只有其中12颗复测合格。按每颗最终一次结论，良率(%)？ A)95.4286 B)190.857 C)47.7143 D)81.1143 Reply with the closest option letter only."}
+{"id": "S07-293", "prompt": "有效die 4276颗，理想并测25颗，最后不足一组也用一次接触。最少touchdown次数？ A)121 B)240 C)223 D)172 Reply with the closest option letter only."}
+{"id": "S07-294", "prompt": "探针台有效运行88min，期间共测838颗。按有效时间折算UPH？ A)1142.73 B)285.682 C)571.364 D)428.523 Reply with the closest option letter only."}
+{"id": "S07-295", "prompt": "CP实测8900颗，初测失败225颗，只有其中21颗复测合格。按每颗最终一次结论，良率(%)？ A)97.7079 B)107.479 C)146.562 D)83.0517 Reply with the closest option letter only."}
+{"id": "S07-296", "prompt": "有效die 8972颗，理想并测8颗，最后不足一组也用一次接触。最少touchdown次数？ A)1234 B)1346 C)1458 D)1122 Reply with the closest option letter only."}
+{"id": "S07-297", "prompt": "探针台有效运行63min，期间共测451颗。按有效时间折算UPH？ A)386.571 B)644.286 C)472.476 D)429.524 Reply with the closest option letter only."}
+{"id": "S07-298", "prompt": "CP实测5600颗，初测失败220颗，只有其中27颗复测合格。按每颗最终一次结论，良率(%)？ A)96.5536 B)115.864 C)144.83 D)86.8982 Reply with the closest option letter only."}
+{"id": "S07-299", "prompt": "有效die 3888颗，理想并测13颗，最后不足一组也用一次接触。最少touchdown次数？ A)210 B)300 C)390 D)330 Reply with the closest option letter only."}
+{"id": "S07-300", "prompt": "探针台有效运行20min，期间共测285颗。按有效时间折算UPH？ A)1199 B)683 C)597 D)855 Reply with the closest option letter only."}
+{"id": "S07-301", "prompt": "CP实测3700颗，初测失败250颗，只有其中12颗复测合格。按每颗最终一次结论，良率(%)？ A)93.5676 B)187.135 C)102.924 D)79.5324 Reply with the closest option letter only."}
+{"id": "S07-302", "prompt": "有效die 6256颗，理想并测22颗，最后不足一组也用一次接触。最少touchdown次数？ A)285 B)229 C)201 D)369 Reply with the closest option letter only."}
+{"id": "S07-303", "prompt": "探针台有效运行45min，期间共测644颗。按有效时间折算UPH？ A)901.6 B)858.667 C)429.333 D)1717.33 Reply with the closest option letter only."}
+{"id": "S07-304", "prompt": "CP实测3000颗，初测失败60颗，只有其中16颗复测合格。按每颗最终一次结论，良率(%)？ A)83.7533 B)147.8 C)98.5333 D)118.24 Reply with the closest option letter only."}
+{"id": "S07-305", "prompt": "有效die 5532颗，理想并测19颗，最后不足一组也用一次接触。最少touchdown次数？ A)292 B)408 C)205 D)263 Reply with the closest option letter only."}
+{"id": "S07-306", "prompt": "探针台有效运行47min，期间共测723颗。按有效时间折算UPH？ A)830.681 B)969.128 C)1845.96 D)922.979 Reply with the closest option letter only."}
+{"id": "S07-307", "prompt": "CP实测2000颗，初测失败175颗，只有其中26颗复测合格。按每颗最终一次结论，良率(%)？ A)111.06 B)138.825 C)46.275 D)92.55 Reply with the closest option letter only."}
+{"id": "S07-308", "prompt": "有效die 5536颗，理想并测16颗，最后不足一组也用一次接触。最少touchdown次数？ A)486 B)416 C)346 D)276 Reply with the closest option letter only."}
+{"id": "S07-309", "prompt": "探针台有效运行73min，期间共测854颗。按有效时间折算UPH？ A)666.822 B)526.438 C)596.63 D)701.918 Reply with the closest option letter only."}
+{"id": "S07-310", "prompt": "CP实测7900颗，初测失败325颗，只有其中5颗复测合格。按每颗最终一次结论，良率(%)？ A)47.9747 B)191.899 C)71.962 D)95.9494 Reply with the closest option letter only."}
+{"id": "S07-311", "prompt": "有效die 3348颗，理想并测10颗，最后不足一组也用一次接触。最少touchdown次数？ A)233 B)471 C)267 D)335 Reply with the closest option letter only."}
+{"id": "S07-312", "prompt": "探针台有效运行86min，期间共测155颗。按有效时间折算UPH？ A)108.14 B)113.547 C)54.0698 D)118.953 Reply with the closest option letter only."}
+{"id": "S07-313", "prompt": "CP实测5300颗，初测失败250颗，只有其中12颗复测合格。按每颗最终一次结论，良率(%)？ A)105.06 B)47.7547 C)95.5094 D)90.734 Reply with the closest option letter only."}
+{"id": "S07-314", "prompt": "有效die 6376颗，理想并测14颗，最后不足一组也用一次接触。最少touchdown次数？ A)364 B)410 C)318 D)456 Reply with the closest option letter only."}
+{"id": "S07-315", "prompt": "探针台有效运行87min，期间共测346颗。按有效时间折算UPH？ A)286.345 B)238.621 C)214.759 D)477.241 Reply with the closest option letter only."}
+{"id": "S07-316", "prompt": "CP实测7200颗，初测失败175颗，只有其中27颗复测合格。按每颗最终一次结论，良率(%)？ A)146.917 B)102.842 C)97.9444 D)88.15 Reply with the closest option letter only."}
+{"id": "S07-317", "prompt": "有效die 7352颗，理想并测8颗，最后不足一组也用一次接触。最少touchdown次数？ A)827 B)919 C)1011 D)643 Reply with the closest option letter only."}
+{"id": "S07-318", "prompt": "探针台有效运行60min，期间共测340颗。按有效时间折算UPH？ A)408 B)306 C)340 D)476 Reply with the closest option letter only."}
+{"id": "S07-319", "prompt": "CP实测3000颗，初测失败200颗，只有其中27颗复测合格。按每颗最终一次结论，良率(%)？ A)89.5217 B)94.2333 C)113.08 D)80.0983 Reply with the closest option letter only."}
+{"id": "S07-320", "prompt": "有效die 4951颗，理想并测17颗，最后不足一组也用一次接触。最少touchdown次数？ A)263 B)292 C)234 D)321 Reply with the closest option letter only."}
+{"id": "S07-321", "prompt": "探针台有效运行83min，期间共测115颗。按有效时间折算UPH？ A)91.4458 B)83.1325 C)87.2892 D)62.3494 Reply with the closest option letter only."}
+{"id": "S07-322", "prompt": "CP实测9000颗，初测失败355颗，只有其中16颗复测合格。按每颗最终一次结论，良率(%)？ A)96.2333 B)144.35 C)91.4217 D)101.045 Reply with the closest option letter only."}
+{"id": "S07-323", "prompt": "有效die 4873颗，理想并测25颗，最后不足一组也用一次接触。最少touchdown次数？ A)255 B)235 C)135 D)195 Reply with the closest option letter only."}
+{"id": "S07-324", "prompt": "探针台有效运行45min，期间共测188颗。按有效时间折算UPH？ A)225.6 B)250.667 C)376 D)300.8 Reply with the closest option letter only."}
+{"id": "S07-325", "prompt": "CP实测6700颗，初测失败125颗，只有其中21颗复测合格。按每颗最终一次结论，良率(%)？ A)147.672 B)118.137 C)98.4478 D)93.5254 Reply with the closest option letter only."}
+{"id": "S07-326", "prompt": "有效die 2857颗，理想并测22颗，最后不足一组也用一次接触。最少touchdown次数？ A)91 B)130 C)143 D)117 Reply with the closest option letter only."}
+{"id": "S07-327", "prompt": "探针台有效运行56min，期间共测444颗。按有效时间折算UPH？ A)523.286 B)475.714 C)237.857 D)451.929 Reply with the closest option letter only."}
+{"id": "S07-328", "prompt": "CP实测4300颗，初测失败115颗，只有其中22颗复测合格。按每颗最终一次结论，良率(%)？ A)146.756 B)83.1616 C)48.9186 D)97.8372 Reply with the closest option letter only."}

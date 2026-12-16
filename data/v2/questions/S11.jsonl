@@ -1,0 +1,400 @@
+{"id": "S11-001", "prompt": "总线8600 MT/s，每次40个数据位，有效利用率59%。有效吞吐量(十进制GB/s)？ A)21.5645 B)50.74 C)38.055 D)25.37 Reply with the closest option letter only."}
+{"id": "S11-002", "prompt": "最短延时2826ps，周期200ps。最少需要几个完整周期？ A)13 B)15 C)21 D)23 Reply with the closest option letter only."}
+{"id": "S11-003", "prompt": "0ns激活，最后写数据在27ns结束。tRAS=30ns，tWR=21ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)48 B)53 C)33 D)63 Reply with the closest option letter only."}
+{"id": "S11-004", "prompt": "总线3700 MT/s，每次64个数据位，有效利用率19%。有效吞吐量(十进制GB/s)？ A)5.624 B)6.7488 C)11.248 D)5.0616 Reply with the closest option letter only."}
+{"id": "S11-005", "prompt": "最短延时2225ps，周期760ps。最少需要几个完整周期？ A)7 B)3 C)6 D)5 Reply with the closest option letter only."}
+{"id": "S11-006", "prompt": "0ns激活，最后写数据在69ns结束。tRAS=42ns，tWR=7ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)108 B)76 C)60 D)92 Reply with the closest option letter only."}
+{"id": "S11-007", "prompt": "总线6700 MT/s，每次120个数据位，有效利用率42%。有效吞吐量(十进制GB/s)？ A)42.21 B)44.3205 C)35.8785 D)40.0995 Reply with the closest option letter only."}
+{"id": "S11-008", "prompt": "最短延时1027ps，周期180ps。最少需要几个完整周期？ A)9 B)3 C)7 D)6 Reply with the closest option letter only."}
+{"id": "S11-009", "prompt": "0ns激活，最后写数据在79ns结束。tRAS=48ns，tWR=12ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)127 B)100 C)64 D)91 Reply with the closest option letter only."}
+{"id": "S11-010", "prompt": "总线1600 MT/s，每次176个数据位，有效利用率30%。有效吞吐量(十进制GB/s)？ A)10.032 B)11.088 C)21.12 D)10.56 Reply with the closest option letter only."}
+{"id": "S11-011", "prompt": "最短延时7422ps，周期620ps。最少需要几个完整周期？ A)9 B)12 C)14 D)15 Reply with the closest option letter only."}
+{"id": "S11-012", "prompt": "0ns激活，最后写数据在74ns结束。tRAS=45ns，tWR=16ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)72 B)90 C)99 D)117 Reply with the closest option letter only."}
+{"id": "S11-013", "prompt": "总线2100 MT/s，每次144个数据位，有效利用率22%。有效吞吐量(十进制GB/s)？ A)12.474 B)8.316 C)8.7318 D)9.9792 Reply with the closest option letter only."}
+{"id": "S11-014", "prompt": "最短延时8904ps，周期730ps。最少需要几个完整周期？ A)13 B)12 C)16 D)14 Reply with the closest option letter only."}
+{"id": "S11-015", "prompt": "0ns激活，最后写数据在72ns结束。tRAS=53ns，tWR=28ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)100 B)130 C)140 D)70 Reply with the closest option letter only."}
+{"id": "S11-016", "prompt": "总线4300 MT/s，每次64个数据位，有效利用率87%。有效吞吐量(十进制GB/s)？ A)44.892 B)29.928 C)22.446 D)25.4388 Reply with the closest option letter only."}
+{"id": "S11-017", "prompt": "最短延时5718ps，周期610ps。最少需要几个完整周期？ A)11 B)13 C)10 D)8 Reply with the closest option letter only."}
+{"id": "S11-018", "prompt": "0ns激活，最后写数据在28ns结束。tRAS=36ns，tWR=5ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)32 B)28 C)44 D)36 Reply with the closest option letter only."}
+{"id": "S11-019", "prompt": "总线3700 MT/s，每次32个数据位，有效利用率38%。有效吞吐量(十进制GB/s)？ A)4.7804 B)5.624 C)5.3428 D)8.436 Reply with the closest option letter only."}
+{"id": "S11-020", "prompt": "最短延时2614ps，周期570ps。最少需要几个完整周期？ A)7 B)5 C)8 D)4 Reply with the closest option letter only."}
+{"id": "S11-021", "prompt": "0ns激活，最后写数据在71ns结束。tRAS=20ns，tWR=28ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)109 B)89 C)99 D)129 Reply with the closest option letter only."}
+{"id": "S11-022", "prompt": "总线5400 MT/s，每次112个数据位，有效利用率54%。有效吞吐量(十进制GB/s)？ A)40.824 B)42.8652 C)34.7004 D)81.648 Reply with the closest option letter only."}
+{"id": "S11-023", "prompt": "最短延时7921ps，周期630ps。最少需要几个完整周期？ A)16 B)14 C)13 D)10 Reply with the closest option letter only."}
+{"id": "S11-024", "prompt": "0ns激活，最后写数据在65ns结束。tRAS=61ns，tWR=25ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)90 B)117 C)63 D)126 Reply with the closest option letter only."}
+{"id": "S11-025", "prompt": "总线9400 MT/s，每次176个数据位，有效利用率80%。有效吞吐量(十进制GB/s)？ A)157.168 B)165.44 C)330.88 D)148.896 Reply with the closest option letter only."}
+{"id": "S11-026", "prompt": "最短延时6816ps，周期700ps。最少需要几个完整周期？ A)11 B)7 C)10 D)9 Reply with the closest option letter only."}
+{"id": "S11-027", "prompt": "0ns激活，最后写数据在46ns结束。tRAS=19ns，tWR=20ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)94 B)73 C)45 D)66 Reply with the closest option letter only."}
+{"id": "S11-028", "prompt": "总线9700 MT/s，每次208个数据位，有效利用率19%。有效吞吐量(十进制GB/s)？ A)43.1262 B)50.3139 C)35.9385 D)47.918 Reply with the closest option letter only."}
+{"id": "S11-029", "prompt": "最短延时7126ps，周期250ps。最少需要几个完整周期？ A)26 B)29 C)41 D)38 Reply with the closest option letter only."}
+{"id": "S11-030", "prompt": "0ns激活，最后写数据在63ns结束。tRAS=57ns，tWR=15ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)94 B)70 C)110 D)78 Reply with the closest option letter only."}
+{"id": "S11-031", "prompt": "总线4600 MT/s，每次32个数据位，有效利用率32%。有效吞吐量(十进制GB/s)？ A)5.888 B)5.2992 C)7.0656 D)11.776 Reply with the closest option letter only."}
+{"id": "S11-032", "prompt": "最短延时1825ps，周期670ps。最少需要几个完整周期？ A)1 B)7 C)3 D)4 Reply with the closest option letter only."}
+{"id": "S11-033", "prompt": "0ns激活，最后写数据在21ns结束。tRAS=97ns，tWR=5ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)117 B)107 C)87 D)97 Reply with the closest option letter only."}
+{"id": "S11-034", "prompt": "总线8000 MT/s，每次176个数据位，有效利用率85%。有效吞吐量(十进制GB/s)？ A)157.08 B)112.2 C)149.6 D)179.52 Reply with the closest option letter only."}
+{"id": "S11-035", "prompt": "最短延时5004ps，周期790ps。最少需要几个完整周期？ A)11 B)4 C)8 D)7 Reply with the closest option letter only."}
+{"id": "S11-036", "prompt": "0ns激活，最后写数据在63ns结束。tRAS=40ns，tWR=13ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)92 B)60 C)100 D)76 Reply with the closest option letter only."}
+{"id": "S11-037", "prompt": "总线1700 MT/s，每次56个数据位，有效利用率29%。有效吞吐量(十进制GB/s)？ A)4.1412 B)3.7961 C)3.62355 D)3.451 Reply with the closest option letter only."}
+{"id": "S11-038", "prompt": "最短延时5818ps，周期480ps。最少需要几个完整周期？ A)13 B)10 C)16 D)12 Reply with the closest option letter only."}
+{"id": "S11-039", "prompt": "0ns激活，最后写数据在48ns结束。tRAS=78ns，tWR=10ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)62 B)78 C)94 D)54 Reply with the closest option letter only."}
+{"id": "S11-040", "prompt": "总线9700 MT/s，每次168个数据位，有效利用率76%。有效吞吐量(十进制GB/s)？ A)162.553 B)154.812 C)131.59 D)116.109 Reply with the closest option letter only."}
+{"id": "S11-041", "prompt": "最短延时8925ps，周期180ps。最少需要几个完整周期？ A)50 B)40 C)35 D)45 Reply with the closest option letter only."}
+{"id": "S11-042", "prompt": "0ns激活，最后写数据在71ns结束。tRAS=59ns，tWR=23ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)67 B)103 C)130 D)94 Reply with the closest option letter only."}
+{"id": "S11-043", "prompt": "总线6800 MT/s，每次224个数据位，有效利用率23%。有效吞吐量(十进制GB/s)？ A)43.792 B)21.896 C)45.9816 D)37.2232 Reply with the closest option letter only."}
+{"id": "S11-044", "prompt": "最短延时4611ps，周期200ps。最少需要几个完整周期？ A)26 B)24 C)22 D)30 Reply with the closest option letter only."}
+{"id": "S11-045", "prompt": "0ns激活，最后写数据在80ns结束。tRAS=39ns，tWR=10ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)99 B)108 C)90 D)81 Reply with the closest option letter only."}
+{"id": "S11-046", "prompt": "总线7800 MT/s，每次160个数据位，有效利用率43%。有效吞吐量(十进制GB/s)？ A)67.08 B)63.726 C)134.16 D)50.31 Reply with the closest option letter only."}
+{"id": "S11-047", "prompt": "最短延时6210ps，周期870ps。最少需要几个完整周期？ A)5 B)12 C)6 D)8 Reply with the closest option letter only."}
+{"id": "S11-048", "prompt": "0ns激活，最后写数据在53ns结束。tRAS=36ns，tWR=13ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)66 B)59 C)94 D)45 Reply with the closest option letter only."}
+{"id": "S11-049", "prompt": "总线2900 MT/s，每次40个数据位，有效利用率19%。有效吞吐量(十进制GB/s)？ A)2.755 B)1.3775 C)2.61725 D)2.4795 Reply with the closest option letter only."}
+{"id": "S11-050", "prompt": "最短延时8827ps，周期360ps。最少需要几个完整周期？ A)21 B)25 C)33 D)23 Reply with the closest option letter only."}
+{"id": "S11-051", "prompt": "0ns激活，最后写数据在84ns结束。tRAS=44ns，tWR=18ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)92 B)102 C)112 D)72 Reply with the closest option letter only."}
+{"id": "S11-052", "prompt": "总线9700 MT/s，每次104个数据位，有效利用率50%。有效吞吐量(十进制GB/s)？ A)126.1 B)47.2875 C)63.05 D)75.66 Reply with the closest option letter only."}
+{"id": "S11-053", "prompt": "最短延时2908ps，周期750ps。最少需要几个完整周期？ A)7 B)4 C)5 D)1 Reply with the closest option letter only."}
+{"id": "S11-054", "prompt": "0ns激活，最后写数据在48ns结束。tRAS=32ns，tWR=13ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)61 B)67 C)55 D)49 Reply with the closest option letter only."}
+{"id": "S11-055", "prompt": "总线9300 MT/s，每次104个数据位，有效利用率64%。有效吞吐量(十进制GB/s)？ A)92.8512 B)81.2448 C)38.688 D)77.376 Reply with the closest option letter only."}
+{"id": "S11-056", "prompt": "最短延时1306ps，周期510ps。最少需要几个完整周期？ A)6 B)3 C)1 D)5 Reply with the closest option letter only."}
+{"id": "S11-057", "prompt": "0ns激活，最后写数据在38ns结束。tRAS=39ns，tWR=12ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)65 B)35 C)50 D)70 Reply with the closest option letter only."}
+{"id": "S11-058", "prompt": "总线9100 MT/s，每次88个数据位，有效利用率18%。有效吞吐量(十进制GB/s)？ A)19.8198 B)13.5135 C)18.018 D)16.2162 Reply with the closest option letter only."}
+{"id": "S11-059", "prompt": "最短延时4706ps，周期580ps。最少需要几个完整周期？ A)10 B)11 C)8 D)9 Reply with the closest option letter only."}
+{"id": "S11-060", "prompt": "0ns激活，最后写数据在51ns结束。tRAS=57ns，tWR=16ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)81 B)95 C)53 D)67 Reply with the closest option letter only."}
+{"id": "S11-061", "prompt": "总线1800 MT/s，每次152个数据位，有效利用率89%。有效吞吐量(十进制GB/s)？ A)30.438 B)22.8285 C)36.5256 D)60.876 Reply with the closest option letter only."}
+{"id": "S11-062", "prompt": "最短延时7514ps，周期200ps。最少需要几个完整周期？ A)54 B)42 C)46 D)38 Reply with the closest option letter only."}
+{"id": "S11-063", "prompt": "0ns激活，最后写数据在49ns结束。tRAS=19ns，tWR=25ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)102 B)53 C)74 D)60 Reply with the closest option letter only."}
+{"id": "S11-064", "prompt": "总线7800 MT/s，每次88个数据位，有效利用率10%。有效吞吐量(十进制GB/s)？ A)7.293 B)8.58 C)10.296 D)7.722 Reply with the closest option letter only."}
+{"id": "S11-065", "prompt": "最短延时6019ps，周期810ps。最少需要几个完整周期？ A)7 B)8 C)11 D)5 Reply with the closest option letter only."}
+{"id": "S11-066", "prompt": "0ns激活，最后写数据在71ns结束。tRAS=86ns，tWR=15ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)68 B)86 C)77 D)122 Reply with the closest option letter only."}
+{"id": "S11-067", "prompt": "总线9400 MT/s，每次72个数据位，有效利用率37%。有效吞吐量(十进制GB/s)？ A)62.604 B)31.302 C)32.8671 D)28.1718 Reply with the closest option letter only."}
+{"id": "S11-068", "prompt": "最短延时8216ps，周期580ps。最少需要几个完整周期？ A)15 B)9 C)13 D)17 Reply with the closest option letter only."}
+{"id": "S11-069", "prompt": "0ns激活，最后写数据在17ns结束。tRAS=44ns，tWR=24ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)52 B)44 C)48 D)40 Reply with the closest option letter only."}
+{"id": "S11-070", "prompt": "总线6600 MT/s，每次208个数据位，有效利用率46%。有效吞吐量(十进制GB/s)？ A)94.7232 B)74.9892 C)78.936 D)82.8828 Reply with the closest option letter only."}
+{"id": "S11-071", "prompt": "最短延时1104ps，周期960ps。最少需要几个完整周期？ A)6 B)3 C)2 D)5 Reply with the closest option letter only."}
+{"id": "S11-072", "prompt": "0ns激活，最后写数据在41ns结束。tRAS=79ns，tWR=19ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)79 B)95 C)71 D)87 Reply with the closest option letter only."}
+{"id": "S11-073", "prompt": "总线9200 MT/s，每次136个数据位，有效利用率60%。有效吞吐量(十进制GB/s)？ A)103.224 B)98.532 C)187.68 D)93.84 Reply with the closest option letter only."}
+{"id": "S11-074", "prompt": "最短延时8418ps，周期220ps。最少需要几个完整周期？ A)39 B)47 C)43 D)55 Reply with the closest option letter only."}
+{"id": "S11-075", "prompt": "0ns激活，最后写数据在43ns结束。tRAS=55ns，tWR=20ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)69 B)63 C)51 D)45 Reply with the closest option letter only."}
+{"id": "S11-076", "prompt": "总线5200 MT/s，每次48个数据位，有效利用率74%。有效吞吐量(十进制GB/s)？ A)34.632 B)46.176 C)17.316 D)23.088 Reply with the closest option letter only."}
+{"id": "S11-077", "prompt": "最短延时1608ps，周期500ps。最少需要几个完整周期？ A)8 B)1 C)3 D)4 Reply with the closest option letter only."}
+{"id": "S11-078", "prompt": "0ns激活，最后写数据在49ns结束。tRAS=84ns，tWR=14ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)92 B)60 C)76 D)84 Reply with the closest option letter only."}
+{"id": "S11-079", "prompt": "总线8100 MT/s，每次200个数据位，有效利用率29%。有效吞吐量(十进制GB/s)？ A)61.6613 B)52.8525 C)58.725 D)64.5975 Reply with the closest option letter only."}
+{"id": "S11-080", "prompt": "最短延时5014ps，周期350ps。最少需要几个完整周期？ A)13 B)19 C)15 D)11 Reply with the closest option letter only."}
+{"id": "S11-081", "prompt": "0ns激活，最后写数据在79ns结束。tRAS=28ns，tWR=27ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)106 B)117 C)73 D)95 Reply with the closest option letter only."}
+{"id": "S11-082", "prompt": "总线5800 MT/s，每次88个数据位，有效利用率21%。有效吞吐量(十进制GB/s)？ A)26.796 B)13.398 C)14.7378 D)6.699 Reply with the closest option letter only."}
+{"id": "S11-083", "prompt": "最短延时5912ps，周期740ps。最少需要几个完整周期？ A)8 B)7 C)9 D)10 Reply with the closest option letter only."}
+{"id": "S11-084", "prompt": "0ns激活，最后写数据在11ns结束。tRAS=22ns，tWR=10ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)24 B)22 C)18 D)30 Reply with the closest option letter only."}
+{"id": "S11-085", "prompt": "总线3200 MT/s，每次32个数据位，有效利用率57%。有效吞吐量(十进制GB/s)？ A)7.296 B)10.944 C)3.648 D)6.2016 Reply with the closest option letter only."}
+{"id": "S11-086", "prompt": "最短延时2904ps，周期680ps。最少需要几个完整周期？ A)7 B)5 C)4 D)2 Reply with the closest option letter only."}
+{"id": "S11-087", "prompt": "0ns激活，最后写数据在14ns结束。tRAS=63ns，tWR=12ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)63 B)45 C)69 D)87 Reply with the closest option letter only."}
+{"id": "S11-088", "prompt": "总线2100 MT/s，每次32个数据位，有效利用率10%。有效吞吐量(十进制GB/s)？ A)0.798 B)0.63 C)0.714 D)0.84 Reply with the closest option letter only."}
+{"id": "S11-089", "prompt": "最短延时7910ps，周期450ps。最少需要几个完整周期？ A)14 B)18 C)20 D)22 Reply with the closest option letter only."}
+{"id": "S11-090", "prompt": "0ns激活，最后写数据在59ns结束。tRAS=71ns，tWR=17ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)76 B)108 C)52 D)92 Reply with the closest option letter only."}
+{"id": "S11-091", "prompt": "总线3800 MT/s，每次176个数据位，有效利用率49%。有效吞吐量(十进制GB/s)？ A)45.0604 B)36.8676 C)43.0122 D)40.964 Reply with the closest option letter only."}
+{"id": "S11-092", "prompt": "最短延时4707ps，周期180ps。最少需要几个完整周期？ A)27 B)36 C)24 D)39 Reply with the closest option letter only."}
+{"id": "S11-093", "prompt": "0ns激活，最后写数据在51ns结束。tRAS=67ns，tWR=10ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)74 B)67 C)81 D)53 Reply with the closest option letter only."}
+{"id": "S11-094", "prompt": "总线9200 MT/s，每次96个数据位，有效利用率11%。有效吞吐量(十进制GB/s)？ A)24.288 B)12.144 C)11.5368 D)10.3224 Reply with the closest option letter only."}
+{"id": "S11-095", "prompt": "最短延时5911ps，周期320ps。最少需要几个完整周期？ A)27 B)17 C)25 D)19 Reply with the closest option letter only."}
+{"id": "S11-096", "prompt": "0ns激活，最后写数据在47ns结束。tRAS=22ns，tWR=24ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)71 B)99 C)85 D)92 Reply with the closest option letter only."}
+{"id": "S11-097", "prompt": "总线7000 MT/s，每次96个数据位，有效利用率63%。有效吞吐量(十进制GB/s)？ A)58.212 B)55.566 C)63.504 D)52.92 Reply with the closest option letter only."}
+{"id": "S11-098", "prompt": "最短延时7224ps，周期200ps。最少需要几个完整周期？ A)37 B)49 C)29 D)25 Reply with the closest option letter only."}
+{"id": "S11-099", "prompt": "0ns激活，最后写数据在74ns结束。tRAS=19ns，tWR=7ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)81 B)105 C)113 D)57 Reply with the closest option letter only."}
+{"id": "S11-100", "prompt": "总线4100 MT/s，每次176个数据位，有效利用率73%。有效吞吐量(十进制GB/s)？ A)65.846 B)98.769 C)49.3845 D)131.692 Reply with the closest option letter only."}
+{"id": "S11-101", "prompt": "最短延时4924ps，周期960ps。最少需要几个完整周期？ A)8 B)7 C)6 D)5 Reply with the closest option letter only."}
+{"id": "S11-102", "prompt": "0ns激活，最后写数据在81ns结束。tRAS=24ns，tWR=7ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)124 B)88 C)97 D)79 Reply with the closest option letter only."}
+{"id": "S11-103", "prompt": "总线6600 MT/s，每次96个数据位，有效利用率63%。有效吞吐量(十进制GB/s)？ A)42.4116 B)49.896 C)44.9064 D)99.792 Reply with the closest option letter only."}
+{"id": "S11-104", "prompt": "最短延时3412ps，周期830ps。最少需要几个完整周期？ A)5 B)8 C)3 D)2 Reply with the closest option letter only."}
+{"id": "S11-105", "prompt": "0ns激活，最后写数据在37ns结束。tRAS=77ns，tWR=13ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)53 B)77 C)61 D)85 Reply with the closest option letter only."}
+{"id": "S11-106", "prompt": "总线2600 MT/s，每次48个数据位，有效利用率56%。有效吞吐量(十进制GB/s)？ A)4.368 B)7.8624 C)10.4832 D)8.736 Reply with the closest option letter only."}
+{"id": "S11-107", "prompt": "最短延时2425ps，周期920ps。最少需要几个完整周期？ A)3 B)4 C)7 D)2 Reply with the closest option letter only."}
+{"id": "S11-108", "prompt": "0ns激活，最后写数据在52ns结束。tRAS=65ns，tWR=17ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)69 B)90 C)48 D)76 Reply with the closest option letter only."}
+{"id": "S11-109", "prompt": "总线2500 MT/s，每次104个数据位，有效利用率34%。有效吞吐量(十进制GB/s)？ A)9.945 B)12.155 C)10.4975 D)11.05 Reply with the closest option letter only."}
+{"id": "S11-110", "prompt": "最短延时5919ps，周期230ps。最少需要几个完整周期？ A)38 B)26 C)17 D)29 Reply with the closest option letter only."}
+{"id": "S11-111", "prompt": "0ns激活，最后写数据在85ns结束。tRAS=24ns，tWR=10ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)75 B)135 C)105 D)95 Reply with the closest option letter only."}
+{"id": "S11-112", "prompt": "总线5200 MT/s，每次112个数据位，有效利用率67%。有效吞吐量(十进制GB/s)？ A)46.3372 B)41.4596 C)48.776 D)51.2148 Reply with the closest option letter only."}
+{"id": "S11-113", "prompt": "最短延时7205ps，周期710ps。最少需要几个完整周期？ A)14 B)12 C)11 D)13 Reply with the closest option letter only."}
+{"id": "S11-114", "prompt": "0ns激活，最后写数据在59ns结束。tRAS=21ns，tWR=20ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)71 B)87 C)103 D)79 Reply with the closest option letter only."}
+{"id": "S11-115", "prompt": "总线4600 MT/s，每次40个数据位，有效利用率30%。有效吞吐量(十进制GB/s)？ A)5.865 B)6.9 C)7.245 D)6.555 Reply with the closest option letter only."}
+{"id": "S11-116", "prompt": "最短延时6404ps，周期170ps。最少需要几个完整周期？ A)26 B)42 C)34 D)38 Reply with the closest option letter only."}
+{"id": "S11-117", "prompt": "0ns激活，最后写数据在75ns结束。tRAS=73ns，tWR=7ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)106 B)98 C)82 D)66 Reply with the closest option letter only."}
+{"id": "S11-118", "prompt": "总线2800 MT/s，每次216个数据位，有效利用率82%。有效吞吐量(十进制GB/s)？ A)65.0916 B)68.1912 C)46.494 D)61.992 Reply with the closest option letter only."}
+{"id": "S11-119", "prompt": "最短延时5004ps，周期460ps。最少需要几个完整周期？ A)9 B)12 C)11 D)8 Reply with the closest option letter only."}
+{"id": "S11-120", "prompt": "0ns激活，最后写数据在12ns结束。tRAS=76ns，tWR=12ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)100 B)68 C)60 D)76 Reply with the closest option letter only."}
+{"id": "S11-121", "prompt": "总线2200 MT/s，每次168个数据位，有效利用率17%。有效吞吐量(十进制GB/s)？ A)8.2467 B)7.854 C)7.4613 D)3.927 Reply with the closest option letter only."}
+{"id": "S11-122", "prompt": "最短延时5908ps，周期300ps。最少需要几个完整周期？ A)26 B)20 C)14 D)18 Reply with the closest option letter only."}
+{"id": "S11-123", "prompt": "0ns激活，最后写数据在10ns结束。tRAS=72ns，tWR=6ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)93 B)72 C)86 D)79 Reply with the closest option letter only."}
+{"id": "S11-124", "prompt": "总线7700 MT/s，每次120个数据位，有效利用率29%。有效吞吐量(十进制GB/s)？ A)25.1212 B)30.1455 C)50.2425 D)33.495 Reply with the closest option letter only."}
+{"id": "S11-125", "prompt": "最短延时2025ps，周期780ps。最少需要几个完整周期？ A)5 B)3 C)2 D)6 Reply with the closest option letter only."}
+{"id": "S11-126", "prompt": "0ns激活，最后写数据在39ns结束。tRAS=48ns，tWR=8ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)58 B)38 C)33 D)48 Reply with the closest option letter only."}
+{"id": "S11-127", "prompt": "总线3500 MT/s，每次120个数据位，有效利用率19%。有效吞吐量(十进制GB/s)？ A)10.9725 B)9.975 C)10.4738 D)7.48125 Reply with the closest option letter only."}
+{"id": "S11-128", "prompt": "最短延时6304ps，周期530ps。最少需要几个完整周期？ A)11 B)10 C)12 D)15 Reply with the closest option letter only."}
+{"id": "S11-129", "prompt": "0ns激活，最后写数据在17ns结束。tRAS=43ns，tWR=16ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)43 B)35 C)55 D)51 Reply with the closest option letter only."}
+{"id": "S11-130", "prompt": "总线2800 MT/s，每次208个数据位，有效利用率38%。有效吞吐量(十进制GB/s)？ A)33.1968 B)27.664 C)29.0472 D)30.4304 Reply with the closest option letter only."}
+{"id": "S11-131", "prompt": "最短延时8426ps，周期190ps。最少需要几个完整周期？ A)45 B)33 C)57 D)41 Reply with the closest option letter only."}
+{"id": "S11-132", "prompt": "0ns激活，最后写数据在44ns结束。tRAS=66ns，tWR=9ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)80 B)87 C)45 D)66 Reply with the closest option letter only."}
+{"id": "S11-133", "prompt": "总线9700 MT/s，每次56个数据位，有效利用率48%。有效吞吐量(十进制GB/s)？ A)24.444 B)27.7032 C)35.8512 D)32.592 Reply with the closest option letter only."}
+{"id": "S11-134", "prompt": "最短延时3415ps，周期530ps。最少需要几个完整周期？ A)4 B)7 C)10 D)5 Reply with the closest option letter only."}
+{"id": "S11-135", "prompt": "0ns激活，最后写数据在42ns结束。tRAS=29ns，tWR=24ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)59 B)66 C)87 D)45 Reply with the closest option letter only."}
+{"id": "S11-136", "prompt": "总线9500 MT/s，每次200个数据位，有效利用率16%。有效吞吐量(十进制GB/s)？ A)42 B)38 C)26 D)54 Reply with the closest option letter only."}
+{"id": "S11-137", "prompt": "最短延时7608ps，周期680ps。最少需要几个完整周期？ A)12 B)9 C)11 D)13 Reply with the closest option letter only."}
+{"id": "S11-138", "prompt": "0ns激活，最后写数据在64ns结束。tRAS=83ns，tWR=13ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)83 B)115 C)67 D)59 Reply with the closest option letter only."}
+{"id": "S11-139", "prompt": "总线6800 MT/s，每次48个数据位，有效利用率30%。有效吞吐量(十进制GB/s)？ A)18.36 B)10.404 C)12.852 D)12.24 Reply with the closest option letter only."}
+{"id": "S11-140", "prompt": "最短延时6016ps，周期820ps。最少需要几个完整周期？ A)5 B)8 C)12 D)7 Reply with the closest option letter only."}
+{"id": "S11-141", "prompt": "0ns激活，最后写数据在89ns结束。tRAS=30ns，tWR=8ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)77 B)127 C)137 D)97 Reply with the closest option letter only."}
+{"id": "S11-142", "prompt": "总线4400 MT/s，每次88个数据位，有效利用率59%。有效吞吐量(十进制GB/s)？ A)14.278 B)28.556 C)34.2672 D)21.417 Reply with the closest option letter only."}
+{"id": "S11-143", "prompt": "最短延时8223ps，周期870ps。最少需要几个完整周期？ A)14 B)9 C)12 D)10 Reply with the closest option letter only."}
+{"id": "S11-144", "prompt": "0ns激活，最后写数据在65ns结束。tRAS=91ns，tWR=9ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)109 B)64 C)73 D)91 Reply with the closest option letter only."}
+{"id": "S11-145", "prompt": "总线8100 MT/s，每次80个数据位，有效利用率49%。有效吞吐量(十进制GB/s)？ A)79.38 B)39.69 C)47.628 D)33.7365 Reply with the closest option letter only."}
+{"id": "S11-146", "prompt": "最短延时4617ps，周期610ps。最少需要几个完整周期？ A)12 B)9 C)8 D)5 Reply with the closest option letter only."}
+{"id": "S11-147", "prompt": "0ns激活，最后写数据在36ns结束。tRAS=31ns，tWR=21ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)63 B)75 C)51 D)57 Reply with the closest option letter only."}
+{"id": "S11-148", "prompt": "总线2200 MT/s，每次64个数据位，有效利用率61%。有效吞吐量(十进制GB/s)？ A)9.6624 B)16.104 C)10.736 D)9.1256 Reply with the closest option letter only."}
+{"id": "S11-149", "prompt": "最短延时7608ps，周期550ps。最少需要几个完整周期？ A)17 B)11 C)12 D)14 Reply with the closest option letter only."}
+{"id": "S11-150", "prompt": "0ns激活，最后写数据在53ns结束。tRAS=42ns，tWR=20ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)73 B)87 C)66 D)80 Reply with the closest option letter only."}
+{"id": "S11-151", "prompt": "总线3900 MT/s，每次168个数据位，有效利用率34%。有效吞吐量(十进制GB/s)？ A)25.0614 B)20.8845 C)23.6691 D)27.846 Reply with the closest option letter only."}
+{"id": "S11-152", "prompt": "最短延时4213ps，周期810ps。最少需要几个完整周期？ A)6 B)10 C)3 D)7 Reply with the closest option letter only."}
+{"id": "S11-153", "prompt": "0ns激活，最后写数据在25ns结束。tRAS=51ns，tWR=4ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)61 B)36 C)71 D)51 Reply with the closest option letter only."}
+{"id": "S11-154", "prompt": "总线3700 MT/s，每次88个数据位，有效利用率30%。有效吞吐量(十进制GB/s)？ A)12.21 B)13.431 C)11.5995 D)18.315 Reply with the closest option letter only."}
+{"id": "S11-155", "prompt": "最短延时4209ps，周期840ps。最少需要几个完整周期？ A)3 B)9 C)7 D)6 Reply with the closest option letter only."}
+{"id": "S11-156", "prompt": "0ns激活，最后写数据在88ns结束。tRAS=68ns，tWR=5ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)75 B)120 C)93 D)102 Reply with the closest option letter only."}
+{"id": "S11-157", "prompt": "总线7500 MT/s，每次128个数据位，有效利用率51%。有效吞吐量(十进制GB/s)？ A)61.2 B)45.9 C)30.6 D)91.8 Reply with the closest option letter only."}
+{"id": "S11-158", "prompt": "最短延时6205ps，周期590ps。最少需要几个完整周期？ A)11 B)12 C)10 D)9 Reply with the closest option letter only."}
+{"id": "S11-159", "prompt": "0ns激活，最后写数据在49ns结束。tRAS=44ns，tWR=17ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)80 B)73 C)87 D)66 Reply with the closest option letter only."}
+{"id": "S11-160", "prompt": "总线8800 MT/s，每次80个数据位，有效利用率81%。有效吞吐量(十进制GB/s)？ A)67.716 B)60.588 C)64.152 D)71.28 Reply with the closest option letter only."}
+{"id": "S11-161", "prompt": "最短延时4723ps，周期490ps。最少需要几个完整周期？ A)13 B)14 C)7 D)10 Reply with the closest option letter only."}
+{"id": "S11-162", "prompt": "0ns激活，最后写数据在26ns结束。tRAS=48ns，tWR=10ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)38 B)63 C)48 D)33 Reply with the closest option letter only."}
+{"id": "S11-163", "prompt": "总线3200 MT/s，每次168个数据位，有效利用率63%。有效吞吐量(十进制GB/s)？ A)35.9856 B)42.336 C)31.752 D)46.5696 Reply with the closest option letter only."}
+{"id": "S11-164", "prompt": "最短延时8920ps，周期230ps。最少需要几个完整周期？ A)31 B)55 C)51 D)39 Reply with the closest option letter only."}
+{"id": "S11-165", "prompt": "0ns激活，最后写数据在52ns结束。tRAS=24ns，tWR=11ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)63 B)51 C)75 D)69 Reply with the closest option letter only."}
+{"id": "S11-166", "prompt": "总线8400 MT/s，每次176个数据位，有效利用率28%。有效吞吐量(十进制GB/s)？ A)51.744 B)25.872 C)77.616 D)56.9184 Reply with the closest option letter only."}
+{"id": "S11-167", "prompt": "最短延时1517ps，周期870ps。最少需要几个完整周期？ A)1 B)5 C)3 D)2 Reply with the closest option letter only."}
+{"id": "S11-168", "prompt": "0ns激活，最后写数据在56ns结束。tRAS=66ns，tWR=17ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)59 B)52 C)101 D)73 Reply with the closest option letter only."}
+{"id": "S11-169", "prompt": "总线4200 MT/s，每次144个数据位，有效利用率32%。有效吞吐量(十进制GB/s)？ A)20.5632 B)18.144 C)21.7728 D)24.192 Reply with the closest option letter only."}
+{"id": "S11-170", "prompt": "最短延时7214ps，周期470ps。最少需要几个完整周期？ A)18 B)22 C)16 D)10 Reply with the closest option letter only."}
+{"id": "S11-171", "prompt": "0ns激活，最后写数据在63ns结束。tRAS=22ns，tWR=13ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)68 B)76 C)60 D)108 Reply with the closest option letter only."}
+{"id": "S11-172", "prompt": "总线5200 MT/s，每次216个数据位，有效利用率75%。有效吞吐量(十进制GB/s)？ A)105.3 B)126.36 C)115.83 D)210.6 Reply with the closest option letter only."}
+{"id": "S11-173", "prompt": "最短延时7104ps，周期200ps。最少需要几个完整周期？ A)32 B)36 C)52 D)44 Reply with the closest option letter only."}
+{"id": "S11-174", "prompt": "0ns激活，最后写数据在32ns结束。tRAS=23ns，tWR=14ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)31 B)36 C)41 D)46 Reply with the closest option letter only."}
+{"id": "S11-175", "prompt": "总线1900 MT/s，每次192个数据位，有效利用率20%。有效吞吐量(十进制GB/s)？ A)4.56 B)8.664 C)9.12 D)6.84 Reply with the closest option letter only."}
+{"id": "S11-176", "prompt": "最短延时4810ps，周期900ps。最少需要几个完整周期？ A)7 B)3 C)6 D)5 Reply with the closest option letter only."}
+{"id": "S11-177", "prompt": "0ns激活，最后写数据在22ns结束。tRAS=72ns，tWR=8ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)72 B)100 C)93 D)65 Reply with the closest option letter only."}
+{"id": "S11-178", "prompt": "总线4200 MT/s，每次168个数据位，有效利用率80%。有效吞吐量(十进制GB/s)？ A)67.032 B)70.56 C)77.616 D)52.92 Reply with the closest option letter only."}
+{"id": "S11-179", "prompt": "最短延时8713ps，周期430ps。最少需要几个完整周期？ A)27 B)19 C)21 D)15 Reply with the closest option letter only."}
+{"id": "S11-180", "prompt": "0ns激活，最后写数据在19ns结束。tRAS=82ns，tWR=23ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)82 B)98 C)106 D)114 Reply with the closest option letter only."}
+{"id": "S11-181", "prompt": "总线3700 MT/s，每次208个数据位，有效利用率61%。有效吞吐量(十进制GB/s)？ A)58.682 B)55.7479 C)64.5502 D)88.023 Reply with the closest option letter only."}
+{"id": "S11-182", "prompt": "最短延时5816ps，周期830ps。最少需要几个完整周期？ A)8 B)7 C)5 D)12 Reply with the closest option letter only."}
+{"id": "S11-183", "prompt": "0ns激活，最后写数据在67ns结束。tRAS=32ns，tWR=10ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)77 B)85 C)61 D)69 Reply with the closest option letter only."}
+{"id": "S11-184", "prompt": "总线4400 MT/s，每次80个数据位，有效利用率66%。有效吞吐量(十进制GB/s)？ A)29.04 B)34.848 C)14.52 D)24.684 Reply with the closest option letter only."}
+{"id": "S11-185", "prompt": "最短延时1314ps，周期350ps。最少需要几个完整周期？ A)5 B)4 C)7 D)1 Reply with the closest option letter only."}
+{"id": "S11-186", "prompt": "0ns激活，最后写数据在51ns结束。tRAS=63ns，tWR=25ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)92 B)60 C)76 D)84 Reply with the closest option letter only."}
+{"id": "S11-187", "prompt": "总线4500 MT/s，每次88个数据位，有效利用率50%。有效吞吐量(十进制GB/s)？ A)18.5625 B)25.9875 C)24.75 D)27.225 Reply with the closest option letter only."}
+{"id": "S11-188", "prompt": "最短延时5311ps，周期800ps。最少需要几个完整周期？ A)9 B)4 C)7 D)6 Reply with the closest option letter only."}
+{"id": "S11-189", "prompt": "0ns激活，最后写数据在71ns结束。tRAS=73ns，tWR=19ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)108 B)90 C)117 D)81 Reply with the closest option letter only."}
+{"id": "S11-190", "prompt": "总线3600 MT/s，每次88个数据位，有效利用率41%。有效吞吐量(十进制GB/s)？ A)15.4242 B)32.472 C)16.236 D)24.354 Reply with the closest option letter only."}
+{"id": "S11-191", "prompt": "最短延时2924ps，周期490ps。最少需要几个完整周期？ A)6 B)8 C)3 D)10 Reply with the closest option letter only."}
+{"id": "S11-192", "prompt": "0ns激活，最后写数据在79ns结束。tRAS=74ns，tWR=11ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)108 B)90 C)81 D)117 Reply with the closest option letter only."}
+{"id": "S11-193", "prompt": "总线2200 MT/s，每次32个数据位，有效利用率80%。有效吞吐量(十进制GB/s)？ A)3.52 B)6.336 C)7.04 D)10.56 Reply with the closest option letter only."}
+{"id": "S11-194", "prompt": "最短延时4622ps，周期160ps。最少需要几个完整周期？ A)20 B)29 C)32 D)38 Reply with the closest option letter only."}
+{"id": "S11-195", "prompt": "0ns激活，最后写数据在59ns结束。tRAS=29ns，tWR=28ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)105 B)87 C)69 D)114 Reply with the closest option letter only."}
+{"id": "S11-196", "prompt": "总线5500 MT/s，每次120个数据位，有效利用率85%。有效吞吐量(十进制GB/s)？ A)70.125 B)63.1125 C)105.188 D)73.6313 Reply with the closest option letter only."}
+{"id": "S11-197", "prompt": "最短延时2321ps，周期240ps。最少需要几个完整周期？ A)12 B)10 C)11 D)14 Reply with the closest option letter only."}
+{"id": "S11-198", "prompt": "0ns激活，最后写数据在70ns结束。tRAS=25ns，tWR=26ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)76 B)136 C)96 D)66 Reply with the closest option letter only."}
+{"id": "S11-199", "prompt": "总线7200 MT/s，每次144个数据位，有效利用率30%。有效吞吐量(十进制GB/s)？ A)33.048 B)38.88 C)36.936 D)40.824 Reply with the closest option letter only."}
+{"id": "S11-200", "prompt": "最短延时7617ps，周期230ps。最少需要几个完整周期？ A)40 B)46 C)34 D)37 Reply with the closest option letter only."}
+{"id": "S11-201", "prompt": "0ns激活，最后写数据在28ns结束。tRAS=46ns，tWR=16ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)66 B)36 C)31 D)46 Reply with the closest option letter only."}
+{"id": "S11-202", "prompt": "总线9700 MT/s，每次72个数据位，有效利用率59%。有效吞吐量(十进制GB/s)？ A)54.0823 B)46.3563 C)25.7535 D)51.507 Reply with the closest option letter only."}
+{"id": "S11-203", "prompt": "最短延时8508ps，周期790ps。最少需要几个完整周期？ A)8 B)14 C)13 D)11 Reply with the closest option letter only."}
+{"id": "S11-204", "prompt": "0ns激活，最后写数据在28ns结束。tRAS=75ns，tWR=5ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)99 B)51 C)67 D)75 Reply with the closest option letter only."}
+{"id": "S11-205", "prompt": "总线3700 MT/s，每次32个数据位，有效利用率70%。有效吞吐量(十进制GB/s)？ A)8.806 B)12.432 C)5.18 D)10.36 Reply with the closest option letter only."}
+{"id": "S11-206", "prompt": "最短延时8223ps，周期360ps。最少需要几个完整周期？ A)19 B)31 C)23 D)27 Reply with the closest option letter only."}
+{"id": "S11-207", "prompt": "0ns激活，最后写数据在76ns结束。tRAS=37ns，tWR=19ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)65 B)115 C)95 D)105 Reply with the closest option letter only."}
+{"id": "S11-208", "prompt": "总线4800 MT/s，每次128个数据位，有效利用率39%。有效吞吐量(十进制GB/s)？ A)32.9472 B)29.952 C)59.904 D)44.928 Reply with the closest option letter only."}
+{"id": "S11-209", "prompt": "最短延时4112ps，周期820ps。最少需要几个完整周期？ A)4 B)8 C)10 D)6 Reply with the closest option letter only."}
+{"id": "S11-210", "prompt": "0ns激活，最后写数据在64ns结束。tRAS=75ns，tWR=15ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)111 B)79 C)63 D)87 Reply with the closest option letter only."}
+{"id": "S11-211", "prompt": "总线2800 MT/s，每次216个数据位，有效利用率16%。有效吞吐量(十进制GB/s)？ A)14.5152 B)9.072 C)10.8864 D)12.096 Reply with the closest option letter only."}
+{"id": "S11-212", "prompt": "最短延时4624ps，周期620ps。最少需要几个完整周期？ A)8 B)11 C)10 D)9 Reply with the closest option letter only."}
+{"id": "S11-213", "prompt": "0ns激活，最后写数据在80ns结束。tRAS=34ns，tWR=7ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)96 B)69 C)87 D)123 Reply with the closest option letter only."}
+{"id": "S11-214", "prompt": "总线9300 MT/s，每次56个数据位，有效利用率80%。有效吞吐量(十进制GB/s)？ A)49.476 B)57.288 C)78.12 D)52.08 Reply with the closest option letter only."}
+{"id": "S11-215", "prompt": "最短延时8022ps，周期480ps。最少需要几个完整周期？ A)11 B)25 C)13 D)17 Reply with the closest option letter only."}
+{"id": "S11-216", "prompt": "0ns激活，最后写数据在62ns结束。tRAS=63ns，tWR=25ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)69 B)78 C)87 D)123 Reply with the closest option letter only."}
+{"id": "S11-217", "prompt": "总线9700 MT/s，每次32个数据位，有效利用率21%。有效吞吐量(十进制GB/s)？ A)16.296 B)8.148 C)6.111 D)7.7406 Reply with the closest option letter only."}
+{"id": "S11-218", "prompt": "最短延时2106ps，周期520ps。最少需要几个完整周期？ A)2 B)9 C)3 D)5 Reply with the closest option letter only."}
+{"id": "S11-219", "prompt": "0ns激活，最后写数据在13ns结束。tRAS=94ns，tWR=11ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)94 B)130 C)67 D)85 Reply with the closest option letter only."}
+{"id": "S11-220", "prompt": "总线6200 MT/s，每次144个数据位，有效利用率62%。有效吞吐量(十进制GB/s)？ A)72.6516 B)103.788 C)69.192 D)51.894 Reply with the closest option letter only."}
+{"id": "S11-221", "prompt": "最短延时7313ps，周期710ps。最少需要几个完整周期？ A)9 B)10 C)8 D)11 Reply with the closest option letter only."}
+{"id": "S11-222", "prompt": "0ns激活，最后写数据在54ns结束。tRAS=59ns，tWR=12ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)59 B)66 C)80 D)52 Reply with the closest option letter only."}
+{"id": "S11-223", "prompt": "总线6900 MT/s，每次200个数据位，有效利用率18%。有效吞吐量(十进制GB/s)？ A)31.05 B)27.945 C)46.575 D)34.155 Reply with the closest option letter only."}
+{"id": "S11-224", "prompt": "最短延时7408ps，周期310ps。最少需要几个完整周期？ A)26 B)22 C)28 D)24 Reply with the closest option letter only."}
+{"id": "S11-225", "prompt": "0ns激活，最后写数据在41ns结束。tRAS=63ns，tWR=24ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)83 B)71 C)53 D)65 Reply with the closest option letter only."}
+{"id": "S11-226", "prompt": "总线8400 MT/s，每次80个数据位，有效利用率57%。有效吞吐量(十进制GB/s)？ A)40.698 B)95.76 C)52.668 D)47.88 Reply with the closest option letter only."}
+{"id": "S11-227", "prompt": "最短延时6620ps，周期750ps。最少需要几个完整周期？ A)9 B)10 C)11 D)7 Reply with the closest option letter only."}
+{"id": "S11-228", "prompt": "0ns激活，最后写数据在79ns结束。tRAS=42ns，tWR=18ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)87 B)97 C)77 D)137 Reply with the closest option letter only."}
+{"id": "S11-229", "prompt": "总线8500 MT/s，每次176个数据位，有效利用率67%。有效吞吐量(十进制GB/s)？ A)106.496 B)62.645 C)125.29 D)112.761 Reply with the closest option letter only."}
+{"id": "S11-230", "prompt": "最短延时6821ps，周期680ps。最少需要几个完整周期？ A)14 B)13 C)9 D)11 Reply with the closest option letter only."}
+{"id": "S11-231", "prompt": "0ns激活，最后写数据在43ns结束。tRAS=49ns，tWR=6ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)34 B)69 C)59 D)49 Reply with the closest option letter only."}
+{"id": "S11-232", "prompt": "总线4400 MT/s，每次72个数据位，有效利用率42%。有效吞吐量(十进制GB/s)？ A)33.264 B)16.632 C)14.9688 D)14.1372 Reply with the closest option letter only."}
+{"id": "S11-233", "prompt": "最短延时1013ps，周期410ps。最少需要几个完整周期？ A)5 B)7 C)3 D)4 Reply with the closest option letter only."}
+{"id": "S11-234", "prompt": "0ns激活，最后写数据在74ns结束。tRAS=86ns，tWR=9ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)95 B)104 C)86 D)122 Reply with the closest option letter only."}
+{"id": "S11-235", "prompt": "总线7000 MT/s，每次56个数据位，有效利用率29%。有效吞吐量(十进制GB/s)？ A)12.0785 B)14.21 C)21.315 D)17.052 Reply with the closest option letter only."}
+{"id": "S11-236", "prompt": "最短延时7121ps，周期860ps。最少需要几个完整周期？ A)13 B)9 C)6 D)12 Reply with the closest option letter only."}
+{"id": "S11-237", "prompt": "0ns激活，最后写数据在13ns结束。tRAS=38ns，tWR=10ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)42 B)38 C)46 D)54 Reply with the closest option letter only."}
+{"id": "S11-238", "prompt": "总线4700 MT/s，每次200个数据位，有效利用率13%。有效吞吐量(十进制GB/s)？ A)11.4563 B)18.33 C)15.275 D)13.7475 Reply with the closest option letter only."}
+{"id": "S11-239", "prompt": "最短延时2407ps，周期350ps。最少需要几个完整周期？ A)8 B)6 C)7 D)4 Reply with the closest option letter only."}
+{"id": "S11-240", "prompt": "0ns激活，最后写数据在31ns结束。tRAS=61ns，tWR=15ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)79 B)73 C)61 D)67 Reply with the closest option letter only."}
+{"id": "S11-241", "prompt": "总线8500 MT/s，每次72个数据位，有效利用率79%。有效吞吐量(十进制GB/s)？ A)66.4785 B)90.6525 C)54.3915 D)60.435 Reply with the closest option letter only."}
+{"id": "S11-242", "prompt": "最短延时7906ps，周期460ps。最少需要几个完整周期？ A)26 B)20 C)18 D)12 Reply with the closest option letter only."}
+{"id": "S11-243", "prompt": "0ns激活，最后写数据在35ns结束。tRAS=26ns，tWR=27ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)86 B)68 C)74 D)62 Reply with the closest option letter only."}
+{"id": "S11-244", "prompt": "总线3200 MT/s，每次184个数据位，有效利用率42%。有效吞吐量(十进制GB/s)？ A)15.456 B)26.2752 C)30.912 D)32.4576 Reply with the closest option letter only."}
+{"id": "S11-245", "prompt": "最短延时8723ps，周期310ps。最少需要几个完整周期？ A)26 B)29 C)20 D)41 Reply with the closest option letter only."}
+{"id": "S11-246", "prompt": "0ns激活，最后写数据在56ns结束。tRAS=90ns，tWR=22ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)108 B)90 C)81 D)126 Reply with the closest option letter only."}
+{"id": "S11-247", "prompt": "总线3000 MT/s，每次48个数据位，有效利用率20%。有效吞吐量(十进制GB/s)？ A)3.6 B)2.7 C)3.96 D)3.24 Reply with the closest option letter only."}
+{"id": "S11-248", "prompt": "最短延时4211ps，周期340ps。最少需要几个完整周期？ A)13 B)16 C)15 D)10 Reply with the closest option letter only."}
+{"id": "S11-249", "prompt": "0ns激活，最后写数据在68ns结束。tRAS=43ns，tWR=7ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)75 B)107 C)83 D)51 Reply with the closest option letter only."}
+{"id": "S11-250", "prompt": "总线4000 MT/s，每次208个数据位，有效利用率72%。有效吞吐量(十进制GB/s)？ A)67.392 B)112.32 C)74.88 D)78.624 Reply with the closest option letter only."}
+{"id": "S11-251", "prompt": "最短延时2209ps，周期950ps。最少需要几个完整周期？ A)1 B)3 C)7 D)2 Reply with the closest option letter only."}
+{"id": "S11-252", "prompt": "0ns激活，最后写数据在18ns结束。tRAS=79ns，tWR=17ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)63 B)79 C)87 D)55 Reply with the closest option letter only."}
+{"id": "S11-253", "prompt": "总线5600 MT/s，每次32个数据位，有效利用率46%。有效吞吐量(十进制GB/s)？ A)5.152 B)11.3344 C)9.7888 D)10.304 Reply with the closest option letter only."}
+{"id": "S11-254", "prompt": "最短延时2721ps，周期200ps。最少需要几个完整周期？ A)18 B)14 C)11 D)17 Reply with the closest option letter only."}
+{"id": "S11-255", "prompt": "0ns激活，最后写数据在48ns结束。tRAS=91ns，tWR=6ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)82 B)91 C)73 D)127 Reply with the closest option letter only."}
+{"id": "S11-256", "prompt": "总线4500 MT/s，每次184个数据位，有效利用率71%。有效吞吐量(十进制GB/s)？ A)88.182 B)77.1593 C)73.485 D)69.8107 Reply with the closest option letter only."}
+{"id": "S11-257", "prompt": "最短延时1521ps，周期780ps。最少需要几个完整周期？ A)2 B)6 C)1 D)5 Reply with the closest option letter only."}
+{"id": "S11-258", "prompt": "0ns激活，最后写数据在54ns结束。tRAS=49ns，tWR=19ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)87 B)52 C)94 D)73 Reply with the closest option letter only."}
+{"id": "S11-259", "prompt": "总线7400 MT/s，每次160个数据位，有效利用率70%。有效吞吐量(十进制GB/s)？ A)93.24 B)113.96 C)103.6 D)77.7 Reply with the closest option letter only."}
+{"id": "S11-260", "prompt": "最短延时7004ps，周期280ps。最少需要几个完整周期？ A)17 B)38 C)26 D)29 Reply with the closest option letter only."}
+{"id": "S11-261", "prompt": "0ns激活，最后写数据在36ns结束。tRAS=83ns，tWR=10ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)75 B)107 C)59 D)83 Reply with the closest option letter only."}
+{"id": "S11-262", "prompt": "总线3500 MT/s，每次224个数据位，有效利用率40%。有效吞吐量(十进制GB/s)？ A)19.6 B)43.12 C)58.8 D)39.2 Reply with the closest option letter only."}
+{"id": "S11-263", "prompt": "最短延时8213ps，周期850ps。最少需要几个完整周期？ A)11 B)10 C)13 D)14 Reply with the closest option letter only."}
+{"id": "S11-264", "prompt": "0ns激活，最后写数据在30ns结束。tRAS=75ns，tWR=26ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)83 B)75 C)107 D)59 Reply with the closest option letter only."}
+{"id": "S11-265", "prompt": "总线5200 MT/s，每次152个数据位，有效利用率76%。有效吞吐量(十进制GB/s)？ A)82.5968 B)112.632 C)75.088 D)71.3336 Reply with the closest option letter only."}
+{"id": "S11-266", "prompt": "最短延时7515ps，周期550ps。最少需要几个完整周期？ A)14 B)11 C)13 D)16 Reply with the closest option letter only."}
+{"id": "S11-267", "prompt": "0ns激活，最后写数据在63ns结束。tRAS=72ns，tWR=27ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)90 B)126 C)99 D)108 Reply with the closest option letter only."}
+{"id": "S11-268", "prompt": "总线4300 MT/s，每次120个数据位，有效利用率69%。有效吞吐量(十进制GB/s)？ A)44.505 B)53.406 C)48.9555 D)89.01 Reply with the closest option letter only."}
+{"id": "S11-269", "prompt": "最短延时6621ps，周期430ps。最少需要几个完整周期？ A)22 B)16 C)10 D)24 Reply with the closest option letter only."}
+{"id": "S11-270", "prompt": "0ns激活，最后写数据在60ns结束。tRAS=57ns，tWR=4ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)70 B)64 C)52 D)58 Reply with the closest option letter only."}
+{"id": "S11-271", "prompt": "总线7500 MT/s，每次152个数据位，有效利用率22%。有效吞吐量(十进制GB/s)？ A)47.025 B)31.35 C)32.9175 D)37.62 Reply with the closest option letter only."}
+{"id": "S11-272", "prompt": "最短延时5013ps，周期420ps。最少需要几个完整周期？ A)12 B)11 C)14 D)9 Reply with the closest option letter only."}
+{"id": "S11-273", "prompt": "0ns激活，最后写数据在56ns结束。tRAS=96ns，tWR=22ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)106 B)136 C)76 D)96 Reply with the closest option letter only."}
+{"id": "S11-274", "prompt": "总线4600 MT/s，每次48个数据位，有效利用率83%。有效吞吐量(十进制GB/s)？ A)27.4896 B)34.362 C)25.1988 D)22.908 Reply with the closest option letter only."}
+{"id": "S11-275", "prompt": "最短延时6314ps，周期430ps。最少需要几个完整周期？ A)15 B)11 C)17 D)23 Reply with the closest option letter only."}
+{"id": "S11-276", "prompt": "0ns激活，最后写数据在15ns结束。tRAS=81ns，tWR=22ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)57 B)81 C)97 D)89 Reply with the closest option letter only."}
+{"id": "S11-277", "prompt": "总线7200 MT/s，每次40个数据位，有效利用率14%。有效吞吐量(十进制GB/s)？ A)3.78 B)2.52 C)5.292 D)5.04 Reply with the closest option letter only."}
+{"id": "S11-278", "prompt": "最短延时1816ps，周期800ps。最少需要几个完整周期？ A)3 B)6 C)5 D)2 Reply with the closest option letter only."}
+{"id": "S11-279", "prompt": "0ns激活，最后写数据在34ns结束。tRAS=55ns，tWR=11ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)49 B)67 C)43 D)55 Reply with the closest option letter only."}
+{"id": "S11-280", "prompt": "总线2700 MT/s，每次136个数据位，有效利用率53%。有效吞吐量(十进制GB/s)？ A)26.7597 B)21.8943 C)29.1924 D)24.327 Reply with the closest option letter only."}
+{"id": "S11-281", "prompt": "最短延时2721ps，周期470ps。最少需要几个完整周期？ A)10 B)9 C)6 D)7 Reply with the closest option letter only."}
+{"id": "S11-282", "prompt": "0ns激活，最后写数据在34ns结束。tRAS=75ns，tWR=6ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)107 B)91 C)51 D)75 Reply with the closest option letter only."}
+{"id": "S11-283", "prompt": "总线8300 MT/s，每次80个数据位，有效利用率89%。有效吞吐量(十进制GB/s)？ A)73.87 B)110.805 C)88.644 D)81.257 Reply with the closest option letter only."}
+{"id": "S11-284", "prompt": "最短延时6324ps，周期480ps。最少需要几个完整周期？ A)16 B)18 C)14 D)11 Reply with the closest option letter only."}
+{"id": "S11-285", "prompt": "0ns激活，最后写数据在66ns结束。tRAS=40ns，tWR=9ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)51 B)83 C)59 D)75 Reply with the closest option letter only."}
+{"id": "S11-286", "prompt": "总线5700 MT/s，每次152个数据位，有效利用率51%。有效吞吐量(十进制GB/s)？ A)55.233 B)41.4247 C)60.7563 D)66.2796 Reply with the closest option letter only."}
+{"id": "S11-287", "prompt": "最短延时6824ps，周期160ps。最少需要几个完整周期？ A)47 B)51 C)43 D)59 Reply with the closest option letter only."}
+{"id": "S11-288", "prompt": "0ns激活，最后写数据在66ns结束。tRAS=53ns，tWR=4ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)56 B)91 C)70 D)77 Reply with the closest option letter only."}
+{"id": "S11-289", "prompt": "总线4800 MT/s，每次96个数据位，有效利用率81%。有效吞吐量(十进制GB/s)？ A)55.9872 B)46.656 C)34.992 D)48.9888 Reply with the closest option letter only."}
+{"id": "S11-290", "prompt": "最短延时6116ps，周期190ps。最少需要几个完整周期？ A)42 B)45 C)24 D)33 Reply with the closest option letter only."}
+{"id": "S11-291", "prompt": "0ns激活，最后写数据在86ns结束。tRAS=18ns，tWR=23ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)76 B)120 C)131 D)109 Reply with the closest option letter only."}
+{"id": "S11-292", "prompt": "总线5500 MT/s，每次56个数据位，有效利用率44%。有效吞吐量(十进制GB/s)？ A)14.399 B)16.093 C)16.94 D)8.47 Reply with the closest option letter only."}
+{"id": "S11-293", "prompt": "最短延时3015ps，周期560ps。最少需要几个完整周期？ A)10 B)5 C)6 D)8 Reply with the closest option letter only."}
+{"id": "S11-294", "prompt": "0ns激活，最后写数据在86ns结束。tRAS=92ns，tWR=15ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)71 B)81 C)131 D)101 Reply with the closest option letter only."}
+{"id": "S11-295", "prompt": "总线5300 MT/s，每次40个数据位，有效利用率31%。有效吞吐量(十进制GB/s)？ A)9.858 B)6.98275 C)8.215 D)12.3225 Reply with the closest option letter only."}
+{"id": "S11-296", "prompt": "最短延时5727ps，周期780ps。最少需要几个完整周期？ A)6 B)11 C)5 D)8 Reply with the closest option letter only."}
+{"id": "S11-297", "prompt": "0ns激活，最后写数据在14ns结束。tRAS=90ns，tWR=26ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)99 B)90 C)63 D)72 Reply with the closest option letter only."}
+{"id": "S11-298", "prompt": "总线3100 MT/s，每次152个数据位，有效利用率29%。有效吞吐量(十进制GB/s)？ A)34.162 B)15.3729 C)17.081 D)12.8107 Reply with the closest option letter only."}
+{"id": "S11-299", "prompt": "最短延时5604ps，周期490ps。最少需要几个完整周期？ A)10 B)16 C)12 D)11 Reply with the closest option letter only."}
+{"id": "S11-300", "prompt": "0ns激活，最后写数据在59ns结束。tRAS=21ns，tWR=18ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)77 B)69 C)109 D)53 Reply with the closest option letter only."}
+{"id": "S11-301", "prompt": "总线1900 MT/s，每次96个数据位，有效利用率39%。有效吞吐量(十进制GB/s)？ A)8.0028 B)6.669 C)9.7812 D)8.892 Reply with the closest option letter only."}
+{"id": "S11-302", "prompt": "最短延时8422ps，周期610ps。最少需要几个完整周期？ A)18 B)14 C)11 D)13 Reply with the closest option letter only."}
+{"id": "S11-303", "prompt": "0ns激活，最后写数据在54ns结束。tRAS=39ns，tWR=12ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)52 B)59 C)80 D)66 Reply with the closest option letter only."}
+{"id": "S11-304", "prompt": "总线9000 MT/s，每次168个数据位，有效利用率21%。有效吞吐量(十进制GB/s)？ A)39.69 B)19.845 C)35.721 D)33.7365 Reply with the closest option letter only."}
+{"id": "S11-305", "prompt": "最短延时4123ps，周期610ps。最少需要几个完整周期？ A)7 B)8 C)11 D)6 Reply with the closest option letter only."}
+{"id": "S11-306", "prompt": "0ns激活，最后写数据在63ns结束。tRAS=71ns，tWR=22ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)109 B)85 C)101 D)69 Reply with the closest option letter only."}
+{"id": "S11-307", "prompt": "总线6900 MT/s，每次184个数据位，有效利用率21%。有效吞吐量(十进制GB/s)？ A)24.9952 B)31.6606 C)33.327 D)28.3279 Reply with the closest option letter only."}
+{"id": "S11-308", "prompt": "最短延时6104ps，周期540ps。最少需要几个完整周期？ A)10 B)12 C)13 D)16 Reply with the closest option letter only."}
+{"id": "S11-309", "prompt": "0ns激活，最后写数据在60ns结束。tRAS=20ns，tWR=17ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)69 B)77 C)85 D)93 Reply with the closest option letter only."}
+{"id": "S11-310", "prompt": "总线4300 MT/s，每次32个数据位，有效利用率38%。有效吞吐量(十进制GB/s)？ A)9.804 B)6.536 C)5.5556 D)6.2092 Reply with the closest option letter only."}
+{"id": "S11-311", "prompt": "最短延时8213ps，周期360ps。最少需要几个完整周期？ A)23 B)25 C)17 D)31 Reply with the closest option letter only."}
+{"id": "S11-312", "prompt": "0ns激活，最后写数据在36ns结束。tRAS=26ns，tWR=21ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)69 B)45 C)57 D)63 Reply with the closest option letter only."}
+{"id": "S11-313", "prompt": "总线5000 MT/s，每次40个数据位，有效利用率84%。有效吞吐量(十进制GB/s)？ A)29 B)21 C)27 D)17 Reply with the closest option letter only."}
+{"id": "S11-314", "prompt": "最短延时5107ps，周期960ps。最少需要几个完整周期？ A)9 B)6 C)7 D)3 Reply with the closest option letter only."}
+{"id": "S11-315", "prompt": "0ns激活，最后写数据在50ns结束。tRAS=70ns，tWR=7ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)49 B)63 C)77 D)70 Reply with the closest option letter only."}
+{"id": "S11-316", "prompt": "总线5000 MT/s，每次88个数据位，有效利用率39%。有效吞吐量(十进制GB/s)？ A)42.9 B)21.45 C)10.725 D)22.5225 Reply with the closest option letter only."}
+{"id": "S11-317", "prompt": "最短延时6407ps，周期750ps。最少需要几个完整周期？ A)13 B)9 C)10 D)12 Reply with the closest option letter only."}
+{"id": "S11-318", "prompt": "0ns激活，最后写数据在62ns结束。tRAS=53ns，tWR=26ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)124 B)79 C)88 D)106 Reply with the closest option letter only."}
+{"id": "S11-319", "prompt": "总线8300 MT/s，每次112个数据位，有效利用率10%。有效吞吐量(十进制GB/s)？ A)17.43 B)12.782 C)9.877 D)11.62 Reply with the closest option letter only."}
+{"id": "S11-320", "prompt": "最短延时5508ps，周期350ps。最少需要几个完整周期？ A)16 B)20 C)12 D)24 Reply with the closest option letter only."}
+{"id": "S11-321", "prompt": "0ns激活，最后写数据在61ns结束。tRAS=91ns，tWR=13ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)127 B)64 C)118 D)91 Reply with the closest option letter only."}
+{"id": "S11-322", "prompt": "总线3400 MT/s，每次48个数据位，有效利用率55%。有效吞吐量(十进制GB/s)？ A)9.537 B)8.415 C)11.22 D)5.61 Reply with the closest option letter only."}
+{"id": "S11-323", "prompt": "最短延时5026ps，周期170ps。最少需要几个完整周期？ A)30 B)39 C)24 D)21 Reply with the closest option letter only."}
+{"id": "S11-324", "prompt": "0ns激活，最后写数据在77ns结束。tRAS=18ns，tWR=25ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)142 B)82 C)92 D)102 Reply with the closest option letter only."}
+{"id": "S11-325", "prompt": "总线6300 MT/s，每次80个数据位，有效利用率88%。有效吞吐量(十进制GB/s)？ A)27.72 B)49.896 C)66.528 D)55.44 Reply with the closest option letter only."}
+{"id": "S11-326", "prompt": "最短延时2627ps，周期490ps。最少需要几个完整周期？ A)6 B)4 C)8 D)3 Reply with the closest option letter only."}
+{"id": "S11-327", "prompt": "0ns激活，最后写数据在19ns结束。tRAS=55ns，tWR=23ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)55 B)37 C)49 D)43 Reply with the closest option letter only."}
+{"id": "S11-328", "prompt": "总线6700 MT/s，每次120个数据位，有效利用率46%。有效吞吐量(十进制GB/s)？ A)46.23 B)39.2955 C)92.46 D)55.476 Reply with the closest option letter only."}
+{"id": "S11-329", "prompt": "最短延时5617ps，周期810ps。最少需要几个完整周期？ A)10 B)5 C)4 D)7 Reply with the closest option letter only."}
+{"id": "S11-330", "prompt": "0ns激活，最后写数据在72ns结束。tRAS=18ns，tWR=4ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)76 B)84 C)92 D)52 Reply with the closest option letter only."}
+{"id": "S11-331", "prompt": "总线3800 MT/s，每次216个数据位，有效利用率56%。有效吞吐量(十进制GB/s)？ A)48.8376 B)57.456 C)114.912 D)51.7104 Reply with the closest option letter only."}
+{"id": "S11-332", "prompt": "最短延时8421ps，周期930ps。最少需要几个完整周期？ A)14 B)10 C)9 D)12 Reply with the closest option letter only."}
+{"id": "S11-333", "prompt": "0ns激活，最后写数据在72ns结束。tRAS=22ns，tWR=23ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)65 B)75 C)95 D)105 Reply with the closest option letter only."}
+{"id": "S11-334", "prompt": "总线9100 MT/s，每次72个数据位，有效利用率68%。有效吞吐量(十进制GB/s)？ A)55.692 B)41.769 C)52.9074 D)50.1228 Reply with the closest option letter only."}
+{"id": "S11-335", "prompt": "最短延时7223ps，周期830ps。最少需要几个完整周期？ A)9 B)11 C)6 D)10 Reply with the closest option letter only."}
+{"id": "S11-336", "prompt": "0ns激活，最后写数据在28ns结束。tRAS=48ns，tWR=23ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)46 B)66 C)51 D)56 Reply with the closest option letter only."}
+{"id": "S11-337", "prompt": "总线7300 MT/s，每次64个数据位，有效利用率40%。有效吞吐量(十进制GB/s)？ A)21.024 B)35.04 C)23.36 D)19.856 Reply with the closest option letter only."}
+{"id": "S11-338", "prompt": "最短延时6126ps，周期750ps。最少需要几个完整周期？ A)11 B)13 C)9 D)8 Reply with the closest option letter only."}
+{"id": "S11-339", "prompt": "0ns激活，最后写数据在55ns结束。tRAS=49ns，tWR=5ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)60 B)54 C)72 D)78 Reply with the closest option letter only."}
+{"id": "S11-340", "prompt": "总线5000 MT/s，每次224个数据位，有效利用率72%。有效吞吐量(十进制GB/s)？ A)100.8 B)105.84 C)50.4 D)85.68 Reply with the closest option letter only."}
+{"id": "S11-341", "prompt": "最短延时5011ps，周期600ps。最少需要几个完整周期？ A)11 B)8 C)9 D)10 Reply with the closest option letter only."}
+{"id": "S11-342", "prompt": "0ns激活，最后写数据在12ns结束。tRAS=83ns，tWR=4ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)83 B)115 C)75 D)99 Reply with the closest option letter only."}
+{"id": "S11-343", "prompt": "总线5200 MT/s，每次176个数据位，有效利用率17%。有效吞吐量(十进制GB/s)？ A)19.448 B)21.3928 C)18.4756 D)20.4204 Reply with the closest option letter only."}
+{"id": "S11-344", "prompt": "最短延时6109ps，周期220ps。最少需要几个完整周期？ A)28 B)34 C)22 D)25 Reply with the closest option letter only."}
+{"id": "S11-345", "prompt": "0ns激活，最后写数据在85ns结束。tRAS=56ns，tWR=10ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)85 B)95 C)75 D)125 Reply with the closest option letter only."}
+{"id": "S11-346", "prompt": "总线2900 MT/s，每次144个数据位，有效利用率15%。有效吞吐量(十进制GB/s)？ A)7.83 B)11.745 C)7.047 D)3.915 Reply with the closest option letter only."}
+{"id": "S11-347", "prompt": "最短延时8918ps，周期860ps。最少需要几个完整周期？ A)11 B)9 C)12 D)10 Reply with the closest option letter only."}
+{"id": "S11-348", "prompt": "0ns激活，最后写数据在52ns结束。tRAS=48ns，tWR=4ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)80 B)38 C)56 D)68 Reply with the closest option letter only."}
+{"id": "S11-349", "prompt": "总线6200 MT/s，每次168个数据位，有效利用率13%。有效吞吐量(十进制GB/s)？ A)12.6945 B)18.6186 C)16.926 D)16.0797 Reply with the closest option letter only."}
+{"id": "S11-350", "prompt": "最短延时4505ps，周期820ps。最少需要几个完整周期？ A)6 B)9 C)10 D)3 Reply with the closest option letter only."}
+{"id": "S11-351", "prompt": "0ns激活，最后写数据在82ns结束。tRAS=89ns，tWR=8ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)63 B)108 C)90 D)117 Reply with the closest option letter only."}
+{"id": "S11-352", "prompt": "总线7900 MT/s，每次96个数据位，有效利用率54%。有效吞吐量(十进制GB/s)？ A)102.384 B)38.394 C)48.6324 D)51.192 Reply with the closest option letter only."}
+{"id": "S11-353", "prompt": "最短延时2505ps，周期530ps。最少需要几个完整周期？ A)5 B)6 C)7 D)2 Reply with the closest option letter only."}
+{"id": "S11-354", "prompt": "0ns激活，最后写数据在61ns结束。tRAS=38ns，tWR=8ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)97 B)90 C)69 D)76 Reply with the closest option letter only."}
+{"id": "S11-355", "prompt": "总线5800 MT/s，每次64个数据位，有效利用率34%。有效吞吐量(十进制GB/s)？ A)15.776 B)16.5648 C)7.888 D)13.4096 Reply with the closest option letter only."}
+{"id": "S11-356", "prompt": "最短延时3724ps，周期580ps。最少需要几个完整周期？ A)4 B)6 C)9 D)7 Reply with the closest option letter only."}
+{"id": "S11-357", "prompt": "0ns激活，最后写数据在77ns结束。tRAS=22ns，tWR=17ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)94 B)103 C)67 D)130 Reply with the closest option letter only."}
+{"id": "S11-358", "prompt": "总线1800 MT/s，每次112个数据位，有效利用率85%。有效吞吐量(十进制GB/s)？ A)42.84 B)21.42 C)22.491 D)23.562 Reply with the closest option letter only."}
+{"id": "S11-359", "prompt": "最短延时2825ps，周期340ps。最少需要几个完整周期？ A)8 B)11 C)9 D)12 Reply with the closest option letter only."}
+{"id": "S11-360", "prompt": "0ns激活，最后写数据在51ns结束。tRAS=44ns，tWR=7ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)82 B)58 C)76 D)64 Reply with the closest option letter only."}
+{"id": "S11-361", "prompt": "总线7800 MT/s，每次32个数据位，有效利用率66%。有效吞吐量(十进制GB/s)？ A)41.184 B)21.6216 C)30.888 D)20.592 Reply with the closest option letter only."}
+{"id": "S11-362", "prompt": "最短延时5419ps，周期850ps。最少需要几个完整周期？ A)7 B)11 C)10 D)6 Reply with the closest option letter only."}
+{"id": "S11-363", "prompt": "0ns激活，最后写数据在51ns结束。tRAS=91ns，tWR=28ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)109 B)91 C)82 D)127 Reply with the closest option letter only."}
+{"id": "S11-364", "prompt": "总线3200 MT/s，每次48个数据位，有效利用率40%。有效吞吐量(十进制GB/s)？ A)15.36 B)7.68 C)8.448 D)9.216 Reply with the closest option letter only."}
+{"id": "S11-365", "prompt": "最短延时1321ps，周期410ps。最少需要几个完整周期？ A)1 B)8 C)4 D)5 Reply with the closest option letter only."}
+{"id": "S11-366", "prompt": "0ns激活，最后写数据在24ns结束。tRAS=32ns，tWR=8ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)23 B)32 C)44 D)26 Reply with the closest option letter only."}
+{"id": "S11-367", "prompt": "总线8300 MT/s，每次144个数据位，有效利用率70%。有效吞吐量(十进制GB/s)？ A)78.435 B)104.58 C)125.496 D)109.809 Reply with the closest option letter only."}
+{"id": "S11-368", "prompt": "最短延时5908ps，周期390ps。最少需要几个完整周期？ A)10 B)20 C)18 D)16 Reply with the closest option letter only."}
+{"id": "S11-369", "prompt": "0ns激活，最后写数据在58ns结束。tRAS=38ns，tWR=8ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)52 B)45 C)66 D)94 Reply with the closest option letter only."}
+{"id": "S11-370", "prompt": "总线8700 MT/s，每次48个数据位，有效利用率87%。有效吞吐量(十进制GB/s)？ A)38.6019 B)47.6847 C)45.414 D)49.9554 Reply with the closest option letter only."}
+{"id": "S11-371", "prompt": "最短延时1921ps，周期690ps。最少需要几个完整周期？ A)6 B)3 C)4 D)1 Reply with the closest option letter only."}
+{"id": "S11-372", "prompt": "0ns激活，最后写数据在52ns结束。tRAS=30ns，tWR=27ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)79 B)103 C)87 D)71 Reply with the closest option letter only."}
+{"id": "S11-373", "prompt": "总线3800 MT/s，每次64个数据位，有效利用率15%。有效吞吐量(十进制GB/s)？ A)4.788 B)4.56 C)2.28 D)4.104 Reply with the closest option letter only."}
+{"id": "S11-374", "prompt": "最短延时2615ps，周期350ps。最少需要几个完整周期？ A)12 B)8 C)9 D)6 Reply with the closest option letter only."}
+{"id": "S11-375", "prompt": "0ns激活，最后写数据在14ns结束。tRAS=41ns，tWR=7ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)41 B)37 C)29 D)45 Reply with the closest option letter only."}
+{"id": "S11-376", "prompt": "总线8400 MT/s，每次168个数据位，有效利用率75%。有效吞吐量(十进制GB/s)？ A)119.07 B)145.53 C)138.915 D)132.3 Reply with the closest option letter only."}
+{"id": "S11-377", "prompt": "最短延时5310ps，周期510ps。最少需要几个完整周期？ A)11 B)12 C)8 D)15 Reply with the closest option letter only."}
+{"id": "S11-378", "prompt": "0ns激活，最后写数据在70ns结束。tRAS=90ns，tWR=15ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)117 B)81 C)90 D)108 Reply with the closest option letter only."}
+{"id": "S11-379", "prompt": "总线9100 MT/s，每次48个数据位，有效利用率76%。有效吞吐量(十进制GB/s)？ A)39.4212 B)41.496 C)62.244 D)37.3464 Reply with the closest option letter only."}
+{"id": "S11-380", "prompt": "最短延时4426ps，周期470ps。最少需要几个完整周期？ A)12 B)11 C)10 D)8 Reply with the closest option letter only."}
+{"id": "S11-381", "prompt": "0ns激活，最后写数据在69ns结束。tRAS=49ns，tWR=8ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)77 B)61 C)109 D)85 Reply with the closest option letter only."}
+{"id": "S11-382", "prompt": "总线9700 MT/s，每次208个数据位，有效利用率62%。有效吞吐量(十进制GB/s)？ A)164.182 B)156.364 C)187.637 D)78.182 Reply with the closest option letter only."}
+{"id": "S11-383", "prompt": "最短延时8917ps，周期810ps。最少需要几个完整周期？ A)12 B)16 C)11 D)14 Reply with the closest option letter only."}
+{"id": "S11-384", "prompt": "0ns激活，最后写数据在23ns结束。tRAS=41ns，tWR=15ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)33 B)37 C)57 D)41 Reply with the closest option letter only."}
+{"id": "S11-385", "prompt": "总线8900 MT/s，每次152个数据位，有效利用率60%。有效吞吐量(十进制GB/s)？ A)121.752 B)106.533 C)152.19 D)101.46 Reply with the closest option letter only."}
+{"id": "S11-386", "prompt": "最短延时8624ps，周期240ps。最少需要几个完整周期？ A)48 B)36 C)24 D)52 Reply with the closest option letter only."}
+{"id": "S11-387", "prompt": "0ns激活，最后写数据在10ns结束。tRAS=88ns，tWR=23ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)88 B)79 C)70 D)61 Reply with the closest option letter only."}
+{"id": "S11-388", "prompt": "总线5000 MT/s，每次184个数据位，有效利用率50%。有效吞吐量(十进制GB/s)？ A)57.5 B)51.75 C)63.25 D)115 Reply with the closest option letter only."}
+{"id": "S11-389", "prompt": "最短延时1218ps，周期400ps。最少需要几个完整周期？ A)5 B)3 C)1 D)4 Reply with the closest option letter only."}
+{"id": "S11-390", "prompt": "0ns激活，最后写数据在21ns结束。tRAS=87ns，tWR=4ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)78 B)69 C)114 D)87 Reply with the closest option letter only."}
+{"id": "S11-391", "prompt": "总线8300 MT/s，每次200个数据位，有效利用率24%。有效吞吐量(十进制GB/s)？ A)74.7 B)49.8 C)47.31 D)24.9 Reply with the closest option letter only."}
+{"id": "S11-392", "prompt": "最短延时2916ps，周期920ps。最少需要几个完整周期？ A)5 B)4 C)2 D)7 Reply with the closest option letter only."}
+{"id": "S11-393", "prompt": "0ns激活，最后写数据在38ns结束。tRAS=60ns，tWR=20ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)72 B)78 C)60 D)42 Reply with the closest option letter only."}
+{"id": "S11-394", "prompt": "总线6400 MT/s，每次96个数据位，有效利用率57%。有效吞吐量(十进制GB/s)？ A)87.552 B)43.776 C)21.888 D)65.664 Reply with the closest option letter only."}
+{"id": "S11-395", "prompt": "最短延时8026ps，周期830ps。最少需要几个完整周期？ A)10 B)8 C)11 D)12 Reply with the closest option letter only."}
+{"id": "S11-396", "prompt": "0ns激活，最后写数据在51ns结束。tRAS=27ns，tWR=14ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)47 B)65 C)53 D)77 Reply with the closest option letter only."}
+{"id": "S11-397", "prompt": "总线4900 MT/s，每次64个数据位，有效利用率26%。有效吞吐量(十进制GB/s)？ A)7.644 B)15.288 C)10.192 D)8.6632 Reply with the closest option letter only."}
+{"id": "S11-398", "prompt": "最短延时7808ps，周期930ps。最少需要几个完整周期？ A)10 B)13 C)9 D)7 Reply with the closest option letter only."}
+{"id": "S11-399", "prompt": "0ns激活，最后写数据在24ns结束。tRAS=86ns，tWR=22ns。仅考虑这两个限制，最早何时可PRE(ns)？ A)86 B)95 C)104 D)59 Reply with the closest option letter only."}
+{"id": "S11-400", "prompt": "总线4100 MT/s，每次32个数据位，有效利用率33%。有效吞吐量(十进制GB/s)？ A)4.059 B)5.412 C)10.824 D)4.8708 Reply with the closest option letter only."}

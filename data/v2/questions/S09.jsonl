@@ -1,0 +1,282 @@
+{"id": "S09-001", "prompt": "两线量测，电流24mA，总压降810mV，每根引线电阻0.7 Ω。扣除两根引线后的DUT电阻(Ω)？ A)33.9675 B)35.585 C)30.7325 D)32.35 Reply with the closest option letter only."}
+{"id": "S09-002", "prompt": "同一批die中，漏电失败37颗，功能失败42颗，两者重叠5颗，无其他失败。去重后的坏die有几颗？ A)95 B)81 C)53 D)74 Reply with the closest option letter only."}
+{"id": "S09-003", "prompt": "芯片合格上限570mV，测试读数相对真值误差界±64mV，另保留5mV工程余量。保证不误放的最高读数(mV)？ A)351 B)601 C)451 D)501 Reply with the closest option letter only."}
+{"id": "S09-004", "prompt": "两线量测，电流9mA，总压降190mV，每根引线电阻0.58 Ω。扣除两根引线后的DUT电阻(Ω)？ A)19.9511 B)14.9633 C)23.9413 D)20.9487 Reply with the closest option letter only."}
+{"id": "S09-005", "prompt": "同一批die中，漏电失败70颗，功能失败60颗，两者重叠10颗，无其他失败。去重后的坏die有几颗？ A)120 B)96 C)156 D)132 Reply with the closest option letter only."}
+{"id": "S09-006", "prompt": "芯片合格上限640mV，测试读数相对真值误差界±38mV，另保留25mV工程余量。保证不误放的最高读数(mV)？ A)403 B)461 C)635 D)577 Reply with the closest option letter only."}
+{"id": "S09-007", "prompt": "两线量测，电流16mA，总压降650mV，每根引线电阻0.2 Ω。扣除两根引线后的DUT电阻(Ω)？ A)36.2025 B)40.225 C)60.3375 D)42.2363 Reply with the closest option letter only."}
+{"id": "S09-008", "prompt": "同一批die中，漏电失败36颗，功能失败32颗，两者重叠16颗，无其他失败。去重后的坏die有几颗？ A)57 B)37 C)67 D)52 Reply with the closest option letter only."}
+{"id": "S09-009", "prompt": "芯片合格上限580mV，测试读数相对真值误差界±86mV，另保留13mV工程余量。保证不误放的最高读数(mV)？ A)529 B)625 C)577 D)481 Reply with the closest option letter only."}
+{"id": "S09-010", "prompt": "两线量测，电流22mA，总压降500mV，每根引线电阻0.8 Ω。扣除两根引线后的DUT电阻(Ω)？ A)17.9582 B)21.1273 C)10.5636 D)23.24 Reply with the closest option letter only."}
+{"id": "S09-011", "prompt": "同一批die中，漏电失败104颗，功能失败58颗，两者重叠17颗，无其他失败。去重后的坏die有几颗？ A)117 B)201 C)173 D)145 Reply with the closest option letter only."}
+{"id": "S09-012", "prompt": "芯片合格上限170mV，测试读数相对真值误差界±75mV，另保留16mV工程余量。保证不误放的最高读数(mV)？ A)79 B)71 C)87 D)103 Reply with the closest option letter only."}
+{"id": "S09-013", "prompt": "两线量测，电流24mA，总压降570mV，每根引线电阻0.89 Ω。扣除两根引线后的DUT电阻(Ω)？ A)21.97 B)26.364 C)20.8715 D)16.4775 Reply with the closest option letter only."}
+{"id": "S09-014", "prompt": "同一批die中，漏电失败71颗，功能失败86颗，两者重叠20颗，无其他失败。去重后的坏die有几颗？ A)137 B)193 C)123 D)95 Reply with the closest option letter only."}
+{"id": "S09-015", "prompt": "芯片合格上限800mV，测试读数相对真值误差界±83mV，另保留26mV工程余量。保证不误放的最高读数(mV)？ A)691 B)484 C)829 D)760 Reply with the closest option letter only."}
+{"id": "S09-016", "prompt": "两线量测，电流17mA，总压降790mV，每根引线电阻0.33 Ω。扣除两根引线后的DUT电阻(Ω)？ A)68.7159 B)38.939 C)45.8106 D)54.9727 Reply with the closest option letter only."}
+{"id": "S09-017", "prompt": "同一批die中，漏电失败25颗，功能失败33颗，两者重叠4颗，无其他失败。去重后的坏die有几颗？ A)59 B)39 C)49 D)54 Reply with the closest option letter only."}
+{"id": "S09-018", "prompt": "芯片合格上限540mV，测试读数相对真值误差界±52mV，另保留19mV工程余量。保证不误放的最高读数(mV)？ A)422 B)469 C)328 D)516 Reply with the closest option letter only."}
+{"id": "S09-019", "prompt": "两线量测，电流24mA，总压降900mV，每根引线电阻0.55 Ω。扣除两根引线后的DUT电阻(Ω)？ A)72.8 B)43.68 C)36.4 D)54.6 Reply with the closest option letter only."}
+{"id": "S09-020", "prompt": "同一批die中，漏电失败60颗，功能失败75颗，两者重叠9颗，无其他失败。去重后的坏die有几颗？ A)126 B)178 C)87 D)165 Reply with the closest option letter only."}
+{"id": "S09-021", "prompt": "芯片合格上限590mV，测试读数相对真值误差界±13mV，另保留18mV工程余量。保证不误放的最高读数(mV)？ A)615 B)391 C)559 D)671 Reply with the closest option letter only."}
+{"id": "S09-022", "prompt": "两线量测，电流12mA，总压降460mV，每根引线电阻0.32 Ω。扣除两根引线后的DUT电阻(Ω)？ A)37.6933 B)28.27 C)39.578 D)56.54 Reply with the closest option letter only."}
+{"id": "S09-023", "prompt": "同一批die中，漏电失败70颗，功能失败78颗，两者重叠14颗，无其他失败。去重后的坏die有几颗？ A)134 B)173 C)108 D)95 Reply with the closest option letter only."}
+{"id": "S09-024", "prompt": "芯片合格上限250mV，测试读数相对真值误差界±53mV，另保留15mV工程余量。保证不误放的最高读数(mV)？ A)254 B)146 C)200 D)182 Reply with the closest option letter only."}
+{"id": "S09-025", "prompt": "两线量测，电流4mA，总压降910mV，每根引线电阻0.16 Ω。扣除两根引线后的DUT电阻(Ω)？ A)249.898 B)227.18 C)238.539 D)204.462 Reply with the closest option letter only."}
+{"id": "S09-026", "prompt": "同一批die中，漏电失败57颗，功能失败100颗，两者重叠14颗，无其他失败。去重后的坏die有几颗？ A)185 B)143 C)171 D)157 Reply with the closest option letter only."}
+{"id": "S09-027", "prompt": "芯片合格上限170mV，测试读数相对真值误差界±39mV，另保留17mV工程余量。保证不误放的最高读数(mV)？ A)81 B)92 C)114 D)125 Reply with the closest option letter only."}
+{"id": "S09-028", "prompt": "两线量测，电流17mA，总压降360mV，每根引线电阻0.87 Ω。扣除两根引线后的DUT电阻(Ω)？ A)19.4365 B)17.4928 C)38.8729 D)16.521 Reply with the closest option letter only."}
+{"id": "S09-029", "prompt": "同一批die中，漏电失败77颗，功能失败79颗，两者重叠13颗，无其他失败。去重后的坏die有几颗？ A)143 B)115 C)129 D)157 Reply with the closest option letter only."}
+{"id": "S09-030", "prompt": "芯片合格上限820mV，测试读数相对真值误差界±52mV，另保留13mV工程余量。保证不误放的最高读数(mV)？ A)679 B)755 C)831 D)907 Reply with the closest option letter only."}
+{"id": "S09-031", "prompt": "两线量测，电流16mA，总压降280mV，每根引线电阻0.28 Ω。扣除两根引线后的DUT电阻(Ω)？ A)18.634 B)14.399 C)16.94 D)16.093 Reply with the closest option letter only."}
+{"id": "S09-032", "prompt": "同一批die中，漏电失败58颗，功能失败86颗，两者重叠17颗，无其他失败。去重后的坏die有几颗？ A)127 B)153 C)140 D)114 Reply with the closest option letter only."}
+{"id": "S09-033", "prompt": "芯片合格上限160mV，测试读数相对真值误差界±57mV，另保留27mV工程余量。保证不误放的最高读数(mV)？ A)100 B)92 C)52 D)76 Reply with the closest option letter only."}
+{"id": "S09-034", "prompt": "两线量测，电流13mA，总压降700mV，每根引线电阻0.34 Ω。扣除两根引线后的DUT电阻(Ω)？ A)53.1662 B)26.5831 C)45.1912 D)79.7492 Reply with the closest option letter only."}
+{"id": "S09-035", "prompt": "同一批die中，漏电失败67颗，功能失败84颗，两者重叠20颗，无其他失败。去重后的坏die有几颗？ A)92 B)131 C)118 D)183 Reply with the closest option letter only."}
+{"id": "S09-036", "prompt": "芯片合格上限760mV，测试读数相对真值误差界±64mV，另保留25mV工程余量。保证不误放的最高读数(mV)？ A)805 B)537 C)671 D)738 Reply with the closest option letter only."}
+{"id": "S09-037", "prompt": "两线量测，电流16mA，总压降880mV，每根引线电阻0.13 Ω。扣除两根引线后的DUT电阻(Ω)？ A)82.11 B)57.477 C)27.37 D)54.74 Reply with the closest option letter only."}
+{"id": "S09-038", "prompt": "同一批die中，漏电失败65颗，功能失败62颗，两者重叠22颗，无其他失败。去重后的坏die有几颗？ A)115 B)145 C)85 D)105 Reply with the closest option letter only."}
+{"id": "S09-039", "prompt": "芯片合格上限970mV，测试读数相对真值误差界±54mV，另保留18mV工程余量。保证不误放的最高读数(mV)？ A)898 B)1078 C)1168 D)808 Reply with the closest option letter only."}
+{"id": "S09-040", "prompt": "两线量测，电流16mA，总压降390mV，每根引线电阻0.25 Ω。扣除两根引线后的DUT电阻(Ω)？ A)35.8125 B)26.2625 C)25.0688 D)23.875 Reply with the closest option letter only."}
+{"id": "S09-041", "prompt": "同一批die中，漏电失败72颗，功能失败64颗，两者重叠19颗，无其他失败。去重后的坏die有几颗？ A)141 B)105 C)117 D)165 Reply with the closest option letter only."}
+{"id": "S09-042", "prompt": "芯片合格上限390mV，测试读数相对真值误差界±49mV，另保留14mV工程余量。保证不误放的最高读数(mV)？ A)327 B)228 C)459 D)393 Reply with the closest option letter only."}
+{"id": "S09-043", "prompt": "两线量测，电流18mA，总压降530mV，每根引线电阻0.8 Ω。扣除两根引线后的DUT电阻(Ω)？ A)33.4133 B)27.8444 C)55.6889 D)13.9222 Reply with the closest option letter only."}
+{"id": "S09-044", "prompt": "同一批die中，漏电失败88颗，功能失败97颗，两者重叠19颗，无其他失败。去重后的坏die有几颗？ A)183 B)149 C)166 D)200 Reply with the closest option letter only."}
+{"id": "S09-045", "prompt": "芯片合格上限520mV，测试读数相对真值误差界±57mV，另保留27mV工程余量。保证不误放的最高读数(mV)？ A)304 B)436 C)568 D)392 Reply with the closest option letter only."}
+{"id": "S09-046", "prompt": "两线量测，电流25mA，总压降970mV，每根引线电阻0.71 Ω。扣除两根引线后的DUT电阻(Ω)？ A)37.38 B)56.07 C)33.642 D)28.035 Reply with the closest option letter only."}
+{"id": "S09-047", "prompt": "同一批die中，漏电失败65颗，功能失败93颗，两者重叠26颗，无其他失败。去重后的坏die有几颗？ A)158 B)93 C)132 D)145 Reply with the closest option letter only."}
+{"id": "S09-048", "prompt": "芯片合格上限920mV，测试读数相对真值误差界±78mV，另保留27mV工程余量。保证不误放的最高读数(mV)？ A)733 B)815 C)897 D)1143 Reply with the closest option letter only."}
+{"id": "S09-049", "prompt": "两线量测，电流15mA，总压降620mV，每根引线电阻0.53 Ω。扣除两根引线后的DUT电阻(Ω)？ A)48.328 B)38.2597 C)44.3007 D)40.2733 Reply with the closest option letter only."}
+{"id": "S09-050", "prompt": "同一批die中，漏电失败97颗，功能失败74颗，两者重叠19颗，无其他失败。去重后的坏die有几颗？ A)122 B)212 C)152 D)167 Reply with the closest option letter only."}
+{"id": "S09-051", "prompt": "芯片合格上限660mV，测试读数相对真值误差界±45mV，另保留28mV工程余量。保证不误放的最高读数(mV)？ A)646 B)705 C)823 D)587 Reply with the closest option letter only."}
+{"id": "S09-052", "prompt": "两线量测，电流12mA，总压降510mV，每根引线电阻0.89 Ω。扣除两根引线后的DUT电阻(Ω)？ A)81.44 B)38.684 C)40.72 D)44.792 Reply with the closest option letter only."}
+{"id": "S09-053", "prompt": "同一批die中，漏电失败76颗，功能失败57颗，两者重叠12颗，无其他失败。去重后的坏die有几颗？ A)97 B)121 C)133 D)145 Reply with the closest option letter only."}
+{"id": "S09-054", "prompt": "芯片合格上限220mV，测试读数相对真值误差界±17mV，另保留6mV工程余量。保证不误放的最高读数(mV)？ A)177 B)237 C)197 D)217 Reply with the closest option letter only."}
+{"id": "S09-055", "prompt": "两线量测，电流6mA，总压降880mV，每根引线电阻0.75 Ω。扣除两根引线后的DUT电阻(Ω)？ A)72.5833 B)290.333 C)145.167 D)130.65 Reply with the closest option letter only."}
+{"id": "S09-056", "prompt": "同一批die中，漏电失败28颗，功能失败66颗，两者重叠6颗，无其他失败。去重后的坏die有几颗？ A)79 B)97 C)88 D)115 Reply with the closest option letter only."}
+{"id": "S09-057", "prompt": "芯片合格上限540mV，测试读数相对真值误差界±19mV，另保留5mV工程余量。保证不误放的最高读数(mV)？ A)360 B)672 C)516 D)412 Reply with the closest option letter only."}
+{"id": "S09-058", "prompt": "两线量测，电流20mA，总压降660mV，每根引线电阻0.81 Ω。扣除两根引线后的DUT电阻(Ω)？ A)26.673 B)47.07 C)28.242 D)31.38 Reply with the closest option letter only."}
+{"id": "S09-059", "prompt": "同一批die中，漏电失败86颗，功能失败45颗，两者重叠4颗，无其他失败。去重后的坏die有几颗？ A)127 B)166 C)101 D)153 Reply with the closest option letter only."}
+{"id": "S09-060", "prompt": "芯片合格上限420mV，测试读数相对真值误差界±22mV，另保留6mV工程余量。保证不误放的最高读数(mV)？ A)392 B)353 C)548 D)314 Reply with the closest option letter only."}
+{"id": "S09-061", "prompt": "两线量测，电流5mA，总压降350mV，每根引线电阻0.4 Ω。扣除两根引线后的DUT电阻(Ω)？ A)69.2 B)76.12 C)72.66 D)58.82 Reply with the closest option letter only."}
+{"id": "S09-062", "prompt": "同一批die中，漏电失败91颗，功能失败48颗，两者重叠28颗，无其他失败。去重后的坏die有几颗？ A)144 B)100 C)111 D)89 Reply with the closest option letter only."}
+{"id": "S09-063", "prompt": "芯片合格上限660mV，测试读数相对真值误差界±82mV，另保留22mV工程余量。保证不误放的最高读数(mV)？ A)668 B)500 C)556 D)780 Reply with the closest option letter only."}
+{"id": "S09-064", "prompt": "两线量测，电流20mA，总压降510mV，每根引线电阻0.41 Ω。扣除两根引线后的DUT电阻(Ω)？ A)25.914 B)24.68 C)27.148 D)20.978 Reply with the closest option letter only."}
+{"id": "S09-065", "prompt": "同一批die中，漏电失败101颗，功能失败77颗，两者重叠25颗，无其他失败。去重后的坏die有几颗？ A)183 B)198 C)153 D)138 Reply with the closest option letter only."}
+{"id": "S09-066", "prompt": "芯片合格上限600mV，测试读数相对真值误差界±67mV，另保留4mV工程余量。保证不误放的最高读数(mV)？ A)370 B)529 C)635 D)688 Reply with the closest option letter only."}
+{"id": "S09-067", "prompt": "两线量测，电流19mA，总压降760mV，每根引线电阻0.86 Ω。扣除两根引线后的DUT电阻(Ω)？ A)40.194 B)38.28 C)45.936 D)42.108 Reply with the closest option letter only."}
+{"id": "S09-068", "prompt": "同一批die中，漏电失败71颗，功能失败41颗，两者重叠10颗，无其他失败。去重后的坏die有几颗？ A)142 B)102 C)132 D)112 Reply with the closest option letter only."}
+{"id": "S09-069", "prompt": "芯片合格上限720mV，测试读数相对真值误差界±20mV，另保留28mV工程余量。保证不误放的最高读数(mV)？ A)873 B)471 C)672 D)940 Reply with the closest option letter only."}
+{"id": "S09-070", "prompt": "两线量测，电流22mA，总压降780mV，每根引线电阻0.27 Ω。扣除两根引线后的DUT电阻(Ω)？ A)52.3718 B)26.1859 C)33.1688 D)34.9145 Reply with the closest option letter only."}
+{"id": "S09-071", "prompt": "同一批die中，漏电失败64颗，功能失败86颗，两者重叠22颗，无其他失败。去重后的坏die有几颗？ A)154 B)102 C)128 D)115 Reply with the closest option letter only."}
+{"id": "S09-072", "prompt": "芯片合格上限450mV，测试读数相对真值误差界±42mV，另保留13mV工程余量。保证不误放的最高读数(mV)？ A)435 B)515 C)315 D)395 Reply with the closest option letter only."}
+{"id": "S09-073", "prompt": "两线量测，电流16mA，总压降620mV，每根引线电阻0.57 Ω。扣除两根引线后的DUT电阻(Ω)？ A)56.415 B)37.61 C)45.132 D)39.4905 Reply with the closest option letter only."}
+{"id": "S09-074", "prompt": "同一批die中，漏电失败96颗，功能失败96颗，两者重叠12颗，无其他失败。去重后的坏die有几颗？ A)252 B)234 C)180 D)198 Reply with the closest option letter only."}
+{"id": "S09-075", "prompt": "芯片合格上限200mV，测试读数相对真值误差界±79mV，另保留21mV工程余量。保证不误放的最高读数(mV)？ A)90 B)120 C)100 D)140 Reply with the closest option letter only."}
+{"id": "S09-076", "prompt": "两线量测，电流21mA，总压降890mV，每根引线电阻0.41 Ω。扣除两根引线后的DUT电阻(Ω)？ A)45.717 B)41.561 C)49.8731 D)62.3414 Reply with the closest option letter only."}
+{"id": "S09-077", "prompt": "同一批die中，漏电失败101颗，功能失败84颗，两者重叠15颗，无其他失败。去重后的坏die有几颗？ A)119 B)170 C)187 D)238 Reply with the closest option letter only."}
+{"id": "S09-078", "prompt": "芯片合格上限330mV，测试读数相对真值误差界±83mV，另保留19mV工程余量。保证不误放的最高读数(mV)？ A)228 B)320 C)182 D)205 Reply with the closest option letter only."}
+{"id": "S09-079", "prompt": "两线量测，电流26mA，总压降470mV，每根引线电阻0.51 Ω。扣除两根引线后的DUT电阻(Ω)？ A)17.0569 B)8.52846 C)15.3512 D)17.9098 Reply with the closest option letter only."}
+{"id": "S09-080", "prompt": "同一批die中，漏电失败47颗，功能失败80颗，两者重叠9颗，无其他失败。去重后的坏die有几颗？ A)94 B)118 C)130 D)154 Reply with the closest option letter only."}
+{"id": "S09-081", "prompt": "芯片合格上限230mV，测试读数相对真值误差界±73mV，另保留5mV工程余量。保证不误放的最高读数(mV)？ A)212 B)197 C)152 D)122 Reply with the closest option letter only."}
+{"id": "S09-082", "prompt": "两线量测，电流4mA，总压降720mV，每根引线电阻0.61 Ω。扣除两根引线后的DUT电阻(Ω)？ A)178.78 B)89.39 C)214.536 D)134.085 Reply with the closest option letter only."}
+{"id": "S09-083", "prompt": "同一批die中，漏电失败78颗，功能失败86颗，两者重叠10颗，无其他失败。去重后的坏die有几颗？ A)139 B)109 C)169 D)154 Reply with the closest option letter only."}
+{"id": "S09-084", "prompt": "芯片合格上限450mV，测试读数相对真值误差界±84mV，另保留24mV工程余量。保证不误放的最高读数(mV)？ A)240 B)376 C)342 D)308 Reply with the closest option letter only."}
+{"id": "S09-085", "prompt": "两线量测，电流21mA，总压降720mV，每根引线电阻0.73 Ω。扣除两根引线后的DUT电阻(Ω)？ A)29.5431 B)39.3909 C)36.1083 D)32.8257 Reply with the closest option letter only."}
+{"id": "S09-086", "prompt": "同一批die中，漏电失败92颗，功能失败76颗，两者重叠16颗，无其他失败。去重后的坏die有几颗？ A)137 B)182 C)107 D)152 Reply with the closest option letter only."}
+{"id": "S09-087", "prompt": "芯片合格上限970mV，测试读数相对真值误差界±12mV，另保留14mV工程余量。保证不误放的最高读数(mV)？ A)756 B)1226 C)944 D)850 Reply with the closest option letter only."}
+{"id": "S09-088", "prompt": "两线量测，电流6mA，总压降340mV，每根引线电阻0.16 Ω。扣除两根引线后的DUT电阻(Ω)？ A)67.616 B)61.9813 C)56.3467 D)42.26 Reply with the closest option letter only."}
+{"id": "S09-089", "prompt": "同一批die中，漏电失败46颗，功能失败75颗，两者重叠27颗，无其他失败。去重后的坏die有几颗？ A)67 B)76 C)130 D)94 Reply with the closest option letter only."}
+{"id": "S09-090", "prompt": "芯片合格上限680mV，测试读数相对真值误差界±64mV，另保留5mV工程余量。保证不误放的最高读数(mV)？ A)794 B)855 C)672 D)611 Reply with the closest option letter only."}
+{"id": "S09-091", "prompt": "两线量测，电流13mA，总压降170mV，每根引线电阻0.48 Ω。扣除两根引线后的DUT电阻(Ω)？ A)9.08769 B)11.5111 C)12.1169 D)24.2338 Reply with the closest option letter only."}
+{"id": "S09-092", "prompt": "同一批die中，漏电失败77颗，功能失败73颗，两者重叠20颗，无其他失败。去重后的坏die有几颗？ A)91 B)130 C)169 D)104 Reply with the closest option letter only."}
+{"id": "S09-093", "prompt": "芯片合格上限920mV，测试读数相对真值误差界±83mV，另保留22mV工程余量。保证不误放的最高读数(mV)？ A)651 B)815 C)569 D)897 Reply with the closest option letter only."}
+{"id": "S09-094", "prompt": "两线量测，电流19mA，总压降220mV，每根引线电阻0.72 Ω。扣除两根引线后的DUT电阻(Ω)？ A)5.06947 B)10.1389 C)11.1528 D)10.6459 Reply with the closest option letter only."}
+{"id": "S09-095", "prompt": "同一批die中，漏电失败65颗，功能失败65颗，两者重叠8颗，无其他失败。去重后的坏die有几颗？ A)158 B)146 C)122 D)134 Reply with the closest option letter only."}
+{"id": "S09-096", "prompt": "芯片合格上限260mV，测试读数相对真值误差界±82mV，另保留25mV工程余量。保证不误放的最高读数(mV)？ A)153 B)213 C)138 D)183 Reply with the closest option letter only."}
+{"id": "S09-097", "prompt": "两线量测，电流15mA，总压降340mV，每根引线电阻0.26 Ω。扣除两根引线后的DUT电阻(Ω)？ A)22.1467 B)23.254 C)21.0393 D)16.61 Reply with the closest option letter only."}
+{"id": "S09-098", "prompt": "同一批die中，漏电失败37颗，功能失败84颗，两者重叠7颗，无其他失败。去重后的坏die有几颗？ A)114 B)92 C)147 D)103 Reply with the closest option letter only."}
+{"id": "S09-099", "prompt": "芯片合格上限790mV，测试读数相对真值误差界±19mV，另保留19mV工程余量。保证不误放的最高读数(mV)？ A)752 B)527 C)1052 D)602 Reply with the closest option letter only."}
+{"id": "S09-100", "prompt": "两线量测，电流23mA，总压降640mV，每根引线电阻0.72 Ω。扣除两根引线后的DUT电阻(Ω)？ A)23.7475 B)26.3861 C)19.7896 D)31.6633 Reply with the closest option letter only."}
+{"id": "S09-101", "prompt": "同一批die中，漏电失败40颗，功能失败69颗，两者重叠18颗，无其他失败。去重后的坏die有几颗？ A)82 B)91 C)73 D)100 Reply with the closest option letter only."}
+{"id": "S09-102", "prompt": "芯片合格上限610mV，测试读数相对真值误差界±41mV，另保留18mV工程余量。保证不误放的最高读数(mV)？ A)551 B)661 C)441 D)496 Reply with the closest option letter only."}
+{"id": "S09-103", "prompt": "两线量测，电流8mA，总压降390mV，每根引线电阻0.3 Ω。扣除两根引线后的DUT电阻(Ω)？ A)72.225 B)50.5575 C)48.15 D)40.9275 Reply with the closest option letter only."}
+{"id": "S09-104", "prompt": "同一批die中，漏电失败82颗，功能失败42颗，两者重叠11颗，无其他失败。去重后的坏die有几颗？ A)91 B)113 C)80 D)157 Reply with the closest option letter only."}
+{"id": "S09-105", "prompt": "芯片合格上限450mV，测试读数相对真值误差界±78mV，另保留11mV工程余量。保证不误放的最高读数(mV)？ A)397 B)361 C)433 D)505 Reply with the closest option letter only."}
+{"id": "S09-106", "prompt": "两线量测，电流11mA，总压降410mV，每根引线电阻0.35 Ω。扣除两根引线后的DUT电阻(Ω)？ A)36.5727 B)43.8873 C)31.0868 D)18.2864 Reply with the closest option letter only."}
+{"id": "S09-107", "prompt": "同一批die中，漏电失败46颗，功能失败48颗，两者重叠18颗，无其他失败。去重后的坏die有几颗？ A)76 B)84 C)68 D)52 Reply with the closest option letter only."}
+{"id": "S09-108", "prompt": "芯片合格上限240mV，测试读数相对真值误差界±29mV，另保留15mV工程余量。保证不误放的最高读数(mV)？ A)156 B)176 C)196 D)236 Reply with the closest option letter only."}
+{"id": "S09-109", "prompt": "两线量测，电流14mA，总压降440mV，每根引线电阻0.54 Ω。扣除两根引线后的DUT电阻(Ω)？ A)30.3486 B)36.4183 C)45.5229 D)31.866 Reply with the closest option letter only."}
+{"id": "S09-110", "prompt": "同一批die中，漏电失败88颗，功能失败70颗，两者重叠19颗，无其他失败。去重后的坏die有几颗？ A)167 B)153 C)139 D)195 Reply with the closest option letter only."}
+{"id": "S09-111", "prompt": "芯片合格上限910mV，测试读数相对真值误差界±80mV，另保留28mV工程余量。保证不误放的最高读数(mV)？ A)802 B)722 C)562 D)882 Reply with the closest option letter only."}
+{"id": "S09-112", "prompt": "两线量测，电流24mA，总压降850mV，每根引线电阻0.16 Ω。扣除两根引线后的DUT电阻(Ω)？ A)36.8515 B)33.3418 C)35.0967 D)17.5483 Reply with the closest option letter only."}
+{"id": "S09-113", "prompt": "同一批die中，漏电失败76颗，功能失败76颗，两者重叠22颗，无其他失败。去重后的坏die有几颗？ A)143 B)169 C)117 D)130 Reply with the closest option letter only."}
+{"id": "S09-114", "prompt": "芯片合格上限500mV，测试读数相对真值误差界±34mV，另保留9mV工程余量。保证不误放的最高读数(mV)？ A)319 B)457 C)365 D)549 Reply with the closest option letter only."}
+{"id": "S09-115", "prompt": "两线量测，电流5mA，总压降380mV，每根引线电阻0.58 Ω。扣除两根引线后的DUT电阻(Ω)？ A)56.13 B)71.098 C)82.324 D)74.84 Reply with the closest option letter only."}
+{"id": "S09-116", "prompt": "同一批die中，漏电失败54颗，功能失败97颗，两者重叠22颗，无其他失败。去重后的坏die有几颗？ A)129 B)168 C)103 D)181 Reply with the closest option letter only."}
+{"id": "S09-117", "prompt": "芯片合格上限340mV，测试读数相对真值误差界±36mV，另保留11mV工程余量。保证不误放的最高读数(mV)？ A)409 B)293 C)206 D)351 Reply with the closest option letter only."}
+{"id": "S09-118", "prompt": "两线量测，电流15mA，总压降950mV，每根引线电阻0.6 Ω。扣除两根引线后的DUT电阻(Ω)？ A)55.92 B)68.3467 C)52.8133 D)62.1333 Reply with the closest option letter only."}
+{"id": "S09-119", "prompt": "同一批die中，漏电失败100颗，功能失败23颗，两者重叠7颗，无其他失败。去重后的坏die有几颗？ A)80 B)152 C)164 D)116 Reply with the closest option letter only."}
+{"id": "S09-120", "prompt": "芯片合格上限430mV，测试读数相对真值误差界±11mV，另保留7mV工程余量。保证不误放的最高读数(mV)？ A)330 B)289 C)412 D)494 Reply with the closest option letter only."}
+{"id": "S09-121", "prompt": "两线量测，电流25mA，总压降840mV，每根引线电阻0.22 Ω。扣除两根引线后的DUT电阻(Ω)？ A)28.186 B)66.32 C)33.16 D)49.74 Reply with the closest option letter only."}
+{"id": "S09-122", "prompt": "同一批die中，漏电失败85颗，功能失败36颗，两者重叠19颗，无其他失败。去重后的坏die有几颗？ A)72 B)102 C)82 D)132 Reply with the closest option letter only."}
+{"id": "S09-123", "prompt": "芯片合格上限570mV，测试读数相对真值误差界±43mV，另保留27mV工程余量。保证不误放的最高读数(mV)？ A)700 B)350 C)500 D)550 Reply with the closest option letter only."}
+{"id": "S09-124", "prompt": "两线量测，电流26mA，总压降760mV，每根引线电阻0.16 Ω。扣除两根引线后的DUT电阻(Ω)？ A)28.9108 B)43.3662 C)27.4652 D)26.0197 Reply with the closest option letter only."}
+{"id": "S09-125", "prompt": "同一批die中，漏电失败75颗，功能失败41颗，两者重叠27颗，无其他失败。去重后的坏die有几颗？ A)98 B)89 C)107 D)62 Reply with the closest option letter only."}
+{"id": "S09-126", "prompt": "芯片合格上限210mV，测试读数相对真值误差界±42mV，另保留26mV工程余量。保证不误放的最高读数(mV)？ A)142 B)100 C)128 D)114 Reply with the closest option letter only."}
+{"id": "S09-127", "prompt": "两线量测，电流26mA，总压降960mV，每根引线电阻0.39 Ω。扣除两根引线后的DUT电阻(Ω)？ A)37.9502 B)72.2862 C)34.3359 D)36.1431 Reply with the closest option letter only."}
+{"id": "S09-128", "prompt": "同一批die中，漏电失败56颗，功能失败39颗，两者重叠9颗，无其他失败。去重后的坏die有几颗？ A)59 B)86 C)122 D)77 Reply with the closest option letter only."}
+{"id": "S09-129", "prompt": "芯片合格上限880mV，测试读数相对真值误差界±60mV，另保留6mV工程余量。保证不误放的最高读数(mV)？ A)1138 B)571 C)976 D)814 Reply with the closest option letter only."}
+{"id": "S09-130", "prompt": "两线量测，电流20mA，总压降760mV，每根引线电阻0.69 Ω。扣除两根引线后的DUT电阻(Ω)？ A)43.944 B)27.465 C)34.789 D)36.62 Reply with the closest option letter only."}
+{"id": "S09-131", "prompt": "同一批die中，漏电失败30颗，功能失败21颗，两者重叠5颗，无其他失败。去重后的坏die有几颗？ A)31 B)51 C)46 D)36 Reply with the closest option letter only."}
+{"id": "S09-132", "prompt": "芯片合格上限340mV，测试读数相对真值误差界±40mV，另保留10mV工程余量。保证不误放的最高读数(mV)？ A)261 B)290 C)348 D)377 Reply with the closest option letter only."}
+{"id": "S09-133", "prompt": "两线量测，电流25mA，总压降210mV，每根引线电阻0.53 Ω。扣除两根引线后的DUT电阻(Ω)？ A)11.01 B)6.606 C)3.67 D)7.34 Reply with the closest option letter only."}
+{"id": "S09-134", "prompt": "同一批die中，漏电失败48颗，功能失败80颗，两者重叠13颗，无其他失败。去重后的坏die有几颗？ A)139 B)127 C)115 D)151 Reply with the closest option letter only."}
+{"id": "S09-135", "prompt": "芯片合格上限960mV，测试读数相对真值误差界±53mV，另保留18mV工程余量。保证不误放的最高读数(mV)？ A)711 B)1245 C)1156 D)889 Reply with the closest option letter only."}
+{"id": "S09-136", "prompt": "两线量测，电流21mA，总压降510mV，每根引线电阻0.72 Ω。扣除两根引线后的DUT电阻(Ω)？ A)22.8457 B)20.5611 C)17.1343 D)23.988 Reply with the closest option letter only."}
+{"id": "S09-137", "prompt": "同一批die中，漏电失败50颗，功能失败60颗，两者重叠16颗，无其他失败。去重后的坏die有几颗？ A)121 B)85 C)94 D)112 Reply with the closest option letter only."}
+{"id": "S09-138", "prompt": "芯片合格上限520mV，测试读数相对真值误差界±87mV，另保留16mV工程余量。保证不误放的最高读数(mV)？ A)417 B)543 C)291 D)585 Reply with the closest option letter only."}
+{"id": "S09-139", "prompt": "两线量测，电流14mA，总压降490mV，每根引线电阻0.49 Ω。扣除两根引线后的DUT电阻(Ω)？ A)32.319 B)34.02 C)40.824 D)51.03 Reply with the closest option letter only."}
+{"id": "S09-140", "prompt": "同一批die中，漏电失败74颗，功能失败102颗，两者重叠25颗，无其他失败。去重后的坏die有几颗？ A)151 B)196 C)181 D)136 Reply with the closest option letter only."}
+{"id": "S09-141", "prompt": "芯片合格上限240mV，测试读数相对真值误差界±13mV，另保留11mV工程余量。保证不误放的最高读数(mV)？ A)172 B)260 C)282 D)216 Reply with the closest option letter only."}
+{"id": "S09-142", "prompt": "两线量测，电流14mA，总压降400mV，每根引线电阻0.31 Ω。扣除两根引线后的DUT电阻(Ω)？ A)27.9514 B)20.9636 C)29.349 D)13.9757 Reply with the closest option letter only."}
+{"id": "S09-143", "prompt": "同一批die中，漏电失败84颗，功能失败84颗，两者重叠12颗，无其他失败。去重后的坏die有几颗？ A)172 B)140 C)220 D)156 Reply with the closest option letter only."}
+{"id": "S09-144", "prompt": "芯片合格上限570mV，测试读数相对真值误差界±33mV，另保留15mV工程余量。保证不误放的最高读数(mV)？ A)418 B)730 C)522 D)470 Reply with the closest option letter only."}
+{"id": "S09-145", "prompt": "两线量测，电流24mA，总压降430mV，每根引线电阻0.35 Ω。扣除两根引线后的DUT电阻(Ω)？ A)17.2167 B)18.0775 C)16.3558 D)18.9383 Reply with the closest option letter only."}
+{"id": "S09-146", "prompt": "同一批die中，漏电失败114颗，功能失败46颗，两者重叠24颗，无其他失败。去重后的坏die有几颗？ A)136 B)108 C)192 D)150 Reply with the closest option letter only."}
+{"id": "S09-147", "prompt": "芯片合格上限940mV，测试读数相对真值误差界±20mV，另保留17mV工程余量。保证不误放的最高读数(mV)？ A)633 B)1173 C)1083 D)903 Reply with the closest option letter only."}
+{"id": "S09-148", "prompt": "两线量测，电流14mA，总压降190mV，每根引线电阻0.44 Ω。扣除两根引线后的DUT电阻(Ω)？ A)12.0569 B)11.4223 C)15.2297 D)12.6914 Reply with the closest option letter only."}
+{"id": "S09-149", "prompt": "同一批die中，漏电失败39颗，功能失败54颗，两者重叠21颗，无其他失败。去重后的坏die有几颗？ A)72 B)93 C)65 D)58 Reply with the closest option letter only."}
+{"id": "S09-150", "prompt": "芯片合格上限720mV，测试读数相对真值误差界±27mV，另保留24mV工程余量。保证不误放的最高读数(mV)？ A)669 B)803 C)736 D)468 Reply with the closest option letter only."}
+{"id": "S09-151", "prompt": "两线量测，电流4mA，总压降540mV，每根引线电阻0.22 Ω。扣除两根引线后的DUT电阻(Ω)？ A)114.376 B)67.28 C)201.84 D)134.56 Reply with the closest option letter only."}
+{"id": "S09-152", "prompt": "同一批die中，漏电失败96颗，功能失败102颗，两者重叠18颗，无其他失败。去重后的坏die有几颗？ A)198 B)126 C)234 D)180 Reply with the closest option letter only."}
+{"id": "S09-153", "prompt": "芯片合格上限510mV，测试读数相对真值误差界±51mV，另保留28mV工程余量。保证不误放的最高读数(mV)？ A)302 B)431 C)603 D)474 Reply with the closest option letter only."}
+{"id": "S09-154", "prompt": "两线量测，电流24mA，总压降590mV，每根引线电阻0.38 Ω。扣除两根引线后的DUT电阻(Ω)？ A)28.588 B)17.8675 C)23.8233 D)47.6467 Reply with the closest option letter only."}
+{"id": "S09-155", "prompt": "同一批die中，漏电失败45颗，功能失败63颗，两者重叠19颗，无其他失败。去重后的坏die有几颗？ A)116 B)107 C)89 D)80 Reply with the closest option letter only."}
+{"id": "S09-156", "prompt": "芯片合格上限880mV，测试读数相对真值误差界±31mV，另保留19mV工程余量。保证不误放的最高读数(mV)？ A)1079 B)1162 C)913 D)830 Reply with the closest option letter only."}
+{"id": "S09-157", "prompt": "两线量测，电流22mA，总压降230mV，每根引线电阻0.84 Ω。扣除两根引线后的DUT电阻(Ω)？ A)13.1618 B)8.33582 C)17.5491 D)8.77455 Reply with the closest option letter only."}
+{"id": "S09-158", "prompt": "同一批die中，漏电失败98颗，功能失败41颗，两者重叠4颗，无其他失败。去重后的坏die有几颗？ A)149 B)191 C)121 D)135 Reply with the closest option letter only."}
+{"id": "S09-159", "prompt": "芯片合格上限830mV，测试读数相对真值误差界±81mV，另保留28mV工程余量。保证不误放的最高读数(mV)？ A)937 B)721 C)793 D)649 Reply with the closest option letter only."}
+{"id": "S09-160", "prompt": "两线量测，电流14mA，总压降680mV，每根引线电阻0.81 Ω。扣除两根引线后的DUT电阻(Ω)？ A)49.299 B)93.9029 C)46.9514 D)23.4757 Reply with the closest option letter only."}
+{"id": "S09-161", "prompt": "同一批die中，漏电失败91颗，功能失败87颗，两者重叠10颗，无其他失败。去重后的坏die有几颗？ A)168 B)134 C)185 D)202 Reply with the closest option letter only."}
+{"id": "S09-162", "prompt": "芯片合格上限230mV，测试读数相对真值误差界±74mV，另保留28mV工程余量。保证不误放的最高读数(mV)？ A)154 B)180 C)141 D)128 Reply with the closest option letter only."}
+{"id": "S09-163", "prompt": "两线量测，电流5mA，总压降630mV，每根引线电阻0.38 Ω。扣除两根引线后的DUT电阻(Ω)？ A)125.24 B)106.454 C)93.93 D)137.764 Reply with the closest option letter only."}
+{"id": "S09-164", "prompt": "同一批die中，漏电失败94颗，功能失败31颗，两者重叠17颗，无其他失败。去重后的坏die有几颗？ A)141 B)119 C)75 D)108 Reply with the closest option letter only."}
+{"id": "S09-165", "prompt": "芯片合格上限620mV，测试读数相对真值误差界±49mV，另保留23mV工程余量。保证不误放的最高读数(mV)？ A)603 B)383 C)768 D)548 Reply with the closest option letter only."}
+{"id": "S09-166", "prompt": "两线量测，电流15mA，总压降520mV，每根引线电阻0.3 Ω。扣除两根引线后的DUT电阻(Ω)？ A)35.77 B)34.0667 C)68.1333 D)25.55 Reply with the closest option letter only."}
+{"id": "S09-167", "prompt": "同一批die中，漏电失败61颗，功能失败48颗，两者重叠5颗，无其他失败。去重后的坏die有几颗？ A)74 B)124 C)134 D)104 Reply with the closest option letter only."}
+{"id": "S09-168", "prompt": "芯片合格上限210mV，测试读数相对真值误差界±85mV，另保留19mV工程余量。保证不误放的最高读数(mV)？ A)95 B)73 C)106 D)117 Reply with the closest option letter only."}
+{"id": "S09-169", "prompt": "两线量测，电流13mA，总压降380mV，每根引线电阻0.28 Ω。扣除两根引线后的DUT电阻(Ω)？ A)28.6708 B)43.0062 C)31.5378 D)21.5031 Reply with the closest option letter only."}
+{"id": "S09-170", "prompt": "同一批die中，漏电失败92颗，功能失败46颗，两者重叠19颗，无其他失败。去重后的坏die有几颗？ A)167 B)119 C)131 D)143 Reply with the closest option letter only."}
+{"id": "S09-171", "prompt": "芯片合格上限200mV，测试读数相对真值误差界±88mV，另保留14mV工程余量。保证不误放的最高读数(mV)？ A)68 B)98 C)88 D)118 Reply with the closest option letter only."}
+{"id": "S09-172", "prompt": "两线量测，电流6mA，总压降350mV，每根引线电阻0.83 Ω。扣除两根引线后的DUT电阻(Ω)？ A)48.1723 B)42.505 C)53.8397 D)56.6733 Reply with the closest option letter only."}
+{"id": "S09-173", "prompt": "同一批die中，漏电失败120颗，功能失败35颗，两者重叠24颗，无其他失败。去重后的坏die有几颗？ A)105 B)170 C)131 D)157 Reply with the closest option letter only."}
+{"id": "S09-174", "prompt": "芯片合格上限760mV，测试读数相对真值误差界±29mV，另保留24mV工程余量。保证不误放的最高读数(mV)？ A)636 B)920 C)565 D)707 Reply with the closest option letter only."}
+{"id": "S09-175", "prompt": "两线量测，电流10mA，总压降230mV，每根引线电阻0.41 Ω。扣除两根引线后的DUT电阻(Ω)？ A)26.616 B)23.289 C)16.635 D)22.18 Reply with the closest option letter only."}
+{"id": "S09-176", "prompt": "同一批die中，漏电失败46颗，功能失败27颗，两者重叠9颗，无其他失败。去重后的坏die有几颗？ A)64 B)58 C)52 D)46 Reply with the closest option letter only."}
+{"id": "S09-177", "prompt": "芯片合格上限360mV，测试读数相对真值误差界±89mV，另保留15mV工程余量。保证不误放的最高读数(mV)？ A)282 B)178 C)256 D)308 Reply with the closest option letter only."}
+{"id": "S09-178", "prompt": "两线量测，电流9mA，总压降520mV，每根引线电阻0.21 Ω。扣除两根引线后的DUT电阻(Ω)？ A)43.0183 B)63.0936 C)51.622 D)57.3578 Reply with the closest option letter only."}
+{"id": "S09-179", "prompt": "同一批die中，漏电失败42颗，功能失败35颗，两者重叠19颗，无其他失败。去重后的坏die有几颗？ A)70 B)64 C)76 D)58 Reply with the closest option letter only."}
+{"id": "S09-180", "prompt": "芯片合格上限280mV，测试读数相对真值误差界±23mV，另保留5mV工程余量。保证不误放的最高读数(mV)？ A)277 B)252 C)227 D)327 Reply with the closest option letter only."}
+{"id": "S09-181", "prompt": "两线量测，电流15mA，总压降950mV，每根引线电阻0.67 Ω。扣除两根引线后的DUT电阻(Ω)？ A)61.9933 B)55.794 C)123.987 D)92.99 Reply with the closest option letter only."}
+{"id": "S09-182", "prompt": "同一批die中，漏电失败72颗，功能失败75颗，两者重叠15颗，无其他失败。去重后的坏die有几颗？ A)145 B)184 C)132 D)106 Reply with the closest option letter only."}
+{"id": "S09-183", "prompt": "芯片合格上限310mV，测试读数相对真值误差界±89mV，另保留9mV工程余量。保证不误放的最高读数(mV)？ A)191 B)212 C)170 D)254 Reply with the closest option letter only."}
+{"id": "S09-184", "prompt": "两线量测，电流21mA，总压降450mV，每根引线电阻0.83 Ω。扣除两根引线后的DUT电阻(Ω)？ A)19.7686 B)16.8033 C)18.7801 D)23.7223 Reply with the closest option letter only."}
+{"id": "S09-185", "prompt": "同一批die中，漏电失败79颗，功能失败86颗，两者重叠26颗，无其他失败。去重后的坏die有几颗？ A)181 B)97 C)125 D)139 Reply with the closest option letter only."}
+{"id": "S09-186", "prompt": "芯片合格上限450mV，测试读数相对真值误差界±53mV，另保留14mV工程余量。保证不误放的最高读数(mV)？ A)383 B)459 C)497 D)269 Reply with the closest option letter only."}
+{"id": "S09-187", "prompt": "两线量测，电流18mA，总压降580mV，每根引线电阻0.13 Ω。扣除两根引线后的DUT电阻(Ω)？ A)33.5603 B)31.9622 C)28.766 D)63.9244 Reply with the closest option letter only."}
+{"id": "S09-188", "prompt": "同一批die中，漏电失败85颗，功能失败78颗，两者重叠13颗，无其他失败。去重后的坏die有几颗？ A)210 B)105 C)120 D)150 Reply with the closest option letter only."}
+{"id": "S09-189", "prompt": "芯片合格上限210mV，测试读数相对真值误差界±72mV，另保留15mV工程余量。保证不误放的最高读数(mV)？ A)111 B)87 C)159 D)123 Reply with the closest option letter only."}
+{"id": "S09-190", "prompt": "两线量测，电流25mA，总压降620mV，每根引线电阻0.34 Ω。扣除两根引线后的DUT电阻(Ω)？ A)24.12 B)28.944 C)25.326 D)18.09 Reply with the closest option letter only."}
+{"id": "S09-191", "prompt": "同一批die中，漏电失败111颗，功能失败70颗，两者重叠14颗，无其他失败。去重后的坏die有几颗？ A)235 B)167 C)201 D)150 Reply with the closest option letter only."}
+{"id": "S09-192", "prompt": "芯片合格上限940mV，测试读数相对真值误差界±51mV，另保留12mV工程余量。保证不误放的最高读数(mV)？ A)877 B)789 C)701 D)965 Reply with the closest option letter only."}
+{"id": "S09-193", "prompt": "两线量测，电流6mA，总压降820mV，每根引线电阻0.47 Ω。扣除两根引线后的DUT电阻(Ω)？ A)149.299 B)135.727 C)162.872 D)128.94 Reply with the closest option letter only."}
+{"id": "S09-194", "prompt": "同一批die中，漏电失败92颗，功能失败99颗，两者重叠19颗，无其他失败。去重后的坏die有几颗？ A)206 B)223 C)172 D)121 Reply with the closest option letter only."}
+{"id": "S09-195", "prompt": "芯片合格上限290mV，测试读数相对真值误差界±15mV，另保留20mV工程余量。保证不误放的最高读数(mV)？ A)255 B)281 C)229 D)333 Reply with the closest option letter only."}
+{"id": "S09-196", "prompt": "两线量测，电流19mA，总压降170mV，每根引线电阻0.12 Ω。扣除两根引线后的DUT电阻(Ω)？ A)10.4488 B)7.40126 C)8.70737 D)9.14274 Reply with the closest option letter only."}
+{"id": "S09-197", "prompt": "同一批die中，漏电失败62颗，功能失败61颗，两者重叠5颗，无其他失败。去重后的坏die有几颗？ A)142 B)82 C)118 D)154 Reply with the closest option letter only."}
+{"id": "S09-198", "prompt": "芯片合格上限590mV，测试读数相对真值误差界±87mV，另保留20mV工程余量。保证不误放的最高读数(mV)？ A)531 B)339 C)387 D)483 Reply with the closest option letter only."}
+{"id": "S09-199", "prompt": "两线量测，电流17mA，总压降510mV，每根引线电阻0.33 Ω。扣除两根引线后的DUT电阻(Ω)？ A)32.274 B)29.34 C)35.208 D)14.67 Reply with the closest option letter only."}
+{"id": "S09-200", "prompt": "同一批die中，漏电失败56颗，功能失败48颗，两者重叠6颗，无其他失败。去重后的坏die有几颗？ A)98 B)68 C)138 D)128 Reply with the closest option letter only."}
+{"id": "S09-201", "prompt": "芯片合格上限780mV，测试读数相对真值误差界±22mV，另保留20mV工程余量。保证不误放的最高读数(mV)？ A)738 B)812 C)960 D)1034 Reply with the closest option letter only."}
+{"id": "S09-202", "prompt": "两线量测，电流23mA，总压降590mV，每根引线电阻0.24 Ω。扣除两根引线后的DUT电阻(Ω)？ A)25.1722 B)18.8791 C)27.6894 D)23.9136 Reply with the closest option letter only."}
+{"id": "S09-203", "prompt": "同一批die中，漏电失败74颗，功能失败79颗，两者重叠15颗，无其他失败。去重后的坏die有几颗？ A)110 B)194 C)138 D)152 Reply with the closest option letter only."}
+{"id": "S09-204", "prompt": "芯片合格上限880mV，测试读数相对真值误差界±39mV，另保留25mV工程余量。保证不误放的最高读数(mV)？ A)980 B)1144 C)816 D)898 Reply with the closest option letter only."}
+{"id": "S09-205", "prompt": "两线量测，电流4mA，总压降370mV，每根引线电阻0.44 Ω。扣除两根引线后的DUT电阻(Ω)？ A)91.62 B)100.782 C)68.715 D)77.877 Reply with the closest option letter only."}
+{"id": "S09-206", "prompt": "同一批die中，漏电失败96颗，功能失败39颗，两者重叠21颗，无其他失败。去重后的坏die有几颗？ A)147 B)92 C)81 D)114 Reply with the closest option letter only."}
+{"id": "S09-207", "prompt": "芯片合格上限190mV，测试读数相对真值误差界±51mV，另保留17mV工程余量。保证不误放的最高读数(mV)？ A)122 B)134 C)86 D)170 Reply with the closest option letter only."}
+{"id": "S09-208", "prompt": "两线量测，电流27mA，总压降860mV，每根引线电阻0.38 Ω。扣除两根引线后的DUT电阻(Ω)？ A)26.4281 B)31.0919 C)46.6378 D)34.201 Reply with the closest option letter only."}
+{"id": "S09-209", "prompt": "同一批die中，漏电失败36颗，功能失败88颗，两者重叠14颗，无其他失败。去重后的坏die有几颗？ A)77 B)121 C)110 D)132 Reply with the closest option letter only."}
+{"id": "S09-210", "prompt": "芯片合格上限770mV，测试读数相对真值误差界±78mV，另保留6mV工程余量。保证不误放的最高读数(mV)？ A)824 B)962 C)479 D)686 Reply with the closest option letter only."}
+{"id": "S09-211", "prompt": "两线量测，电流26mA，总压降580mV，每根引线电阻0.6 Ω。扣除两根引线后的DUT电阻(Ω)？ A)22.1631 B)21.1077 C)10.5538 D)17.9415 Reply with the closest option letter only."}
+{"id": "S09-212", "prompt": "同一批die中，漏电失败67颗，功能失败55颗，两者重叠7颗，无其他失败。去重后的坏die有几颗？ A)103 B)115 C)91 D)163 Reply with the closest option letter only."}
+{"id": "S09-213", "prompt": "芯片合格上限760mV，测试读数相对真值误差界±42mV，另保留5mV工程余量。保证不误放的最高读数(mV)？ A)713 B)997 C)855 D)500 Reply with the closest option letter only."}
+{"id": "S09-214", "prompt": "两线量测，电流8mA，总压降860mV，每根引线电阻0.59 Ω。扣除两根引线后的DUT电阻(Ω)？ A)159.48 B)111.636 C)212.64 D)106.32 Reply with the closest option letter only."}
+{"id": "S09-215", "prompt": "同一批die中，漏电失败32颗，功能失败86颗，两者重叠15颗，无其他失败。去重后的坏die有几颗？ A)83 B)113 C)103 D)143 Reply with the closest option letter only."}
+{"id": "S09-216", "prompt": "芯片合格上限460mV，测试读数相对真值误差界±10mV，另保留6mV工程余量。保证不误放的最高读数(mV)？ A)576 B)444 C)488 D)620 Reply with the closest option letter only."}
+{"id": "S09-217", "prompt": "两线量测，电流24mA，总压降880mV，每根引线电阻0.63 Ω。扣除两根引线后的DUT电阻(Ω)？ A)35.4067 B)38.9473 C)31.866 D)30.0957 Reply with the closest option letter only."}
+{"id": "S09-218", "prompt": "同一批die中，漏电失败99颗，功能失败110颗，两者重叠21颗，无其他失败。去重后的坏die有几颗？ A)131 B)207 C)188 D)264 Reply with the closest option letter only."}
+{"id": "S09-219", "prompt": "芯片合格上限430mV，测试读数相对真值误差界±12mV，另保留25mV工程余量。保证不误放的最高读数(mV)？ A)393 B)315 C)549 D)354 Reply with the closest option letter only."}
+{"id": "S09-220", "prompt": "两线量测，电流25mA，总压降160mV，每根引线电阻0.43 Ω。扣除两根引线后的DUT电阻(Ω)？ A)4.709 B)6.648 C)5.54 D)8.31 Reply with the closest option letter only."}
+{"id": "S09-221", "prompt": "同一批die中，漏电失败46颗，功能失败78颗，两者重叠26颗，无其他失败。去重后的坏die有几颗？ A)68 B)98 C)78 D)128 Reply with the closest option letter only."}
+{"id": "S09-222", "prompt": "芯片合格上限750mV，测试读数相对真值误差界±74mV，另保留8mV工程余量。保证不误放的最高读数(mV)？ A)601 B)668 C)534 D)869 Reply with the closest option letter only."}
+{"id": "S09-223", "prompt": "两线量测，电流9mA，总压降410mV，每根引线电阻0.46 Ω。扣除两根引线后的DUT电阻(Ω)？ A)89.2711 B)66.9533 C)44.6356 D)37.9402 Reply with the closest option letter only."}
+{"id": "S09-224", "prompt": "同一批die中，漏电失败99颗，功能失败72颗，两者重叠23颗，无其他失败。去重后的坏die有几颗？ A)163 B)193 C)103 D)148 Reply with the closest option letter only."}
+{"id": "S09-225", "prompt": "芯片合格上限600mV，测试读数相对真值误差界±17mV，另保留15mV工程余量。保证不误放的最高读数(mV)？ A)454 B)511 C)739 D)568 Reply with the closest option letter only."}
+{"id": "S09-226", "prompt": "两线量测，电流22mA，总压降320mV，每根引线电阻0.89 Ω。扣除两根引线后的DUT电阻(Ω)？ A)12.7655 B)11.4889 C)6.38273 D)15.3185 Reply with the closest option letter only."}
+{"id": "S09-227", "prompt": "同一批die中，漏电失败104颗，功能失败22颗，两者重叠11颗，无其他失败。去重后的坏die有几颗？ A)127 B)103 C)139 D)115 Reply with the closest option letter only."}
+{"id": "S09-228", "prompt": "芯片合格上限440mV，测试读数相对真值误差界±88mV，另保留12mV工程余量。保证不误放的最高读数(mV)？ A)340 B)374 C)272 D)442 Reply with the closest option letter only."}
+{"id": "S09-229", "prompt": "两线量测，电流8mA，总压降830mV，每根引线电阻0.32 Ω。扣除两根引线后的DUT电阻(Ω)？ A)87.6435 B)206.22 C)123.732 D)103.11 Reply with the closest option letter only."}
+{"id": "S09-230", "prompt": "同一批die中，漏电失败102颗，功能失败88颗，两者重叠28颗，无其他失败。去重后的坏die有几颗？ A)114 B)210 C)194 D)162 Reply with the closest option letter only."}
+{"id": "S09-231", "prompt": "芯片合格上限410mV，测试读数相对真值误差界±89mV，另保留24mV工程余量。保证不误放的最高读数(mV)？ A)207 B)267 C)297 D)237 Reply with the closest option letter only."}
+{"id": "S09-232", "prompt": "两线量测，电流23mA，总压降360mV，每根引线电阻0.31 Ω。扣除两根引线后的DUT电阻(Ω)？ A)22.5483 B)14.2806 C)18.0386 D)15.0322 Reply with the closest option letter only."}
+{"id": "S09-233", "prompt": "同一批die中，漏电失败50颗，功能失败79颗，两者重叠6颗，无其他失败。去重后的坏die有几颗？ A)111 B)159 C)123 D)147 Reply with the closest option letter only."}
+{"id": "S09-234", "prompt": "芯片合格上限310mV，测试读数相对真值误差界±45mV，另保留13mV工程余量。保证不误放的最高读数(mV)？ A)352 B)252 C)327 D)302 Reply with the closest option letter only."}
+{"id": "S09-235", "prompt": "两线量测，电流16mA，总压降320mV，每根引线电阻0.56 Ω。扣除两根引线后的DUT电阻(Ω)？ A)18.88 B)9.44 C)37.76 D)17.936 Reply with the closest option letter only."}
+{"id": "S09-236", "prompt": "同一批die中，漏电失败83颗，功能失败41颗，两者重叠6颗，无其他失败。去重后的坏die有几颗？ A)142 B)154 C)130 D)118 Reply with the closest option letter only."}
+{"id": "S09-237", "prompt": "芯片合格上限780mV，测试读数相对真值误差界±56mV，另保留25mV工程余量。保证不误放的最高读数(mV)？ A)629 B)839 C)559 D)699 Reply with the closest option letter only."}
+{"id": "S09-238", "prompt": "两线量测，电流12mA，总压降640mV，每根引线电阻0.6 Ω。扣除两根引线后的DUT电阻(Ω)？ A)57.3467 B)52.1333 C)104.267 D)78.2 Reply with the closest option letter only."}
+{"id": "S09-239", "prompt": "同一批die中，漏电失败37颗，功能失败92颗，两者重叠7颗，无其他失败。去重后的坏die有几颗？ A)86 B)170 C)122 D)134 Reply with the closest option letter only."}
+{"id": "S09-240", "prompt": "芯片合格上限310mV，测试读数相对真值误差界±33mV，另保留19mV工程余量。保证不误放的最高读数(mV)？ A)336 B)258 C)284 D)362 Reply with the closest option letter only."}
+{"id": "S09-241", "prompt": "两线量测，电流14mA，总压降350mV，每根引线电阻0.12 Ω。扣除两根引线后的DUT电阻(Ω)？ A)25.998 B)24.76 C)23.522 D)29.712 Reply with the closest option letter only."}
+{"id": "S09-242", "prompt": "同一批die中，漏电失败41颗，功能失败100颗，两者重叠21颗，无其他失败。去重后的坏die有几颗？ A)96 B)144 C)120 D)156 Reply with the closest option letter only."}
+{"id": "S09-243", "prompt": "芯片合格上限790mV，测试读数相对真值误差界±12mV，另保留20mV工程余量。保证不误放的最高读数(mV)？ A)758 B)530 C)834 D)682 Reply with the closest option letter only."}
+{"id": "S09-244", "prompt": "两线量测，电流27mA，总压降180mV，每根引线电阻0.39 Ω。扣除两根引线后的DUT电阻(Ω)？ A)11.7733 B)5.88667 C)5.298 D)4.415 Reply with the closest option letter only."}
+{"id": "S09-245", "prompt": "同一批die中，漏电失败95颗，功能失败66颗，两者重叠15颗，无其他失败。去重后的坏die有几颗？ A)191 B)101 C)146 D)176 Reply with the closest option letter only."}
+{"id": "S09-246", "prompt": "芯片合格上限260mV，测试读数相对真值误差界±44mV，另保留10mV工程余量。保证不误放的最高读数(mV)？ A)206 B)248 C)290 D)164 Reply with the closest option letter only."}
+{"id": "S09-247", "prompt": "两线量测，电流8mA，总压降770mV，每根引线电阻0.39 Ω。扣除两根引线后的DUT电阻(Ω)？ A)81.1495 B)190.94 C)47.735 D)95.47 Reply with the closest option letter only."}
+{"id": "S09-248", "prompt": "同一批die中，漏电失败37颗，功能失败23颗，两者重叠4颗，无其他失败。去重后的坏die有几颗？ A)38 B)68 C)50 D)56 Reply with the closest option letter only."}
+{"id": "S09-249", "prompt": "芯片合格上限840mV，测试读数相对真值误差界±42mV，另保留22mV工程余量。保证不误放的最高读数(mV)？ A)620 B)1088 C)776 D)932 Reply with the closest option letter only."}
+{"id": "S09-250", "prompt": "两线量测，电流18mA，总压降920mV，每根引线电阻0.68 Ω。扣除两根引线后的DUT电阻(Ω)？ A)44.776 B)59.7013 C)24.8756 D)49.7511 Reply with the closest option letter only."}
+{"id": "S09-251", "prompt": "同一批die中，漏电失败44颗，功能失败61颗，两者重叠15颗，无其他失败。去重后的坏die有几颗？ A)72 B)63 C)81 D)90 Reply with the closest option letter only."}
+{"id": "S09-252", "prompt": "芯片合格上限500mV，测试读数相对真值误差界±73mV，另保留27mV工程余量。保证不误放的最高读数(mV)？ A)280 B)560 C)480 D)400 Reply with the closest option letter only."}
+{"id": "S09-253", "prompt": "两线量测，电流23mA，总压降950mV，每根引线电阻0.15 Ω。扣除两根引线后的DUT电阻(Ω)？ A)43.0546 B)34.8537 C)61.5065 D)41.0043 Reply with the closest option letter only."}
+{"id": "S09-254", "prompt": "同一批die中，漏电失败112颗，功能失败83颗，两者重叠25颗，无其他失败。去重后的坏die有几颗？ A)238 B)187 C)170 D)136 Reply with the closest option letter only."}
+{"id": "S09-255", "prompt": "芯片合格上限630mV，测试读数相对真值误差界±48mV，另保留13mV工程余量。保证不误放的最高读数(mV)？ A)683 B)569 C)398 D)740 Reply with the closest option letter only."}
+{"id": "S09-256", "prompt": "两线量测，电流16mA，总压降210mV，每根引线电阻0.77 Ω。扣除两根引线后的DUT电阻(Ω)？ A)11.0058 B)12.7435 C)11.585 D)10.4265 Reply with the closest option letter only."}
+{"id": "S09-257", "prompt": "同一批die中，漏电失败42颗，功能失败22颗，两者重叠5颗，无其他失败。去重后的坏die有几颗？ A)71 B)59 C)47 D)83 Reply with the closest option letter only."}
+{"id": "S09-258", "prompt": "芯片合格上限600mV，测试读数相对真值误差界±13mV，另保留11mV工程余量。保证不误放的最高读数(mV)？ A)576 B)460 C)402 D)750 Reply with the closest option letter only."}
+{"id": "S09-259", "prompt": "两线量测，电流25mA，总压降830mV，每根引线电阻0.64 Ω。扣除两根引线后的DUT电阻(Ω)？ A)31.92 B)63.84 C)33.516 D)23.94 Reply with the closest option letter only."}
+{"id": "S09-260", "prompt": "同一批die中，漏电失败60颗，功能失败89颗，两者重叠10颗，无其他失败。去重后的坏die有几颗？ A)125 B)97 C)111 D)139 Reply with the closest option letter only."}
+{"id": "S09-261", "prompt": "芯片合格上限870mV，测试读数相对真值误差界±30mV，另保留5mV工程余量。保证不误放的最高读数(mV)？ A)1087 B)583 C)1003 D)835 Reply with the closest option letter only."}
+{"id": "S09-262", "prompt": "两线量测，电流20mA，总压降590mV，每根引线电阻0.84 Ω。扣除两根引线后的DUT电阻(Ω)？ A)27.82 B)30.602 C)41.73 D)33.384 Reply with the closest option letter only."}
+{"id": "S09-263", "prompt": "同一批die中，漏电失败36颗，功能失败101颗，两者重叠16颗，无其他失败。去重后的坏die有几颗？ A)157 B)109 C)145 D)121 Reply with the closest option letter only."}
+{"id": "S09-264", "prompt": "芯片合格上限380mV，测试读数相对真值误差界±12mV，另保留23mV工程余量。保证不误放的最高读数(mV)？ A)481 B)243 C)345 D)413 Reply with the closest option letter only."}
+{"id": "S09-265", "prompt": "两线量测，电流25mA，总压降250mV，每根引线电阻0.69 Ω。扣除两根引线后的DUT电阻(Ω)？ A)7.327 B)8.62 C)17.24 D)4.31 Reply with the closest option letter only."}
+{"id": "S09-266", "prompt": "同一批die中，漏电失败75颗，功能失败52颗，两者重叠22颗，无其他失败。去重后的坏die有几颗？ A)145 B)125 C)95 D)105 Reply with the closest option letter only."}
+{"id": "S09-267", "prompt": "芯片合格上限610mV，测试读数相对真值误差界±44mV，另保留9mV工程余量。保证不误放的最高读数(mV)？ A)389 B)445 C)557 D)613 Reply with the closest option letter only."}
+{"id": "S09-268", "prompt": "两线量测，电流16mA，总压降160mV，每根引线电阻0.3 Ω。扣除两根引线后的DUT电阻(Ω)？ A)11.28 B)14.1 C)4.7 D)9.4 Reply with the closest option letter only."}
+{"id": "S09-269", "prompt": "同一批die中，漏电失败42颗，功能失败56颗，两者重叠9颗，无其他失败。去重后的坏die有几颗？ A)89 B)116 C)107 D)125 Reply with the closest option letter only."}
+{"id": "S09-270", "prompt": "芯片合格上限180mV，测试读数相对真值误差界±76mV，另保留12mV工程余量。保证不误放的最高读数(mV)？ A)128 B)92 C)101 D)83 Reply with the closest option letter only."}
+{"id": "S09-271", "prompt": "两线量测，电流25mA，总压降260mV，每根引线电阻0.21 Ω。扣除两根引线后的DUT电阻(Ω)？ A)9.98 B)9.481 C)10.479 D)10.978 Reply with the closest option letter only."}
+{"id": "S09-272", "prompt": "同一批die中，漏电失败85颗，功能失败59颗，两者重叠22颗，无其他失败。去重后的坏die有几颗？ A)98 B)122 C)170 D)134 Reply with the closest option letter only."}
+{"id": "S09-273", "prompt": "芯片合格上限620mV，测试读数相对真值误差界±84mV，另保留23mV工程余量。保证不误放的最高读数(mV)？ A)411 B)513 C)360 D)666 Reply with the closest option letter only."}
+{"id": "S09-274", "prompt": "两线量测，电流5mA，总压降620mV，每根引线电阻0.56 Ω。扣除两根引线后的DUT电阻(Ω)？ A)129.024 B)61.44 C)122.88 D)135.168 Reply with the closest option letter only."}
+{"id": "S09-275", "prompt": "同一批die中，漏电失败43颗，功能失败72颗，两者重叠20颗，无其他失败。去重后的坏die有几颗？ A)105 B)115 C)65 D)95 Reply with the closest option letter only."}
+{"id": "S09-276", "prompt": "芯片合格上限630mV，测试读数相对真值误差界±35mV，另保留21mV工程余量。保证不误放的最高读数(mV)？ A)688 B)745 C)460 D)574 Reply with the closest option letter only."}
+{"id": "S09-277", "prompt": "两线量测，电流10mA，总压降260mV，每根引线电阻0.88 Ω。扣除两根引线后的DUT电阻(Ω)？ A)26.664 B)24.24 C)29.088 D)20.604 Reply with the closest option letter only."}
+{"id": "S09-278", "prompt": "同一批die中，漏电失败88颗，功能失败87颗，两者重叠13颗，无其他失败。去重后的坏die有几颗？ A)162 B)130 C)226 D)178 Reply with the closest option letter only."}
+{"id": "S09-279", "prompt": "芯片合格上限650mV，测试读数相对真值误差界±12mV，另保留15mV工程余量。保证不误放的最高读数(mV)？ A)623 B)871 C)437 D)685 Reply with the closest option letter only."}
+{"id": "S09-280", "prompt": "两线量测，电流15mA，总压降950mV，每根引线电阻0.68 Ω。扣除两根引线后的DUT电阻(Ω)？ A)65.072 B)68.1707 C)61.9733 D)52.6773 Reply with the closest option letter only."}
+{"id": "S09-281", "prompt": "同一批die中，漏电失败51颗，功能失败30颗，两者重叠7颗，无其他失败。去重后的坏die有几颗？ A)67 B)74 C)102 D)53 Reply with the closest option letter only."}
+{"id": "S09-282", "prompt": "芯片合格上限810mV，测试读数相对真值误差界±75mV，另保留4mV工程余量。保证不误放的最高读数(mV)？ A)877 B)731 C)585 D)512 Reply with the closest option letter only."}

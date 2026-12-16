@@ -1,0 +1,194 @@
+{"id": "S04-001", "prompt": "单周期同步路径tCQ=79ps、组合延迟550ps、建立时间10ps，捕获时钟晚到5ps。不考虑抖动，最小时钟周期(ps)？ A)634 B)697 C)508 D)823 Reply with the closest option letter only."}
+{"id": "S04-002", "prompt": "发送时钟到达0ps，接收时钟到达6ps，最短tCQ=25ps，最小数据路径延时53ps，hold要求3ps。保持裕量(ps，正值为通过)？ A)69 B)83 C)90 D)76 Reply with the closest option letter only."}
+{"id": "S04-003", "prompt": "正沿分频计数器每21个输入周期翻转一次。输入1846 MHz，输出稳态频率(MHz)？ A)39.5571 B)41.7548 C)48.3476 D)43.9524 Reply with the closest option letter only."}
+{"id": "S04-004", "prompt": "单周期同步路径tCQ=22ps、组合延迟100ps、建立时间26ps，捕获时钟晚到13ps。不考虑抖动，最小时钟周期(ps)？ A)121 B)163 C)191 D)135 Reply with the closest option letter only."}
+{"id": "S04-005", "prompt": "发送时钟到达0ps，接收时钟到达25ps，最短tCQ=72ps，最小数据路径延时74ps，hold要求12ps。保持裕量(ps，正值为通过)？ A)109 B)87 C)131 D)142 Reply with the closest option letter only."}
+{"id": "S04-006", "prompt": "正沿分频计数器每24个输入周期翻转一次。输入2967 MHz，输出稳态频率(MHz)？ A)46.3594 B)52.5406 C)55.6313 D)61.8125 Reply with the closest option letter only."}
+{"id": "S04-007", "prompt": "单周期同步路径tCQ=69ps、组合延迟720ps、建立时间21ps，捕获时钟晚到10ps。不考虑抖动，最小时钟周期(ps)？ A)880 B)960 C)800 D)640 Reply with the closest option letter only."}
+{"id": "S04-008", "prompt": "发送时钟到达0ps，接收时钟到达16ps，最短tCQ=87ps，最小数据路径延时22ps，hold要求8ps。保持裕量(ps，正值为通过)？ A)109 B)77 C)61 D)85 Reply with the closest option letter only."}
+{"id": "S04-009", "prompt": "正沿分频计数器每5个输入周期翻转一次。输入7505 MHz，输出稳态频率(MHz)？ A)675.45 B)750.5 C)562.875 D)712.975 Reply with the closest option letter only."}
+{"id": "S04-010", "prompt": "单周期同步路径tCQ=29ps、组合延迟240ps、建立时间22ps，捕获时钟晚到11ps。不考虑抖动，最小时钟周期(ps)？ A)336 B)252 C)280 D)392 Reply with the closest option letter only."}
+{"id": "S04-011", "prompt": "发送时钟到达0ps，接收时钟到达11ps，最短tCQ=97ps，最小数据路径延时62ps，hold要求5ps。保持裕量(ps，正值为通过)？ A)143 B)199 C)171 D)129 Reply with the closest option letter only."}
+{"id": "S04-012", "prompt": "正沿分频计数器每5个输入周期翻转一次。输入2920 MHz，输出稳态频率(MHz)？ A)292 B)321 C)379 D)408 Reply with the closest option letter only."}
+{"id": "S04-013", "prompt": "单周期同步路径tCQ=25ps、组合延迟860ps、建立时间25ps，捕获时钟晚到12ps。不考虑抖动，最小时钟周期(ps)？ A)1078 B)1168 C)1258 D)898 Reply with the closest option letter only."}
+{"id": "S04-014", "prompt": "发送时钟到达0ps，接收时钟到达10ps，最短tCQ=35ps，最小数据路径延时37ps，hold要求5ps。保持裕量(ps，正值为通过)？ A)81 B)57 C)75 D)69 Reply with the closest option letter only."}
+{"id": "S04-015", "prompt": "正沿分频计数器每15个输入周期翻转一次。输入1892 MHz，输出稳态频率(MHz)？ A)126.133 B)63.0667 C)53.6067 D)47.3 Reply with the closest option letter only."}
+{"id": "S04-016", "prompt": "单周期同步路径tCQ=56ps、组合延迟720ps、建立时间10ps，捕获时钟晚到5ps。不考虑抖动，最小时钟周期(ps)？ A)781 B)1015 C)859 D)547 Reply with the closest option letter only."}
+{"id": "S04-017", "prompt": "发送时钟到达0ps，接收时钟到达15ps，最短tCQ=90ps，最小数据路径延时35ps，hold要求7ps。保持裕量(ps，正值为通过)？ A)103 B)133 C)93 D)113 Reply with the closest option letter only."}
+{"id": "S04-018", "prompt": "正沿分频计数器每6个输入周期翻转一次。输入1190 MHz，输出稳态频率(MHz)？ A)49.5833 B)74.375 C)99.1667 D)148.75 Reply with the closest option letter only."}
+{"id": "S04-019", "prompt": "单周期同步路径tCQ=44ps、组合延迟340ps、建立时间7ps，捕获时钟晚到3ps。不考虑抖动，最小时钟周期(ps)？ A)388 B)349 C)310 D)466 Reply with the closest option letter only."}
+{"id": "S04-020", "prompt": "发送时钟到达0ps，接收时钟到达8ps，最短tCQ=37ps，最小数据路径延时11ps，hold要求4ps。保持裕量(ps，正值为通过)？ A)44 B)24 C)36 D)52 Reply with the closest option letter only."}
+{"id": "S04-021", "prompt": "正沿分频计数器每21个输入周期翻转一次。输入407 MHz，输出稳态频率(MHz)？ A)10.175 B)10.6595 C)8.2369 D)9.69048 Reply with the closest option letter only."}
+{"id": "S04-022", "prompt": "单周期同步路径tCQ=61ps、组合延迟690ps、建立时间13ps，捕获时钟晚到6ps。不考虑抖动，最小时钟周期(ps)？ A)758 B)1062 C)834 D)910 Reply with the closest option letter only."}
+{"id": "S04-023", "prompt": "发送时钟到达0ps，接收时钟到达18ps，最短tCQ=76ps，最小数据路径延时25ps，hold要求9ps。保持裕量(ps，正值为通过)？ A)53 B)74 C)67 D)88 Reply with the closest option letter only."}
+{"id": "S04-024", "prompt": "正沿分频计数器每10个输入周期翻转一次。输入2183 MHz，输出稳态频率(MHz)？ A)109.15 B)120.065 C)163.725 D)218.3 Reply with the closest option letter only."}
+{"id": "S04-025", "prompt": "单周期同步路径tCQ=85ps、组合延迟750ps、建立时间25ps，捕获时钟晚到12ps。不考虑抖动，最小时钟周期(ps)？ A)848 B)1018 C)933 D)1103 Reply with the closest option letter only."}
+{"id": "S04-026", "prompt": "发送时钟到达0ps，接收时钟到达19ps，最短tCQ=21ps，最小数据路径延时36ps，hold要求9ps。保持裕量(ps，正值为通过)？ A)29 B)26 C)23 D)32 Reply with the closest option letter only."}
+{"id": "S04-027", "prompt": "正沿分频计数器每4个输入周期翻转一次。输入1722 MHz，输出稳态频率(MHz)？ A)204.487 B)161.438 C)215.25 D)193.725 Reply with the closest option letter only."}
+{"id": "S04-028", "prompt": "单周期同步路径tCQ=60ps、组合延迟320ps、建立时间12ps，捕获时钟晚到6ps。不考虑抖动，最小时钟周期(ps)？ A)542 B)386 C)464 D)503 Reply with the closest option letter only."}
+{"id": "S04-029", "prompt": "发送时钟到达0ps，接收时钟到达21ps，最短tCQ=36ps，最小数据路径延时75ps，hold要求10ps。保持裕量(ps，正值为通过)？ A)96 B)80 C)112 D)64 Reply with the closest option letter only."}
+{"id": "S04-030", "prompt": "正沿分频计数器每11个输入周期翻转一次。输入6853 MHz，输出稳态频率(MHz)？ A)327.075 B)373.8 C)311.5 D)467.25 Reply with the closest option letter only."}
+{"id": "S04-031", "prompt": "单周期同步路径tCQ=60ps、组合延迟840ps、建立时间19ps，捕获时钟晚到9ps。不考虑抖动，最小时钟周期(ps)？ A)1274 B)910 C)637 D)1183 Reply with the closest option letter only."}
+{"id": "S04-032", "prompt": "发送时钟到达0ps，接收时钟到达17ps，最短tCQ=60ps，最小数据路径延时27ps，hold要求8ps。保持裕量(ps，正值为通过)？ A)62 B)86 C)44 D)74 Reply with the closest option letter only."}
+{"id": "S04-033", "prompt": "正沿分频计数器每21个输入周期翻转一次。输入3245 MHz，输出稳态频率(MHz)？ A)73.3988 B)57.9464 C)38.631 D)77.2619 Reply with the closest option letter only."}
+{"id": "S04-034", "prompt": "单周期同步路径tCQ=59ps、组合延迟770ps、建立时间5ps，捕获时钟晚到2ps。不考虑抖动，最小时钟周期(ps)？ A)915 B)583 C)1081 D)832 Reply with the closest option letter only."}
+{"id": "S04-035", "prompt": "发送时钟到达0ps，接收时钟到达14ps，最短tCQ=91ps，最小数据路径延时38ps，hold要求7ps。保持裕量(ps，正值为通过)？ A)152 B)108 C)97 D)75 Reply with the closest option letter only."}
+{"id": "S04-036", "prompt": "正沿分频计数器每28个输入周期翻转一次。输入6862 MHz，输出稳态频率(MHz)？ A)128.663 B)183.804 C)122.536 D)147.043 Reply with the closest option letter only."}
+{"id": "S04-037", "prompt": "单周期同步路径tCQ=84ps、组合延迟420ps、建立时间23ps，捕获时钟晚到11ps。不考虑抖动，最小时钟周期(ps)？ A)464 B)516 C)412 D)360 Reply with the closest option letter only."}
+{"id": "S04-038", "prompt": "发送时钟到达0ps，接收时钟到达4ps，最短tCQ=52ps，最小数据路径延时79ps，hold要求2ps。保持裕量(ps，正值为通过)？ A)173 B)161 C)89 D)125 Reply with the closest option letter only."}
+{"id": "S04-039", "prompt": "正沿分频计数器每6个输入周期翻转一次。输入693 MHz，输出稳态频率(MHz)？ A)63.525 B)57.75 C)60.6375 D)86.625 Reply with the closest option letter only."}
+{"id": "S04-040", "prompt": "单周期同步路径tCQ=50ps、组合延迟400ps、建立时间11ps，捕获时钟晚到5ps。不考虑抖动，最小时钟周期(ps)？ A)318 B)364 C)456 D)410 Reply with the closest option letter only."}
+{"id": "S04-041", "prompt": "发送时钟到达0ps，接收时钟到达8ps，最短tCQ=17ps，最小数据路径延时86ps，hold要求4ps。保持裕量(ps，正值为通过)？ A)82 B)91 C)73 D)64 Reply with the closest option letter only."}
+{"id": "S04-042", "prompt": "正沿分频计数器每20个输入周期翻转一次。输入2890 MHz，输出稳态频率(MHz)？ A)68.6375 B)61.4125 C)72.25 D)36.125 Reply with the closest option letter only."}
+{"id": "S04-043", "prompt": "单周期同步路径tCQ=91ps、组合延迟290ps、建立时间18ps，捕获时钟晚到9ps。不考虑抖动，最小时钟周期(ps)？ A)390 B)468 C)507 D)351 Reply with the closest option letter only."}
+{"id": "S04-044", "prompt": "发送时钟到达0ps，接收时钟到达6ps，最短tCQ=62ps，最小数据路径延时50ps，hold要求3ps。保持裕量(ps，正值为通过)？ A)103 B)73 C)123 D)133 Reply with the closest option letter only."}
+{"id": "S04-045", "prompt": "正沿分频计数器每27个输入周期翻转一次。输入1584 MHz，输出稳态频率(MHz)？ A)22 B)29.3333 C)32.2667 D)58.6667 Reply with the closest option letter only."}
+{"id": "S04-046", "prompt": "单周期同步路径tCQ=32ps、组合延迟100ps、建立时间19ps，捕获时钟晚到9ps。不考虑抖动，最小时钟周期(ps)？ A)198 B)142 C)170 D)156 Reply with the closest option letter only."}
+{"id": "S04-047", "prompt": "发送时钟到达0ps，接收时钟到达28ps，最短tCQ=19ps，最小数据路径延时31ps，hold要求14ps。保持裕量(ps，正值为通过)？ A)9 B)10 C)8 D)5 Reply with the closest option letter only."}
+{"id": "S04-048", "prompt": "正沿分频计数器每25个输入周期翻转一次。输入2475 MHz，输出稳态频率(MHz)？ A)42.075 B)24.75 C)49.5 D)99 Reply with the closest option letter only."}
+{"id": "S04-049", "prompt": "单周期同步路径tCQ=76ps、组合延迟530ps、建立时间12ps，捕获时钟晚到6ps。不考虑抖动，最小时钟周期(ps)？ A)612 B)673 C)734 D)429 Reply with the closest option letter only."}
+{"id": "S04-050", "prompt": "发送时钟到达0ps，接收时钟到达7ps，最短tCQ=46ps，最小数据路径延时30ps，hold要求3ps。保持裕量(ps，正值为通过)？ A)59 B)66 C)80 D)52 Reply with the closest option letter only."}
+{"id": "S04-051", "prompt": "正沿分频计数器每22个输入周期翻转一次。输入1488 MHz，输出稳态频率(MHz)？ A)33.8182 B)32.1273 C)40.5818 D)35.5091 Reply with the closest option letter only."}
+{"id": "S04-052", "prompt": "单周期同步路径tCQ=96ps、组合延迟520ps、建立时间9ps，捕获时钟晚到4ps。不考虑抖动，最小时钟周期(ps)？ A)621 B)869 C)559 D)745 Reply with the closest option letter only."}
+{"id": "S04-053", "prompt": "发送时钟到达0ps，接收时钟到达8ps，最短tCQ=53ps，最小数据路径延时33ps，hold要求4ps。保持裕量(ps，正值为通过)？ A)74 B)81 C)95 D)67 Reply with the closest option letter only."}
+{"id": "S04-054", "prompt": "正沿分频计数器每24个输入周期翻转一次。输入663 MHz，输出稳态频率(MHz)？ A)6.90625 B)13.8125 C)16.575 D)12.4313 Reply with the closest option letter only."}
+{"id": "S04-055", "prompt": "单周期同步路径tCQ=79ps、组合延迟670ps、建立时间20ps，捕获时钟晚到10ps。不考虑抖动，最小时钟周期(ps)？ A)759 B)683 C)835 D)531 Reply with the closest option letter only."}
+{"id": "S04-056", "prompt": "发送时钟到达0ps，接收时钟到达16ps，最短tCQ=90ps，最小数据路径延时47ps，hold要求8ps。保持裕量(ps，正值为通过)？ A)80 B)113 C)102 D)124 Reply with the closest option letter only."}
+{"id": "S04-057", "prompt": "正沿分频计数器每22个输入周期翻转一次。输入4189 MHz，输出稳态频率(MHz)？ A)104.725 B)114.245 C)95.2045 D)71.4034 Reply with the closest option letter only."}
+{"id": "S04-058", "prompt": "单周期同步路径tCQ=89ps、组合延迟660ps、建立时间8ps，捕获时钟晚到4ps。不考虑抖动，最小时钟周期(ps)？ A)1053 B)753 C)528 D)903 Reply with the closest option letter only."}
+{"id": "S04-059", "prompt": "发送时钟到达0ps，接收时钟到达17ps，最短tCQ=20ps，最小数据路径延时72ps，hold要求8ps。保持裕量(ps，正值为通过)？ A)95 B)67 C)74 D)81 Reply with the closest option letter only."}
+{"id": "S04-060", "prompt": "正沿分频计数器每15个输入周期翻转一次。输入3850 MHz，输出稳态频率(MHz)？ A)154 B)128.333 C)192.5 D)109.083 Reply with the closest option letter only."}
+{"id": "S04-061", "prompt": "单周期同步路径tCQ=32ps、组合延迟800ps、建立时间15ps，捕获时钟晚到7ps。不考虑抖动，最小时钟周期(ps)？ A)1176 B)1092 C)588 D)840 Reply with the closest option letter only."}
+{"id": "S04-062", "prompt": "发送时钟到达0ps，接收时钟到达27ps，最短tCQ=54ps，最小数据路径延时26ps，hold要求13ps。保持裕量(ps，正值为通过)？ A)40 B)52 C)44 D)56 Reply with the closest option letter only."}
+{"id": "S04-063", "prompt": "正沿分频计数器每9个输入周期翻转一次。输入2573 MHz，输出稳态频率(MHz)？ A)142.944 B)171.533 C)71.4722 D)214.417 Reply with the closest option letter only."}
+{"id": "S04-064", "prompt": "单周期同步路径tCQ=84ps、组合延迟700ps、建立时间5ps，捕获时钟晚到2ps。不考虑抖动，最小时钟周期(ps)？ A)708 B)787 C)629 D)866 Reply with the closest option letter only."}
+{"id": "S04-065", "prompt": "发送时钟到达0ps，接收时钟到达25ps，最短tCQ=32ps，最小数据路径延时47ps，hold要求12ps。保持裕量(ps，正值为通过)？ A)38 B)58 C)30 D)42 Reply with the closest option letter only."}
+{"id": "S04-066", "prompt": "正沿分频计数器每26个输入周期翻转一次。输入3224 MHz，输出稳态频率(MHz)？ A)62 B)80 C)50 D)86 Reply with the closest option letter only."}
+{"id": "S04-067", "prompt": "单周期同步路径tCQ=70ps、组合延迟840ps、建立时间20ps，捕获时钟晚到10ps。不考虑抖动，最小时钟周期(ps)？ A)828 B)1012 C)1104 D)920 Reply with the closest option letter only."}
+{"id": "S04-068", "prompt": "发送时钟到达0ps，接收时钟到达28ps，最短tCQ=83ps，最小数据路径延时24ps，hold要求14ps。保持裕量(ps，正值为通过)？ A)65 B)71 C)89 D)47 Reply with the closest option letter only."}
+{"id": "S04-069", "prompt": "正沿分频计数器每20个输入周期翻转一次。输入1820 MHz，输出稳态频率(MHz)？ A)38.675 B)45.5 C)54.6 D)43.225 Reply with the closest option letter only."}
+{"id": "S04-070", "prompt": "单周期同步路径tCQ=59ps、组合延迟610ps、建立时间25ps，捕获时钟晚到12ps。不考虑抖动，最小时钟周期(ps)？ A)886 B)478 C)682 D)546 Reply with the closest option letter only."}
+{"id": "S04-071", "prompt": "发送时钟到达0ps，接收时钟到达24ps，最短tCQ=87ps，最小数据路径延时41ps，hold要求12ps。保持裕量(ps，正值为通过)？ A)128 B)92 C)65 D)74 Reply with the closest option letter only."}
+{"id": "S04-072", "prompt": "正沿分频计数器每24个输入周期翻转一次。输入1350 MHz，输出稳态频率(MHz)？ A)26.7188 B)14.0625 C)29.5312 D)28.125 Reply with the closest option letter only."}
+{"id": "S04-073", "prompt": "单周期同步路径tCQ=57ps、组合延迟660ps、建立时间28ps，捕获时钟晚到14ps。不考虑抖动，最小时钟周期(ps)？ A)877 B)658 C)731 D)512 Reply with the closest option letter only."}
+{"id": "S04-074", "prompt": "发送时钟到达0ps，接收时钟到达15ps，最短tCQ=58ps，最小数据路径延时40ps，hold要求7ps。保持裕量(ps，正值为通过)？ A)60 B)52 C)76 D)84 Reply with the closest option letter only."}
+{"id": "S04-075", "prompt": "正沿分频计数器每22个输入周期翻转一次。输入5712 MHz，输出稳态频率(MHz)？ A)129.818 B)136.309 C)110.345 D)116.836 Reply with the closest option letter only."}
+{"id": "S04-076", "prompt": "单周期同步路径tCQ=83ps、组合延迟330ps、建立时间25ps，捕获时钟晚到12ps。不考虑抖动，最小时钟周期(ps)？ A)426 B)469 C)340 D)297 Reply with the closest option letter only."}
+{"id": "S04-077", "prompt": "发送时钟到达0ps，接收时钟到达10ps，最短tCQ=74ps，最小数据路径延时20ps，hold要求5ps。保持裕量(ps，正值为通过)？ A)87 B)103 C)55 D)79 Reply with the closest option letter only."}
+{"id": "S04-078", "prompt": "正沿分频计数器每19个输入周期翻转一次。输入5904 MHz，输出稳态频率(MHz)？ A)155.368 B)147.6 C)77.6842 D)310.737 Reply with the closest option letter only."}
+{"id": "S04-079", "prompt": "单周期同步路径tCQ=73ps、组合延迟110ps、建立时间7ps，捕获时钟晚到3ps。不考虑抖动，最小时钟周期(ps)？ A)187 B)130 C)244 D)149 Reply with the closest option letter only."}
+{"id": "S04-080", "prompt": "发送时钟到达0ps，接收时钟到达13ps，最短tCQ=53ps，最小数据路径延时88ps，hold要求6ps。保持裕量(ps，正值为通过)？ A)146 B)98 C)170 D)122 Reply with the closest option letter only."}
+{"id": "S04-081", "prompt": "正沿分频计数器每17个输入周期翻转一次。输入1408 MHz，输出稳态频率(MHz)？ A)82.8235 B)35.2 C)31.0588 D)41.4118 Reply with the closest option letter only."}
+{"id": "S04-082", "prompt": "单周期同步路径tCQ=81ps、组合延迟790ps、建立时间9ps，捕获时钟晚到4ps。不考虑抖动，最小时钟周期(ps)？ A)1052 B)700 C)876 D)1228 Reply with the closest option letter only."}
+{"id": "S04-083", "prompt": "发送时钟到达0ps，接收时钟到达19ps，最短tCQ=34ps，最小数据路径延时25ps，hold要求9ps。保持裕量(ps，正值为通过)？ A)25 B)31 C)43 D)28 Reply with the closest option letter only."}
+{"id": "S04-084", "prompt": "正沿分频计数器每9个输入周期翻转一次。输入1407 MHz，输出稳态频率(MHz)？ A)117.25 B)78.1667 C)39.0833 D)70.35 Reply with the closest option letter only."}
+{"id": "S04-085", "prompt": "单周期同步路径tCQ=44ps、组合延迟380ps、建立时间25ps，捕获时钟晚到12ps。不考虑抖动，最小时钟周期(ps)？ A)481 B)437 C)349 D)393 Reply with the closest option letter only."}
+{"id": "S04-086", "prompt": "发送时钟到达0ps，接收时钟到达12ps，最短tCQ=76ps，最小数据路径延时20ps，hold要求6ps。保持裕量(ps，正值为通过)？ A)94 B)86 C)102 D)78 Reply with the closest option letter only."}
+{"id": "S04-087", "prompt": "正沿分频计数器每14个输入周期翻转一次。输入1406 MHz，输出稳态频率(MHz)？ A)52.725 B)55.2357 C)50.2143 D)75.3214 Reply with the closest option letter only."}
+{"id": "S04-088", "prompt": "单周期同步路径tCQ=25ps、组合延迟100ps、建立时间14ps，捕获时钟晚到7ps。不考虑抖动，最小时钟周期(ps)？ A)119 B)132 C)171 D)106 Reply with the closest option letter only."}
+{"id": "S04-089", "prompt": "发送时钟到达0ps，接收时钟到达24ps，最短tCQ=93ps，最小数据路径延时12ps，hold要求12ps。保持裕量(ps，正值为通过)？ A)48 B)69 C)62 D)83 Reply with the closest option letter only."}
+{"id": "S04-090", "prompt": "正沿分频计数器每7个输入周期翻转一次。输入3040 MHz，输出稳态频率(MHz)？ A)217.143 B)260.571 C)325.714 D)434.286 Reply with the closest option letter only."}
+{"id": "S04-091", "prompt": "单周期同步路径tCQ=45ps、组合延迟580ps、建立时间7ps，捕获时钟晚到3ps。不考虑抖动，最小时钟周期(ps)？ A)881 B)692 C)566 D)629 Reply with the closest option letter only."}
+{"id": "S04-092", "prompt": "发送时钟到达0ps，接收时钟到达28ps，最短tCQ=93ps，最小数据路径延时33ps，hold要求14ps。保持裕量(ps，正值为通过)？ A)108 B)60 C)76 D)84 Reply with the closest option letter only."}
+{"id": "S04-093", "prompt": "正沿分频计数器每9个输入周期翻转一次。输入2880 MHz，输出稳态频率(MHz)？ A)144 B)160 C)192 D)224 Reply with the closest option letter only."}
+{"id": "S04-094", "prompt": "单周期同步路径tCQ=24ps、组合延迟450ps、建立时间22ps，捕获时钟晚到11ps。不考虑抖动，最小时钟周期(ps)？ A)437 B)389 C)485 D)581 Reply with the closest option letter only."}
+{"id": "S04-095", "prompt": "发送时钟到达0ps，接收时钟到达8ps，最短tCQ=85ps，最小数据路径延时47ps，hold要求4ps。保持裕量(ps，正值为通过)？ A)132 B)144 C)120 D)168 Reply with the closest option letter only."}
+{"id": "S04-096", "prompt": "正沿分频计数器每20个输入周期翻转一次。输入1596 MHz，输出稳态频率(MHz)？ A)39.9 B)41.895 C)37.905 D)79.8 Reply with the closest option letter only."}
+{"id": "S04-097", "prompt": "单周期同步路径tCQ=24ps、组合延迟410ps、建立时间17ps，捕获时钟晚到8ps。不考虑抖动，最小时钟周期(ps)？ A)443 B)619 C)399 D)575 Reply with the closest option letter only."}
+{"id": "S04-098", "prompt": "发送时钟到达0ps，接收时钟到达11ps，最短tCQ=80ps，最小数据路径延时49ps，hold要求5ps。保持裕量(ps，正值为通过)？ A)80 B)102 C)124 D)113 Reply with the closest option letter only."}
+{"id": "S04-099", "prompt": "正沿分频计数器每7个输入周期翻转一次。输入1196 MHz，输出稳态频率(MHz)？ A)42.7143 B)85.4286 C)170.857 D)81.1571 Reply with the closest option letter only."}
+{"id": "S04-100", "prompt": "单周期同步路径tCQ=19ps、组合延迟470ps、建立时间19ps，捕获时钟晚到9ps。不考虑抖动，最小时钟周期(ps)？ A)449 B)499 C)699 D)549 Reply with the closest option letter only."}
+{"id": "S04-101", "prompt": "发送时钟到达0ps，接收时钟到达6ps，最短tCQ=18ps，最小数据路径延时14ps，hold要求3ps。保持裕量(ps，正值为通过)？ A)25 B)21 C)27 D)23 Reply with the closest option letter only."}
+{"id": "S04-102", "prompt": "正沿分频计数器每18个输入周期翻转一次。输入6141 MHz，输出稳态频率(MHz)？ A)341.167 B)85.2917 C)153.525 D)170.583 Reply with the closest option letter only."}
+{"id": "S04-103", "prompt": "单周期同步路径tCQ=29ps、组合延迟180ps、建立时间9ps，捕获时钟晚到4ps。不考虑抖动，最小时钟周期(ps)？ A)277 B)298 C)214 D)151 Reply with the closest option letter only."}
+{"id": "S04-104", "prompt": "发送时钟到达0ps，接收时钟到达12ps，最短tCQ=43ps，最小数据路径延时74ps，hold要求6ps。保持裕量(ps，正值为通过)？ A)79 B)89 C)109 D)99 Reply with the closest option letter only."}
+{"id": "S04-105", "prompt": "正沿分频计数器每25个输入周期翻转一次。输入5162 MHz，输出稳态频率(MHz)？ A)87.754 B)123.888 C)154.86 D)103.24 Reply with the closest option letter only."}
+{"id": "S04-106", "prompt": "单周期同步路径tCQ=95ps、组合延迟740ps、建立时间25ps，捕获时钟晚到12ps。不考虑抖动，最小时钟周期(ps)？ A)678 B)593 C)933 D)848 Reply with the closest option letter only."}
+{"id": "S04-107", "prompt": "发送时钟到达0ps，接收时钟到达13ps，最短tCQ=27ps，最小数据路径延时21ps，hold要求6ps。保持裕量(ps，正值为通过)？ A)29 B)23 C)35 D)20 Reply with the closest option letter only."}
+{"id": "S04-108", "prompt": "正沿分频计数器每26个输入周期翻转一次。输入1170 MHz，输出稳态频率(MHz)？ A)11.25 B)20.25 C)33.75 D)22.5 Reply with the closest option letter only."}
+{"id": "S04-109", "prompt": "单周期同步路径tCQ=79ps、组合延迟190ps、建立时间11ps，捕获时钟晚到5ps。不考虑抖动，最小时钟周期(ps)？ A)387 B)219 C)359 D)275 Reply with the closest option letter only."}
+{"id": "S04-110", "prompt": "发送时钟到达0ps，接收时钟到达26ps，最短tCQ=20ps，最小数据路径延时55ps，hold要求13ps。保持裕量(ps，正值为通过)？ A)40 B)32 C)36 D)28 Reply with the closest option letter only."}
+{"id": "S04-111", "prompt": "正沿分频计数器每5个输入周期翻转一次。输入817 MHz，输出稳态频率(MHz)？ A)40.85 B)73.53 C)163.4 D)81.7 Reply with the closest option letter only."}
+{"id": "S04-112", "prompt": "单周期同步路径tCQ=33ps、组合延迟270ps、建立时间10ps，捕获时钟晚到5ps。不考虑抖动，最小时钟周期(ps)？ A)215 B)370 C)308 D)277 Reply with the closest option letter only."}
+{"id": "S04-113", "prompt": "发送时钟到达0ps，接收时钟到达23ps，最短tCQ=92ps，最小数据路径延时61ps，hold要求11ps。保持裕量(ps，正值为通过)？ A)131 B)155 C)143 D)119 Reply with the closest option letter only."}
+{"id": "S04-114", "prompt": "正沿分频计数器每4个输入周期翻转一次。输入1222 MHz，输出稳态频率(MHz)？ A)137.475 B)229.125 C)152.75 D)183.3 Reply with the closest option letter only."}
+{"id": "S04-115", "prompt": "单周期同步路径tCQ=72ps、组合延迟430ps、建立时间24ps，捕获时钟晚到12ps。不考虑抖动，最小时钟周期(ps)？ A)361 B)514 C)565 D)718 Reply with the closest option letter only."}
+{"id": "S04-116", "prompt": "发送时钟到达0ps，接收时钟到达15ps，最短tCQ=17ps，最小数据路径延时86ps，hold要求7ps。保持裕量(ps，正值为通过)？ A)97 B)81 C)73 D)113 Reply with the closest option letter only."}
+{"id": "S04-117", "prompt": "正沿分频计数器每28个输入周期翻转一次。输入2898 MHz，输出稳态频率(MHz)？ A)54.3375 B)51.75 C)62.1 D)25.875 Reply with the closest option letter only."}
+{"id": "S04-118", "prompt": "单周期同步路径tCQ=21ps、组合延迟700ps、建立时间18ps，捕获时钟晚到9ps。不考虑抖动，最小时钟周期(ps)？ A)949 B)803 C)730 D)511 Reply with the closest option letter only."}
+{"id": "S04-119", "prompt": "发送时钟到达0ps，接收时钟到达9ps，最短tCQ=16ps，最小数据路径延时68ps，hold要求4ps。保持裕量(ps，正值为通过)？ A)78 B)57 C)85 D)71 Reply with the closest option letter only."}
+{"id": "S04-120", "prompt": "正沿分频计数器每11个输入周期翻转一次。输入3840 MHz，输出稳态频率(MHz)？ A)157.091 B)209.455 C)148.364 D)174.545 Reply with the closest option letter only."}
+{"id": "S04-121", "prompt": "单周期同步路径tCQ=18ps、组合延迟420ps、建立时间17ps，捕获时钟晚到8ps。不考虑抖动，最小时钟周期(ps)？ A)537 B)357 C)447 D)492 Reply with the closest option letter only."}
+{"id": "S04-122", "prompt": "发送时钟到达0ps，接收时钟到达8ps，最短tCQ=30ps，最小数据路径延时71ps，hold要求4ps。保持裕量(ps，正值为通过)？ A)98 B)71 C)80 D)89 Reply with the closest option letter only."}
+{"id": "S04-123", "prompt": "正沿分频计数器每11个输入周期翻转一次。输入2116 MHz，输出稳态频率(MHz)？ A)96.1818 B)72.1364 C)192.364 D)100.991 Reply with the closest option letter only."}
+{"id": "S04-124", "prompt": "单周期同步路径tCQ=31ps、组合延迟170ps、建立时间27ps，捕获时钟晚到13ps。不考虑抖动，最小时钟周期(ps)？ A)281 B)303 C)193 D)215 Reply with the closest option letter only."}
+{"id": "S04-125", "prompt": "发送时钟到达0ps，接收时钟到达14ps，最短tCQ=94ps，最小数据路径延时86ps，hold要求7ps。保持裕量(ps，正值为通过)？ A)159 B)191 C)127 D)143 Reply with the closest option letter only."}
+{"id": "S04-126", "prompt": "正沿分频计数器每18个输入周期翻转一次。输入5504 MHz，输出稳态频率(MHz)？ A)129.956 B)229.333 C)152.889 D)183.467 Reply with the closest option letter only."}
+{"id": "S04-127", "prompt": "单周期同步路径tCQ=18ps、组合延迟490ps、建立时间13ps，捕获时钟晚到6ps。不考虑抖动，最小时钟周期(ps)？ A)619 B)723 C)515 D)671 Reply with the closest option letter only."}
+{"id": "S04-128", "prompt": "发送时钟到达0ps，接收时钟到达23ps，最短tCQ=38ps，最小数据路径延时53ps，hold要求11ps。保持裕量(ps，正值为通过)？ A)51 B)39 C)69 D)57 Reply with the closest option letter only."}
+{"id": "S04-129", "prompt": "正沿分频计数器每22个输入周期翻转一次。输入2117 MHz，输出稳态频率(MHz)？ A)52.925 B)96.2273 C)48.1136 D)72.1705 Reply with the closest option letter only."}
+{"id": "S04-130", "prompt": "单周期同步路径tCQ=61ps、组合延迟800ps、建立时间14ps，捕获时钟晚到7ps。不考虑抖动，最小时钟周期(ps)？ A)955 B)868 C)607 D)1216 Reply with the closest option letter only."}
+{"id": "S04-131", "prompt": "发送时钟到达0ps，接收时钟到达6ps，最短tCQ=36ps，最小数据路径延时59ps，hold要求3ps。保持裕量(ps，正值为通过)？ A)122 B)86 C)59 D)104 Reply with the closest option letter only."}
+{"id": "S04-132", "prompt": "正沿分频计数器每16个输入周期翻转一次。输入594 MHz，输出稳态频率(MHz)？ A)20.4188 B)22.275 C)9.28125 D)18.5625 Reply with the closest option letter only."}
+{"id": "S04-133", "prompt": "单周期同步路径tCQ=64ps、组合延迟130ps、建立时间16ps，捕获时钟晚到8ps。不考虑抖动，最小时钟周期(ps)？ A)202 B)242 C)282 D)222 Reply with the closest option letter only."}
+{"id": "S04-134", "prompt": "发送时钟到达0ps，接收时钟到达26ps，最短tCQ=63ps，最小数据路径延时67ps，hold要求13ps。保持裕量(ps，正值为通过)？ A)118 B)91 C)109 D)82 Reply with the closest option letter only."}
+{"id": "S04-135", "prompt": "正沿分频计数器每18个输入周期翻转一次。输入6318 MHz，输出稳态频率(MHz)？ A)175.5 B)157.95 C)87.75 D)149.175 Reply with the closest option letter only."}
+{"id": "S04-136", "prompt": "单周期同步路径tCQ=39ps、组合延迟740ps、建立时间28ps，捕获时钟晚到14ps。不考虑抖动，最小时钟周期(ps)？ A)635 B)556 C)951 D)793 Reply with the closest option letter only."}
+{"id": "S04-137", "prompt": "发送时钟到达0ps，接收时钟到达15ps，最短tCQ=61ps，最小数据路径延时36ps，hold要求7ps。保持裕量(ps，正值为通过)？ A)91 B)75 C)51 D)99 Reply with the closest option letter only."}
+{"id": "S04-138", "prompt": "正沿分频计数器每23个输入周期翻转一次。输入4480 MHz，输出稳态频率(MHz)？ A)194.783 B)116.87 C)82.7826 D)97.3913 Reply with the closest option letter only."}
+{"id": "S04-139", "prompt": "单周期同步路径tCQ=32ps、组合延迟760ps、建立时间12ps，捕获时钟晚到6ps。不考虑抖动，最小时钟周期(ps)？ A)958 B)638 C)798 D)1118 Reply with the closest option letter only."}
+{"id": "S04-140", "prompt": "发送时钟到达0ps，接收时钟到达14ps，最短tCQ=85ps，最小数据路径延时83ps，hold要求7ps。保持裕量(ps，正值为通过)？ A)192 B)147 C)102 D)162 Reply with the closest option letter only."}
+{"id": "S04-141", "prompt": "正沿分频计数器每22个输入周期翻转一次。输入3100 MHz，输出稳态频率(MHz)？ A)70.4545 B)140.909 C)77.5 D)59.8864 Reply with the closest option letter only."}
+{"id": "S04-142", "prompt": "单周期同步路径tCQ=37ps、组合延迟850ps、建立时间11ps，捕获时钟晚到5ps。不考虑抖动，最小时钟周期(ps)？ A)893 B)982 C)626 D)1249 Reply with the closest option letter only."}
+{"id": "S04-143", "prompt": "发送时钟到达0ps，接收时钟到达4ps，最短tCQ=86ps，最小数据路径延时22ps，hold要求2ps。保持裕量(ps，正值为通过)？ A)82 B)112 C)132 D)102 Reply with the closest option letter only."}
+{"id": "S04-144", "prompt": "正沿分频计数器每28个输入周期翻转一次。输入1804 MHz，输出稳态频率(MHz)？ A)27.3821 B)28.9929 C)38.6571 D)32.2143 Reply with the closest option letter only."}
+{"id": "S04-145", "prompt": "单周期同步路径tCQ=85ps、组合延迟430ps、建立时间6ps，捕获时钟晚到3ps。不考虑抖动，最小时钟周期(ps)？ A)622 B)466 C)518 D)362 Reply with the closest option letter only."}
+{"id": "S04-146", "prompt": "发送时钟到达0ps，接收时钟到达14ps，最短tCQ=72ps，最小数据路径延时87ps，hold要求7ps。保持裕量(ps，正值为通过)？ A)180 B)110 C)138 D)166 Reply with the closest option letter only."}
+{"id": "S04-147", "prompt": "正沿分频计数器每14个输入周期翻转一次。输入825 MHz，输出稳态频率(MHz)？ A)29.4643 B)58.9286 C)22.0982 D)14.7321 Reply with the closest option letter only."}
+{"id": "S04-148", "prompt": "单周期同步路径tCQ=95ps、组合延迟510ps、建立时间26ps，捕获时钟晚到13ps。不考虑抖动，最小时钟周期(ps)？ A)618 B)494 C)866 D)742 Reply with the closest option letter only."}
+{"id": "S04-149", "prompt": "发送时钟到达0ps，接收时钟到达20ps，最短tCQ=17ps，最小数据路径延时40ps，hold要求10ps。保持裕量(ps，正值为通过)？ A)27 B)39 C)18 D)33 Reply with the closest option letter only."}
+{"id": "S04-150", "prompt": "正沿分频计数器每6个输入周期翻转一次。输入7008 MHz，输出稳态频率(MHz)？ A)584 B)758 C)526 D)642 Reply with the closest option letter only."}
+{"id": "S04-151", "prompt": "单周期同步路径tCQ=52ps、组合延迟650ps、建立时间28ps，捕获时钟晚到14ps。不考虑抖动，最小时钟周期(ps)？ A)788 B)716 C)860 D)644 Reply with the closest option letter only."}
+{"id": "S04-152", "prompt": "发送时钟到达0ps，接收时钟到达4ps，最短tCQ=52ps，最小数据路径延时54ps，hold要求2ps。保持裕量(ps，正值为通过)？ A)110 B)120 C)140 D)100 Reply with the closest option letter only."}
+{"id": "S04-153", "prompt": "正沿分频计数器每17个输入周期翻转一次。输入450 MHz，输出稳态频率(MHz)？ A)13.2353 B)11.25 C)26.4706 D)12.5735 Reply with the closest option letter only."}
+{"id": "S04-154", "prompt": "单周期同步路径tCQ=36ps、组合延迟520ps、建立时间11ps，捕获时钟晚到5ps。不考虑抖动，最小时钟周期(ps)？ A)618 B)450 C)562 D)786 Reply with the closest option letter only."}
+{"id": "S04-155", "prompt": "发送时钟到达0ps，接收时钟到达27ps，最短tCQ=49ps，最小数据路径延时27ps，hold要求13ps。保持裕量(ps，正值为通过)？ A)52 B)40 C)28 D)36 Reply with the closest option letter only."}
+{"id": "S04-156", "prompt": "正沿分频计数器每17个输入周期翻转一次。输入4275 MHz，输出稳态频率(MHz)？ A)125.735 B)132.022 C)106.875 D)113.162 Reply with the closest option letter only."}
+{"id": "S04-157", "prompt": "单周期同步路径tCQ=55ps、组合延迟840ps、建立时间25ps，捕获时钟晚到12ps。不考虑抖动，最小时钟周期(ps)？ A)999 B)908 C)1181 D)1090 Reply with the closest option letter only."}
+{"id": "S04-158", "prompt": "发送时钟到达0ps，接收时钟到达16ps，最短tCQ=51ps，最小数据路径延时27ps，hold要求8ps。保持裕量(ps，正值为通过)？ A)39 B)54 C)69 D)74 Reply with the closest option letter only."}
+{"id": "S04-159", "prompt": "正沿分频计数器每20个输入周期翻转一次。输入3104 MHz，输出稳态频率(MHz)？ A)69.84 B)81.48 C)77.6 D)93.12 Reply with the closest option letter only."}
+{"id": "S04-160", "prompt": "单周期同步路径tCQ=32ps、组合延迟230ps、建立时间10ps，捕获时钟晚到5ps。不考虑抖动，最小时钟周期(ps)？ A)321 B)267 C)186 D)348 Reply with the closest option letter only."}
+{"id": "S04-161", "prompt": "发送时钟到达0ps，接收时钟到达26ps，最短tCQ=37ps，最小数据路径延时11ps，hold要求13ps。保持裕量(ps，正值为通过)？ A)13 B)11 C)9 D)8 Reply with the closest option letter only."}
+{"id": "S04-162", "prompt": "正沿分频计数器每15个输入周期翻转一次。输入1160 MHz，输出稳态频率(MHz)？ A)38.6667 B)32.8667 C)40.6 D)42.5333 Reply with the closest option letter only."}
+{"id": "S04-163", "prompt": "单周期同步路径tCQ=61ps、组合延迟230ps、建立时间7ps，捕获时钟晚到3ps。不考虑抖动，最小时钟周期(ps)？ A)235 B)385 C)265 D)295 Reply with the closest option letter only."}
+{"id": "S04-164", "prompt": "发送时钟到达0ps，接收时钟到达17ps，最短tCQ=69ps，最小数据路径延时79ps，hold要求8ps。保持裕量(ps，正值为通过)？ A)87 B)147 C)123 D)135 Reply with the closest option letter only."}
+{"id": "S04-165", "prompt": "正沿分频计数器每20个输入周期翻转一次。输入2747 MHz，输出稳态频率(MHz)？ A)61.8075 B)82.41 C)75.5425 D)68.675 Reply with the closest option letter only."}
+{"id": "S04-166", "prompt": "单周期同步路径tCQ=32ps、组合延迟450ps、建立时间11ps，捕获时钟晚到5ps。不考虑抖动，最小时钟周期(ps)？ A)537 B)684 C)488 D)341 Reply with the closest option letter only."}
+{"id": "S04-167", "prompt": "发送时钟到达0ps，接收时钟到达11ps，最短tCQ=62ps，最小数据路径延时28ps，hold要求5ps。保持裕量(ps，正值为通过)？ A)67 B)74 C)102 D)53 Reply with the closest option letter only."}
+{"id": "S04-168", "prompt": "正沿分频计数器每28个输入周期翻转一次。输入3440 MHz，输出稳态频率(MHz)？ A)67.5714 B)92.1429 C)61.4286 D)55.2857 Reply with the closest option letter only."}
+{"id": "S04-169", "prompt": "单周期同步路径tCQ=20ps、组合延迟780ps、建立时间22ps，捕获时钟晚到11ps。不考虑抖动，最小时钟周期(ps)？ A)649 B)1135 C)892 D)811 Reply with the closest option letter only."}
+{"id": "S04-170", "prompt": "发送时钟到达0ps，接收时钟到达24ps，最短tCQ=68ps，最小数据路径延时24ps，hold要求12ps。保持裕量(ps，正值为通过)？ A)38 B)44 C)56 D)80 Reply with the closest option letter only."}
+{"id": "S04-171", "prompt": "正沿分频计数器每11个输入周期翻转一次。输入1218 MHz，输出稳态频率(MHz)？ A)58.1318 B)55.3636 C)83.0455 D)47.0591 Reply with the closest option letter only."}
+{"id": "S04-172", "prompt": "单周期同步路径tCQ=53ps、组合延迟320ps、建立时间5ps，捕获时钟晚到2ps。不考虑抖动，最小时钟周期(ps)？ A)338 B)452 C)262 D)376 Reply with the closest option letter only."}
+{"id": "S04-173", "prompt": "发送时钟到达0ps，接收时钟到达16ps，最短tCQ=27ps，最小数据路径延时29ps，hold要求8ps。保持裕量(ps，正值为通过)？ A)32 B)41 C)38 D)35 Reply with the closest option letter only."}
+{"id": "S04-174", "prompt": "正沿分频计数器每26个输入周期翻转一次。输入1352 MHz，输出稳态频率(MHz)？ A)29 B)26 C)17 D)32 Reply with the closest option letter only."}
+{"id": "S04-175", "prompt": "单周期同步路径tCQ=52ps、组合延迟100ps、建立时间15ps，捕获时钟晚到7ps。不考虑抖动，最小时钟周期(ps)？ A)144 B)192 C)160 D)224 Reply with the closest option letter only."}
+{"id": "S04-176", "prompt": "发送时钟到达0ps，接收时钟到达7ps，最短tCQ=53ps，最小数据路径延时72ps，hold要求3ps。保持裕量(ps，正值为通过)？ A)139 B)103 C)115 D)127 Reply with the closest option letter only."}
+{"id": "S04-177", "prompt": "正沿分频计数器每25个输入周期翻转一次。输入648 MHz，输出稳态频率(MHz)？ A)11.664 B)12.96 C)11.016 D)12.312 Reply with the closest option letter only."}
+{"id": "S04-178", "prompt": "单周期同步路径tCQ=60ps、组合延迟300ps、建立时间24ps，捕获时钟晚到12ps。不考虑抖动，最小时钟周期(ps)？ A)483 B)372 C)335 D)298 Reply with the closest option letter only."}
+{"id": "S04-179", "prompt": "发送时钟到达0ps，接收时钟到达8ps，最短tCQ=43ps，最小数据路径延时46ps，hold要求4ps。保持裕量(ps，正值为通过)？ A)53 B)69 C)77 D)85 Reply with the closest option letter only."}
+{"id": "S04-180", "prompt": "正沿分频计数器每21个输入周期翻转一次。输入1008 MHz，输出稳态频率(MHz)？ A)18 B)32 C)24 D)28 Reply with the closest option letter only."}
+{"id": "S04-181", "prompt": "单周期同步路径tCQ=50ps、组合延迟100ps、建立时间9ps，捕获时钟晚到4ps。不考虑抖动，最小时钟周期(ps)？ A)171 B)203 C)155 D)123 Reply with the closest option letter only."}
+{"id": "S04-182", "prompt": "发送时钟到达0ps，接收时钟到达23ps，最短tCQ=32ps，最小数据路径延时87ps，hold要求11ps。保持裕量(ps，正值为通过)？ A)101 B)93 C)85 D)61 Reply with the closest option letter only."}
+{"id": "S04-183", "prompt": "正沿分频计数器每21个输入周期翻转一次。输入2178 MHz，输出稳态频率(MHz)？ A)54.45 B)38.8929 C)103.714 D)51.8571 Reply with the closest option letter only."}
+{"id": "S04-184", "prompt": "单周期同步路径tCQ=18ps、组合延迟690ps、建立时间7ps，捕获时钟晚到3ps。不考虑抖动，最小时钟周期(ps)？ A)570 B)712 C)996 D)641 Reply with the closest option letter only."}
+{"id": "S04-185", "prompt": "发送时钟到达0ps，接收时钟到达22ps，最短tCQ=83ps，最小数据路径延时50ps，hold要求11ps。保持裕量(ps，正值为通过)？ A)130 B)100 C)120 D)80 Reply with the closest option letter only."}
+{"id": "S04-186", "prompt": "正沿分频计数器每12个输入周期翻转一次。输入2847 MHz，输出稳态频率(MHz)？ A)177.938 B)142.35 C)118.625 D)124.556 Reply with the closest option letter only."}
+{"id": "S04-187", "prompt": "单周期同步路径tCQ=60ps、组合延迟840ps、建立时间12ps，捕获时钟晚到6ps。不考虑抖动，最小时钟周期(ps)？ A)1088 B)815 C)633 D)906 Reply with the closest option letter only."}
+{"id": "S04-188", "prompt": "发送时钟到达0ps，接收时钟到达12ps，最短tCQ=59ps，最小数据路径延时28ps，hold要求6ps。保持裕量(ps，正值为通过)？ A)76 B)69 C)62 D)83 Reply with the closest option letter only."}
+{"id": "S04-189", "prompt": "正沿分频计数器每25个输入周期翻转一次。输入357 MHz，输出稳态频率(MHz)？ A)8.568 B)7.854 C)7.14 D)10.71 Reply with the closest option letter only."}
+{"id": "S04-190", "prompt": "单周期同步路径tCQ=38ps、组合延迟690ps、建立时间18ps，捕获时钟晚到9ps。不考虑抖动，最小时钟周期(ps)？ A)959 B)515 C)885 D)737 Reply with the closest option letter only."}
+{"id": "S04-191", "prompt": "发送时钟到达0ps，接收时钟到达27ps，最短tCQ=90ps，最小数据路径延时10ps，hold要求13ps。保持裕量(ps，正值为通过)？ A)60 B)42 C)72 D)78 Reply with the closest option letter only."}
+{"id": "S04-192", "prompt": "正沿分频计数器每12个输入周期翻转一次。输入2546 MHz，输出稳态频率(MHz)？ A)111.388 B)106.083 C)90.1708 D)53.0417 Reply with the closest option letter only."}
+{"id": "S04-193", "prompt": "单周期同步路径tCQ=71ps、组合延迟600ps、建立时间15ps，捕获时钟晚到7ps。不考虑抖动，最小时钟周期(ps)？ A)543 B)679 C)475 D)951 Reply with the closest option letter only."}
+{"id": "S04-194", "prompt": "发送时钟到达0ps，接收时钟到达13ps，最短tCQ=89ps，最小数据路径延时32ps，hold要求6ps。保持裕量(ps，正值为通过)？ A)132 B)122 C)142 D)102 Reply with the closest option letter only."}

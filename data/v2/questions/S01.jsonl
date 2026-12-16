@@ -1,0 +1,105 @@
+{"id": "S01-001", "prompt": "理想一阶RC低通，R=960 Ω，C=21 pF。单位阶跃输出10%到90%上升时间(ns)？ A)53.1553 B)33.222 C)37.6516 D)44.296 Reply with the closest option letter only."}
+{"id": "S01-002", "prompt": "理想反相放大器，输入电阻74 kΩ，反馈36 kΩ，输入11 mV，无削顶。输出(mV)？ A)-5.61892 B)-5.35135 C)-10.7027 D)-5.88649 Reply with the closest option letter only."}
+{"id": "S01-003", "prompt": "忽略沟道长度调制，共源级gm=59 mS，漏极电阻33 Ω，外接230 Ω负载。中频电压增益绝对值？ A)1.7027 B)3.4054 C)2.04324 D)2.55405 Reply with the closest option letter only."}
+{"id": "S01-004", "prompt": "理想一阶RC低通，R=470 Ω，C=69 pF。单位阶跃输出10%到90%上升时间(ns)？ A)71.256 B)35.628 C)85.5072 D)67.6932 Reply with the closest option letter only."}
+{"id": "S01-005", "prompt": "理想反相放大器，输入电阻89 kΩ，反馈85 kΩ，输入21 mV，无削顶。输出(mV)？ A)-18.0506 B)-22.0618 C)-21.059 D)-20.0562 Reply with the closest option letter only."}
+{"id": "S01-006", "prompt": "忽略沟道长度调制，共源级gm=96 mS，漏极电阻39 Ω，外接160 Ω负载。中频电压增益绝对值？ A)2.25769 B)2.55871 C)3.01025 D)1.50513 Reply with the closest option letter only."}
+{"id": "S01-007", "prompt": "理想一阶RC低通，R=780 Ω，C=68 pF。单位阶跃输出10%到90%上升时间(ns)？ A)174.811 B)116.541 C)128.195 D)233.082 Reply with the closest option letter only."}
+{"id": "S01-008", "prompt": "理想反相放大器，输入电阻13 kΩ，反馈81 kΩ，输入18 mV，无削顶。输出(mV)？ A)-134.585 B)-168.231 C)-56.0769 D)-112.154 Reply with the closest option letter only."}
+{"id": "S01-009", "prompt": "忽略沟道长度调制，共源级gm=56 mS，漏极电阻64 Ω，外接130 Ω负载。中频电压增益绝对值？ A)2.16148 B)2.40165 C)2.88198 D)4.8033 Reply with the closest option letter only."}
+{"id": "S01-010", "prompt": "理想一阶RC低通，R=510 Ω，C=68 pF。单位阶跃输出10%到90%上升时间(ns)？ A)38.0999 B)57.1498 C)76.1997 D)83.8197 Reply with the closest option letter only."}
+{"id": "S01-011", "prompt": "理想反相放大器，输入电阻28 kΩ，反馈16 kΩ，输入26 mV，无削顶。输出(mV)？ A)-22.2857 B)-14.8571 C)-14.1143 D)-13.3714 Reply with the closest option letter only."}
+{"id": "S01-012", "prompt": "忽略沟道长度调制，共源级gm=71 mS，漏极电阻33 Ω，外接210 Ω负载。中频电压增益绝对值？ A)2.42978 B)1.82233 C)1.51861 D)2.02481 Reply with the closest option letter only."}
+{"id": "S01-013", "prompt": "理想一阶RC低通，R=910 Ω，C=39 pF。单位阶跃输出10%到90%上升时间(ns)？ A)93.5754 B)77.9795 C)85.7775 D)38.9898 Reply with the closest option letter only."}
+{"id": "S01-014", "prompt": "理想反相放大器，输入电阻47 kΩ，反馈80 kΩ，输入15 mV，无削顶。输出(mV)？ A)-25.5319 B)-51.0638 C)-12.766 D)-22.9787 Reply with the closest option letter only."}
+{"id": "S01-015", "prompt": "忽略沟道长度调制，共源级gm=79 mS，漏极电阻54 Ω，外接50 Ω负载。中频电压增益绝对值？ A)1.84587 B)2.25606 C)2.05096 D)4.10192 Reply with the closest option letter only."}
+{"id": "S01-016", "prompt": "理想一阶RC低通，R=330 Ω，C=12 pF。单位阶跃输出10%到90%上升时间(ns)？ A)13.0515 B)8.70101 C)9.13606 D)9.57111 Reply with the closest option letter only."}
+{"id": "S01-017", "prompt": "理想反相放大器，输入电阻65 kΩ，反馈58 kΩ，输入17 mV，无削顶。输出(mV)？ A)-7.58462 B)-11.3769 C)-12.8938 D)-15.1692 Reply with the closest option letter only."}
+{"id": "S01-018", "prompt": "忽略沟道长度调制，共源级gm=54 mS，漏极电阻48 Ω，外接240 Ω负载。中频电压增益绝对值？ A)1.62 B)2.268 C)3.24 D)2.16 Reply with the closest option letter only."}
+{"id": "S01-019", "prompt": "理想一阶RC低通，R=540 Ω，C=89 pF。单位阶跃输出10%到90%上升时间(ns)？ A)116.158 B)52.7993 C)95.0388 D)105.599 Reply with the closest option letter only."}
+{"id": "S01-020", "prompt": "理想反相放大器，输入电阻74 kΩ，反馈45 kΩ，输入11 mV，无削顶。输出(mV)？ A)-6.68919 B)-5.01689 C)-5.68581 D)-7.02365 Reply with the closest option letter only."}
+{"id": "S01-021", "prompt": "忽略沟道长度调制，共源级gm=44 mS，漏极电阻58 Ω，外接240 Ω负载。中频电压增益绝对值？ A)3.08295 B)1.84977 C)2.0553 D)1.54148 Reply with the closest option letter only."}
+{"id": "S01-022", "prompt": "理想一阶RC低通，R=230 Ω，C=72 pF。单位阶跃输出10%到90%上升时间(ns)？ A)36.386 B)27.2895 C)43.6632 D)38.2053 Reply with the closest option letter only."}
+{"id": "S01-023", "prompt": "理想反相放大器，输入电阻14 kΩ，反馈16 kΩ，输入20 mV，无削顶。输出(mV)？ A)-11.4286 B)-22.8571 C)-25.1429 D)-17.1429 Reply with the closest option letter only."}
+{"id": "S01-024", "prompt": "忽略沟道长度调制，共源级gm=90 mS，漏极电阻42 Ω，外接70 Ω负载。中频电压增益绝对值？ A)2.00812 B)2.835 C)2.59875 D)2.3625 Reply with the closest option letter only."}
+{"id": "S01-025", "prompt": "理想一阶RC低通，R=720 Ω，C=84 pF。单位阶跃输出10%到90%上升时间(ns)？ A)199.332 B)132.888 C)99.6661 D)66.4441 Reply with the closest option letter only."}
+{"id": "S01-026", "prompt": "理想反相放大器，输入电阻44 kΩ，反馈90 kΩ，输入11 mV，无削顶。输出(mV)？ A)-16.875 B)-27 C)-22.5 D)-24.75 Reply with the closest option letter only."}
+{"id": "S01-027", "prompt": "忽略沟道长度调制，共源级gm=69 mS，漏极电阻13 Ω，外接210 Ω负载。中频电压增益绝对值？ A)0.844709 B)0.422354 C)0.760238 D)0.718002 Reply with the closest option letter only."}
+{"id": "S01-028", "prompt": "理想一阶RC低通，R=800 Ω，C=10 pF。单位阶跃输出10%到90%上升时间(ns)？ A)8.7889 B)15.82 C)21.0934 D)17.5778 Reply with the closest option letter only."}
+{"id": "S01-029", "prompt": "理想反相放大器，输入电阻20 kΩ，反馈58 kΩ，输入28 mV，无削顶。输出(mV)？ A)-81.2 B)-40.6 C)-85.26 D)-77.14 Reply with the closest option letter only."}
+{"id": "S01-030", "prompt": "忽略沟道长度调制，共源级gm=17 mS，漏极电阻44 Ω，外接260 Ω负载。中频电压增益绝对值？ A)0.639737 B)0.959605 C)0.767684 D)0.575763 Reply with the closest option letter only."}
+{"id": "S01-031", "prompt": "理想一阶RC低通，R=190 Ω，C=61 pF。单位阶跃输出10%到90%上升时间(ns)？ A)30.559 B)22.9192 C)24.1925 D)25.4658 Reply with the closest option letter only."}
+{"id": "S01-032", "prompt": "理想反相放大器，输入电阻47 kΩ，反馈56 kΩ，输入23 mV，无削顶。输出(mV)？ A)-41.1064 B)-27.4043 C)-26.034 D)-20.5532 Reply with the closest option letter only."}
+{"id": "S01-033", "prompt": "忽略沟道长度调制，共源级gm=31 mS，漏极电阻13 Ω，外接130 Ω负载。中频电压增益绝对值？ A)0.366364 B)0.732727 C)0.311409 D)0.403 Reply with the closest option letter only."}
+{"id": "S01-034", "prompt": "理想一阶RC低通，R=760 Ω，C=24 pF。单位阶跃输出10%到90%上升时间(ns)？ A)34.0658 B)40.0774 C)42.0812 D)36.0696 Reply with the closest option letter only."}
+{"id": "S01-035", "prompt": "理想反相放大器，输入电阻68 kΩ，反馈87 kΩ，输入25 mV，无削顶。输出(mV)？ A)-23.989 B)-31.9853 C)-33.5846 D)-28.7868 Reply with the closest option letter only."}
+{"id": "S01-036", "prompt": "忽略沟道长度调制，共源级gm=45 mS，漏极电阻34 Ω，外接60 Ω负载。中频电压增益绝对值？ A)0.927766 B)0.976596 C)0.488298 D)0.732447 Reply with the closest option letter only."}
+{"id": "S01-037", "prompt": "理想一阶RC低通，R=650 Ω，C=26 pF。单位阶跃输出10%到90%上升时间(ns)？ A)55.6996 B)74.2662 C)37.1331 D)18.5665 Reply with the closest option letter only."}
+{"id": "S01-038", "prompt": "理想反相放大器，输入电阻53 kΩ，反馈35 kΩ，输入6 mV，无削顶。输出(mV)？ A)-3.56604 B)-3.96226 C)-7.92453 D)-1.98113 Reply with the closest option letter only."}
+{"id": "S01-039", "prompt": "忽略沟道长度调制，共源级gm=96 mS，漏极电阻39 Ω，外接250 Ω负载。中频电压增益绝对值？ A)6.47751 B)3.23875 C)2.75294 D)3.07682 Reply with the closest option letter only."}
+{"id": "S01-040", "prompt": "理想一阶RC低通，R=860 Ω，C=15 pF。单位阶跃输出10%到90%上升时间(ns)？ A)34.013 B)28.3442 C)31.1786 D)26.927 Reply with the closest option letter only."}
+{"id": "S01-041", "prompt": "理想反相放大器，输入电阻76 kΩ，反馈76 kΩ，输入4 mV，无削顶。输出(mV)？ A)-2 B)0 C)-7 D)-4 Reply with the closest option letter only."}
+{"id": "S01-042", "prompt": "忽略沟道长度调制，共源级gm=34 mS，漏极电阻21 Ω，外接230 Ω负载。中频电压增益绝对值？ A)0.327131 B)0.556124 C)0.654263 D)0.588837 Reply with the closest option letter only."}
+{"id": "S01-043", "prompt": "理想一阶RC低通，R=690 Ω，C=28 pF。单位阶跃输出10%到90%上升时间(ns)？ A)44.5729 B)42.4504 C)21.2252 D)36.0828 Reply with the closest option letter only."}
+{"id": "S01-044", "prompt": "理想反相放大器，输入电阻82 kΩ，反馈92 kΩ，输入9 mV，无削顶。输出(mV)？ A)-12.1171 B)-15.1463 C)-8.58293 D)-10.0976 Reply with the closest option letter only."}
+{"id": "S01-045", "prompt": "忽略沟道长度调制，共源级gm=46 mS，漏极电阻85 Ω，外接150 Ω负载。中频电压增益绝对值？ A)2.12138 B)3.74362 C)2.49574 D)2.24617 Reply with the closest option letter only."}
+{"id": "S01-046", "prompt": "理想一阶RC低通，R=270 Ω，C=80 pF。单位阶跃输出10%到90%上升时间(ns)？ A)42.714 B)47.4601 C)40.341 D)56.9521 Reply with the closest option letter only."}
+{"id": "S01-047", "prompt": "理想反相放大器，输入电阻76 kΩ，反馈20 kΩ，输入6 mV，无削顶。输出(mV)？ A)-2.36842 B)-1.57895 C)-3.15789 D)-1.65789 Reply with the closest option letter only."}
+{"id": "S01-048", "prompt": "忽略沟道长度调制，共源级gm=79 mS，漏极电阻13 Ω，外接40 Ω负载。中频电压增益绝对值？ A)0.73634 B)0.813849 C)0.775094 D)1.55019 Reply with the closest option letter only."}
+{"id": "S01-049", "prompt": "理想一阶RC低通，R=930 Ω，C=15 pF。单位阶跃输出10%到90%上升时间(ns)？ A)33.7164 B)27.5862 C)30.6513 D)22.9885 Reply with the closest option letter only."}
+{"id": "S01-050", "prompt": "理想反相放大器，输入电阻37 kΩ，反馈56 kΩ，输入27 mV，无削顶。输出(mV)？ A)-61.2973 B)-40.8649 C)-34.7351 D)-81.7297 Reply with the closest option letter only."}
+{"id": "S01-051", "prompt": "忽略沟道长度调制，共源级gm=25 mS，漏极电阻54 Ω，外接270 Ω负载。中频电压增益绝对值？ A)1.125 B)1.18125 C)0.84375 D)1.35 Reply with the closest option letter only."}
+{"id": "S01-052", "prompt": "理想一阶RC低通，R=360 Ω，C=16 pF。单位阶跃输出10%到90%上升时间(ns)？ A)12.656 B)15.1872 C)11.3904 D)13.2888 Reply with the closest option letter only."}
+{"id": "S01-053", "prompt": "理想反相放大器，输入电阻28 kΩ，反馈35 kΩ，输入13 mV，无削顶。输出(mV)？ A)-16.25 B)-32.5 C)-13.8125 D)-19.5 Reply with the closest option letter only."}
+{"id": "S01-054", "prompt": "忽略沟道长度调制，共源级gm=43 mS，漏极电阻67 Ω，外接40 Ω负载。中频电压增益绝对值？ A)1.07701 B)0.538505 C)0.807757 D)1.18471 Reply with the closest option letter only."}
+{"id": "S01-055", "prompt": "理想一阶RC低通，R=520 Ω，C=18 pF。单位阶跃输出10%到90%上升时间(ns)？ A)30.849 B)10.283 C)19.5377 D)20.566 Reply with the closest option letter only."}
+{"id": "S01-056", "prompt": "理想反相放大器，输入电阻17 kΩ，反馈22 kΩ，输入18 mV，无削顶。输出(mV)？ A)-34.9412 B)-19.8 C)-23.2941 D)-24.4588 Reply with the closest option letter only."}
+{"id": "S01-057", "prompt": "忽略沟道长度调制，共源级gm=73 mS，漏极电阻89 Ω，外接210 Ω负载。中频电压增益绝对值？ A)5.01942 B)2.28156 C)4.56311 D)4.33495 Reply with the closest option letter only."}
+{"id": "S01-058", "prompt": "理想一阶RC低通，R=300 Ω，C=37 pF。单位阶跃输出10%到90%上升时间(ns)？ A)25.6087 B)20.7308 C)29.267 D)24.3892 Reply with the closest option letter only."}
+{"id": "S01-059", "prompt": "理想反相放大器，输入电阻88 kΩ，反馈43 kΩ，输入27 mV，无削顶。输出(mV)？ A)-14.5125 B)-13.8528 C)-26.3864 D)-13.1932 Reply with the closest option letter only."}
+{"id": "S01-060", "prompt": "忽略沟道长度调制，共源级gm=46 mS，漏极电阻56 Ω，外接260 Ω负载。中频电压增益绝对值？ A)3.17924 B)2.11949 C)1.80157 D)2.33144 Reply with the closest option letter only."}
+{"id": "S01-061", "prompt": "理想一阶RC低通，R=390 Ω，C=84 pF。单位阶跃输出10%到90%上升时间(ns)？ A)143.962 B)68.382 C)61.1839 D)71.9811 Reply with the closest option letter only."}
+{"id": "S01-062", "prompt": "理想反相放大器，输入电阻35 kΩ，反馈79 kΩ，输入18 mV，无削顶。输出(mV)？ A)-40.6286 B)-30.4714 C)-34.5343 D)-48.7543 Reply with the closest option letter only."}
+{"id": "S01-063", "prompt": "忽略沟道长度调制，共源级gm=24 mS，漏极电阻43 Ω，外接80 Ω负载。中频电压增益绝对值？ A)0.738341 B)0.67122 C)0.503415 D)0.637659 Reply with the closest option letter only."}
+{"id": "S01-064", "prompt": "理想一阶RC低通，R=490 Ω，C=78 pF。单位阶跃输出10%到90%上升时间(ns)？ A)83.9779 B)92.3757 C)41.989 D)75.5801 Reply with the closest option letter only."}
+{"id": "S01-065", "prompt": "理想反相放大器，输入电阻55 kΩ，反馈31 kΩ，输入10 mV，无削顶。输出(mV)？ A)-2.81818 B)-4.22727 C)-6.76364 D)-5.63636 Reply with the closest option letter only."}
+{"id": "S01-066", "prompt": "忽略沟道长度调制，共源级gm=46 mS，漏极电阻59 Ω，外接110 Ω负载。中频电压增益绝对值？ A)3.53302 B)0.883254 C)1.76651 D)1.85483 Reply with the closest option letter only."}
+{"id": "S01-067", "prompt": "理想一阶RC低通，R=790 Ω，C=67 pF。单位阶跃输出10%到90%上升时间(ns)？ A)139.559 B)98.8542 C)116.299 D)174.449 Reply with the closest option letter only."}
+{"id": "S01-068", "prompt": "理想反相放大器，输入电阻75 kΩ，反馈66 kΩ，输入10 mV，无削顶。输出(mV)？ A)-8.8 B)-7.48 C)-10.56 D)-4.4 Reply with the closest option letter only."}
+{"id": "S01-069", "prompt": "忽略沟道长度调制，共源级gm=20 mS，漏极电阻80 Ω，外接220 Ω负载。中频电压增益绝对值？ A)1.17333 B)0.88 C)1.76 D)1.056 Reply with the closest option letter only."}
+{"id": "S01-070", "prompt": "理想一阶RC低通，R=760 Ω，C=83 pF。单位阶跃输出10%到90%上升时间(ns)？ A)138.601 B)152.461 C)124.741 D)69.3005 Reply with the closest option letter only."}
+{"id": "S01-071", "prompt": "理想反相放大器，输入电阻20 kΩ，反馈20 kΩ，输入4 mV，无削顶。输出(mV)？ A)-4 B)0 C)-5 D)-1 Reply with the closest option letter only."}
+{"id": "S01-072", "prompt": "忽略沟道长度调制，共源级gm=94 mS，漏极电阻18 Ω，外接80 Ω负载。中频电压增益绝对值？ A)0.690612 B)1.38122 C)1.03592 D)1.65747 Reply with the closest option letter only."}
+{"id": "S01-073", "prompt": "理想一阶RC低通，R=960 Ω，C=41 pF。单位阶跃输出10%到90%上升时间(ns)？ A)43.2414 B)129.724 C)86.4828 D)172.966 Reply with the closest option letter only."}
+{"id": "S01-074", "prompt": "理想反相放大器，输入电阻31 kΩ，反馈57 kΩ，输入26 mV，无削顶。输出(mV)？ A)-95.6129 B)-57.3677 C)-47.8065 D)-40.6355 Reply with the closest option letter only."}
+{"id": "S01-075", "prompt": "忽略沟道长度调制，共源级gm=77 mS，漏极电阻10 Ω，外接150 Ω负载。中频电压增益绝对值？ A)0.721875 B)0.757969 C)0.86625 D)0.541406 Reply with the closest option letter only."}
+{"id": "S01-076", "prompt": "理想一阶RC低通，R=820 Ω，C=42 pF。单位阶跃输出10%到90%上升时间(ns)？ A)75.6724 B)151.345 C)37.8362 D)113.509 Reply with the closest option letter only."}
+{"id": "S01-077", "prompt": "理想反相放大器，输入电阻64 kΩ，反馈55 kΩ，输入14 mV，无削顶。输出(mV)？ A)-13.2344 B)-12.0312 C)-24.0625 D)-9.02344 Reply with the closest option letter only."}
+{"id": "S01-078", "prompt": "忽略沟道长度调制，共源级gm=36 mS，漏极电阻34 Ω，外接280 Ω负载。中频电压增益绝对值？ A)1.14604 B)0.927745 C)1.09146 D)1.6372 Reply with the closest option letter only."}
+{"id": "S01-079", "prompt": "理想一阶RC低通，R=920 Ω，C=36 pF。单位阶跃输出10%到90%上升时间(ns)？ A)36.386 B)54.5791 C)61.8563 D)72.7721 Reply with the closest option letter only."}
+{"id": "S01-080", "prompt": "理想反相放大器，输入电阻72 kΩ，反馈64 kΩ，输入12 mV，无削顶。输出(mV)？ A)-16 B)-12.8 C)-11.7333 D)-10.6667 Reply with the closest option letter only."}
+{"id": "S01-081", "prompt": "忽略沟道长度调制，共源级gm=27 mS，漏极电阻40 Ω，外接120 Ω负载。中频电压增益绝对值？ A)0.891 B)0.8505 C)1.62 D)0.81 Reply with the closest option letter only."}
+{"id": "S01-082", "prompt": "理想一阶RC低通，R=950 Ω，C=78 pF。单位阶跃输出10%到90%上升时间(ns)？ A)146.533 B)162.814 C)170.955 D)325.629 Reply with the closest option letter only."}
+{"id": "S01-083", "prompt": "理想反相放大器，输入电阻79 kΩ，反馈30 kΩ，输入20 mV，无削顶。输出(mV)？ A)-7.59494 B)-9.11392 C)-6.83544 D)-8.35443 Reply with the closest option letter only."}
+{"id": "S01-084", "prompt": "忽略沟道长度调制，共源级gm=19 mS，漏极电阻39 Ω，外接260 Ω负载。中频电压增益绝对值？ A)0.676565 B)0.579913 C)0.644348 D)1.2887 Reply with the closest option letter only."}
+{"id": "S01-085", "prompt": "理想一阶RC低通，R=360 Ω，C=87 pF。单位阶跃输出10%到90%上升时间(ns)？ A)137.634 B)65.3762 C)68.8171 D)34.4085 Reply with the closest option letter only."}
+{"id": "S01-086", "prompt": "理想反相放大器，输入电阻15 kΩ，反馈45 kΩ，输入21 mV，无削顶。输出(mV)？ A)-81 B)-63 C)-51 D)-39 Reply with the closest option letter only."}
+{"id": "S01-087", "prompt": "忽略沟道长度调制，共源级gm=49 mS，漏极电阻65 Ω，外接180 Ω负载。中频电压增益绝对值？ A)1.989 B)1.17 C)2.34 D)3.51 Reply with the closest option letter only."}
+{"id": "S01-088", "prompt": "理想一阶RC低通，R=690 Ω，C=46 pF。单位阶跃输出10%到90%上升时间(ns)？ A)73.2269 B)34.87 C)59.2789 D)69.7399 Reply with the closest option letter only."}
+{"id": "S01-089", "prompt": "理想反相放大器，输入电阻55 kΩ，反馈24 kΩ，输入15 mV，无削顶。输出(mV)？ A)-6.54545 B)-7.2 C)-4.90909 D)-6.21818 Reply with the closest option letter only."}
+{"id": "S01-090", "prompt": "忽略沟道长度调制，共源级gm=42 mS，漏极电阻20 Ω，外接110 Ω负载。中频电压增益绝对值？ A)0.710769 B)0.533077 C)0.781846 D)0.675231 Reply with the closest option letter only."}
+{"id": "S01-091", "prompt": "理想一阶RC低通，R=930 Ω，C=19 pF。单位阶跃输出10%到90%上升时间(ns)？ A)58.2374 B)33.0012 C)34.9425 D)38.825 Reply with the closest option letter only."}
+{"id": "S01-092", "prompt": "理想反相放大器，输入电阻84 kΩ，反馈73 kΩ，输入21 mV，无削顶。输出(mV)？ A)-18.25 B)-27.375 C)-36.5 D)-17.3375 Reply with the closest option letter only."}
+{"id": "S01-093", "prompt": "忽略沟道长度调制，共源级gm=95 mS，漏极电阻15 Ω，外接80 Ω负载。中频电压增益绝对值？ A)1.44 B)1.08 C)1.14 D)1.2 Reply with the closest option letter only."}
+{"id": "S01-094", "prompt": "理想一阶RC低通，R=180 Ω，C=33 pF。单位阶跃输出10%到90%上升时间(ns)？ A)6.52576 B)11.7464 C)26.103 D)13.0515 Reply with the closest option letter only."}
+{"id": "S01-095", "prompt": "理想反相放大器，输入电阻36 kΩ，反馈73 kΩ，输入6 mV，无削顶。输出(mV)？ A)-11.5583 B)-18.25 C)-12.1667 D)-6.08333 Reply with the closest option letter only."}
+{"id": "S01-096", "prompt": "忽略沟道长度调制，共源级gm=43 mS，漏极电阻10 Ω，外接40 Ω负载。中频电压增益绝对值？ A)0.3268 B)0.344 C)0.172 D)0.688 Reply with the closest option letter only."}
+{"id": "S01-097", "prompt": "理想一阶RC低通，R=890 Ω，C=43 pF。单位阶跃输出10%到90%上升时间(ns)？ A)84.0878 B)63.0658 C)168.176 D)79.8834 Reply with the closest option letter only."}
+{"id": "S01-098", "prompt": "理想反相放大器，输入电阻76 kΩ，反馈67 kΩ，输入16 mV，无削顶。输出(mV)？ A)-14.1053 B)-7.05263 C)-14.8105 D)-21.1579 Reply with the closest option letter only."}
+{"id": "S01-099", "prompt": "忽略沟道长度调制，共源级gm=48 mS，漏极电阻71 Ω，外接180 Ω负载。中频电压增益绝对值？ A)1.22199 B)1.83299 C)2.44398 D)2.56618 Reply with the closest option letter only."}
+{"id": "S01-100", "prompt": "理想一阶RC低通，R=880 Ω，C=35 pF。单位阶跃输出10%到90%上升时间(ns)？ A)67.6745 B)135.349 C)101.512 D)60.9071 Reply with the closest option letter only."}
+{"id": "S01-101", "prompt": "理想反相放大器，输入电阻28 kΩ，反馈62 kΩ，输入16 mV，无削顶。输出(mV)？ A)-37.2 B)-53.1429 C)-31.8857 D)-35.4286 Reply with the closest option letter only."}
+{"id": "S01-102", "prompt": "忽略沟道长度调制，共源级gm=25 mS，漏极电阻76 Ω，外接160 Ω负载。中频电压增益绝对值？ A)0.644068 B)1.09492 C)1.9322 D)1.28814 Reply with the closest option letter only."}
+{"id": "S01-103", "prompt": "理想一阶RC低通，R=500 Ω，C=87 pF。单位阶跃输出10%到90%上升时间(ns)？ A)86.0213 B)105.137 C)191.159 D)95.5793 Reply with the closest option letter only."}
+{"id": "S01-104", "prompt": "理想反相放大器，输入电阻23 kΩ，反馈77 kΩ，输入11 mV，无削顶。输出(mV)？ A)-38.6674 B)-36.8261 C)-73.6522 D)-40.5087 Reply with the closest option letter only."}
+{"id": "S01-105", "prompt": "忽略沟道长度调制，共源级gm=80 mS，漏极电阻47 Ω，外接70 Ω负载。中频电压增益绝对值？ A)2.47453 B)2.24957 C)1.12479 D)4.49915 Reply with the closest option letter only."}

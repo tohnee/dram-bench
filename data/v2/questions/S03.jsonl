@@ -1,0 +1,100 @@
+{"id": "S03-001", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=6ns、tRCD=80ns、读延迟=43ns。忽略量化与队列，首数据最早延迟(ns)？ A)129 B)142 C)181 D)168 Reply with the closest option letter only."}
+{"id": "S03-002", "prompt": "每隔9500 ns进行一次全bank刷新，阻塞250 ns，不重叠。刷新损失的时间比例(%)？ A)5.26316 B)3.94737 C)2.63158 D)2.76316 Reply with the closest option letter only."}
+{"id": "S03-003", "prompt": "按字节计，每行2048 B，共71680行/bank，6个bank，无冗余。总容量(MiB)？ A)924 B)840 C)672 D)1008 Reply with the closest option letter only."}
+{"id": "S03-004", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=11ns、tRCD=77ns、读延迟=71ns。忽略量化与队列，首数据最早延迟(ns)？ A)223 B)159 C)207 D)111 Reply with the closest option letter only."}
+{"id": "S03-005", "prompt": "每隔9500 ns进行一次全bank刷新，阻塞195 ns，不重叠。刷新损失的时间比例(%)？ A)4.10526 B)2.46316 C)2.05263 D)1.95 Reply with the closest option letter only."}
+{"id": "S03-006", "prompt": "按字节计，每行1792 B，共61440行/bank，19个bank，无冗余。总容量(MiB)？ A)1995 B)2595 C)2395 D)1595 Reply with the closest option letter only."}
+{"id": "S03-007", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=16ns、tRCD=29ns、读延迟=32ns。忽略量化与队列，首数据最早延迟(ns)？ A)109 B)93 C)101 D)77 Reply with the closest option letter only."}
+{"id": "S03-008", "prompt": "每隔3900 ns进行一次全bank刷新，阻塞210 ns，不重叠。刷新损失的时间比例(%)？ A)4.84615 B)10.7692 C)5.38462 D)5.11538 Reply with the closest option letter only."}
+{"id": "S03-009", "prompt": "按字节计，每行5056 B，共80896行/bank，27个bank，无冗余。总容量(MiB)？ A)10531.7 B)15797.5 C)21063.4 D)10005.1 Reply with the closest option letter only."}
+{"id": "S03-010", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=23ns、tRCD=38ns、读延迟=47ns。忽略量化与队列，首数据最早延迟(ns)？ A)130 B)119 C)86 D)108 Reply with the closest option letter only."}
+{"id": "S03-011", "prompt": "每隔3500 ns进行一次全bank刷新，阻塞295 ns，不重叠。刷新损失的时间比例(%)？ A)12.6429 B)7.58571 C)9.27143 D)8.42857 Reply with the closest option letter only."}
+{"id": "S03-012", "prompt": "按字节计，每行4096 B，共75776行/bank，20个bank，无冗余。总容量(MiB)？ A)6512 B)4736 C)5920 D)8288 Reply with the closest option letter only."}
+{"id": "S03-013", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=5ns、tRCD=93ns、读延迟=75ns。忽略量化与队列，首数据最早延迟(ns)？ A)173 B)156 C)139 D)122 Reply with the closest option letter only."}
+{"id": "S03-014", "prompt": "每隔3900 ns进行一次全bank刷新，阻塞340 ns，不重叠。刷新损失的时间比例(%)？ A)13.0769 B)8.71795 C)17.4359 D)9.15385 Reply with the closest option letter only."}
+{"id": "S03-015", "prompt": "按字节计，每行4544 B，共72704行/bank，12个bank，无冗余。总容量(MiB)？ A)4536.9 B)5671.12 C)3591.71 D)3780.75 Reply with the closest option letter only."}
+{"id": "S03-016", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=4ns、tRCD=35ns、读延迟=59ns。忽略量化与队列，首数据最早延迟(ns)？ A)68 B)78 C)98 D)88 Reply with the closest option letter only."}
+{"id": "S03-017", "prompt": "每隔8200 ns进行一次全bank刷新，阻塞280 ns，不重叠。刷新损失的时间比例(%)？ A)1.70732 B)3.41463 C)6.82927 D)4.09756 Reply with the closest option letter only."}
+{"id": "S03-018", "prompt": "按字节计，每行3904 B，共53248行/bank，12个bank，无冗余。总容量(MiB)？ A)2141 B)2617 C)2379 D)3093 Reply with the closest option letter only."}
+{"id": "S03-019", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=18ns、tRCD=18ns、读延迟=30ns。忽略量化与队列，首数据最早延迟(ns)？ A)94 B)66 C)80 D)59 Reply with the closest option letter only."}
+{"id": "S03-020", "prompt": "每隔5600 ns进行一次全bank刷新，阻塞415 ns，不重叠。刷新损失的时间比例(%)？ A)7.04018 B)3.70536 C)11.1161 D)7.41071 Reply with the closest option letter only."}
+{"id": "S03-021", "prompt": "按字节计，每行2816 B，共91136行/bank，4个bank，无冗余。总容量(MiB)？ A)685 B)783 C)979 D)1175 Reply with the closest option letter only."}
+{"id": "S03-022", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=19ns、tRCD=33ns、读延迟=26ns。忽略量化与队列，首数据最早延迟(ns)？ A)86 B)78 C)102 D)70 Reply with the closest option letter only."}
+{"id": "S03-023", "prompt": "每隔8600 ns进行一次全bank刷新，阻塞240 ns，不重叠。刷新损失的时间比例(%)？ A)3.34884 B)2.93023 C)2.51163 D)2.7907 Reply with the closest option letter only."}
+{"id": "S03-024", "prompt": "按字节计，每行1792 B，共10240行/bank，20个bank，无冗余。总容量(MiB)？ A)420 B)490 C)350 D)280 Reply with the closest option letter only."}
+{"id": "S03-025", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=22ns、tRCD=57ns、读延迟=53ns。忽略量化与队列，首数据最早延迟(ns)？ A)132 B)171 C)184 D)158 Reply with the closest option letter only."}
+{"id": "S03-026", "prompt": "每隔3300 ns进行一次全bank刷新，阻塞245 ns，不重叠。刷新损失的时间比例(%)？ A)7.42424 B)8.16667 C)8.90909 D)7.79545 Reply with the closest option letter only."}
+{"id": "S03-027", "prompt": "按字节计，每行1152 B，共77824行/bank，19个bank，无冗余。总容量(MiB)？ A)812.25 B)1543.27 C)1624.5 D)1218.38 Reply with the closest option letter only."}
+{"id": "S03-028", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=12ns、tRCD=90ns、读延迟=73ns。忽略量化与队列，首数据最早延迟(ns)？ A)175 B)193 C)157 D)229 Reply with the closest option letter only."}
+{"id": "S03-029", "prompt": "每隔8800 ns进行一次全bank刷新，阻塞115 ns，不重叠。刷新损失的时间比例(%)？ A)1.24148 B)1.30682 C)1.1108 D)1.96023 Reply with the closest option letter only."}
+{"id": "S03-030", "prompt": "按字节计，每行1984 B，共22528行/bank，14个bank，无冗余。总容量(MiB)？ A)716.1 B)566.913 C)656.425 D)596.75 Reply with the closest option letter only."}
+{"id": "S03-031", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=11ns、tRCD=92ns、读延迟=81ns。忽略量化与队列，首数据最早延迟(ns)？ A)184 B)148 C)256 D)202 Reply with the closest option letter only."}
+{"id": "S03-032", "prompt": "每隔6200 ns进行一次全bank刷新，阻塞400 ns，不重叠。刷新损失的时间比例(%)？ A)12.9032 B)6.45161 C)6.77419 D)7.74194 Reply with the closest option letter only."}
+{"id": "S03-033", "prompt": "按字节计，每行2176 B，共53248行/bank，16个bank，无冗余。总容量(MiB)？ A)2299 B)1591 C)1768 D)1414 Reply with the closest option letter only."}
+{"id": "S03-034", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=5ns、tRCD=65ns、读延迟=30ns。忽略量化与队列，首数据最早延迟(ns)？ A)100 B)70 C)110 D)80 Reply with the closest option letter only."}
+{"id": "S03-035", "prompt": "每隔7200 ns进行一次全bank刷新，阻塞310 ns，不重叠。刷新损失的时间比例(%)？ A)6.45833 B)4.30556 C)4.73611 D)3.65972 Reply with the closest option letter only."}
+{"id": "S03-036", "prompt": "按字节计，每行1408 B，共29696行/bank，22个bank，无冗余。总容量(MiB)？ A)877.25 B)1052.7 C)1315.88 D)657.938 Reply with the closest option letter only."}
+{"id": "S03-037", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=23ns、tRCD=84ns、读延迟=38ns。忽略量化与队列，首数据最早延迟(ns)？ A)159 B)173 C)201 D)145 Reply with the closest option letter only."}
+{"id": "S03-038", "prompt": "每隔5900 ns进行一次全bank刷新，阻塞90 ns，不重叠。刷新损失的时间比例(%)？ A)1.14407 B)1.83051 C)1.52542 D)0.762712 Reply with the closest option letter only."}
+{"id": "S03-039", "prompt": "按字节计，每行5440 B，共13312行/bank，24个bank，无冗余。总容量(MiB)？ A)828.75 B)2486.25 C)1740.38 D)1657.5 Reply with the closest option letter only."}
+{"id": "S03-040", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=16ns、tRCD=88ns、读延迟=17ns。忽略量化与队列，首数据最早延迟(ns)？ A)157 B)133 C)121 D)145 Reply with the closest option letter only."}
+{"id": "S03-041", "prompt": "每隔3400 ns进行一次全bank刷新，阻塞445 ns，不重叠。刷新损失的时间比例(%)？ A)12.4338 B)15.7059 C)13.0882 D)11.7794 Reply with the closest option letter only."}
+{"id": "S03-042", "prompt": "按字节计，每行2432 B，共89088行/bank，8个bank，无冗余。总容量(MiB)？ A)1488 B)1818 C)1653 D)1158 Reply with the closest option letter only."}
+{"id": "S03-043", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=18ns、tRCD=95ns、读延迟=45ns。忽略量化与队列，首数据最早延迟(ns)？ A)110 B)174 C)142 D)158 Reply with the closest option letter only."}
+{"id": "S03-044", "prompt": "每隔8000 ns进行一次全bank刷新，阻塞185 ns，不重叠。刷新损失的时间比例(%)？ A)1.73438 B)2.08125 C)2.3125 D)4.625 Reply with the closest option letter only."}
+{"id": "S03-045", "prompt": "按字节计，每行2176 B，共56320行/bank，17个bank，无冗余。总容量(MiB)？ A)1788.19 B)2980.31 C)993.438 D)1986.88 Reply with the closest option letter only."}
+{"id": "S03-046", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=4ns、tRCD=53ns、读延迟=58ns。忽略量化与队列，首数据最早延迟(ns)？ A)91 B)79 C)115 D)151 Reply with the closest option letter only."}
+{"id": "S03-047", "prompt": "每隔7800 ns进行一次全bank刷新，阻塞130 ns，不重叠。刷新损失的时间比例(%)？ A)3.33333 B)1.83333 C)1.41667 D)1.66667 Reply with the closest option letter only."}
+{"id": "S03-048", "prompt": "按字节计，每行1408 B，共90112行/bank，22个bank，无冗余。总容量(MiB)？ A)2130 B)3194 C)2662 D)1864 Reply with the closest option letter only."}
+{"id": "S03-049", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=21ns、tRCD=66ns、读延迟=23ns。忽略量化与队列，首数据最早延迟(ns)？ A)110 B)77 C)154 D)143 Reply with the closest option letter only."}
+{"id": "S03-050", "prompt": "每隔1900 ns进行一次全bank刷新，阻塞95 ns，不重叠。刷新损失的时间比例(%)？ A)5 B)3 C)9 D)6 Reply with the closest option letter only."}
+{"id": "S03-051", "prompt": "按字节计，每行4544 B，共53248行/bank，18个bank，无冗余。总容量(MiB)？ A)3115.12 B)8307 C)4361.18 D)4153.5 Reply with the closest option letter only."}
+{"id": "S03-052", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=18ns、tRCD=82ns、读延迟=25ns。忽略量化与队列，首数据最早延迟(ns)？ A)125 B)113 C)137 D)101 Reply with the closest option letter only."}
+{"id": "S03-053", "prompt": "每隔7600 ns进行一次全bank刷新，阻塞290 ns，不重叠。刷新损失的时间比例(%)？ A)3.625 B)3.81579 C)3.24342 D)4.00658 Reply with the closest option letter only."}
+{"id": "S03-054", "prompt": "按字节计，每行1728 B，共37888行/bank，16个bank，无冗余。总容量(MiB)？ A)999 B)1199 C)1399 D)899 Reply with the closest option letter only."}
+{"id": "S03-055", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=17ns、tRCD=48ns、读延迟=65ns。忽略量化与队列，首数据最早延迟(ns)？ A)91 B)143 C)130 D)104 Reply with the closest option letter only."}
+{"id": "S03-056", "prompt": "每隔2200 ns进行一次全bank刷新，阻塞335 ns，不重叠。刷新损失的时间比例(%)？ A)18.2727 B)12.9432 C)11.4205 D)15.2273 Reply with the closest option letter only."}
+{"id": "S03-057", "prompt": "按字节计，每行2240 B，共37888行/bank，26个bank，无冗余。总容量(MiB)？ A)2104.38 B)1893.94 C)1999.16 D)3156.56 Reply with the closest option letter only."}
+{"id": "S03-058", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=4ns、tRCD=25ns、读延迟=73ns。忽略量化与队列，首数据最早延迟(ns)？ A)102 B)72 C)132 D)122 Reply with the closest option letter only."}
+{"id": "S03-059", "prompt": "每隔7400 ns进行一次全bank刷新，阻塞155 ns，不重叠。刷新损失的时间比例(%)？ A)2.19932 B)1.78041 C)1.98986 D)2.09459 Reply with the closest option letter only."}
+{"id": "S03-060", "prompt": "按字节计，每行3392 B，共27648行/bank，9个bank，无冗余。总容量(MiB)？ A)804.938 B)684.197 C)603.703 D)724.444 Reply with the closest option letter only."}
+{"id": "S03-061", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=11ns、tRCD=22ns、读延迟=34ns。忽略量化与队列，首数据最早延迟(ns)？ A)74 B)60 C)67 D)81 Reply with the closest option letter only."}
+{"id": "S03-062", "prompt": "每隔9300 ns进行一次全bank刷新，阻塞215 ns，不重叠。刷新损失的时间比例(%)？ A)1.73387 B)1.96505 C)2.08065 D)2.31183 Reply with the closest option letter only."}
+{"id": "S03-063", "prompt": "按字节计，每行5504 B，共88064行/bank，15个bank，无冗余。总容量(MiB)？ A)6933.75 B)3466.88 C)8320.5 D)7280.44 Reply with the closest option letter only."}
+{"id": "S03-064", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=9ns、tRCD=83ns、读延迟=79ns。忽略量化与队列，首数据最早延迟(ns)？ A)171 B)239 C)120 D)154 Reply with the closest option letter only."}
+{"id": "S03-065", "prompt": "每隔9500 ns进行一次全bank刷新，阻塞155 ns，不重叠。刷新损失的时间比例(%)？ A)1.63158 B)1.38684 C)1.79474 D)1.55 Reply with the closest option letter only."}
+{"id": "S03-066", "prompt": "按字节计，每行1728 B，共77824行/bank，26个bank，无冗余。总容量(MiB)？ A)3334.5 B)3167.77 C)2500.88 D)4001.4 Reply with the closest option letter only."}
+{"id": "S03-067", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=22ns、tRCD=19ns、读延迟=53ns。忽略量化与队列，首数据最早延迟(ns)？ A)112 B)121 C)67 D)94 Reply with the closest option letter only."}
+{"id": "S03-068", "prompt": "每隔5300 ns进行一次全bank刷新，阻塞270 ns，不重叠。刷新损失的时间比例(%)？ A)6.11321 B)3.82075 C)5.60377 D)5.09434 Reply with the closest option letter only."}
+{"id": "S03-069", "prompt": "按字节计，每行5888 B，共25600行/bank，14个bank，无冗余。总容量(MiB)？ A)1911.88 B)3018.75 C)2113.12 D)2012.5 Reply with the closest option letter only."}
+{"id": "S03-070", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=22ns、tRCD=77ns、读延迟=41ns。忽略量化与队列，首数据最早延迟(ns)？ A)154 B)126 C)98 D)140 Reply with the closest option letter only."}
+{"id": "S03-071", "prompt": "每隔1700 ns进行一次全bank刷新，阻塞50 ns，不重叠。刷新损失的时间比例(%)？ A)3.08824 B)2.79412 C)2.94118 D)2.64706 Reply with the closest option letter only."}
+{"id": "S03-072", "prompt": "按字节计，每行3712 B，共63488行/bank，19个bank，无冗余。总容量(MiB)？ A)8540.5 B)4483.76 C)4056.74 D)4270.25 Reply with the closest option letter only."}
+{"id": "S03-073", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=5ns、tRCD=72ns、读延迟=33ns。忽略量化与队列，首数据最早延迟(ns)？ A)99 B)132 C)110 D)154 Reply with the closest option letter only."}
+{"id": "S03-074", "prompt": "每隔8800 ns进行一次全bank刷新，阻塞190 ns，不重叠。刷新损失的时间比例(%)？ A)2.375 B)2.15909 C)1.94318 D)1.07955 Reply with the closest option letter only."}
+{"id": "S03-075", "prompt": "按字节计，每行1024 B，共11264行/bank，27个bank，无冗余。总容量(MiB)？ A)357 B)297 C)207 D)327 Reply with the closest option letter only."}
+{"id": "S03-076", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=24ns、tRCD=66ns、读延迟=38ns。忽略量化与队列，首数据最早延迟(ns)？ A)180 B)167 C)128 D)115 Reply with the closest option letter only."}
+{"id": "S03-077", "prompt": "每隔4200 ns进行一次全bank刷新，阻塞170 ns，不重叠。刷新损失的时间比例(%)？ A)3.84524 B)3.44048 C)4.04762 D)2.02381 Reply with the closest option letter only."}
+{"id": "S03-078", "prompt": "按字节计，每行1408 B，共67584行/bank，15个bank，无冗余。总容量(MiB)？ A)1225.12 B)2722.5 C)1157.06 D)1361.25 Reply with the closest option letter only."}
+{"id": "S03-079", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=13ns、tRCD=23ns、读延迟=12ns。忽略量化与队列，首数据最早延迟(ns)？ A)58 B)68 C)38 D)48 Reply with the closest option letter only."}
+{"id": "S03-080", "prompt": "每隔8000 ns进行一次全bank刷新，阻塞110 ns，不重叠。刷新损失的时间比例(%)？ A)2.0625 B)1.375 C)1.65 D)1.16875 Reply with the closest option letter only."}
+{"id": "S03-081", "prompt": "按字节计，每行5888 B，共74752行/bank，5个bank，无冗余。总容量(MiB)？ A)2518.5 B)1049.38 C)2098.75 D)1888.88 Reply with the closest option letter only."}
+{"id": "S03-082", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=10ns、tRCD=85ns、读延迟=39ns。忽略量化与队列，首数据最早延迟(ns)？ A)134 B)121 C)186 D)173 Reply with the closest option letter only."}
+{"id": "S03-083", "prompt": "每隔1900 ns进行一次全bank刷新，阻塞185 ns，不重叠。刷新损失的时间比例(%)？ A)8.27632 B)19.4737 C)14.6053 D)9.73684 Reply with the closest option letter only."}
+{"id": "S03-084", "prompt": "按字节计，每行2112 B，共44032行/bank，14个bank，无冗余。总容量(MiB)？ A)931.219 B)1055.38 C)1241.62 D)620.812 Reply with the closest option letter only."}
+{"id": "S03-085", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=6ns、tRCD=65ns、读延迟=70ns。忽略量化与队列，首数据最早延迟(ns)？ A)169 B)155 C)113 D)141 Reply with the closest option letter only."}
+{"id": "S03-086", "prompt": "每隔1600 ns进行一次全bank刷新，阻塞340 ns，不重叠。刷新损失的时间比例(%)？ A)21.25 B)10.625 C)22.3125 D)31.875 Reply with the closest option letter only."}
+{"id": "S03-087", "prompt": "按字节计，每行5760 B，共86016行/bank，14个bank，无冗余。总容量(MiB)？ A)9263 B)4629 C)6615 D)5291 Reply with the closest option letter only."}
+{"id": "S03-088", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=28ns、tRCD=60ns、读延迟=13ns。忽略量化与队列，首数据最早延迟(ns)？ A)91 B)141 C)81 D)101 Reply with the closest option letter only."}
+{"id": "S03-089", "prompt": "每隔8500 ns进行一次全bank刷新，阻塞375 ns，不重叠。刷新损失的时间比例(%)？ A)4.41176 B)2.20588 C)4.63235 D)3.75 Reply with the closest option letter only."}
+{"id": "S03-090", "prompt": "按字节计，每行1216 B，共44032行/bank，17个bank，无冗余。总容量(MiB)？ A)1302.09 B)868.062 C)1041.67 D)954.869 Reply with the closest option letter only."}
+{"id": "S03-091", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=9ns、tRCD=57ns、读延迟=32ns。忽略量化与队列，首数据最早延迟(ns)？ A)128 B)98 C)68 D)138 Reply with the closest option letter only."}
+{"id": "S03-092", "prompt": "每隔9500 ns进行一次全bank刷新，阻塞245 ns，不重叠。刷新损失的时间比例(%)？ A)3.09474 B)2.32105 C)2.57895 D)5.15789 Reply with the closest option letter only."}
+{"id": "S03-093", "prompt": "按字节计，每行3968 B，共55296行/bank，22个bank，无冗余。总容量(MiB)？ A)5063.85 B)4603.5 C)4833.68 D)3452.62 Reply with the closest option letter only."}
+{"id": "S03-094", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=15ns、tRCD=38ns、读延迟=80ns。忽略量化与队列，首数据最早延迟(ns)？ A)172 B)107 C)133 D)146 Reply with the closest option letter only."}
+{"id": "S03-095", "prompt": "每隔5300 ns进行一次全bank刷新，阻塞360 ns，不重叠。刷新损失的时间比例(%)？ A)7.4717 B)10.1887 C)6.45283 D)6.79245 Reply with the closest option letter only."}
+{"id": "S03-096", "prompt": "按字节计，每行5056 B，共51200行/bank，11个bank，无冗余。总容量(MiB)？ A)2308.28 B)1357.81 C)3258.75 D)2715.62 Reply with the closest option letter only."}
+{"id": "S03-097", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=19ns、tRCD=94ns、读延迟=77ns。忽略量化与队列，首数据最早延迟(ns)？ A)247 B)171 C)190 D)228 Reply with the closest option letter only."}
+{"id": "S03-098", "prompt": "每隔3400 ns进行一次全bank刷新，阻塞280 ns，不重叠。刷新损失的时间比例(%)？ A)7.41176 B)8.23529 C)9.88235 D)9.05882 Reply with the closest option letter only."}
+{"id": "S03-099", "prompt": "按字节计，每行3136 B，共83968行/bank，5个bank，无冗余。总容量(MiB)？ A)941.719 B)1192.84 C)2511.25 D)1255.62 Reply with the closest option letter only."}
+{"id": "S03-100", "prompt": "单bank，读请求初始发生行冲突，可以立即PRE。tRP=17ns、tRCD=42ns、读延迟=45ns。忽略量化与队列，首数据最早延迟(ns)？ A)124 B)84 C)104 D)134 Reply with the closest option letter only."}
