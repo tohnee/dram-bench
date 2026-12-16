@@ -1,0 +1,252 @@
+{
+ "accu": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "adder_16bit": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "adder_32bit": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "adder_8bit": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "adder_bcd": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "adder_pipe_64bit": {
+  "reference": "compile",
+  "negative": "compile",
+  "qualified": false
+ },
+ "comparator_3bit": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "comparator_4bit": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "div_16bit": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "radix2_div": {
+  "reference": "mismatch",
+  "negative": "compile",
+  "qualified": false
+ },
+ "multi_16bit": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "multi_8bit": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "multi_booth_8bit": {
+  "reference": "mismatch",
+  "negative": "compile",
+  "qualified": false
+ },
+ "multi_pipe_4bit": {
+  "reference": "compile",
+  "negative": "compile",
+  "qualified": false
+ },
+ "multi_pipe_8bit": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "fixed_point_adder": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "fixed_point_substractor": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "float_multi": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "sub_64bit": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "JC_counter": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "counter_12": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "ring_counter": {
+  "reference": "compile",
+  "negative": "compile",
+  "qualified": false
+ },
+ "up_down_counter": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "fsm": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "sequence_detector": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "asyn_fifo": {
+  "reference": "compile",
+  "negative": "compile",
+  "qualified": false
+ },
+ "LIFObuffer": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "LFSR": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "barrel_shifter": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "right_shifter": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "freq_div": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "freq_divbyeven": {
+  "reference": "compile",
+  "negative": "compile",
+  "qualified": false
+ },
+ "freq_divbyfrac": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "freq_divbyodd": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "calendar": {
+  "reference": "mismatch",
+  "negative": "compile",
+  "qualified": false
+ },
+ "edge_detect": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "parallel2serial": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "pulse_detect": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "serial2parallel": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "synchronizer": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "traffic_light": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "width_8to16": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "RAM": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "ROM": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "alu": {
+  "reference": "mismatch",
+  "negative": "compile",
+  "qualified": false
+ },
+ "clkgenerator": {
+  "reference": "mismatch",
+  "negative": "compile",
+  "qualified": false
+ },
+ "instr_reg": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "pe": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ },
+ "signal_generator": {
+  "reference": "mismatch",
+  "negative": "compile",
+  "qualified": false
+ },
+ "square_wave": {
+  "reference": "pass",
+  "negative": "compile",
+  "qualified": true
+ }
+}

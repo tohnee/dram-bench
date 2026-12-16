@@ -1,0 +1,587 @@
+[
+ {
+  "key": "benchlive",
+  "origin": "https://github.com/microsoft/SWE-bench-Live",
+  "revision": "f04ca5c17493fea076b3ae0eee7d21916c074bda",
+  "path": "scripts/benchlive.tar.gz",
+  "url": "https://codeload.github.com/microsoft/SWE-bench-Live/tar.gz/f04ca5c17493fea076b3ae0eee7d21916c074bda",
+  "sha256": "8b238276b567d26d2622e34ec748244f3960e68fd06453641591c390dceea5c4",
+  "size": 1840414,
+  "tree": "cce268efe72ddb548b6a234cc021e9db05cccfca8b46de4ce83d045325476c45"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://github.com/SWE-rebench/SWE-bench-fork",
+  "revision": "e4907b7a90eafaa1f0a6428fd04fe31cdd8b4284",
+  "path": "scripts/rebro.tar.gz",
+  "url": "https://codeload.github.com/SWE-rebench/SWE-bench-fork/tar.gz/e4907b7a90eafaa1f0a6428fd04fe31cdd8b4284",
+  "sha256": "193e009dc1b92e7f7e01fd3fdafc431bc458905e835556b5830aa5b27d8bdc0a",
+  "size": 903691,
+  "tree": "87d946a5ec970bf6a6bfab4b1b2030110f89d2ae4b2f265de8bc25936f55ec65"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://github.com/tobymao/sqlglot",
+  "revision": "eccb44cc6b5401fbf48a7d376d1704a4e04838ad",
+  "url": "https://codeload.github.com/tobymao/sqlglot/tar.gz/eccb44cc6b5401fbf48a7d376d1704a4e04838ad",
+  "path": "repos/tobymao__sqlglot-5233.tar.gz",
+  "size": 8114245,
+  "sha256": "9440c749597de83bd87ea8670f125608db43975f4c498d76448c4abd0a8960aa",
+  "tree": "76029c11d206bfad2a4bac0a4223678d4aa3832b44a28b1d5b1ef3e036a484e5"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://github.com/tobymao/sqlglot",
+  "revision": "795e7e0e857486417ce98246389849fc09ccb60a",
+  "url": "https://codeload.github.com/tobymao/sqlglot/tar.gz/795e7e0e857486417ce98246389849fc09ccb60a",
+  "path": "repos/tobymao__sqlglot-4563.tar.gz",
+  "size": 20062184,
+  "sha256": "99d886583facddf4e8c9f6644208ed2168e0853ce1952a12946324b24a52d757",
+  "tree": "d8afa61a9d35bd48e46ed2b926fc00d99688b6c0ba64ba3d25efdd69f7ba7241"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://github.com/Delgan/loguru",
+  "revision": "3cfd03fb6fd2176b90ad14223408f3c4ec803cb6",
+  "url": "https://codeload.github.com/Delgan/loguru/tar.gz/3cfd03fb6fd2176b90ad14223408f3c4ec803cb6",
+  "path": "repos/Delgan__loguru-1306.tar.gz",
+  "size": 463890,
+  "sha256": "b768ba5ddaeb10987819318c1d153d9c2498ef6302d417b44182822389da18b2",
+  "tree": "36c3525940631c0daffbf2b1d0a4dfffaa40d683ddacd3dcb89b9cdb326a86e3"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://github.com/tobymao/sqlglot",
+  "revision": "1904b7605a7308608ac64e5cfb3c8424d3e55c17",
+  "url": "https://codeload.github.com/tobymao/sqlglot/tar.gz/1904b7605a7308608ac64e5cfb3c8424d3e55c17",
+  "path": "repos/tobymao__sqlglot-4696.tar.gz",
+  "size": 20098756,
+  "sha256": "e006624eea67166296f370120bad08407ec1fe316d34731362efb564f4a717e8",
+  "tree": "cd21367ac938ae58a24f085d3f5d00459ee244edffdde4154a48741dc14916ad"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://github.com/tobymao/sqlglot",
+  "revision": "c4e66d94b78f85b262ab0a285558b07c8e825755",
+  "url": "https://codeload.github.com/tobymao/sqlglot/tar.gz/c4e66d94b78f85b262ab0a285558b07c8e825755",
+  "path": "repos/tobymao__sqlglot-4941.tar.gz",
+  "size": 8123554,
+  "sha256": "d3342adcb2f538b05cbcd7b032db5f3c5ce2c169d7dd1f21bdcee119729e206e",
+  "tree": "a612a62bd570d87da829201d33fc3ae8a226e8b91fc9ac03a691f5f402dc09a2"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://github.com/Aunsiels/pyformlang",
+  "revision": "04d769ab7da44a7ae80eec49661c0b03fdcd0bac",
+  "url": "https://codeload.github.com/Aunsiels/pyformlang/tar.gz/04d769ab7da44a7ae80eec49661c0b03fdcd0bac",
+  "path": "repos/Aunsiels__pyformlang-35.tar.gz",
+  "size": 117358,
+  "sha256": "57fd07051e8f291541e012777084133d8d4cae9685057afc49aa5d91b532a7ed",
+  "tree": "2a2aa75a177cad41400ae507b1b6637d81d257aa230cbe48d5dfece5a8d578b4"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://github.com/macbre/sql-metadata",
+  "revision": "cc9017d944e9a4da48dbe1685acbf99a7024b814",
+  "url": "https://codeload.github.com/macbre/sql-metadata/tar.gz/cc9017d944e9a4da48dbe1685acbf99a7024b814",
+  "path": "repos/macbre__sql-metadata-552.tar.gz",
+  "size": 61466,
+  "sha256": "f8205f8b4c8fb34e582ffdb28380f76e7496db9a13788c730ad25ee1a82ce547",
+  "tree": "f9b46736a2a17dc034e33fd957b46468428b1d5e76cde9fc04ed45ce70cfd8ec"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://github.com/macbre/sql-metadata",
+  "revision": "8df3ffceb18cea4b29a7195263f132cda4ca34a7",
+  "url": "https://codeload.github.com/macbre/sql-metadata/tar.gz/8df3ffceb18cea4b29a7195263f132cda4ca34a7",
+  "path": "repos/macbre__sql-metadata-553.tar.gz",
+  "size": 61757,
+  "sha256": "fcf3bafc03f68075e2d001a095c451f41d7f70a105bc3760b27c0a0c0c5b4d63",
+  "tree": "10d4e69fa895cac629bd8ea3fb88094865f558d08973982df7ef6372257c6957"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://github.com/macbre/sql-metadata",
+  "revision": "3d0c043fb22efdd5b2837507f5bfce9c053bc10a",
+  "url": "https://codeload.github.com/macbre/sql-metadata/tar.gz/3d0c043fb22efdd5b2837507f5bfce9c053bc10a",
+  "path": "repos/macbre__sql-metadata-583.tar.gz",
+  "size": 63366,
+  "sha256": "a105251ed93b28d5502f8d12a25a77960460c7701ac05d615d1e3c58c4719877",
+  "tree": "ffb9e78939445e79cf3741ba32c1ddf37220fea1fdd5de5ba02cbd3f9c3a45e3"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://github.com/tobymao/sqlglot",
+  "revision": "e0b4c81120e0954bb6cda7317e4334f6127a8d98",
+  "url": "https://codeload.github.com/tobymao/sqlglot/tar.gz/e0b4c81120e0954bb6cda7317e4334f6127a8d98",
+  "path": "repos/tobymao__sqlglot-6556.tar.gz",
+  "size": 8363559,
+  "sha256": "4cdc5ae09d0f2e0cbf9e8cad36087227080701fe197adbfe0e654aa9251bd2f0",
+  "tree": "83c69cd68b8541363fcad9a7f823e87ca08800105444152b4ff28f81c181852a"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://github.com/networkx/networkx",
+  "revision": "15571205e3d2c6327aa5c4294725398ea227e25b",
+  "url": "https://codeload.github.com/networkx/networkx/tar.gz/15571205e3d2c6327aa5c4294725398ea227e25b",
+  "path": "repos/networkx__networkx-8105.tar.gz",
+  "size": 2610274,
+  "sha256": "4a2e2e8ffec2d5d8f5c53ab87effd196c74cd30c3722979b0a0096790cc6b85d",
+  "tree": "6a4a2a865388385c4ea84640d3f475ea91761ccbdcbd52d8b7b28708e8b35f39"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://github.com/networkx/networkx",
+  "revision": "347403429a12a28bfd5ecc01f3054109ce94dabe",
+  "url": "https://codeload.github.com/networkx/networkx/tar.gz/347403429a12a28bfd5ecc01f3054109ce94dabe",
+  "path": "repos/networkx__networkx-8013.tar.gz",
+  "size": 2319356,
+  "sha256": "14849a0525a8f8e539f9c372b7731a59d60a5149a428425de2a5c78dfad8de8d",
+  "tree": "0b406d4344c2c5d55bf9cac138bbdaffc59141e3a12b02ca7e977a323e754920"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://github.com/networkx/networkx",
+  "revision": "8ec80c76f34ccb5df0ab197eef597da49d86f029",
+  "url": "https://codeload.github.com/networkx/networkx/tar.gz/8ec80c76f34ccb5df0ab197eef597da49d86f029",
+  "path": "repos/networkx__networkx-8211.tar.gz",
+  "size": 2622275,
+  "sha256": "3c980237e2f5ac11f6926eaa846330038f08cb646923348686c0ad0b77ef916a",
+  "tree": "aef11e5be6498ee388389629c994658d80e7141a5bfad821448c49cfa050f9ed"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://github.com/networkx/networkx",
+  "revision": "36e8a1ee85ca0ab4195a486451ca7d72153e2e00",
+  "url": "https://codeload.github.com/networkx/networkx/tar.gz/36e8a1ee85ca0ab4195a486451ca7d72153e2e00",
+  "path": "repos/networkx__networkx-8196.tar.gz",
+  "size": 2620061,
+  "sha256": "f209979f68b026a07f36d174f67e9a63873a397a4a4ec90b3cd4603337fa820a",
+  "tree": "9ca91e9ddd03c0e493a6fb3a9463546f8a1af9df67dd6760537a6f6184e77b0a"
+ },
+ {
+  "key": "benchlive",
+  "path": "scripts/repolaunch.tar.gz",
+  "url": "https://codeload.github.com/microsoft/RepoLaunch/tar.gz/c4b623d930f3728e5338664bb634021b98492cbf",
+  "origin": "https://github.com/microsoft/RepoLaunch",
+  "revision": "c4b623d930f3728e5338664bb634021b98492cbf",
+  "size": 840880,
+  "sha256": "9c011972dcae759e9f9f1ac2c6bff2c995aa79142fc2ad12e3909246a5dd4e7d",
+  "tree": "18f01a7c84b0f5cb713be9e0331b077c6ec9bfa2441a6558fc4c3e7c2c746671"
+ },
+ {
+  "key": "sky130",
+  "path": "scripts/skypr.tar.gz",
+  "revision": "f62031a1be9aefe902d6d54cddd6f59b57627436",
+  "url": "https://codeload.github.com/google/skywater-pdk-libs-sky130_fd_pr/tar.gz/f62031a1be9aefe902d6d54cddd6f59b57627436",
+  "origin": "https://github.com/google/skywater-pdk-libs-sky130_fd_pr",
+  "size": 122808892,
+  "sha256": "a07045e0b2133d82332195e1b6f13498da2df6d2dd2a8b398e936d4d49594e2a",
+  "tree": "8773239c2eb45d58dc3974718cf9413045c5499818a60906b0556242c7e78dd0"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard",
+  "revision": "34d5a58864acf91613740a09ec5d205228dcfa39",
+  "path": "rebro/.gitattributes",
+  "url": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard/resolve/34d5a58864acf91613740a09ec5d205228dcfa39/.gitattributes",
+  "size": 2461,
+  "sha256": "e7a120ab07b1bc5b486be249e9fc6c83d59448d0093e1dfebe95d1566d9cafc0"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard",
+  "revision": "34d5a58864acf91613740a09ec5d205228dcfa39",
+  "path": "rebro/README.md",
+  "url": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard/resolve/34d5a58864acf91613740a09ec5d205228dcfa39/README.md",
+  "size": 10067,
+  "sha256": "bfbdb8a9bb9325ce1768584a09500a6099d1b8eb6107421148c84316f7590146"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard",
+  "revision": "34d5a58864acf91613740a09ec5d205228dcfa39",
+  "path": "rebro/data/2025_01-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard/resolve/34d5a58864acf91613740a09ec5d205228dcfa39/data/2025_01-00000-of-00001.parquet",
+  "size": 526928,
+  "sha256": "a29c94a9c001404061d0aebc11330404fecbdda27cb641140fc5acd1992c3744"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard",
+  "revision": "34d5a58864acf91613740a09ec5d205228dcfa39",
+  "path": "rebro/data/2025_02-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard/resolve/34d5a58864acf91613740a09ec5d205228dcfa39/data/2025_02-00000-of-00001.parquet",
+  "size": 405283,
+  "sha256": "2153fc9e9656bc689061d7cf47b240ed3b78c9b27633c1b2b3ac8ea96edb43d7"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard",
+  "revision": "34d5a58864acf91613740a09ec5d205228dcfa39",
+  "path": "rebro/data/2025_03-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard/resolve/34d5a58864acf91613740a09ec5d205228dcfa39/data/2025_03-00000-of-00001.parquet",
+  "size": 301878,
+  "sha256": "1ee6e2e361a4005f0e9103f460e962a959b104dccc2450ad1a955a5ea0dcead4"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard",
+  "revision": "34d5a58864acf91613740a09ec5d205228dcfa39",
+  "path": "rebro/data/2025_04-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard/resolve/34d5a58864acf91613740a09ec5d205228dcfa39/data/2025_04-00000-of-00001.parquet",
+  "size": 191540,
+  "sha256": "20fb4bc144f01c86786976b8f4a57d89a149d8e333f6edc1da3352dbabc19263"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard",
+  "revision": "34d5a58864acf91613740a09ec5d205228dcfa39",
+  "path": "rebro/data/2025_05-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard/resolve/34d5a58864acf91613740a09ec5d205228dcfa39/data/2025_05-00000-of-00001.parquet",
+  "size": 203481,
+  "sha256": "48aff09c384ecb2442e457154cb5dcff75118debcfc88cdd595a0649c2253c65"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard",
+  "revision": "34d5a58864acf91613740a09ec5d205228dcfa39",
+  "path": "rebro/data/2025_06-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard/resolve/34d5a58864acf91613740a09ec5d205228dcfa39/data/2025_06-00000-of-00001.parquet",
+  "size": 259404,
+  "sha256": "7137b9f7b5511d20039cac74123e4efa8a1096fc23be5a22f6109ded472b4298"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard",
+  "revision": "34d5a58864acf91613740a09ec5d205228dcfa39",
+  "path": "rebro/data/2025_07-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard/resolve/34d5a58864acf91613740a09ec5d205228dcfa39/data/2025_07-00000-of-00001.parquet",
+  "size": 206409,
+  "sha256": "a44b525f0ba01a1bcb833b1eecd257bb230521f6293ae4de41f2e1f81576743b"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard",
+  "revision": "34d5a58864acf91613740a09ec5d205228dcfa39",
+  "path": "rebro/data/2025_08-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard/resolve/34d5a58864acf91613740a09ec5d205228dcfa39/data/2025_08-00000-of-00001.parquet",
+  "size": 275616,
+  "sha256": "e965444c68616f7ddd9acd8e47b5bc0629450c792c03c5757544cbe5b5d31d70"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard",
+  "revision": "34d5a58864acf91613740a09ec5d205228dcfa39",
+  "path": "rebro/data/2025_09-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard/resolve/34d5a58864acf91613740a09ec5d205228dcfa39/data/2025_09-00000-of-00001.parquet",
+  "size": 336025,
+  "sha256": "d8599ec97449b0d9cdbea5a0bbede20c70a83bd037ed3f271626f36210175a7e"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard",
+  "revision": "34d5a58864acf91613740a09ec5d205228dcfa39",
+  "path": "rebro/data/2025_10-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard/resolve/34d5a58864acf91613740a09ec5d205228dcfa39/data/2025_10-00000-of-00001.parquet",
+  "size": 305686,
+  "sha256": "de124584ab7fe2fd2a62e65ac55bed7c3e9a7f7157087407f5859e8ef2b68392"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard",
+  "revision": "34d5a58864acf91613740a09ec5d205228dcfa39",
+  "path": "rebro/data/2025_11-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard/resolve/34d5a58864acf91613740a09ec5d205228dcfa39/data/2025_11-00000-of-00001.parquet",
+  "size": 196856,
+  "sha256": "961390e018b1f7b18346291746f0e2d1407822605bbef11313913f18de8f8d16"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard",
+  "revision": "34d5a58864acf91613740a09ec5d205228dcfa39",
+  "path": "rebro/data/2025_12-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard/resolve/34d5a58864acf91613740a09ec5d205228dcfa39/data/2025_12-00000-of-00001.parquet",
+  "size": 380325,
+  "sha256": "7d980113047b7fc170ece34b84eba9ebe483cea000c7a8cc49f092e3ec8bdb3e"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard",
+  "revision": "34d5a58864acf91613740a09ec5d205228dcfa39",
+  "path": "rebro/data/2026_01-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard/resolve/34d5a58864acf91613740a09ec5d205228dcfa39/data/2026_01-00000-of-00001.parquet",
+  "size": 679726,
+  "sha256": "b34360fba386349e41e612e57147f5a183d7524fc7be9d48001f06b33d1d4f3b"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard",
+  "revision": "34d5a58864acf91613740a09ec5d205228dcfa39",
+  "path": "rebro/data/2026_02-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard/resolve/34d5a58864acf91613740a09ec5d205228dcfa39/data/2026_02-00000-of-00001.parquet",
+  "size": 364512,
+  "sha256": "0418d67761cf65f7a897de4a5d3fc21db803a0ca5dc3fae9ad8f569e2fb00a41"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard",
+  "revision": "34d5a58864acf91613740a09ec5d205228dcfa39",
+  "path": "rebro/data/2026_03-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard/resolve/34d5a58864acf91613740a09ec5d205228dcfa39/data/2026_03-00000-of-00001.parquet",
+  "size": 797808,
+  "sha256": "18e198ac18b3c25b307c0aa5d9b6e20d338886e186bf7c12addb759ad4165a61"
+ },
+ {
+  "key": "rebro",
+  "origin": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard",
+  "revision": "34d5a58864acf91613740a09ec5d205228dcfa39",
+  "path": "rebro/data/test-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/nebius/SWE-rebench-leaderboard/resolve/34d5a58864acf91613740a09ec5d205228dcfa39/data/test-00000-of-00001.parquet",
+  "size": 4864925,
+  "sha256": "1497b218db0a8259d22471812f0de12b779c699daf741b930d68bc717636f0bf"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/.gitattributes",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/.gitattributes",
+  "size": 2461,
+  "sha256": "e7a120ab07b1bc5b486be249e9fc6c83d59448d0093e1dfebe95d1566d9cafc0"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/README.md",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/README.md",
+  "size": 7591,
+  "sha256": "77f4e1f9d636b2083f486c15e0e4aa1dc4dc0f220d6bc0b58b7497b2b7cd7318"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/assets/banner.png",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/assets/banner.png",
+  "size": 822328,
+  "sha256": "aac999523b6e49a19d74504c4aa2434e793583a5ddc205b1459c21f3aee92004"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/assets/overview.png",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/assets/overview.png",
+  "size": 1005949,
+  "sha256": "fc680abec494c43b63bbf14dc1e4c9f211dee8bb27af37f3ac9202ea204039a2"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/202401-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/202401-00000-of-00001.parquet",
+  "size": 2215854,
+  "sha256": "3f519e0e396b6adb6f4529cf6e2d8823572aff9b871e04bf0c62f8be485ce6ec"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/202402-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/202402-00000-of-00001.parquet",
+  "size": 3361344,
+  "sha256": "45bf826cbafbe3a505606f4186779b45ce66e31551415160a4ab29e83954b454"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/202403-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/202403-00000-of-00001.parquet",
+  "size": 2829590,
+  "sha256": "3a885be0a63da3c4624eaca3583a8e3ee062629d50bb172f79fe4dd0bc57db69"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/202404-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/202404-00000-of-00001.parquet",
+  "size": 2792662,
+  "sha256": "cd97e89db68f17e9d02ac24ccfcb844d4a34b4125d63471b9e691cb2a686c59b"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/202405-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/202405-00000-of-00001.parquet",
+  "size": 4146197,
+  "sha256": "fa773487738b6f31ebe38f924b9e4a901114d9f72ede08e781eab20bf6046a64"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/202406-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/202406-00000-of-00001.parquet",
+  "size": 2883970,
+  "sha256": "056bafc280b4d2ce09c4b57b8beb7694d2a138abdf855c01c333ec9d05005787"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/202407-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/202407-00000-of-00001.parquet",
+  "size": 2600997,
+  "sha256": "21248cf7dceee50284454d261030be9033e34ab5e349e901730ca1042e7d0d4b"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/202408-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/202408-00000-of-00001.parquet",
+  "size": 2218839,
+  "sha256": "0399ed86fa33854565afd32eafeb96c779e352cdb8eecab2979727e455e361a6"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/202409-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/202409-00000-of-00001.parquet",
+  "size": 2444273,
+  "sha256": "072caf96737fdc614890d2826f2fb384059ef2ee017fa00f97d8264dac39a74c"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/202410-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/202410-00000-of-00001.parquet",
+  "size": 2368478,
+  "sha256": "0d4a325a310de924fa363062c6689e6b66f02eeac8c04513e91bfefe1ec91ed9"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/202411-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/202411-00000-of-00001.parquet",
+  "size": 2129812,
+  "sha256": "7172a8604e44badaa74ff98a5bfd32cdd1c5bdb06ea68b88e7e45f846ceb7120"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/202412-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/202412-00000-of-00001.parquet",
+  "size": 3299538,
+  "sha256": "8e8ea515d0d03b1f6735136ca9cb86ee2a29903ecd879ed8e2f14e2f2df8018d"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/202501-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/202501-00000-of-00001.parquet",
+  "size": 2659298,
+  "sha256": "de82c862ef7aed6316e68822e020392c85c7d39db85752e568fc17f102cb154a"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/202502-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/202502-00000-of-00001.parquet",
+  "size": 1959208,
+  "sha256": "5a182ab6f646e533e12704b58b8df2bb0d51f665f63e2e11e7dff6e68f761051"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/202503-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/202503-00000-of-00001.parquet",
+  "size": 2420693,
+  "sha256": "732b6971430a45c7ac0424a023025fae81cb1a487e900b07df26194763651d30"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/202504-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/202504-00000-of-00001.parquet",
+  "size": 2990107,
+  "sha256": "f6c5ebc78e0c4b15803740c20b82e1ab2df8dd6a14b2c24778ce2108a93b29e2"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/202505-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/202505-00000-of-00001.parquet",
+  "size": 3543386,
+  "sha256": "031f9f8b2c6ebb43e5c1bead8e5fbb9249d69f46e46b5fd84d5d5536a8f67922"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/202506-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/202506-00000-of-00001.parquet",
+  "size": 2214885,
+  "sha256": "1202acd70b011211ab552087ecc69d3c85fccccbfabeb19895a7f20c72c6ca4f"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/full-00000-of-00002.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/full-00000-of-00002.parquet",
+  "size": 47977570,
+  "sha256": "52fb04726a37c6fee8f2b333848dc2dcdd80cd2837b61f83fdf4e189e566b454"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/full-00001-of-00002.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/full-00001-of-00002.parquet",
+  "size": 49856992,
+  "sha256": "b8cd02f881baf1621b6ed17a2980f82a002d7e895c45c8653b0b696467dbf72e"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/lite-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/lite-00000-of-00001.parquet",
+  "size": 14414296,
+  "sha256": "a6375fbe7a55cb9630b6c3ceee980d504b9dac9351bd35f5c62cb965ac396ebc"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/test-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/test-00000-of-00001.parquet",
+  "size": 52638034,
+  "sha256": "a7f7fc68f2f0e43a692a904687f0a6f6c1915aa840284fc73ef7efc62ce4c3dd"
+ },
+ {
+  "key": "benchlive",
+  "origin": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live",
+  "revision": "babb27e45e072219195db7a744bbf0d3c1a36e56",
+  "path": "benchlive/data/verified-00000-of-00001.parquet",
+  "url": "https://huggingface.co/datasets/SWE-bench-Live/SWE-bench-Live/resolve/babb27e45e072219195db7a744bbf0d3c1a36e56/data/verified-00000-of-00001.parquet",
+  "size": 24617000,
+  "sha256": "f2817a7366127c0f151ebd41190b2b65c995a9f4566d27b5255da873b1eb250f"
+ }
+]

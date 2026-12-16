@@ -1,6 +1,7 @@
 [
  {"label":"DeepSeek V4.1 Flash 1214","wire":"chat","url":"https://api.deepseek.com/chat/completions","key_env":"DEEPSEEK_API_KEY","model":"deepseek-flash","revision":"provider alias, verify at run time","note":"2026-12-16 alias per official docs. Archive the account-side deployment record."},
  {"label":"GPT-6.3 Astra","wire":"responses","url":"https://api.openai.com/v1/responses","key_env":"OPENAI_API_KEY","model":"gpt-6.3-astra","revision":"provider alias, verify at run time"},
+ {"label":"GPT-6.3 Astra Max","wire":"responses","url":"https://api.openai.com/v1/responses","key_env":"OPENAI_API_KEY","model":"gpt-6.3-astra","revision":"provider alias, verify at run time","options":{"reasoning":{"effort":"max"}}},
  {"label":"Claude Opus 5.5","wire":"anthropic","url":"https://api.anthropic.com/v1/messages","key_env":"ANTHROPIC_API_KEY","model":"claude-opus-5-5","revision":"provider alias, verify at run time"},
  {"label":"Claude Fable 5.2","wire":"anthropic","url":"https://api.anthropic.com/v1/messages","key_env":"ANTHROPIC_API_KEY","model":"claude-fable-5-2","revision":"provider alias, verify at run time"},
  {"label":"GLM-5.2 Cloud","wire":"chat","url":"https://open.bigmodel.cn/api/paas/v4/chat/completions","key_env":"ZHIPU_API_KEY","model_env":"GLM_CLOUD_ID","revision":"verify account deployment"},

@@ -8,12 +8,45 @@ root = Path(__file__).resolve().parents[1]
 
 
 CODE_SUITES = ("sample", "human164", "verilog155")
-SUITES = ("pilot", "dram72", *CODE_SUITES)
+V2_SUITES = ("semi320", "semi3899", "layout158", "repair14", "fab16", "rtllm39")
+SUITES = ("pilot", "dram72", *CODE_SUITES, *V2_SUITES)
 
 
 def jobs(suite):
     if suite not in SUITES:
         raise ValueError("unknown suite")
+    if suite in ("semi320", "semi3899"):
+        from silicon import tasks
+
+        return tasks(suite == "semi320")
+    if suite == "repair14":
+        from repairs import PANEL, test
+        import os
+
+        vault = Path(os.environ.get("BENCH_VAULT", root / "vault/v2"))
+        return [
+            dict(
+                id=t["id"],
+                prompt=test(t, vault, "prompt"),
+                track="code",
+                group=t["origin"],
+                family=t["repo"],
+                critical=False,
+            )
+            for t in json.loads(PANEL.read_text())
+        ]
+    if suite == "rtllm39":
+        from rtllm import tasks
+
+        return tasks()
+    if suite == "fab16":
+        from fab import tasks
+
+        return tasks()
+    if suite == "layout158":
+        from layout import tasks
+
+        return tasks()
     if suite in CODE_SUITES:
         from samples import samples
 

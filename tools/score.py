@@ -10,7 +10,7 @@ import random
 import statistics
 from pathlib import Path
 
-from export import CODE_SUITES, SUITES, jobs, prompts
+from export import V2_SUITES, CODE_SUITES, SUITES, jobs, prompts
 from judge import grade
 
 
@@ -82,7 +82,11 @@ def stat(rows):
     )
 
 
-def score(suite, path, external=None):
+def score(suite, path, external=None, *, boxed=False):
+    from dispatch import basic, v2, prepare
+
+    if suite in V2_SUITES:
+        external = prepare(suite)
     rows = [json.loads(l) for l in path.read_text().splitlines()]
     if not rows:
         raise ValueError("empty file")
@@ -97,7 +101,11 @@ def score(suite, path, external=None):
     results = []
     for t in tasks:
         r = byid.get(t["id"])
-        if r and suite in CODE_SUITES:
+        if suite in V2_SUITES:
+            state = v2(t, r, suite, external)
+        elif boxed and r:
+            state = basic(external[t["id"]] if suite in CODE_SUITES else t, r)
+        elif r and suite in CODE_SUITES:
             if external is None:
                 raise ValueError("isolated executor required")
             from execute import classify
@@ -143,6 +151,7 @@ def score(suite, path, external=None):
         items=results,
         digest=hashlib.sha256(path.read_bytes()).hexdigest(),
         official=False,
+        **({"execution": external["logs"]} if suite in V2_SUITES else {}),
     )
 
 
@@ -154,7 +163,10 @@ def pairs(runs):
             ma[f] != mb[f] for f in ("cap", "dataset_hash", "source")
         ):
             continue
-        if ma["source"] == "local" and ma["protocol"] != mb["protocol"]:
+        if (
+            ma["source"] in ("local", "blind-batch")
+            and ma["protocol"] != mb["protocol"]
+        ):
             continue
         if a["flags"] or b["flags"]:
             continue
@@ -182,15 +194,16 @@ def main():
         action="store_true",
         help="confirm offline disposable environment for generated code",
     )
+    p.add_argument("--boxed", action="store_true", help="Run v1 isolated workers too")
     a = p.parse_args()
     ext = None
     if a.suite in CODE_SUITES:
-        if not a.isolated:
+        if not (a.isolated or a.boxed):
             p.error("generated code needs --isolated in a disposable environment")
         from execute import assets
 
         ext = assets()
-    runs = [score(a.suite, s, ext) for s in a.paths]
+    runs = [score(a.suite, s, ext, boxed=a.boxed) for s in a.paths]
     print(json.dumps(dict(version=1, runs=runs, pairs=pairs(runs)), indent=1))
 
 

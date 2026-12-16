@@ -1,0 +1,370 @@
+{
+ "tobymao__sqlglot-5233": {
+  "base": {
+   "state": "tests_failed",
+   "passed": 7,
+   "failed": 1,
+   "f2p": 0,
+   "p2p": 7,
+   "expected_f2p": 1,
+   "expected_p2p": 7,
+   "negative_detected": true
+  },
+  "reference": {
+   "state": "pass",
+   "passed": 8,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 7,
+   "expected_f2p": 1,
+   "expected_p2p": 7,
+   "negative_detected": false
+  },
+  "valid": true
+ },
+ "fabfuel__circuitbreaker-67": {
+  "base": {
+   "state": "regression",
+   "passed": 18,
+   "failed": 25,
+   "f2p": 0,
+   "p2p": 18,
+   "expected_f2p": 1,
+   "expected_p2p": 42,
+   "negative_detected": false
+  },
+  "reference": {
+   "state": "regression",
+   "passed": 19,
+   "failed": 24,
+   "f2p": 1,
+   "p2p": 18,
+   "expected_f2p": 1,
+   "expected_p2p": 42,
+   "negative_detected": false
+  },
+  "valid": false
+ },
+ "tobymao__sqlglot-4563": {
+  "base": {
+   "state": "tests_failed",
+   "passed": 47,
+   "failed": 1,
+   "f2p": 0,
+   "p2p": 47,
+   "expected_f2p": 1,
+   "expected_p2p": 47,
+   "negative_detected": true
+  },
+  "reference": {
+   "state": "pass",
+   "passed": 48,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 47,
+   "expected_f2p": 1,
+   "expected_p2p": 47,
+   "negative_detected": false
+  },
+  "valid": true
+ },
+ "Delgan__loguru-1306": {
+  "base": {
+   "state": "tests_failed",
+   "passed": 44,
+   "failed": 10,
+   "f2p": 0,
+   "p2p": 44,
+   "expected_f2p": 10,
+   "expected_p2p": 44,
+   "negative_detected": true
+  },
+  "reference": {
+   "state": "pass",
+   "passed": 54,
+   "failed": 0,
+   "f2p": 10,
+   "p2p": 44,
+   "expected_f2p": 10,
+   "expected_p2p": 44,
+   "negative_detected": false
+  },
+  "valid": true
+ },
+ "tobymao__sqlglot-4696": {
+  "base": {
+   "state": "tests_failed",
+   "passed": 38,
+   "failed": 1,
+   "f2p": 0,
+   "p2p": 38,
+   "expected_f2p": 1,
+   "expected_p2p": 38,
+   "negative_detected": true
+  },
+  "reference": {
+   "state": "pass",
+   "passed": 39,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 38,
+   "expected_f2p": 1,
+   "expected_p2p": 38,
+   "negative_detected": false
+  },
+  "valid": true
+ },
+ "tobymao__sqlglot-4941": {
+  "base": {
+   "state": "tests_failed",
+   "passed": 8,
+   "failed": 1,
+   "f2p": 0,
+   "p2p": 8,
+   "expected_f2p": 1,
+   "expected_p2p": 8,
+   "negative_detected": true
+  },
+  "reference": {
+   "state": "pass",
+   "passed": 9,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 8,
+   "expected_f2p": 1,
+   "expected_p2p": 8,
+   "negative_detected": false
+  },
+  "valid": true
+ },
+ "Aunsiels__pyformlang-35": {
+  "base": {
+   "state": "tests_failed",
+   "passed": 46,
+   "failed": 1,
+   "f2p": 0,
+   "p2p": 46,
+   "expected_f2p": 1,
+   "expected_p2p": 46,
+   "negative_detected": true
+  },
+  "reference": {
+   "state": "pass",
+   "passed": 47,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 46,
+   "expected_f2p": 1,
+   "expected_p2p": 46,
+   "negative_detected": false
+  },
+  "valid": true
+ },
+ "macbre__sql-metadata-552": {
+  "base": {
+   "state": "tests_failed",
+   "passed": 9,
+   "failed": 1,
+   "f2p": 0,
+   "p2p": 9,
+   "expected_f2p": 1,
+   "expected_p2p": 9,
+   "negative_detected": true
+  },
+  "reference": {
+   "state": "pass",
+   "passed": 10,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 9,
+   "expected_f2p": 1,
+   "expected_p2p": 9,
+   "negative_detected": false
+  },
+  "valid": true
+ },
+ "macbre__sql-metadata-553": {
+  "base": {
+   "state": "tests_failed",
+   "passed": 1,
+   "failed": 1,
+   "f2p": 0,
+   "p2p": 1,
+   "expected_f2p": 1,
+   "expected_p2p": 1,
+   "negative_detected": true
+  },
+  "reference": {
+   "state": "pass",
+   "passed": 2,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 1,
+   "expected_f2p": 1,
+   "expected_p2p": 1,
+   "negative_detected": false
+  },
+  "valid": true
+ },
+ "macbre__sql-metadata-583": {
+  "base": {
+   "state": "tests_failed",
+   "passed": 23,
+   "failed": 1,
+   "f2p": 0,
+   "p2p": 23,
+   "expected_f2p": 1,
+   "expected_p2p": 23,
+   "negative_detected": true
+  },
+  "reference": {
+   "state": "pass",
+   "passed": 24,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 23,
+   "expected_f2p": 1,
+   "expected_p2p": 23,
+   "negative_detected": false
+  },
+  "valid": true
+ },
+ "prometheus__client_python-1134": {
+  "base": {
+   "state": "regression",
+   "passed": 27,
+   "failed": 1,
+   "f2p": 0,
+   "p2p": 27,
+   "expected_f2p": 1,
+   "expected_p2p": 28,
+   "negative_detected": false
+  },
+  "reference": {
+   "state": "regression",
+   "passed": 28,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 27,
+   "expected_f2p": 1,
+   "expected_p2p": 28,
+   "negative_detected": false
+  },
+  "valid": false
+ },
+ "tobymao__sqlglot-6556": {
+  "base": {
+   "state": "tests_failed",
+   "passed": 11,
+   "failed": 1,
+   "f2p": 0,
+   "p2p": 11,
+   "expected_f2p": 1,
+   "expected_p2p": 11,
+   "negative_detected": true
+  },
+  "reference": {
+   "state": "pass",
+   "passed": 12,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 11,
+   "expected_f2p": 1,
+   "expected_p2p": 11,
+   "negative_detected": false
+  },
+  "valid": true
+ },
+ "networkx__networkx-8105": {
+  "base": {
+   "state": "tests_failed",
+   "passed": 15,
+   "failed": 1,
+   "f2p": 0,
+   "p2p": 15,
+   "expected_f2p": 1,
+   "expected_p2p": 15,
+   "negative_detected": true
+  },
+  "reference": {
+   "state": "pass",
+   "passed": 16,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 15,
+   "expected_f2p": 1,
+   "expected_p2p": 15,
+   "negative_detected": false
+  },
+  "valid": true
+ },
+ "networkx__networkx-8013": {
+  "base": {
+   "state": "tests_failed",
+   "passed": 17,
+   "failed": 1,
+   "f2p": 0,
+   "p2p": 17,
+   "expected_f2p": 1,
+   "expected_p2p": 17,
+   "negative_detected": true
+  },
+  "reference": {
+   "state": "pass",
+   "passed": 18,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 17,
+   "expected_f2p": 1,
+   "expected_p2p": 17,
+   "negative_detected": false
+  },
+  "valid": true
+ },
+ "networkx__networkx-8211": {
+  "base": {
+   "state": "tests_failed",
+   "passed": 12,
+   "failed": 1,
+   "f2p": 0,
+   "p2p": 12,
+   "expected_f2p": 1,
+   "expected_p2p": 12,
+   "negative_detected": true
+  },
+  "reference": {
+   "state": "pass",
+   "passed": 13,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 12,
+   "expected_f2p": 1,
+   "expected_p2p": 12,
+   "negative_detected": false
+  },
+  "valid": true
+ },
+ "networkx__networkx-8196": {
+  "base": {
+   "state": "tests_failed",
+   "passed": 25,
+   "failed": 1,
+   "f2p": 0,
+   "p2p": 25,
+   "expected_f2p": 1,
+   "expected_p2p": 25,
+   "negative_detected": true
+  },
+  "reference": {
+   "state": "pass",
+   "passed": 26,
+   "failed": 0,
+   "f2p": 1,
+   "p2p": 25,
+   "expected_f2p": 1,
+   "expected_p2p": 25,
+   "negative_detected": false
+  },
+  "valid": true
+ }
+}

@@ -1,0 +1,2846 @@
+{
+ "L01-01": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L01-02": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L01-03": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L01-04": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L01-05": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L01-06": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L01-07": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L01-08": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L02-01": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L02-02": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L02-03": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L02-04": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L02-05": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L02-06": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L02-07": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L02-08": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L03-01": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L03-02": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L03-03": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L03-04": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L03-05": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L03-06": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L03-07": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L03-08": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L04-01": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L04-02": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L04-03": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L04-04": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L04-05": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L04-06": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L04-07": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L04-08": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L05-01": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L05-02": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L05-03": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L05-04": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L05-05": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L05-06": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L05-07": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L05-08": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L06-01": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L06-02": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L06-03": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L06-04": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L06-05": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L06-06": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L06-07": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L06-08": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L07-01": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L07-02": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L07-03": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L07-04": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L07-05": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L07-06": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L07-07": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L07-08": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L08-01": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L08-02": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L08-03": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L08-04": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L08-05": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L08-06": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L08-07": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L08-08": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L09-01": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L09-02": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L09-03": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L09-04": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L09-05": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L09-06": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L09-07": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L09-08": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L10-01": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L10-02": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L10-03": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L10-04": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L10-05": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L10-06": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L10-07": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L10-08": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L11-01": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L11-02": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L11-03": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L11-04": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L11-05": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L11-06": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L11-07": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L11-08": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L12-01": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L12-02": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L12-03": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L12-04": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L12-05": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L12-06": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L12-07": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L12-08": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L13-01": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L13-02": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L13-03": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L13-04": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L13-05": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L13-06": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L13-07": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L13-08": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L14-01": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L14-02": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L14-03": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L14-04": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L14-05": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L14-06": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L14-07": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L14-08": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L15-01": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L15-02": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L15-03": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L15-04": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L15-05": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L15-06": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L15-07": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L15-08": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L16-01": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L16-02": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L16-03": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L16-04": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L16-05": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L16-06": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L16-07": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L16-08": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L17-01": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L17-02": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L17-03": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L17-04": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L17-05": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L17-06": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L17-07": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L17-08": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L18-01": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L18-02": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L18-03": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L18-04": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L18-05": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L18-06": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L18-07": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L18-08": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L19-01": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L19-02": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L19-03": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L19-04": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L19-05": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L19-06": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L19-07": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L20-01": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L20-02": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L20-03": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L20-04": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L20-05": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L20-06": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "L20-07": {
+  "reference": {
+   "state": "pass",
+   "fixtures": [
+    true,
+    true,
+    true
+   ]
+  },
+  "negative": {
+   "state": "mismatch",
+   "fixtures": [
+    false,
+    false,
+    false
+   ]
+  }
+ }
+}

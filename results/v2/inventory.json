@@ -1,0 +1,286 @@
+{
+ "files": 63,
+ "bytes": 452826260,
+ "benchlive": {
+  "all_distinct": 1895,
+  "splits": {
+   "202401": {
+    "rows": 50,
+    "distinct": 50,
+    "repos": 19,
+    "duplicates": []
+   },
+   "202402": {
+    "rows": 50,
+    "distinct": 50,
+    "repos": 23,
+    "duplicates": []
+   },
+   "202403": {
+    "rows": 50,
+    "distinct": 50,
+    "repos": 22,
+    "duplicates": []
+   },
+   "202404": {
+    "rows": 50,
+    "distinct": 50,
+    "repos": 26,
+    "duplicates": []
+   },
+   "202405": {
+    "rows": 50,
+    "distinct": 50,
+    "repos": 25,
+    "duplicates": []
+   },
+   "202406": {
+    "rows": 50,
+    "distinct": 50,
+    "repos": 23,
+    "duplicates": []
+   },
+   "202407": {
+    "rows": 50,
+    "distinct": 50,
+    "repos": 22,
+    "duplicates": []
+   },
+   "202408": {
+    "rows": 50,
+    "distinct": 50,
+    "repos": 28,
+    "duplicates": []
+   },
+   "202409": {
+    "rows": 50,
+    "distinct": 50,
+    "repos": 24,
+    "duplicates": []
+   },
+   "202410": {
+    "rows": 50,
+    "distinct": 50,
+    "repos": 25,
+    "duplicates": []
+   },
+   "202411": {
+    "rows": 50,
+    "distinct": 50,
+    "repos": 31,
+    "duplicates": []
+   },
+   "202412": {
+    "rows": 50,
+    "distinct": 50,
+    "repos": 23,
+    "duplicates": []
+   },
+   "202501": {
+    "rows": 50,
+    "distinct": 50,
+    "repos": 32,
+    "duplicates": []
+   },
+   "202502": {
+    "rows": 50,
+    "distinct": 50,
+    "repos": 30,
+    "duplicates": []
+   },
+   "202503": {
+    "rows": 50,
+    "distinct": 50,
+    "repos": 31,
+    "duplicates": []
+   },
+   "202504": {
+    "rows": 50,
+    "distinct": 50,
+    "repos": 35,
+    "duplicates": []
+   },
+   "202505": {
+    "rows": 50,
+    "distinct": 50,
+    "repos": 34,
+    "duplicates": []
+   },
+   "202506": {
+    "rows": 50,
+    "distinct": 50,
+    "repos": 37,
+    "duplicates": []
+   },
+   "full": {
+    "rows": 1888,
+    "distinct": 1887,
+    "repos": 223,
+    "duplicates": [
+     "conan-io__conan-18153"
+    ]
+   },
+   "lite": {
+    "rows": 300,
+    "distinct": 300,
+    "repos": 70,
+    "duplicates": []
+   },
+   "test": {
+    "rows": 1000,
+    "distinct": 1000,
+    "repos": 156,
+    "duplicates": []
+   },
+   "verified": {
+    "rows": 500,
+    "distinct": 499,
+    "repos": 100,
+    "duplicates": [
+     "conan-io__conan-18153"
+    ]
+   }
+  }
+ },
+ "rebro": {
+  "all_distinct": 860,
+  "splits": {
+   "2025_01": {
+    "rows": 109,
+    "distinct": 109,
+    "repos": 72,
+    "duplicates": []
+   },
+   "2025_02": {
+    "rows": 76,
+    "distinct": 76,
+    "repos": 60,
+    "duplicates": []
+   },
+   "2025_03": {
+    "rows": 62,
+    "distinct": 62,
+    "repos": 50,
+    "duplicates": []
+   },
+   "2025_04": {
+    "rows": 40,
+    "distinct": 40,
+    "repos": 28,
+    "duplicates": []
+   },
+   "2025_05": {
+    "rows": 40,
+    "distinct": 40,
+    "repos": 32,
+    "duplicates": []
+   },
+   "2025_06": {
+    "rows": 40,
+    "distinct": 40,
+    "repos": 34,
+    "duplicates": []
+   },
+   "2025_07": {
+    "rows": 30,
+    "distinct": 30,
+    "repos": 25,
+    "duplicates": []
+   },
+   "2025_08": {
+    "rows": 52,
+    "distinct": 52,
+    "repos": 51,
+    "duplicates": []
+   },
+   "2025_09": {
+    "rows": 50,
+    "distinct": 50,
+    "repos": 48,
+    "duplicates": []
+   },
+   "2025_10": {
+    "rows": 51,
+    "distinct": 51,
+    "repos": 34,
+    "duplicates": []
+   },
+   "2025_11": {
+    "rows": 47,
+    "distinct": 47,
+    "repos": 20,
+    "duplicates": []
+   },
+   "2025_12": {
+    "rows": 48,
+    "distinct": 48,
+    "repos": 37,
+    "duplicates": []
+   },
+   "2026_01": {
+    "rows": 48,
+    "distinct": 48,
+    "repos": 43,
+    "duplicates": []
+   },
+   "2026_02": {
+    "rows": 57,
+    "distinct": 57,
+    "repos": 43,
+    "duplicates": []
+   },
+   "2026_03": {
+    "rows": 110,
+    "distinct": 110,
+    "repos": 79,
+    "duplicates": []
+   },
+   "test": {
+    "rows": 860,
+    "distinct": 860,
+    "repos": 413,
+    "duplicates": []
+   }
+  }
+ },
+ "common_instance_ids": [
+  "Kozea__WeasyPrint-2494",
+  "beeware__briefcase-2114",
+  "beeware__briefcase-2241",
+  "beeware__briefcase-2302",
+  "deepset-ai__haystack-8879",
+  "deepset-ai__haystack-9033",
+  "deepset-ai__haystack-9242",
+  "deepset-ai__haystack-9322",
+  "facelessuser__pymdown-extensions-2651",
+  "huggingface__smolagents-285",
+  "icloud-photos-downloader__icloud_photos_downloader-1060",
+  "ipython__ipython-14693",
+  "ipython__ipython-14695",
+  "iterative__dvc-10711",
+  "iterative__dvc-10844",
+  "jlowin__fastmcp-1425",
+  "koxudaxi__datamodel-code-generator-2389",
+  "matplotlib__matplotlib-29411",
+  "modelcontextprotocol__python-sdk-222",
+  "networkx__networkx-8055",
+  "olofk__fusesoc-724",
+  "pipecat-ai__pipecat-2413",
+  "psf__black-4676",
+  "pydata__xarray-9974",
+  "pypa__twine-1225",
+  "python-babel__babel-1163",
+  "python-babel__babel-1179",
+  "python-control__python-control-1138",
+  "pytransitions__transitions-694",
+  "sphinx-doc__sphinx-13261",
+  "sphinx-doc__sphinx-13318",
+  "spulec__freezegun-582",
+  "stanfordnlp__dspy-8607",
+  "streamlink__streamlink-6420",
+  "streamlink__streamlink-6439",
+  "streamlink__streamlink-6455",
+  "sympy__sympy-27462",
+  "wireservice__csvkit-1274"
+ ]
+}
