@@ -16,6 +16,66 @@ import run
 import score
 
 
+class Integration(unittest.TestCase):
+    def test_public_samples_embedded(self):
+        selected = {r["id"]: r["prompt"] for r in export.jobs("sample")}
+        all_items = {
+            r["id"]: r["prompt"]
+            for name in ("human164", "verilog155")
+            for r in export.jobs(name)
+        }
+        self.assertEqual(len(all_items), 319)
+        self.assertTrue(selected.items() <= all_items.items())
+        self.assertFalse(any(k.startswith("Prob099") for k in all_items))
+
+    def test_cross_provider_stop(self):
+        import execute
+
+        with patch("execute.execute", return_value="pass") as grader:
+            for reason in ("STOP", "stop", "completed", "end_turn", "stop_sequence"):
+                self.assertEqual(
+                    execute.classify({}, dict(output="ok", finish=reason)), "pass"
+                )
+            self.assertEqual(grader.call_count, 5)
+            self.assertEqual(
+                execute.classify({}, dict(output="ok", finish="incomplete")),
+                "truncated",
+            )
+            self.assertEqual(
+                execute.classify({}, dict(error="HTTP_429", finish=None)),
+                "service_error",
+            )
+            self.assertEqual(grader.call_count, 5)
+
+    def test_workload(self):
+        j = json.loads((export.root / "data/workload.json").read_text())
+        paths = [name for p in j["volumes"] for name in p["paths"]]
+        self.assertEqual(len(paths), 24)
+        self.assertEqual(set(paths), {f["path"] for f in j["files"]})
+        self.assertEqual(sum(f["rows"] for f in j["files"]), 76002)
+        self.assertEqual(sum(f["size"] for f in j["files"]), 3171137897)
+
+    def test_repair(self):
+        import refresh
+
+        self.assertEqual(refresh.patched("A1"), refresh.START)
+        with self.assertRaises(ValueError):
+            refresh.patched("E0")
+        j = json.loads((export.root / "results/repair.json").read_text())
+        self.assertEqual(refresh.extra_tb()[1], 40)
+        self.assertEqual(len(j["patches"]), 16)
+        self.assertEqual(
+            sum(r["public_tb"] == "PASS" for r in j["patches"].values()), 4
+        )
+        self.assertEqual(
+            [k for k, r in j["patches"].items() if r["extra"] == "PASS"], ["C2"]
+        )
+        for t in j["trials"]:
+            self.assertEqual(t["messages"][0]["content"], refresh.SPEC)
+            for a in t["attempts"]:
+                self.assertEqual(a["checks"], j["patches"][a["choice"]])
+
+
 class Corpus(unittest.TestCase):
     def test_snapshot(self):
         check_data.check()

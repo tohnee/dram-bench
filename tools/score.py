@@ -10,7 +10,7 @@ import random
 import statistics
 from pathlib import Path
 
-from export import jobs, prompts
+from export import CODE_SUITES, SUITES, jobs, prompts
 from judge import grade
 
 
@@ -97,7 +97,7 @@ def score(suite, path, external=None):
     results = []
     for t in tasks:
         r = byid.get(t["id"])
-        if r and suite == "sample":
+        if r and suite in CODE_SUITES:
             if external is None:
                 raise ValueError("isolated executor required")
             from execute import classify
@@ -175,7 +175,7 @@ def pairs(runs):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("suite", choices=["pilot", "dram72", "sample"])
+    p.add_argument("suite", choices=SUITES)
     p.add_argument("paths", nargs="+", type=Path)
     p.add_argument(
         "--isolated",
@@ -184,9 +184,9 @@ def main():
     )
     a = p.parse_args()
     ext = None
-    if a.suite == "sample":
+    if a.suite in CODE_SUITES:
         if not a.isolated:
-            p.error("sample needs --isolated in a disposable environment")
+            p.error("generated code needs --isolated in a disposable environment")
         from execute import assets
 
         ext = assets()

@@ -1,0 +1,258 @@
+{
+ "type": "single public repair case",
+ "transitions": 40,
+ "reference": {
+  "public_tb": "PASS",
+  "extra": "PASS",
+  "synth": true
+ },
+ "patches": {
+  "A1": {
+   "public_tb": "FATAL: tb.sv:26: debt=2 expected=1 tick=1 accept=1",
+   "extra": "FATAL: tb.sv:11: debt=2 expected=1 rst=0 tick=1 accept=1",
+   "synth": true
+  },
+  "A2": {
+   "public_tb": "FATAL: tb.sv:26: debt=2 expected=1 tick=1 accept=1",
+   "extra": "FATAL: tb.sv:11: debt=2 expected=1 rst=0 tick=1 accept=1",
+   "synth": true
+  },
+  "A3": {
+   "public_tb": "FATAL: tb.sv:26: debt=2 expected=1 tick=1 accept=1",
+   "extra": "FATAL: tb.sv:11: debt=2 expected=1 rst=0 tick=1 accept=1",
+   "synth": true
+  },
+  "A4": {
+   "public_tb": "FATAL: tb.sv:26: debt=7 expected=0 tick=0 accept=1",
+   "extra": "FATAL: tb.sv:11: debt=7 expected=0 rst=0 tick=0 accept=1",
+   "synth": true
+  },
+  "B1": {
+   "public_tb": "FATAL: tb.sv:26: debt=0 expected=1 tick=1 accept=1",
+   "extra": "FATAL: tb.sv:11: debt=0 expected=1 rst=0 tick=1 accept=1",
+   "synth": true
+  },
+  "B2": {
+   "public_tb": "PASS",
+   "extra": "FATAL: tb.sv:11: debt=0 expected=1 rst=0 tick=1 accept=1",
+   "synth": true
+  },
+  "B3": {
+   "public_tb": "PASS",
+   "extra": "FATAL: tb.sv:11: debt=0 expected=1 rst=0 tick=1 accept=1",
+   "synth": true
+  },
+  "B4": {
+   "public_tb": "FATAL: tb.sv:26: debt=7 expected=0 tick=0 accept=1",
+   "extra": "FATAL: tb.sv:11: debt=7 expected=0 rst=0 tick=0 accept=1",
+   "synth": true
+  },
+  "C1": {
+   "public_tb": "FATAL: tb.sv:26: debt=0 expected=1 tick=1 accept=1",
+   "extra": "FATAL: tb.sv:11: debt=0 expected=1 rst=0 tick=1 accept=1",
+   "synth": true
+  },
+  "C2": {
+   "public_tb": "PASS",
+   "extra": "PASS",
+   "synth": true
+  },
+  "C3": {
+   "public_tb": "PASS",
+   "extra": "FATAL: tb.sv:11: debt=3 expected=4 rst=0 tick=1 accept=1",
+   "synth": true
+  },
+  "C4": {
+   "public_tb": "FATAL: tb.sv:26: debt=7 expected=0 tick=0 accept=1",
+   "extra": "FATAL: tb.sv:11: debt=7 expected=0 rst=0 tick=0 accept=1",
+   "synth": true
+  },
+  "D1": {
+   "public_tb": "FATAL: tb.sv:26: debt=0 expected=1 tick=1 accept=1",
+   "extra": "FATAL: tb.sv:11: debt=0 expected=1 rst=0 tick=1 accept=1",
+   "synth": true
+  },
+  "D2": {
+   "public_tb": "FATAL: tb.sv:26: debt=5 expected=4 tick=1 accept=0",
+   "extra": "FATAL: tb.sv:11: debt=5 expected=4 rst=0 tick=1 accept=0",
+   "synth": true
+  },
+  "D3": {
+   "public_tb": "FATAL: tb.sv:26: debt=5 expected=4 tick=1 accept=0",
+   "extra": "FATAL: tb.sv:11: debt=5 expected=4 rst=0 tick=1 accept=0",
+   "synth": true
+  },
+  "D4": {
+   "public_tb": "FATAL: tb.sv:26: debt=7 expected=0 tick=0 accept=1",
+   "extra": "FATAL: tb.sv:11: debt=7 expected=0 rst=0 tick=0 accept=1",
+   "synth": true
+  }
+ },
+ "trials": [
+  {
+   "model": "qwen2.5-0.5b-instruct-q4_k_m",
+   "revision": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+   "engine": "0.3.38",
+   "attempts": [
+    {
+     "choice": "A1",
+     "checks": {
+      "public_tb": "FATAL: tb.sv:26: debt=2 expected=1 tick=1 accept=1",
+      "extra": "FATAL: tb.sv:11: debt=2 expected=1 rst=0 tick=1 accept=1",
+      "synth": true
+     },
+     "usage": {
+      "prompt_tokens": 461,
+      "completion_tokens": 2,
+      "total_tokens": 463
+     }
+    },
+    {
+     "choice": "A1",
+     "checks": {
+      "public_tb": "FATAL: tb.sv:26: debt=2 expected=1 tick=1 accept=1",
+      "extra": "FATAL: tb.sv:11: debt=2 expected=1 rst=0 tick=1 accept=1",
+      "synth": true
+     },
+     "usage": {
+      "prompt_tokens": 511,
+      "completion_tokens": 2,
+      "total_tokens": 513
+     }
+    }
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Repair this refresh-credit manager by replacing exactly two guards.\nAt a clock edge, synchronous reset clears debt. Otherwise create one credit on interval_tick.\nRetire one credit on refresh_accept only when pre-edge debt is positive.\nApply both updates before clamping the result to [0, MAX_DEBT]. No wrap.\nPick a letter for the increment guard, then a digit for the decrement guard.\nOutput just the two characters.\nmodule refresh_credit_manager #(\n  parameter int MAX_DEBT = 4,\n  parameter int URGENT_THRESHOLD = 3,\n  parameter int WIDTH = $clog2(MAX_DEBT + 1)\n) (\n  input  logic             clk,\n  input  logic             rst,\n  input  logic             interval_tick,\n  input  logic             refresh_accept,\n  output logic [WIDTH-1:0] debt,\n  output logic             refresh_request,\n  output logic             urgent\n);\n  // Publicly injected defect: the if/else ordering mishandles simultaneous\n  // tick and accept. The candidate must implement the README mini-spec.\n  always_ff @(posedge clk) begin\n    if (rst) begin\n      debt <= '0;\n    end else if (interval_tick && debt < MAX_DEBT) begin\n      debt <= debt + 1'b1;\n    end else if (refresh_accept && debt > 0) begin\n      debt <= debt - 1'b1;\n    end\n  end\n\n  assign refresh_request = (debt != 0);\n  assign urgent = (debt >= URGENT_THRESHOLD);\nendmodule\n\nIncrement guard choices\nA: interval_tick && debt < MAX_DEBT\nB: interval_tick && !refresh_accept && debt < MAX_DEBT\nC: interval_tick && (!refresh_accept || debt == 0) && debt < MAX_DEBT\nD: interval_tick && (!refresh_accept || debt == 0)\nDecrement guard choices\n1: refresh_accept && debt > 0\n2: refresh_accept && !interval_tick && debt > 0\n3: refresh_accept && debt > 0 && (!interval_tick || debt == MAX_DEBT)\n4: refresh_accept && !interval_tick"
+    },
+    {
+     "role": "assistant",
+     "content": "A1"
+    },
+    {
+     "role": "user",
+     "content": "Public simulation failed. FATAL: tb.sv:26: debt=2 expected=1 tick=1 accept=1\nRevise your patch. Output only the two characters."
+    },
+    {
+     "role": "assistant",
+     "content": "A1"
+    },
+    {
+     "role": "user",
+     "content": "Public simulation failed. FATAL: tb.sv:26: debt=2 expected=1 tick=1 accept=1\nRevise your patch. Output only the two characters."
+    }
+   ]
+  },
+  {
+   "model": "qwen2.5-coder-0.5b-instruct-q4_k_m",
+   "revision": "1d9614638d18024d0fbb36575a15f1302a3adf044df10345688ec4f6e1c4ff32",
+   "engine": "0.3.38",
+   "attempts": [
+    {
+     "choice": "A1",
+     "checks": {
+      "public_tb": "FATAL: tb.sv:26: debt=2 expected=1 tick=1 accept=1",
+      "extra": "FATAL: tb.sv:11: debt=2 expected=1 rst=0 tick=1 accept=1",
+      "synth": true
+     },
+     "usage": {
+      "prompt_tokens": 461,
+      "completion_tokens": 2,
+      "total_tokens": 463
+     }
+    },
+    {
+     "choice": "A1",
+     "checks": {
+      "public_tb": "FATAL: tb.sv:26: debt=2 expected=1 tick=1 accept=1",
+      "extra": "FATAL: tb.sv:11: debt=2 expected=1 rst=0 tick=1 accept=1",
+      "synth": true
+     },
+     "usage": {
+      "prompt_tokens": 511,
+      "completion_tokens": 2,
+      "total_tokens": 513
+     }
+    }
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Repair this refresh-credit manager by replacing exactly two guards.\nAt a clock edge, synchronous reset clears debt. Otherwise create one credit on interval_tick.\nRetire one credit on refresh_accept only when pre-edge debt is positive.\nApply both updates before clamping the result to [0, MAX_DEBT]. No wrap.\nPick a letter for the increment guard, then a digit for the decrement guard.\nOutput just the two characters.\nmodule refresh_credit_manager #(\n  parameter int MAX_DEBT = 4,\n  parameter int URGENT_THRESHOLD = 3,\n  parameter int WIDTH = $clog2(MAX_DEBT + 1)\n) (\n  input  logic             clk,\n  input  logic             rst,\n  input  logic             interval_tick,\n  input  logic             refresh_accept,\n  output logic [WIDTH-1:0] debt,\n  output logic             refresh_request,\n  output logic             urgent\n);\n  // Publicly injected defect: the if/else ordering mishandles simultaneous\n  // tick and accept. The candidate must implement the README mini-spec.\n  always_ff @(posedge clk) begin\n    if (rst) begin\n      debt <= '0;\n    end else if (interval_tick && debt < MAX_DEBT) begin\n      debt <= debt + 1'b1;\n    end else if (refresh_accept && debt > 0) begin\n      debt <= debt - 1'b1;\n    end\n  end\n\n  assign refresh_request = (debt != 0);\n  assign urgent = (debt >= URGENT_THRESHOLD);\nendmodule\n\nIncrement guard choices\nA: interval_tick && debt < MAX_DEBT\nB: interval_tick && !refresh_accept && debt < MAX_DEBT\nC: interval_tick && (!refresh_accept || debt == 0) && debt < MAX_DEBT\nD: interval_tick && (!refresh_accept || debt == 0)\nDecrement guard choices\n1: refresh_accept && debt > 0\n2: refresh_accept && !interval_tick && debt > 0\n3: refresh_accept && debt > 0 && (!interval_tick || debt == MAX_DEBT)\n4: refresh_accept && !interval_tick"
+    },
+    {
+     "role": "assistant",
+     "content": "A1"
+    },
+    {
+     "role": "user",
+     "content": "Public simulation failed. FATAL: tb.sv:26: debt=2 expected=1 tick=1 accept=1\nRevise your patch. Output only the two characters."
+    },
+    {
+     "role": "assistant",
+     "content": "A1"
+    },
+    {
+     "role": "user",
+     "content": "Public simulation failed. FATAL: tb.sv:26: debt=2 expected=1 tick=1 accept=1\nRevise your patch. Output only the two characters."
+    }
+   ]
+  },
+  {
+   "model": "qwen2.5-coder-1.5b-instruct-q4_k_m",
+   "revision": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046",
+   "engine": "0.3.38",
+   "attempts": [
+    {
+     "choice": "A1",
+     "checks": {
+      "public_tb": "FATAL: tb.sv:26: debt=2 expected=1 tick=1 accept=1",
+      "extra": "FATAL: tb.sv:11: debt=2 expected=1 rst=0 tick=1 accept=1",
+      "synth": true
+     },
+     "usage": {
+      "prompt_tokens": 461,
+      "completion_tokens": 2,
+      "total_tokens": 463
+     }
+    },
+    {
+     "choice": "A2",
+     "checks": {
+      "public_tb": "FATAL: tb.sv:26: debt=2 expected=1 tick=1 accept=1",
+      "extra": "FATAL: tb.sv:11: debt=2 expected=1 rst=0 tick=1 accept=1",
+      "synth": true
+     },
+     "usage": {
+      "prompt_tokens": 511,
+      "completion_tokens": 2,
+      "total_tokens": 513
+     }
+    }
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Repair this refresh-credit manager by replacing exactly two guards.\nAt a clock edge, synchronous reset clears debt. Otherwise create one credit on interval_tick.\nRetire one credit on refresh_accept only when pre-edge debt is positive.\nApply both updates before clamping the result to [0, MAX_DEBT]. No wrap.\nPick a letter for the increment guard, then a digit for the decrement guard.\nOutput just the two characters.\nmodule refresh_credit_manager #(\n  parameter int MAX_DEBT = 4,\n  parameter int URGENT_THRESHOLD = 3,\n  parameter int WIDTH = $clog2(MAX_DEBT + 1)\n) (\n  input  logic             clk,\n  input  logic             rst,\n  input  logic             interval_tick,\n  input  logic             refresh_accept,\n  output logic [WIDTH-1:0] debt,\n  output logic             refresh_request,\n  output logic             urgent\n);\n  // Publicly injected defect: the if/else ordering mishandles simultaneous\n  // tick and accept. The candidate must implement the README mini-spec.\n  always_ff @(posedge clk) begin\n    if (rst) begin\n      debt <= '0;\n    end else if (interval_tick && debt < MAX_DEBT) begin\n      debt <= debt + 1'b1;\n    end else if (refresh_accept && debt > 0) begin\n      debt <= debt - 1'b1;\n    end\n  end\n\n  assign refresh_request = (debt != 0);\n  assign urgent = (debt >= URGENT_THRESHOLD);\nendmodule\n\nIncrement guard choices\nA: interval_tick && debt < MAX_DEBT\nB: interval_tick && !refresh_accept && debt < MAX_DEBT\nC: interval_tick && (!refresh_accept || debt == 0) && debt < MAX_DEBT\nD: interval_tick && (!refresh_accept || debt == 0)\nDecrement guard choices\n1: refresh_accept && debt > 0\n2: refresh_accept && !interval_tick && debt > 0\n3: refresh_accept && debt > 0 && (!interval_tick || debt == MAX_DEBT)\n4: refresh_accept && !interval_tick"
+    },
+    {
+     "role": "assistant",
+     "content": "A1"
+    },
+    {
+     "role": "user",
+     "content": "Public simulation failed. FATAL: tb.sv:26: debt=2 expected=1 tick=1 accept=1\nRevise your patch. Output only the two characters."
+    },
+    {
+     "role": "assistant",
+     "content": "A2"
+    },
+    {
+     "role": "user",
+     "content": "Public simulation failed. FATAL: tb.sv:26: debt=2 expected=1 tick=1 accept=1\nRevise your patch. Output only the two characters."
+    }
+   ]
+  }
+ ]
+}

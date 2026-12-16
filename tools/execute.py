@@ -134,10 +134,26 @@ def execute(task, src):
 
 
 def classify(task, r):
-    if r["finish"] == "length":
+    if r.get("error"):
+        return "service_error"
+    if r.get("finish") in (
+        "length",
+        "max_tokens",
+        "MAX_TOKENS",
+        "max_output_tokens",
+        "incomplete",
+    ):
         return "truncated"
-    if r["finish"] != "stop":
+    if r.get("finish") not in (
+        "stop",
+        "completed",
+        "end_turn",
+        "STOP",
+        "stop_sequence",
+    ):
         return "nonstop"
+    if not r.get("output"):
+        return "empty"
     try:
         return execute(task, extract(r["output"]))
     except sp.TimeoutExpired:

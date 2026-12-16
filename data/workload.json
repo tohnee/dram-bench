@@ -1,0 +1,256 @@
+{
+ "origin": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories",
+ "revision": "08e109b4a59eaeebf80e4675cd125d42e7ac99a4",
+ "files": [
+  {
+   "path": "smith/data/ticks-00000-of-00008.parquet",
+   "size": 113912058,
+   "sha256": "4c8932359650337d396c9b3019f312f97f2db7761b7e1324cc23ce54d4b56090",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/ticks-00000-of-00008.parquet",
+   "rows": 3229
+  },
+  {
+   "path": "smith/data/ticks-00001-of-00008.parquet",
+   "size": 94554660,
+   "sha256": "3af8307e3e198602b152fab538c68131c1f49b8c8ee6c400c6143ad92751903d",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/ticks-00001-of-00008.parquet",
+   "rows": 3229
+  },
+  {
+   "path": "smith/data/ticks-00002-of-00008.parquet",
+   "size": 111837011,
+   "sha256": "7dde9b3e7f3ff47d467a7992fa8db5ba704eee4145eb6046204f8b3a8b3c7e76",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/ticks-00002-of-00008.parquet",
+   "rows": 3228
+  },
+  {
+   "path": "smith/data/ticks-00003-of-00008.parquet",
+   "size": 143312101,
+   "sha256": "f77f88efc19c01f5507c7e0d4569c89f705b0d589d7a6650b871e5cac93b0b9f",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/ticks-00003-of-00008.parquet",
+   "rows": 3228
+  },
+  {
+   "path": "smith/data/ticks-00004-of-00008.parquet",
+   "size": 110237523,
+   "sha256": "5ceadc30c5d093b9f6e62cb84dc18e88d11679f946306d1e13a8b20eff744c8d",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/ticks-00004-of-00008.parquet",
+   "rows": 3228
+  },
+  {
+   "path": "smith/data/ticks-00005-of-00008.parquet",
+   "size": 95669393,
+   "sha256": "aa63a55a5b960dc745904b56082078d0facccd2209e6b5017b8a9fbbe92064e1",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/ticks-00005-of-00008.parquet",
+   "rows": 3228
+  },
+  {
+   "path": "smith/data/ticks-00006-of-00008.parquet",
+   "size": 119695672,
+   "sha256": "5522d7404a3a575300951bcfc0fd7f9da0984f47beba5a0d983a571ac60154a0",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/ticks-00006-of-00008.parquet",
+   "rows": 3228
+  },
+  {
+   "path": "smith/data/ticks-00007-of-00008.parquet",
+   "size": 229493008,
+   "sha256": "61085c94ea66d31dc93e958afa32938a280ebe7265ea8796f419dab1171ec316",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/ticks-00007-of-00008.parquet",
+   "rows": 3228
+  },
+  {
+   "path": "smith/data/tool-00000-of-00008.parquet",
+   "size": 248851790,
+   "sha256": "ac76e9efe75978f83d4daec98a55604587dd58b0f1509364893b8778cbf5b487",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/tool-00000-of-00008.parquet",
+   "rows": 3013
+  },
+  {
+   "path": "smith/data/tool-00001-of-00008.parquet",
+   "size": 115563238,
+   "sha256": "2d3a4fcdb89bf4ec4485a1abc41d92645a446d115705cbe882dd5fe148afec3a",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/tool-00001-of-00008.parquet",
+   "rows": 3013
+  },
+  {
+   "path": "smith/data/tool-00002-of-00008.parquet",
+   "size": 99575331,
+   "sha256": "13a95587cfc2fac8e2d6130b25167c02362add1cf969888574328a49dc8ad319",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/tool-00002-of-00008.parquet",
+   "rows": 3013
+  },
+  {
+   "path": "smith/data/tool-00003-of-00008.parquet",
+   "size": 138356054,
+   "sha256": "677831f640fb14e5b7bc02fd2aa729c05cd2068750777eaf877084de03157594",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/tool-00003-of-00008.parquet",
+   "rows": 3013
+  },
+  {
+   "path": "smith/data/tool-00004-of-00008.parquet",
+   "size": 77754558,
+   "sha256": "e41ffbd3f9d1571917ac5b9f4d0108ded4799d9776f597a054203467135a5715",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/tool-00004-of-00008.parquet",
+   "rows": 3012
+  },
+  {
+   "path": "smith/data/tool-00005-of-00008.parquet",
+   "size": 122628947,
+   "sha256": "487a3a6bc8d00c4d2e6ace23da10a82c03349ada8b0f6758d5abf8c7f7fa61d4",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/tool-00005-of-00008.parquet",
+   "rows": 3012
+  },
+  {
+   "path": "smith/data/tool-00006-of-00008.parquet",
+   "size": 152807260,
+   "sha256": "c20d2fc45e67af5d5c6d4c91ca7dfeac69cbaf40442bc2bfe7bac528a99e4b59",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/tool-00006-of-00008.parquet",
+   "rows": 3012
+  },
+  {
+   "path": "smith/data/tool-00007-of-00008.parquet",
+   "size": 121734685,
+   "sha256": "29b684a990ec25345e9c7ade1b8287a6e41fa7fbabd4734f45420ed29280c868",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/tool-00007-of-00008.parquet",
+   "rows": 3012
+  },
+  {
+   "path": "smith/data/xml-00000-of-00008.parquet",
+   "size": 105531809,
+   "sha256": "094264cf8d9803a669b8d663b52bb8f2be3feab4b160e82ec5f6deea725de6b3",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/xml-00000-of-00008.parquet",
+   "rows": 3260
+  },
+  {
+   "path": "smith/data/xml-00001-of-00008.parquet",
+   "size": 120512063,
+   "sha256": "e5232aa06727b748f111a47382e85364b710aa02485962e12d4795a26e46be2c",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/xml-00001-of-00008.parquet",
+   "rows": 3260
+  },
+  {
+   "path": "smith/data/xml-00002-of-00008.parquet",
+   "size": 115266864,
+   "sha256": "74d7f8f34f27204ed849182e1c8be796cd760291d697acad4e4bc820b7a00732",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/xml-00002-of-00008.parquet",
+   "rows": 3260
+  },
+  {
+   "path": "smith/data/xml-00003-of-00008.parquet",
+   "size": 143562585,
+   "sha256": "f7e4fd065ee320493cc9b9ee89997955bd1e61826c888dfa1b56dce463b5b2af",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/xml-00003-of-00008.parquet",
+   "rows": 3260
+  },
+  {
+   "path": "smith/data/xml-00004-of-00008.parquet",
+   "size": 126290943,
+   "sha256": "38ffb17191935937e74ea34ecec686f7d7d407d5a273554a6d53a693a2fb118d",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/xml-00004-of-00008.parquet",
+   "rows": 3259
+  },
+  {
+   "path": "smith/data/xml-00005-of-00008.parquet",
+   "size": 244101081,
+   "sha256": "f94b7e7a6869b0c92b5e9181919dc7f376fb12d4a085aa7c2680a4f676038a7c",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/xml-00005-of-00008.parquet",
+   "rows": 3259
+  },
+  {
+   "path": "smith/data/xml-00006-of-00008.parquet",
+   "size": 112771234,
+   "sha256": "6006adc2b0dcc0d76e22d51a58dd1970fe4d1ee2c93434c4f7db1009aa9d25ff",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/xml-00006-of-00008.parquet",
+   "rows": 3259
+  },
+  {
+   "path": "smith/data/xml-00007-of-00008.parquet",
+   "size": 107118029,
+   "sha256": "bb3abe6b680abc935d78686549392c31ecb851304e26897c84f23935de7ca80e",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories/resolve/08e109b4a59eaeebf80e4675cd125d42e7ac99a4/data/xml-00007-of-00008.parquet",
+   "rows": 3259
+  }
+ ],
+ "volumes": [
+  {
+   "file": "DRAM-Workload-1.zip",
+   "format": "zip",
+   "size": 478345150,
+   "sha256": "c36c51fc3671bb5dd991604ac9595617f9214f7cc921dc85252250fe1b3b9b07",
+   "paths": [
+    "smith/data/tool-00000-of-00008.parquet",
+    "smith/data/ticks-00007-of-00008.parquet"
+   ]
+  },
+  {
+   "file": "DRAM-Workload-2.zip",
+   "format": "zip",
+   "size": 491463515,
+   "sha256": "a97cb3803a5d23b0c1633dbd69be99cf7224251c5706886b62a5c5148846f71a",
+   "paths": [
+    "smith/data/xml-00005-of-00008.parquet",
+    "smith/data/tool-00006-of-00008.parquet",
+    "smith/data/ticks-00001-of-00008.parquet"
+   ]
+  },
+  {
+   "file": "DRAM-Workload-3.zip",
+   "format": "zip",
+   "size": 425231254,
+   "sha256": "87df05fd26babb06e8d88b3b632dd476ffc0412b67555598aa95ef8cb3398c22",
+   "paths": [
+    "smith/data/xml-00003-of-00008.parquet",
+    "smith/data/ticks-00003-of-00008.parquet",
+    "smith/data/tool-00003-of-00008.parquet"
+   ]
+  },
+  {
+   "file": "DRAM-Workload-4.zip",
+   "format": "zip",
+   "size": 491167312,
+   "sha256": "3821912ebdb68e5d59f04caa84ccc3965da378f8a2f318c19f47990878bddaa0",
+   "paths": [
+    "smith/data/xml-00004-of-00008.parquet",
+    "smith/data/tool-00005-of-00008.parquet",
+    "smith/data/tool-00007-of-00008.parquet",
+    "smith/data/xml-00001-of-00008.parquet"
+   ]
+  },
+  {
+   "file": "DRAM-Workload-5.zip",
+   "format": "zip",
+   "size": 464438512,
+   "sha256": "5083c45462607808a27c340f86583d4ab63025f46b90bf57cb6cf7c981d7e318",
+   "paths": [
+    "smith/data/ticks-00006-of-00008.parquet",
+    "smith/data/tool-00001-of-00008.parquet",
+    "smith/data/xml-00002-of-00008.parquet",
+    "smith/data/ticks-00000-of-00008.parquet"
+   ]
+  },
+  {
+   "file": "DRAM-Workload-6.zip",
+   "format": "zip",
+   "size": 441964475,
+   "sha256": "34bedc87edea45415043f3112cf2eb1921f08150333a1757320e1a927093bca2",
+   "paths": [
+    "smith/data/xml-00006-of-00008.parquet",
+    "smith/data/ticks-00002-of-00008.parquet",
+    "smith/data/ticks-00004-of-00008.parquet",
+    "smith/data/xml-00007-of-00008.parquet"
+   ]
+  },
+  {
+   "file": "DRAM-Workload-7.zip",
+   "format": "zip",
+   "size": 378531769,
+   "sha256": "f87f971015ab79474237cd027425d8e0f09a249b99e9bead74a602873ce308eb",
+   "paths": [
+    "smith/data/xml-00000-of-00008.parquet",
+    "smith/data/tool-00002-of-00008.parquet",
+    "smith/data/ticks-00005-of-00008.parquet",
+    "smith/data/tool-00004-of-00008.parquet"
+   ]
+  }
+ ]
+}

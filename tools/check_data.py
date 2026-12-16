@@ -21,7 +21,13 @@ def check():
     for n in ["gh/ve.tar.gz", "gh/rtl.tar.gz", "gh/he.tar.gz", "secom.zip"]:
         assert valid(root / "vendor" / n.split("/")[-1], f[n])
     assert build() == jobs("pilot")
-    for s, n in [("pilot", 48), ("dram72", 72), ("sample", 32)]:
+    for s, n in [
+        ("pilot", 48),
+        ("dram72", 72),
+        ("sample", 32),
+        ("human164", 164),
+        ("verilog155", 155),
+    ]:
         q = [json.loads(l) for l in prompts(s).splitlines()]
         assert all(set(t) == {"id", "prompt"} for t in q)
         assert len(set(t["id"] for t in q)) == len(q) == n

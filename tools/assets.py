@@ -90,10 +90,10 @@ def fetch(dest, f):
     atomic(dest, f, download)
 
 
-def restore(src, dest, f, checked):
+def restore(src, dest, f, checked, volumes=OFFLINE):
     parts = [
         x
-        for x in OFFLINE
+        for x in volumes
         if x.get("path") == f["path"] or f["path"] in x.get("paths", [])
     ]
     if not parts:
@@ -136,11 +136,33 @@ def main():
     ap.add_argument("--vault", type=Path, default=root / "vault")
     ap.add_argument("--from-dir", type=Path, default=Path.cwd())
     ap.add_argument("--workers", type=int, default=3)
+    ap.add_argument(
+        "--workload",
+        action="store_true",
+        help="select the three SWE-smith replay splits instead of the benchmark corpus",
+    )
     args = ap.parse_args()
+    records, volumes = LOCK, OFFLINE
+    if args.workload:
+        spec = json.loads((root / "data/workload.json").read_text())
+        records = [
+            dict(
+                key="smith/" + k,
+                origin=spec["origin"],
+                revision=spec["revision"],
+                files=[
+                    f
+                    for f in spec["files"]
+                    if f["path"].startswith("smith/data/" + k + "-")
+                ],
+            )
+            for k in ("tool", "ticks", "xml")
+        ]
+        volumes = spec["volumes"]
     ids = set(args.ids or ["all"])
-    if ids - {"all"} - {s["key"] for s in LOCK}:
+    if ids - {"all"} - {s["key"] for s in records}:
         ap.error("unknown source ID")
-    selected = [s for s in LOCK if "all" in ids or s["key"] in ids]
+    selected = [s for s in records if "all" in ids or s["key"] in ids]
     if args.action == "list":
         for s in selected:
             print(
@@ -164,7 +186,7 @@ def main():
                 elif args.action == "fetch":
                     fetch(dest, f)
                 else:
-                    restore(args.from_dir, dest, f, checked)
+                    restore(args.from_dir, dest, f, checked, volumes)
             print("OK", f["path"], flush=True)
             return 0
         except Exception as e:

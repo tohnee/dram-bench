@@ -52,6 +52,9 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("suite", choices=["tb41", "tb21", "swepro", "deep"])
     p.add_argument("--vault", type=Path, default=root / "vault")
+    p.add_argument(
+        "--list", action="store_true", help="print the selected release task IDs"
+    )
     p.add_argument("--agent")
     p.add_argument("--model")
     p.add_argument("--task", action="append", default=[])
@@ -59,6 +62,9 @@ def main():
     p.add_argument("--execute", action="store_true")
     a = p.parse_args()
     path, ids = prepare(a.suite, a.vault)
+    if a.list:
+        print("\n".join(sorted(ids)))
+        return
     if not a.task:
         print(len(ids), "tasks. Select reviewed tasks explicitly with --task.")
         return

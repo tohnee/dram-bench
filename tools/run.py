@@ -11,7 +11,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-from export import jobs, prompts, root
+from export import SUITES, jobs, prompts, root
 
 
 def resolve(entry):
@@ -190,7 +190,7 @@ def run(m, suite, cap, dest, timeout):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--config", type=Path, default=root / "configs/models.json")
-    p.add_argument("--suite", choices=["pilot", "dram72", "sample"], default="pilot")
+    p.add_argument("--suite", choices=SUITES, default="pilot")
     p.add_argument("--only", nargs="+", help="exact labels. Default: all rows")
     p.add_argument("--cap", type=int, default=2048)
     p.add_argument("--timeout", type=int, default=180)

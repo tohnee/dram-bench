@@ -17,7 +17,7 @@ The state `debt` records outstanding refresh credits in `[0, MAX_DEBT]`.
 6. Post-edge `urgent` is asserted exactly when `debt >= URGENT_THRESHOLD`.
 7. Reset synchronously clears debt and both outputs.
 
-The model must repair `starter/refresh_credit_manager.sv`. The visible
+For free-form evaluation the model repairs `refresh_credit_manager.sv`. The visible
 testbench checks reset, empty acceptance, simultaneous events, saturation and
 urgent boundaries. A sealed version would require independently authored
 hidden traces, formal properties, an immutable tool image, negative controls
@@ -27,6 +27,6 @@ Run the public test when Icarus Verilog is installed:
 
 ```bash
 iverilog -g2012 -o simv \
-  starter/refresh_credit_manager.sv public_tb.sv &&
+  refresh_credit_manager.sv public_tb.sv &&
 vvp simv
 ```

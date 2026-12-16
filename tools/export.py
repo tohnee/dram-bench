@@ -7,8 +7,14 @@ from pathlib import Path
 root = Path(__file__).resolve().parents[1]
 
 
+CODE_SUITES = ("sample", "human164", "verilog155")
+SUITES = ("pilot", "dram72", *CODE_SUITES)
+
+
 def jobs(suite):
-    if suite == "sample":
+    if suite not in SUITES:
+        raise ValueError("unknown suite")
+    if suite in CODE_SUITES:
         from samples import samples
 
         return [
@@ -19,7 +25,7 @@ def jobs(suite):
                 group="HumanEval" if t["id"].startswith("HumanEval") else "VerilogEval",
                 critical=False,
             )
-            for t in samples()
+            for t in samples(suite)
         ]
     rows = [
         json.loads(l)
@@ -39,5 +45,5 @@ def prompts(suite):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("suite", choices=["pilot", "dram72", "sample"])
+    p.add_argument("suite", choices=SUITES)
     print(prompts(p.parse_args().suite), end="")

@@ -8,7 +8,9 @@ import tarfile
 from export import root
 
 
-def samples():
+def samples(suite="sample"):
+    if suite not in ("sample", "human164", "verilog155"):
+        raise ValueError("unknown code suite")
     with tarfile.open(root / "vendor/he.tar.gz") as f:
         raw = gzip.decompress(
             f.extractfile(
@@ -28,13 +30,13 @@ def samples():
             and "Prob099_" not in n
         ]
     assert len(py) == 164 and len(sv) == 155
-    for group in [py, sv]:
+    for group in {"sample": [py, sv], "human164": [py], "verilog155": [sv]}[suite]:
         for t in sorted(
             group,
             key=lambda z: hashlib.sha256(
                 ("dram-bench-v1:" + z["task_id"]).encode()
             ).digest(),
-        )[:16]:
+        )[: 16 if suite == "sample" else None]:
             q = (
                 "Complete this Python function. Output the full Python implementation without tests or explanation.\n"
                 if group is py
