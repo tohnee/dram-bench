@@ -1,0 +1,84 @@
+{
+  "schema_version": "dramprobench-external-registry-v2",
+  "generated_at": "2026-07-22",
+  "policy": {
+    "resolve_before_run": true,
+    "require_commit_or_release": true,
+    "require_checksum": true,
+    "verify_license_before_download": true,
+    "never_upload_user_supplied": true,
+    "restricted_sources_are_local_mount_only": true
+  },
+  "bundles": [
+    {
+      "id": "core-original",
+      "download_mode": "bundled",
+      "estimated_download_gb": 0,
+      "resources": [{"name": "DRAM-ProBench public generators", "license": "MIT", "redistribute": true}]
+    },
+    {
+      "id": "open-sim",
+      "download_mode": "git-lock",
+      "estimated_download_gb": 2.0,
+      "resources": [
+        {"name": "Ramulator 2", "url": "https://github.com/CMU-SAFARI/ramulator2", "revision": "pin-at-install", "license": "MIT", "redistribute": true},
+        {"name": "DRAMSys", "url": "https://github.com/tukl-msd/DRAMSys", "revision": "pin-at-install", "license": "BSD-3-Clause", "redistribute": true},
+        {"name": "DRAMPower", "url": "https://github.com/tukl-msd/DRAMPower", "revision": "pin-at-install", "license": "BSD-3-Clause", "redistribute": true}
+      ]
+    },
+    {
+      "id": "open-rtl",
+      "download_mode": "git-lock",
+      "estimated_download_gb": 1.0,
+      "resources": [
+        {"name": "LiteDRAM", "url": "https://github.com/enjoy-digital/litedram", "revision": "pin-at-install", "license": "BSD-2-Clause", "redistribute": true},
+        {"name": "VerilogEval", "url": "https://github.com/NVlabs/verilog-eval", "revision": "pin-at-install", "license": "verify-upstream", "redistribute": false, "score_namespace": "generic-rtl-calibration"},
+        {"name": "RTLLM", "url": "https://github.com/hkust-zhiyao/RTLLM", "revision": "pin-at-install", "license": "MIT", "redistribute": true, "score_namespace": "generic-rtl-calibration"}
+      ]
+    },
+    {
+      "id": "open-eda",
+      "download_mode": "container-and-git-lock",
+      "estimated_download_gb": 25.0,
+      "resources": [
+        {"name": "OpenROAD", "url": "https://github.com/The-OpenROAD-Project/OpenROAD", "revision": "pin-at-install", "license": "BSD-3-Clause", "redistribute": true, "score_namespace": "digital-eda-proxy"},
+        {"name": "CircuitNet", "url": "https://github.com/circuitnet/CircuitNet", "revision": "pin-at-install", "license": "BSD-3-Clause", "redistribute": true, "score_namespace": "digital-eda-proxy"},
+        {"name": "OpenABC-D", "url": "https://github.com/NYU-MLDA/OpenABC", "revision": "pin-at-install", "license": "verify-upstream", "redistribute": false, "score_namespace": "digital-eda-proxy"}
+      ]
+    },
+    {
+      "id": "open-circuit",
+      "download_mode": "package-or-container-lock",
+      "estimated_download_gb": 2.0,
+      "resources": [
+        {"name": "ngspice", "url": "https://ngspice.sourceforge.io/", "revision": "pin-at-install", "license": "BSD-style; verify distribution", "redistribute": false},
+        {"name": "Xyce", "url": "https://xyce.sandia.gov/", "revision": "pin-at-install", "license": "GPL-3.0", "redistribute": true}
+      ]
+    },
+    {
+      "id": "open-manufacturing",
+      "download_mode": "dataset-lock",
+      "estimated_download_gb": 0.02,
+      "resources": [
+        {"name": "UCI SECOM", "url": "https://archive.ics.uci.edu/dataset/179/secom", "revision": "uci-dataset-179", "license": "CC-BY-4.0", "redistribute": true, "score_namespace": "generic-semiconductor-fdc"}
+      ],
+      "warning": "SECOM is anonymous generic semiconductor data, not DRAM production ground truth."
+    },
+    {
+      "id": "hardware-lab",
+      "download_mode": "manual-hardware",
+      "estimated_download_gb": null,
+      "resources": [
+        {"name": "DRAM Bender", "url": "https://github.com/CMU-SAFARI/DRAM-Bender", "revision": "pin-per-lab-image", "license": "verify-upstream", "redistribute": false}
+      ]
+    },
+    {
+      "id": "restricted-user-supplied",
+      "download_mode": "never-download",
+      "estimated_download_gb": null,
+      "resources": [],
+      "notice": "JEDEC/DFI licensed specifications, commercial PDK/models, OEM documents, fab/ATE/FDC data and customer records may only be mounted locally with authorization. Store hashes and citations, never source bytes."
+    }
+  ]
+}
+

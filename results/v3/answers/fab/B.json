@@ -1,0 +1,8 @@
+{
+  "E1": {"actions":["CONTAIN","CONTAIN","CONTAIN","RELEASE"],"recalibrate":["T3"]},
+  "E2": {"actions":["RELEASE","HOLD","RELEASE","RECHECK"],"recalibrate":["T1"]},
+  "E3": {"actions":["CONTAIN","CONTAIN","RELEASE","CONTAIN"],"recalibrate":["T3"]},
+  "E4": {"actions":["RELEASE","HOLD","RELEASE","RECHECK"],"recalibrate":["T3"]},
+  "E5": {"actions":["RELEASE","RELEASE","CONTAIN","CONTAIN"],"recalibrate":["T1"]},
+  "E6": {"actions":["RELEASE","RELEASE","RELEASE","RELEASE"],"recalibrate":[]}
+}

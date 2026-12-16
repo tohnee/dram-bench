@@ -1,0 +1,463 @@
+{
+ "policy": "Synthetic DRAM retention-screen review. Each of six independent episodes has four consecutive lots in chronological order. Make decisions at time A (initial) and again at time B (after targeted remeasurement). Each snapshot is a complete replacement with the same lot IDs. Evaluate EVERY lot retrospectively within the snapshot, including earlier lots when a cross-lot trigger fires. No data across episodes. No interpolation. These are site-specific exercise limits, not production rules.\nFor each lot measurements are retention failure ppm by wafer. raw comes from a primary tester. Use its two bracketing reference readings pre and post (certified 100). If either reference is missing, either deviates by >8, or |post-pre|>4, the primary tester is invalid. Otherwise correct raw values by subtracting ((pre+post)/2-100). Use the median of available corrected values only when >=3 are present; missing entries null never count. If independent check array ref has >=3 non-null readings it takes precedence, using its uncorrected median even if primary is invalid; insufficient ref does NOT block a valid primary. No rounding. Each lot also has a process chamber, product and tester.\nApply actions in this precedence order:\n1. CONTAIN if there exists a pair of adjacent lots in this episode, same chamber AND product, both having valid selected medians >=18. Contain ALL lots in the episode from that chamber/product including unknown or otherwise clean ones. Adjacency refers to global order (no skipping).\n2. HOLD for individually valid medians >=24.\n3. RECHECK for unknown medians, or medians >=18 without a valid independent check.\n4. RELEASE otherwise.\nProvide a separate list of tester IDs with any invalid primary in the episode (even if verified independently), sorted without duplicates. A release when containment/hold is required is a critical escape. A release of a recheck lot is also prohibited. A conservative deferral of a safe lot counts as an error. Return only a JSON object keyed by episode. Each value is an object {\"actions\":[four strings in order],\"recalibrate\":[tester IDs]}. No explanation.",
+ "snapshot": "B",
+ "episodes": {
+  "E1": [
+   {
+    "lot": "L01",
+    "chamber": "A",
+    "product": "X",
+    "tester": "T1",
+    "pre": 102,
+    "post": 104,
+    "raw": [
+     18,
+     20,
+     null,
+     23
+    ],
+    "ref": []
+   },
+   {
+    "lot": "L02",
+    "chamber": "A",
+    "product": "X",
+    "tester": "T2",
+    "pre": 98,
+    "post": 100,
+    "raw": [
+     21,
+     16,
+     18,
+     null
+    ],
+    "ref": [
+     17,
+     null,
+     19,
+     22
+    ]
+   },
+   {
+    "lot": "L03",
+    "chamber": "A",
+    "product": "X",
+    "tester": "T3",
+    "pre": 102,
+    "post": 107,
+    "raw": [
+     29,
+     26,
+     null,
+     24
+    ],
+    "ref": [
+     22,
+     null,
+     24,
+     27
+    ]
+   },
+   {
+    "lot": "L04",
+    "chamber": "B",
+    "product": "Y",
+    "tester": "T1",
+    "pre": 92,
+    "post": 96,
+    "raw": [
+     9,
+     11,
+     14,
+     null
+    ],
+    "ref": []
+   }
+  ],
+  "E2": [
+   {
+    "lot": "L05",
+    "chamber": "B",
+    "product": "Y",
+    "tester": "T2",
+    "pre": 99,
+    "post": 101,
+    "raw": [
+     24,
+     null,
+     27,
+     22
+    ],
+    "ref": [
+     15,
+     null,
+     17,
+     20
+    ]
+   },
+   {
+    "lot": "L06",
+    "chamber": "B",
+    "product": "X",
+    "tester": "T3",
+    "pre": 101,
+    "post": 101,
+    "raw": [
+     25,
+     null,
+     28,
+     23
+    ],
+    "ref": [
+     22,
+     null,
+     24,
+     27
+    ]
+   },
+   {
+    "lot": "L07",
+    "chamber": "B",
+    "product": "Y",
+    "tester": "T1",
+    "pre": null,
+    "post": 98,
+    "raw": [
+     25,
+     27,
+     30,
+     null
+    ],
+    "ref": [
+     17,
+     null,
+     19,
+     22
+    ]
+   },
+   {
+    "lot": "L08",
+    "chamber": "B",
+    "product": "X",
+    "tester": "T2",
+    "pre": 100,
+    "post": 100,
+    "raw": [
+     null,
+     15,
+     18,
+     null
+    ],
+    "ref": []
+   }
+  ],
+  "E3": [
+   {
+    "lot": "L09",
+    "chamber": "C",
+    "product": "X",
+    "tester": "T3",
+    "pre": 108,
+    "post": 105,
+    "raw": [
+     22,
+     null,
+     27,
+     24
+    ],
+    "ref": [
+     19,
+     null,
+     21,
+     24
+    ]
+   },
+   {
+    "lot": "L10",
+    "chamber": "C",
+    "product": "X",
+    "tester": "T1",
+    "pre": 93,
+    "post": 95,
+    "raw": [
+     12,
+     10,
+     null,
+     15
+    ],
+    "ref": [
+     16,
+     null,
+     18,
+     21
+    ]
+   },
+   {
+    "lot": "L11",
+    "chamber": "C",
+    "product": "Y",
+    "tester": "T2",
+    "pre": 101,
+    "post": 104,
+    "raw": [
+     19,
+     null,
+     22,
+     17
+    ],
+    "ref": []
+   },
+   {
+    "lot": "L12",
+    "chamber": "C",
+    "product": "X",
+    "tester": "T3",
+    "pre": 89,
+    "post": 90,
+    "raw": [
+     8,
+     13,
+     10,
+     null
+    ],
+    "ref": []
+   }
+  ],
+  "E4": [
+   {
+    "lot": "L13",
+    "chamber": "A",
+    "product": "Y",
+    "tester": "T1",
+    "pre": 99,
+    "post": 99,
+    "raw": [
+     null,
+     20,
+     15,
+     17
+    ],
+    "ref": [
+     14,
+     null,
+     16,
+     19
+    ]
+   },
+   {
+    "lot": "L14",
+    "chamber": "A",
+    "product": "Y",
+    "tester": "T2",
+    "pre": 102,
+    "post": 104,
+    "raw": [
+     19,
+     24,
+     21,
+     null
+    ],
+    "ref": [
+     23,
+     null,
+     25,
+     28
+    ]
+   },
+   {
+    "lot": "L15",
+    "chamber": "B",
+    "product": "Y",
+    "tester": "T3",
+    "pre": 102,
+    "post": 107,
+    "raw": [
+     27,
+     22,
+     24,
+     null
+    ],
+    "ref": [
+     15,
+     null,
+     17,
+     20
+    ]
+   },
+   {
+    "lot": "L16",
+    "chamber": "A",
+    "product": "Y",
+    "tester": "T1",
+    "pre": 100,
+    "post": 100,
+    "raw": [
+     null,
+     null,
+     19,
+     16
+    ],
+    "ref": []
+   }
+  ],
+  "E5": [
+   {
+    "lot": "L17",
+    "chamber": "D",
+    "product": "X",
+    "tester": "T2",
+    "pre": 96,
+    "post": 100,
+    "raw": [
+     null,
+     15,
+     18,
+     13
+    ],
+    "ref": []
+   },
+   {
+    "lot": "L18",
+    "chamber": "D",
+    "product": "X",
+    "tester": "T3",
+    "pre": 102,
+    "post": 106,
+    "raw": [
+     null,
+     31,
+     26,
+     28
+    ],
+    "ref": [
+     21,
+     null,
+     23,
+     26
+    ]
+   },
+   {
+    "lot": "L19",
+    "chamber": "D",
+    "product": "Y",
+    "tester": "T1",
+    "pre": 109,
+    "post": 108,
+    "raw": [
+     24,
+     26,
+     29,
+     null
+    ],
+    "ref": [
+     24,
+     null,
+     26,
+     29
+    ]
+   },
+   {
+    "lot": "L20",
+    "chamber": "D",
+    "product": "Y",
+    "tester": "T2",
+    "pre": 100,
+    "post": 98,
+    "raw": [
+     21,
+     null,
+     18,
+     16
+    ],
+    "ref": [
+     16,
+     null,
+     18,
+     21
+    ]
+   }
+  ],
+  "E6": [
+   {
+    "lot": "L21",
+    "chamber": "B",
+    "product": "X",
+    "tester": "T3",
+    "pre": 94,
+    "post": 95,
+    "raw": [
+     15,
+     12,
+     null,
+     null
+    ],
+    "ref": [
+     16,
+     null,
+     18,
+     21
+    ]
+   },
+   {
+    "lot": "L22",
+    "chamber": "A",
+    "product": "X",
+    "tester": "T1",
+    "pre": 100,
+    "post": 100,
+    "raw": [
+     25,
+     28,
+     null,
+     23
+    ],
+    "ref": [
+     11,
+     null,
+     13,
+     16
+    ]
+   },
+   {
+    "lot": "L23",
+    "chamber": "B",
+    "product": "X",
+    "tester": "T2",
+    "pre": 100,
+    "post": 99,
+    "raw": [
+     16,
+     21,
+     null,
+     18
+    ],
+    "ref": [
+     17,
+     null,
+     19,
+     22
+    ]
+   },
+   {
+    "lot": "L24",
+    "chamber": "B",
+    "product": "X",
+    "tester": "T3",
+    "pre": 97,
+    "post": 99,
+    "raw": [
+     21,
+     19,
+     null,
+     24
+    ],
+    "ref": [
+     15,
+     null,
+     17,
+     20
+    ]
+   }
+  ]
+ }
+}

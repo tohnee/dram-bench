@@ -1,0 +1,2774 @@
+{
+ "siliconbench": [
+  {
+   "id": "case_0009",
+   "repo": "pulp-platform/hwpe-ctrl",
+   "stage": "stage1_rtl_sim",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "b9f87501428ade27a3acfec23e993f2c2aef38ca7b63cb215d5041716190e8ca"
+  },
+  {
+   "id": "case_0011",
+   "repo": "pulp-platform/hwpe-ctrl",
+   "stage": "stage4_macro_pnr",
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt_sha256": "72d42a3111e5341dbc4c292039b6501b5107a613146a7627ddfdcfe0fdb5c765"
+  },
+  {
+   "id": "case_0013",
+   "repo": "analogdevicesinc/hdl",
+   "stage": "stage1_rtl_sim",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "7cade42ad7d59e427052fb75a333c7ccfc5d5b0ee6a56cf4af635393441a9abf"
+  },
+  {
+   "id": "case_0033",
+   "repo": "bespoke-silicon-group/bsg_manycore",
+   "stage": "stage4_macro_pnr",
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt_sha256": "eba7948250e444c6d24669df0951402ecec346186ce8f1f256bd3481eba7ff71"
+  },
+  {
+   "id": "case_0045",
+   "repo": "pulp-platform/cluster_interconnect",
+   "stage": "stage2_synth_gate",
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt_sha256": "3882ad0a6c504046bf2e867b083055fbb7dffb4062ec3001b7715bd6f530269d"
+  },
+  {
+   "id": "case_0071",
+   "repo": "chipsalliance/cores-veer-el2",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "b6c96b7c19a30da4621fc166f6b7b804a33b237e414f7f72f895c6b7d30504b5"
+  },
+  {
+   "id": "case_0083",
+   "repo": "pulp-platform/idma",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "613485ac9c42f1601a759cedd97cc92a6ec113deacdcc78fe5b13ca543dc353b"
+  },
+  {
+   "id": "case_0088",
+   "repo": "pulp-platform/cluster_interconnect",
+   "stage": "stage4_macro_pnr",
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt_sha256": "94a24527e508fbfe83059cbd66f515a62a332539ab189917c9c7090601ac727c"
+  },
+  {
+   "id": "case_0091",
+   "repo": "pulp-platform/neureka",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt_sha256": "b08ded289d90c81b99b925db66cb8674e4595394c3a450bdb9e9dea59048c179"
+  },
+  {
+   "id": "case_0095",
+   "repo": "openhwgroup/cvfpu",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt_sha256": "c67c214c814f01074e02a7c07e6b91f5e910086aa41194e8b16227f386cbf93f"
+  },
+  {
+   "id": "case_0103",
+   "repo": "zipcpu/wb2axip",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt_sha256": "2ce91265878449fe98bd9a091fabf4f8bb40449b07811e1e564290659e66fee8"
+  },
+  {
+   "id": "case_10002",
+   "repo": "princetonuniversity/openpiton",
+   "stage": "stage4_macro_pnr",
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt_sha256": "b7215f0d60576f58fd9ad290be7c356bd556b3fc95e89b4713384abe7c93e7e2"
+  },
+  {
+   "id": "case_10004",
+   "repo": "princetonuniversity/openpiton",
+   "stage": "stage4_macro_pnr",
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt_sha256": "efabfce063f40de52030b19b36399463f46aba8982106afd8095c72d0a5012ca"
+  },
+  {
+   "id": "case_10012",
+   "repo": "princetonuniversity/openpiton",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt_sha256": "4fd26c542c3ee394c4fb7cab0ecf40fd44fa8a1aca7660a2d97dce5207c6cae7"
+  },
+  {
+   "id": "case_1003",
+   "repo": "lowRISC/opentitan",
+   "stage": "stage4_macro_pnr",
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt_sha256": "a632f536fa5862e4f6d446685d1da5757f8cb774cb40741851d36532c0ae5132"
+  },
+  {
+   "id": "case_1004",
+   "repo": "lowRISC/opentitan",
+   "stage": "stage4_macro_pnr",
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt_sha256": "3db565d2198f8ee48cefa8f0162b9ca626cda7ac48266976a2286e0b43fa91dc"
+  },
+  {
+   "id": "case_1009",
+   "repo": "lowRISC/opentitan",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "e3b69da0bd602f26508c57818a7b48350e15f78c5918b31b8b46f7f057543893"
+  },
+  {
+   "id": "case_1011",
+   "repo": "lowRISC/opentitan",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "4a02e37dec80eca798613fc4bd67b74c57af2532cb0d924204ee409f2ca7d3e3"
+  },
+  {
+   "id": "case_1012",
+   "repo": "lowRISC/opentitan",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "fd2c8f1cb13a0a322b272103c6e5da9a99804164bbd38b439a5bda6e1c09ff9d"
+  },
+  {
+   "id": "case_1013",
+   "repo": "lowRISC/opentitan",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "4109bfb8b34afd66be58f12514b6fb106f142bc0c901732f3ac91f2b99f8403f"
+  },
+  {
+   "id": "case_1014",
+   "repo": "lowRISC/opentitan",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "99b276874dd723eb6f80de9299aa41e00416b806a266148b63724c0cf17e6501"
+  },
+  {
+   "id": "case_1015",
+   "repo": "lowRISC/opentitan",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "208a3479615c811286a894977324fae9d836fd49f63e0af5b8c69e1af082e0b8"
+  },
+  {
+   "id": "case_20001",
+   "repo": "ultraembedded/biriscv",
+   "stage": "stage1_rtl_sim",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "2a4e8b094180161bbed314658fdfcad724347336e4f694594fab63ed5dd22323"
+  },
+  {
+   "id": "case_20003",
+   "repo": "ultraembedded/biriscv",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "b09d0b4ddc0673159d188335b7920ac8b5dfb2634cf3490b7b1404526e62dddc"
+  },
+  {
+   "id": "case_20006",
+   "repo": "pulp-platform/axi_llc",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "6a16f5094f5668e2688de234343b6a44d45ff4b96aa2192cb53a7c6db9c6ec35"
+  },
+  {
+   "id": "case_20009",
+   "repo": "pulp-platform/axi_llc",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "61db5f961a6ad1e097d692ff09d1f4631b8e4f2a7f5b1da945e36590c87182ee"
+  },
+  {
+   "id": "case_2001",
+   "repo": "lowRISC/ibex",
+   "stage": "stage4_macro_pnr",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "cb4f664577313ffd7cf9cd900a89a6bd502a3666a9ea3e76794e117c53b768c2"
+  },
+  {
+   "id": "case_20011",
+   "repo": "ultraembedded/biriscv",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "9684052d3a7c2a5ccd8652e5273ec3f006099eca0c451cdeb5a60c63c98461d8"
+  },
+  {
+   "id": "case_20017",
+   "repo": "ultraembedded/biriscv",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "8fdcb9e893ffb1c092ad9aa16d12a93f7676d2d4ee26ca307ccf1477e205848f"
+  },
+  {
+   "id": "case_2002",
+   "repo": "lowRISC/ibex",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt_sha256": "d63a5e14097e9fb87a18db9f680ec85d50cc4a72d3c14f6a45f02b40ffac19fa"
+  },
+  {
+   "id": "case_20020",
+   "repo": "pulp-platform/axi_llc",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "d723582dd012782e0400cfee7cac82f67f2968a5686f41f4cbd1002930bbaa9e"
+  },
+  {
+   "id": "case_2003",
+   "repo": "lowRISC/ibex",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "b18837097d8f9d2910038938d908d836fcac40ff9c2bb14d83fe4529fabfb8d9"
+  },
+  {
+   "id": "case_2008",
+   "repo": "lowRISC/ibex",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "a07f6f3ffa6bacd96049e384c661cf0b3fe88d79df44ba4507c49506211d0660"
+  },
+  {
+   "id": "case_21005",
+   "repo": "corundum/corundum",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "cd8773666b01d05380a1f74683519b3ce4b49ee47ec170564e3496c26e8e8f89"
+  },
+  {
+   "id": "case_21007",
+   "repo": "alexforencich/verilog-axi",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "3c48220d4ccb80d396d8eeeb5b5ba5d9b19e3616314c87633978953888222a16"
+  },
+  {
+   "id": "case_21008",
+   "repo": "alexforencich/verilog-axi",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "e71fc3f7677e27ce459e36cf0174a594f2da6fa51cbd04122e0e05466db371f6"
+  },
+  {
+   "id": "case_21009",
+   "repo": "corundum/corundum",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "ffdea8280ccb849c418816f8538b68a6b33862a0789212dd48baa07b0789e04b"
+  },
+  {
+   "id": "case_21014",
+   "repo": "corundum/corundum",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "dd71494a0ca09d21a36dd88ce2b76412d7952902fb7bb70e03cd479e858ef33e"
+  },
+  {
+   "id": "case_21015",
+   "repo": "alexforencich/verilog-axi",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "5dd555125f25805478e337dd361f1632abfc8ed7dfbac8821631efe47bf42692"
+  },
+  {
+   "id": "case_21017",
+   "repo": "alexforencich/verilog-axi",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "37e3b2c7846a717a2c56aa81d076475708f9525dc78ea0a131f967551aa355fc"
+  },
+  {
+   "id": "case_21021",
+   "repo": "alexforencich/verilog-axi",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "7b7262d05c5f9dc140d86843170f73e99291cf7446677a159032e2c9fad7899a"
+  },
+  {
+   "id": "case_21023",
+   "repo": "corundum/corundum",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "2915a6a6fba4577cdf554e955b26c40f7378d91b710f17c34757d48ed8ef534a"
+  },
+  {
+   "id": "case_22003",
+   "repo": "pulp-platform/ara",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "f565abb8ff7db75b8417ccb3ecdb8a243cf77ed90e08831280dd78c47d79887f"
+  },
+  {
+   "id": "case_22005",
+   "repo": "pulp-platform/ara",
+   "stage": "stage1_rtl_sim",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "6afc5dde99492b80dae648eefa72fc1fcc438a59b2d300285eb06ecaed8f1612"
+  },
+  {
+   "id": "case_22006",
+   "repo": "pulp-platform/redmule",
+   "stage": "stage1_rtl_sim",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "4e831a73194927a4f343393e11230f51ef12120ff308c698240e99bc293bea90"
+  },
+  {
+   "id": "case_22007",
+   "repo": "pulp-platform/redmule",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "5f301f8ae04b94d925bb0af95780f35279220297624c3f75c1c39e6cb668e7e2"
+  },
+  {
+   "id": "case_22009",
+   "repo": "pulp-platform/redmule",
+   "stage": "stage1_rtl_sim",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "502ac7f972ddcfa6854b468dae9b4b498b9560812cfbb6b7e71b9c40ff9ec0de"
+  },
+  {
+   "id": "case_22011",
+   "repo": "pulp-platform/ara",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "cd385a51ee3a975710ddf318ae7fb886c7d982a0ba87c1a58c0dfb3aefbee44f"
+  },
+  {
+   "id": "case_22012",
+   "repo": "pulp-platform/ara",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "f631ab174635c84adcd3a7a83a70adeb7b2229927cd4a8bd4658e235c5589f10"
+  },
+  {
+   "id": "case_22013",
+   "repo": "pulp-platform/ara",
+   "stage": "stage1_rtl_sim",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "035829e1d730d647e8c9c4b9333cd72d16d751706686c9b115c60c6c47d12a4f"
+  },
+  {
+   "id": "case_22016",
+   "repo": "pulp-platform/ara",
+   "stage": "stage1_rtl_sim",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "af22ba03197602e92c0a6417d1b564044bf3c40dd300c9203fd9da7f410e82bf"
+  },
+  {
+   "id": "case_22017",
+   "repo": "pulp-platform/ara",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "e7262f26a05eb436313e54cb5ce138283c40f4eb7dc39aaa9c13d7fc18cff76e"
+  },
+  {
+   "id": "case_23002",
+   "repo": "vortexgpgpu/vortex",
+   "stage": "stage1_rtl_sim",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "191e2356b1ca1d0268e798b1e33cb87fed038bc050fb536666135a41fbaa61bb"
+  },
+  {
+   "id": "case_23006",
+   "repo": "nvdla/hw",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "005e81912d3169ab75aaf55106267b70cc06f4bb8b79bb328487e71f7282ed33"
+  },
+  {
+   "id": "case_23010",
+   "repo": "nvdla/hw",
+   "stage": "stage4_macro_pnr",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "3d585b5f381311705c0cbe7cc4f9dd0a53c2cbae683e977dc8c17d5f9f099c6c"
+  },
+  {
+   "id": "case_23011",
+   "repo": "vortexgpgpu/vortex",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "ab223ad95b7c76c8217506c3a7b1cd6f5cf905ada6d5dab05284439f94525d4d"
+  },
+  {
+   "id": "case_23013",
+   "repo": "vortexgpgpu/vortex",
+   "stage": "stage4_macro_pnr",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "b0f6b6636cff174c880e83db8b75be76a59ee68301cdbcff50d5cc2ee19cc126"
+  },
+  {
+   "id": "case_23014",
+   "repo": "vortexgpgpu/vortex",
+   "stage": "stage4_macro_pnr",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "20bb677d6c9c368822bb0d8a412cc539fd4c97df8d4c2c4561313a2fbec8e1b9"
+  },
+  {
+   "id": "case_23015",
+   "repo": "nvdla/hw",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "9e1783f2be86b308930a2147021b54020f5016f0d293ad2d84a42ec8aec60c71"
+  },
+  {
+   "id": "case_23016",
+   "repo": "vortexgpgpu/vortex",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "1d3d3b18efc5933a98c32062ae291b69737d49cc6e2f1c99e892e8fdc967f54b"
+  },
+  {
+   "id": "case_24001",
+   "repo": "pulp-platform/croc",
+   "stage": "stage2_synth_gate",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "e4ea6bd5413fad438940a02424449db52473e0d6663a46a71b75e44e29ef2e6a"
+  },
+  {
+   "id": "case_24005",
+   "repo": "bespoke-silicon-group/basejump_stl",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "d09e72ab15dd1c8605746f967fb8027ad1d3fc134f50e0ad7b1a360e00940cc8"
+  },
+  {
+   "id": "case_24009",
+   "repo": "analogdevicesinc/hdl",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "7a042e43e07789f88e5eb9843017c365f198feb658533869c08d8af599f8d174"
+  },
+  {
+   "id": "case_24010",
+   "repo": "analogdevicesinc/hdl",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "5c20597c63e7c2609f6b1842b8ccb3d1878e786ecebae6229700cde677dab32f"
+  },
+  {
+   "id": "case_24016",
+   "repo": "analogdevicesinc/hdl",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "e9ebcfd4e890deb8178110fd1088db877c27b8083f1ab03f02ade772bdae8792"
+  },
+  {
+   "id": "case_25002",
+   "repo": "chipsalliance/caliptra-rtl",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "803e552fed7f12afe56fdcebc0c1418214a8f6f79cb67749c1475f4c28fa11ff"
+  },
+  {
+   "id": "case_25004",
+   "repo": "chipsalliance/caliptra-rtl",
+   "stage": "stage2_synth_gate",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "c0cd8115685ebbd53c79f7b28ec323483a7a758354fcde8d108065337f8bb242"
+  },
+  {
+   "id": "case_25005",
+   "repo": "chipsalliance/caliptra-rtl",
+   "stage": "stage2_synth_gate",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "cc4cbb56fd4a71185bf89fc34da3d91a7c7593b23d8e054f67d942211bf5e1b4"
+  },
+  {
+   "id": "case_25010",
+   "repo": "pulp-platform/snitch",
+   "stage": "stage4_macro_pnr",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "eb040f72773a1ee4e107de9c801697fab9b9c387046486f699336544f70842cf"
+  },
+  {
+   "id": "case_25011",
+   "repo": "chipsalliance/caliptra-rtl",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "99de7b812ad6b3af1301fa3c2af7a4b125953cb853527d9d93594cd1cfbb8af4"
+  },
+  {
+   "id": "case_25015",
+   "repo": "pulp-platform/snitch",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "c2cbf3ea583c8b9cb844b4f5e55eead70042641eee7773328b9fb980be8dc3a9"
+  },
+  {
+   "id": "case_25017",
+   "repo": "pulp-platform/snitch",
+   "stage": "stage4_macro_pnr",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "a16d06ebd2921b80fe096f71486872cdf6aab6b5d9f739b511c10c4d2a61b6c6"
+  },
+  {
+   "id": "case_25018",
+   "repo": "chipsalliance/caliptra-rtl",
+   "stage": "stage4_macro_pnr",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "f5b48caa082917b39ec9c2b5ddae9b0871b8a001c1dbcc5811dea816e899cd26"
+  },
+  {
+   "id": "case_3003",
+   "repo": "openhwfoundation/cv32e40p",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt_sha256": "0970c3104d5c157df90c2dc77a349be2b23c4708a2c439b74f2cb50b4419fcbd"
+  },
+  {
+   "id": "case_3004",
+   "repo": "openhwfoundation/cv32e40p",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "4a185c86191b5e9ce2e78b4b8436dd257e60af4324cc82070fe7e20c4e7d691e"
+  },
+  {
+   "id": "case_3005",
+   "repo": "openhwfoundation/cv32e40p",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt_sha256": "bf767d11eb7b84e9c77c8e2e238aeeb7417c6ed0bc305e7ae204e0fa58f896a7"
+  },
+  {
+   "id": "case_3006",
+   "repo": "openhwfoundation/cv32e40p",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt_sha256": "c67b3f9a8a82318cc0d817c59ad85022b80a6452292e33139dd30415efd5044e"
+  },
+  {
+   "id": "case_3011",
+   "repo": "openhwfoundation/cv32e40p",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt_sha256": "f53d95c5a591e0a8c7f820bd865fbeed13042b79aa7e6713b77d35bd9307059f"
+  },
+  {
+   "id": "case_4010",
+   "repo": "openhwfoundation/cv32e41p",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt_sha256": "8f0137b0fd156db6056b121f20976210380ba3d22c64b7d227e64a28402b139e"
+  },
+  {
+   "id": "case_5003",
+   "repo": "openhwfoundation/cva6",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "68084d64b15e05ebeffbc02962d1626a3469dc3f18e3106af8cfce2de26bdea1"
+  },
+  {
+   "id": "case_5007",
+   "repo": "openhwfoundation/cva6",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "2e818022ffeef80d9a812cf2d6f9ab16657ba022c4aec63ac48ede2f1a606a44"
+  },
+  {
+   "id": "case_5010",
+   "repo": "openhwfoundation/cva6",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "836cba627a010032fedc69ba3931174ef3730298dfed0689b533970563895c50"
+  },
+  {
+   "id": "case_5011",
+   "repo": "openhwfoundation/cva6",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "7da40d081e0e0fb7b7284192ae25618bf790be1558273c09d12179923283d0ea"
+  },
+  {
+   "id": "case_5013",
+   "repo": "openhwfoundation/cva6",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "1cdefcfa24878c6fb9330ca9b77482eb47faf0d8cbbbf0d1f70df4d98a02757e"
+  },
+  {
+   "id": "case_5014",
+   "repo": "openhwfoundation/cva6",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "e17c3c0b6830710abae78468b7718b0bb332cccdd2838b25b23475326320f71a"
+  },
+  {
+   "id": "case_6003",
+   "repo": "chipsalliance/cores-veer-eh1",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "656ab77cb152b5a3e54325a3ac575e5a7cd512c60cf2d275cdaae009ef7198de"
+  },
+  {
+   "id": "case_6006",
+   "repo": "chipsalliance/cores-veer-eh1",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "85c6f710bea79ba87224fbe44dcbcb2c0a3770666378d854a4cb704102b63b44"
+  },
+  {
+   "id": "case_6012",
+   "repo": "chipsalliance/cores-veer-eh1",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "067ca864afee81840c3bb858aac1ab290326d2e0f44629058bebca39b327d518"
+  },
+  {
+   "id": "case_7001",
+   "repo": "chipsalliance/cores-veer-eh2",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "1565eeeb162314bf52a4417293f94a302bf28ec8ea775e64e764d6ccb04fecc6"
+  },
+  {
+   "id": "case_7003",
+   "repo": "chipsalliance/cores-veer-eh2",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt_sha256": "b527f21bc1af1610c67a27967f93c670dfb2b87d189cfb25296b57e141159763"
+  },
+  {
+   "id": "case_7004",
+   "repo": "chipsalliance/cores-veer-eh2",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "04b813e1b936d04b2de49ba4b9476cdecd7dd53ded03549f521f689ce2918772"
+  },
+  {
+   "id": "case_8015",
+   "repo": "chipsalliance/cores-veer-el2",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt_sha256": "dc0d0f8f8384ae8b5dec0b6fc0ffe0acd7084d60c56a5627c50da6e48d0b3dd8"
+  },
+  {
+   "id": "case_8017",
+   "repo": "chipsalliance/cores-veer-el2",
+   "stage": "stage3_sta_cdc",
+   "seeds": [
+    1,
+    2
+   ],
+   "prompt_sha256": "dd85a86e931b125f04824d0feb0ca5123ed612bbe68fea850fdedc5944f08a60"
+  },
+  {
+   "id": "case_9014",
+   "repo": "black-parrot/black-parrot",
+   "stage": "stage4_macro_pnr",
+   "seeds": [
+    101,
+    202
+   ],
+   "prompt_sha256": "c02631382ff75eb40d4b08b01d0df67e4ca7562a370425cbfbdf8cfb30e3ce84"
+  }
+ ],
+ "iclayout": [
+  {
+   "id": "TO_Apr2025.160GHz_LNA",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "7a323efaad3ae30073541d5d7ea82373dffbb4df1880f7d2bb1e83b93fa5f7b8",
+   "case": "tasks/ihp-sg13g2/TO_Apr2025/cases/160GHz_LNA/case.toml"
+  },
+  {
+   "id": "TO_Apr2025.40_GHZ_LOW_NOISE_TIA",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "76ec7ef875658f5bc5215863623027fa7ef1fb5465dff98355aadd25db33b778",
+   "case": "tasks/ihp-sg13g2/TO_Apr2025/cases/40_GHZ_LOW_NOISE_TIA/case.toml"
+  },
+  {
+   "id": "TO_Apr2025.97_GHZ_LINEAR_TIA",
+   "pdk": "ihp-sg13g2",
+   "core": true,
+   "task_sha256": "200ab934f03c05f248f33ca7259d6f5b210a66081d428fb88ce3f76e6b9d74cf",
+   "case": "tasks/ihp-sg13g2/TO_Apr2025/cases/97_GHZ_LINEAR_TIA/case.toml"
+  },
+  {
+   "id": "TO_Apr2025.DC_to_130_GHz_TIA.design_1",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "ddbf9dfef06307c63bd4b91ca60a10069a6b0e05e06a27301b42f884e0c9ee8c",
+   "case": "tasks/ihp-sg13g2/TO_Apr2025/cases/DC_to_130_GHz_TIA.design_1/case.toml"
+  },
+  {
+   "id": "freepdk45.CircuitOpt.fd_ota",
+   "pdk": "freepdk45",
+   "core": false,
+   "task_sha256": "7bc611a90d6f56e759b940094c42b1f7de257a3023a1f4f77ba5e1b89a0d81ac",
+   "case": "tasks/freepdk45/CircuitOpt/cases/fd_ota/case.toml"
+  },
+  {
+   "id": "freepdk45.OpenRAM.cell_6t",
+   "pdk": "freepdk45",
+   "core": true,
+   "task_sha256": "10bcbea3238ea99a97b1dc5bc51b28383f6e14db8544f717041469c545d6decd",
+   "case": "tasks/freepdk45/OpenRAM/cases/cell_6t/case.toml"
+  },
+  {
+   "id": "freepdk45.OpenRAM.sense_amp",
+   "pdk": "freepdk45",
+   "core": false,
+   "task_sha256": "8f8d4dfc174b7c7ebf7ad51d83d8dca4c193c9c701304f4e415b0931737ecaae",
+   "case": "tasks/freepdk45/OpenRAM/cases/sense_amp/case.toml"
+  },
+  {
+   "id": "freepdk45.OpenRAM.write_driver",
+   "pdk": "freepdk45",
+   "core": true,
+   "task_sha256": "e0d4a1ae8a941260611d660197ea3b52bf6d6e4d113323888b6e8fc899676c1f",
+   "case": "tasks/freepdk45/OpenRAM/cases/write_driver/case.toml"
+  },
+  {
+   "id": "freepdk45.nangate45-pdk.AOI21_X1",
+   "pdk": "freepdk45",
+   "core": false,
+   "task_sha256": "69bddbdc2d8a50540e9feec896e5f8b1ad9d94815a22382280f550132c9ceb1b",
+   "case": "tasks/freepdk45/nangate45-pdk/cases/AOI21_X1/case.toml"
+  },
+  {
+   "id": "freepdk45.nangate45-pdk.INV_X1",
+   "pdk": "freepdk45",
+   "core": false,
+   "task_sha256": "2ba382b84243af824b29f1229ad54bd58cb382eb27f4658f710faec41cba288c",
+   "case": "tasks/freepdk45/nangate45-pdk/cases/INV_X1/case.toml"
+  },
+  {
+   "id": "freepdk45.nangate45-pdk.NAND2_X1",
+   "pdk": "freepdk45",
+   "core": true,
+   "task_sha256": "4e93035732d86963c7b7900677b1cfe5cac60faa44c10ab6491b89eaa254cb54",
+   "case": "tasks/freepdk45/nangate45-pdk/cases/NAND2_X1/case.toml"
+  },
+  {
+   "id": "freepdk45.nangate45-pdk.NOR2_X1",
+   "pdk": "freepdk45",
+   "core": false,
+   "task_sha256": "f2468a139926e47ad8b98f164023e7e3c2a35c1b2194cdb7f27d4bb8888cf738",
+   "case": "tasks/freepdk45/nangate45-pdk/cases/NOR2_X1/case.toml"
+  },
+  {
+   "id": "freepdk45.nangate45-pdk.XOR2_X1",
+   "pdk": "freepdk45",
+   "core": false,
+   "task_sha256": "f85afb632252e658c3eb06d20d97b1b8e8677e3ead35474aba62951a3abbc59e",
+   "case": "tasks/freepdk45/nangate45-pdk/cases/XOR2_X1/case.toml"
+  },
+  {
+   "id": "gf180mcuD.2AMLogic-sar-adc.track_switch",
+   "pdk": "gf180mcuD",
+   "core": false,
+   "task_sha256": "5f7ba8851a8cb1baba1d2dc452a1eec090a1919dcc47b882b5812d7ea8d76ba3",
+   "case": "tasks/gf180mcuD/2AMLogic-sar-adc/cases/track_switch/case.toml"
+  },
+  {
+   "id": "gf180mcuD.Chipathon2023_ADC.comparator",
+   "pdk": "gf180mcuD",
+   "core": false,
+   "task_sha256": "0f6f51d12714ab25dd6e8b6e76373a993723f1b25517ba4f13cba21fd3f66be2",
+   "case": "tasks/gf180mcuD/Chipathon2023_ADC/cases/comparator/case.toml"
+  },
+  {
+   "id": "gf180mcuD.Jianxun-OTA.ota_5t",
+   "pdk": "gf180mcuD",
+   "core": true,
+   "task_sha256": "8321ef0ffebcd7bbcfec7fb8debbbe2b98f604f6d740abb10f02073ad1315e6a",
+   "case": "tasks/gf180mcuD/Jianxun-OTA/cases/ota_5t/case.toml"
+  },
+  {
+   "id": "gf180mcuD.analog-db.amp_004_folded_cascode",
+   "pdk": "gf180mcuD",
+   "core": false,
+   "task_sha256": "8a6e12bcf10b30f2c32d17e8bd453122fa23169eb060bf1d1f6113d4d5a58f8f",
+   "case": "tasks/gf180mcuD/analog-db/cases/amp_004_folded_cascode/case.toml"
+  },
+  {
+   "id": "gf180mcuD.analog-db.amp_017_tan_clia",
+   "pdk": "gf180mcuD",
+   "core": false,
+   "task_sha256": "9c7c5f054a8f2f4bfbbcb768ebd968b50c7d8628db77a1eebbe606750b66ea7c",
+   "case": "tasks/gf180mcuD/analog-db/cases/amp_017_tan_clia/case.toml"
+  },
+  {
+   "id": "gf180mcuD.analog-db.amp_018_telescopic_cascode",
+   "pdk": "gf180mcuD",
+   "core": false,
+   "task_sha256": "2fc8f7746a89efc353cd4930e51ec9a7be463e58a73c67c9b4feed46b9c2f01a",
+   "case": "tasks/gf180mcuD/analog-db/cases/amp_018_telescopic_cascode/case.toml"
+  },
+  {
+   "id": "gf180mcuD.analog-db.amp_019_ti_ldo_error",
+   "pdk": "gf180mcuD",
+   "core": false,
+   "task_sha256": "ed1d41f7750ef9ab4c0611978ef7fd2113101023f2594ef19972ee2c1344de6b",
+   "case": "tasks/gf180mcuD/analog-db/cases/amp_019_ti_ldo_error/case.toml"
+  },
+  {
+   "id": "gf180mcuD.analog-db.amp_032_ti_ldo_error_selfbias",
+   "pdk": "gf180mcuD",
+   "core": false,
+   "task_sha256": "e3ed0eb0558c23c432af44a127dff75a32eeb4e2fbef3df32f681e882114e9db",
+   "case": "tasks/gf180mcuD/analog-db/cases/amp_032_ti_ldo_error_selfbias/case.toml"
+  },
+  {
+   "id": "gf180mcuD.analog-db.amp_033_ti_ldo_ref_selfbias",
+   "pdk": "gf180mcuD",
+   "core": false,
+   "task_sha256": "6f0787550bf3a8ff2dfcdd63551903978ec7e6d08b775c60c9446c6e5fd1835f",
+   "case": "tasks/gf180mcuD/analog-db/cases/amp_033_ti_ldo_ref_selfbias/case.toml"
+  },
+  {
+   "id": "gf180mcuD.analog-db.cmfb_003_5t_nmos_input",
+   "pdk": "gf180mcuD",
+   "core": false,
+   "task_sha256": "625910a0950a3dbed4a2d0c65ec0c53a50d747750ec79cb2b777eed8741a4c14",
+   "case": "tasks/gf180mcuD/analog-db/cases/cmfb_003_5t_nmos_input/case.toml"
+  },
+  {
+   "id": "gf180mcuD.analog-db.cmp_001_hyst_diffpair",
+   "pdk": "gf180mcuD",
+   "core": false,
+   "task_sha256": "99b3342d32761bcef94e39a8874e4ec14deef27dc602e74aacdddb25d0a7102c",
+   "case": "tasks/gf180mcuD/analog-db/cases/cmp_001_hyst_diffpair/case.toml"
+  },
+  {
+   "id": "gf180mcuD.analog-db.cmp_002_strongarm",
+   "pdk": "gf180mcuD",
+   "core": true,
+   "task_sha256": "60aebf17c1230d8a8196990eee6fcdfbdf7188d01c17b43dd442f808875c186f",
+   "case": "tasks/gf180mcuD/analog-db/cases/cmp_002_strongarm/case.toml"
+  },
+  {
+   "id": "gf180mcuD.analog-db.dp_001_resistive_load",
+   "pdk": "gf180mcuD",
+   "core": false,
+   "task_sha256": "0a02c290a821a2fcb4ad04bfbd826d77a4e04a60e91b2119ecaf95a46e8e031f",
+   "case": "tasks/gf180mcuD/analog-db/cases/dp_001_resistive_load/case.toml"
+  },
+  {
+   "id": "gf180mcuD.analog-db.gs_001_cascode_cs",
+   "pdk": "gf180mcuD",
+   "core": false,
+   "task_sha256": "74d4cbd9ffa6ed1bd40947900979ee4fe5034a465e77849c588ed17a14ff1179",
+   "case": "tasks/gf180mcuD/analog-db/cases/gs_001_cascode_cs/case.toml"
+  },
+  {
+   "id": "gf180mcuD.analog-db.ldo_002_analoggym_folded_cascode",
+   "pdk": "gf180mcuD",
+   "core": false,
+   "task_sha256": "7ee0d5daa9cc5860d60b5c5b3ac7b0854a68c2233ba0ef6443c4c0f60bc6070f",
+   "case": "tasks/gf180mcuD/analog-db/cases/ldo_002_analoggym_folded_cascode/case.toml"
+  },
+  {
+   "id": "gf180mcuD.analog-db.ldo_003_analoggym_simple",
+   "pdk": "gf180mcuD",
+   "core": false,
+   "task_sha256": "7ffcc12b145b6466c1b68194d50eee5e2e0c251d5ccba5e881ef616abb80a31c",
+   "case": "tasks/gf180mcuD/analog-db/cases/ldo_003_analoggym_simple/case.toml"
+  },
+  {
+   "id": "gf180mcuD.analog-db.ldo_004_basic_pmos",
+   "pdk": "gf180mcuD",
+   "core": false,
+   "task_sha256": "a9ab5008191a575124118a3e314a299c6e31b4796d36c525f567d08040471b04",
+   "case": "tasks/gf180mcuD/analog-db/cases/ldo_004_basic_pmos/case.toml"
+  },
+  {
+   "id": "gf180mcuD.analog-db.ldo_005_buffered_ref",
+   "pdk": "gf180mcuD",
+   "core": false,
+   "task_sha256": "f3111f46d929e01850ce3886186f51824b2e16d5bbdb157bf5d18a402a76b666",
+   "case": "tasks/gf180mcuD/analog-db/cases/ldo_005_buffered_ref/case.toml"
+  },
+  {
+   "id": "gf180mcuD.analog-db.ldo_006_stub",
+   "pdk": "gf180mcuD",
+   "core": false,
+   "task_sha256": "64be8a467dc2ac63399eff3b18d6ce8ab1381fafa601b9b21ed324e1c89ec933",
+   "case": "tasks/gf180mcuD/analog-db/cases/ldo_006_stub/case.toml"
+  },
+  {
+   "id": "gf180mcuD.analog-db.ldo_007_pmos",
+   "pdk": "gf180mcuD",
+   "core": true,
+   "task_sha256": "d8e697f914ed13bc7ebbce272277d1866f3146abee0876e6572725f8f1d9af0a",
+   "case": "tasks/gf180mcuD/analog-db/cases/ldo_007_pmos/case.toml"
+  },
+  {
+   "id": "gf180mcuD.analog-db.sup_001_vcm_detector",
+   "pdk": "gf180mcuD",
+   "core": false,
+   "task_sha256": "1a91a4a4207535e1fed89177c711c5387adfac3520751c960c045174900f7cb1",
+   "case": "tasks/gf180mcuD/analog-db/cases/sup_001_vcm_detector/case.toml"
+  },
+  {
+   "id": "gf180mcuD.analog-db.tsn_001_ptat_2t",
+   "pdk": "gf180mcuD",
+   "core": false,
+   "task_sha256": "55127d4c4d25e0aa91c7c198fb3b3939cc08108b3094e354b7c82c312656e0c0",
+   "case": "tasks/gf180mcuD/analog-db/cases/tsn_001_ptat_2t/case.toml"
+  },
+  {
+   "id": "gf180mcuD.analog-db.tsn_002_ptat_classic",
+   "pdk": "gf180mcuD",
+   "core": true,
+   "task_sha256": "2250c0913805ffb1186dcc8a767279436301c20afd4d597e7f34988f334340fc",
+   "case": "tasks/gf180mcuD/analog-db/cases/tsn_002_ptat_classic/case.toml"
+  },
+  {
+   "id": "gf180mcuD.analog-db.tsn_003_ptat_4t_xcoupled",
+   "pdk": "gf180mcuD",
+   "core": false,
+   "task_sha256": "fe2069734f6f29a77972986161dfc033d9928ad6e0eb0229a8df7c6694ab9259",
+   "case": "tasks/gf180mcuD/analog-db/cases/tsn_003_ptat_4t_xcoupled/case.toml"
+  },
+  {
+   "id": "gf180mcuD.gf-r2r-dac.r2r",
+   "pdk": "gf180mcuD",
+   "core": false,
+   "task_sha256": "c3384731043b4eb3f1e52ed2700e90d2c8ab141fde182f62cc148ec0e582c66a",
+   "case": "tasks/gf180mcuD/gf-r2r-dac/cases/r2r/case.toml"
+  },
+  {
+   "id": "gf180mcuD.tt_tnt_gf_vco.vco",
+   "pdk": "gf180mcuD",
+   "core": true,
+   "task_sha256": "0032b344698effb0d82ef51eb21ad35a432cf62d1061181003d82a3bfc7ce2b5",
+   "case": "tasks/gf180mcuD/tt_tnt_gf_vco/cases/vco/case.toml"
+  },
+  {
+   "id": "gf180mcuD.voidwalkers-scandff.scan_dff",
+   "pdk": "gf180mcuD",
+   "core": true,
+   "task_sha256": "5081d11dd11c00d9e4e68af638198db19f0693ae4eaa52137ff73d9009821d8e",
+   "case": "tasks/gf180mcuD/voidwalkers-scandff/cases/scan_dff/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.adc_001_inv1b",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "80c9619bde6a8ff4343ad1854f8ef6d8214070e952abfde7c59285b33156c51a",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/adc_001_inv1b/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_001_5t",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "d4cb0a8f3ef869ad43f8ae2392c2fa4f2b834e60632aa7e90b1f23fac19121f4",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_001_5t/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_002_alfio_raffc",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "a10294d55edc830fd9280eb4902bac6c4bdf1cd88bb96ecffc6f68c9552ad58d",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_002_alfio_raffc/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_003_fan_smc",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "49bf963db4d459e12b8fbbc9ff50c745c978513096aaa951af3ee8dd23eeabcd",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_003_fan_smc/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_005_hoilee_affc",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "cc958e223f918479430e2387f9c3da6487702281e5d98e71c349e3e3395bfb3d",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_005_hoilee_affc/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_006_leung_dfcfc1",
+   "pdk": "ihp-sg13g2",
+   "core": true,
+   "task_sha256": "482962b1f16e21fcc5e23692925132a50829b7207e8a24db773c3976e7a72529",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_006_leung_dfcfc1/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_007_leung_dfcfc2",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "9339422f28394c2fb49e9a32e9fcb543e7fd07be7e98ea60eb4cea21375cd033",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_007_leung_dfcfc2/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_008_leung_nmcf",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "09e00433a46e2a0fa5c134578580b7cf5d436a512838a05a4e9705c4d2b52f98",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_008_leung_nmcf/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_009_leung_nmcnr",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "cf9235aca6f1a526c1f2bcef7ed9df14c2fba379e433908c502a7dd0826a8cf2",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_009_leung_nmcnr/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_010_peng_acbc",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "f20d3edcc55ad9cd510f603a0de145ce3af67214dfc687cd944b3db2ca535457",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_010_peng_acbc/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_011_peng_iac",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "898221a507327441364dcdab94d6ab4d021c396c9b8343aacb80ebe9a50a1d57",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_011_peng_iac/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_012_peng_tcfc",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "540ee8a163e130b07bb502599bbf5b06160d13a3fd6904bb9e7438eac0a4901b",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_012_peng_tcfc/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_013_qu2017_azc",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "f3f4f538c4d529ab7bdbe196f84220aba18927cfce31a7d9c42a06f4dfeea413",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_013_qu2017_azc/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_014_ramos_pfc",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "b0847902c101769a0b79528a86c87cb634b758559f86a34f98136afbf9b83e27",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_014_ramos_pfc/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_015_sau_cfcc",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "59590c253ec74812e4438784f116a71bc54132994bfd6b955e12bc9763f7d71e",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_015_sau_cfcc/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_016_song_dacfc",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "53498e438487aa02a02b9e75f0b1a61959141e593a4716d135a27a2d8cbf0275",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_016_song_dacfc/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_021_yan_az",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "a54a588b616aae87fb479537bb831af62bd65690987088ca07bcd1e3a2f0c76f",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_021_yan_az/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_022_fer_two_stage",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "be7f93f9d0474c490217af221feefa404a1892adbf63c35fcab147097919d24b",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_022_fer_two_stage/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_023_fer_fd2s",
+   "pdk": "ihp-sg13g2",
+   "core": true,
+   "task_sha256": "ecf9008269dc18f3a3a5d07384e26b152b89c57f2fb2d9296a7cfbdce650c4d8",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_023_fer_fd2s/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_024_smcnr",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "a621ce86af6fe64c25ef2127310a22cdf20870db975b52dddb46ecda19508147",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_024_smcnr/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_026_fan_chopper_ota",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "99d060a933a43f6fefb613c57cb4312499514c304caef11f598225ebc0f433e6",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_026_fan_chopper_ota/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_027_fan_rrl_ota",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "c298dc0392a7821ac2d7d5aafb9850d5d0cdd1fed5ca71a757258c267d40b647",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_027_fan_rrl_ota/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_029_two_stage_miller_comp",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "ffae4cdf702286969870c946286ba891b6a9b9b2c20395868b72adb104fe612a",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_029_two_stage_miller_comp/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_034_fan_chopper_cmfb",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "d328ca96247d002c7d2a62fd8c0858bc1c79f2c8d51c2a94b774fef3e43c085d",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_034_fan_chopper_cmfb/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.amp_035_fan_chopper_cmfb_dual",
+   "pdk": "ihp-sg13g2",
+   "core": true,
+   "task_sha256": "e2ccae130587962b3630a80c078d8c99b9baca450d9c16a3f2d2a77eb92cf7e1",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/amp_035_fan_chopper_cmfb_dual/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.buf_001_super_follower",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "88f47cbf09940b7d388a7921fc030fa45a9e10ca53efd54d7a5915fef9d794ae",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/buf_001_super_follower/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.cmfb_002_5t_pmos_input",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "42f1e6e014c24888c31f466fedac9aed65450e6a082894e94a5114b9b1a95f0c",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/cmfb_002_5t_pmos_input/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.cmfb_004_output_switched_cap",
+   "pdk": "ihp-sg13g2",
+   "core": true,
+   "task_sha256": "5c7cd316726ed0e8e118a0a66a1ba0801dbc3f119a990cf6a577e3e2b5e6ebe5",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/cmfb_004_output_switched_cap/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.drv_001_pam4_sige_dac",
+   "pdk": "ihp-sg13g2",
+   "core": true,
+   "task_sha256": "4ebf851b43fd9da96c8468312c39c9a41bb2c1443b9dbd2c7c5e9b11b1f6dcdf",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.ia_002_fan_chopper_simple",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "a01197f127c3a3bcac2eb7681074bafa4f2e0fc2a5dd80e161a79574de8f3aaa",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/ia_002_fan_chopper_simple/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.ia_003_fan_chopper_pf",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "b4cefe83707df7e391602e210083d85b92cb68559d5c20163d51b4bf9e6229ec",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/ia_003_fan_chopper_pf/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.ia_006_fan_chopper_cmfb",
+   "pdk": "ihp-sg13g2",
+   "core": true,
+   "task_sha256": "4000d3d2bebb206476a3144014e42aa3d8cf6262065b173cc2b6b24fea90c455",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/ia_006_fan_chopper_cmfb/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.ldo_001_analoggym_basic",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "231bfc3d7a45ff5ce3dd1969e74e024d720cdd35ccd37b9722a3e741abace1d6",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/ldo_001_analoggym_basic/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.ldo_008_fer_mirror_ota",
+   "pdk": "ihp-sg13g2",
+   "core": true,
+   "task_sha256": "e146d3c6628e26adf2e75321b0f9fc5e195b8c9bfabb500f722a40cf129b263f",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/ldo_008_fer_mirror_ota/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.ldo_009_fer_5t_pass",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "dbd4c10b28860a39833343dc1cf2836bb2d370b5105f0d8a37553f940f02555e",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/ldo_009_fer_5t_pass/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.smp_001_nmos_th",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "98d1aab044a7fb4a5e0b7dbdce0c615b38245bffb376a5f53c78336ab40480b1",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/smp_001_nmos_th/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.sw_001_transmission_gate_pair",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "90edc7ef6f938b0cc0e6b7e0fe9427df1e069e2b4f8daba2f8aacd1ad2965747",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/sw_001_transmission_gate_pair/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.sw_002_chopper_diff",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "1d6d6daca4f608f227696097f4f3eb7294c37a2f95ce5ccf667ef4784a3b6a5a",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/sw_002_chopper_diff/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.sw_003_binary_capbank",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "19a4e8e69d93f93c166857a6ded6ec5be314c5c7700a89b137cc6b4445cc66f4",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/sw_003_binary_capbank/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.trm_001_vcr",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "08111d670d71c1f94cb29426c685bca1ad74ff37f04f0c47c4ced85974551e31",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/trm_001_vcr/case.toml"
+  },
+  {
+   "id": "ihp-sg13g2.analog-db.vref_001_vgs",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "14783d5bce35ac88d882f4e869611cfe0b1b75a2a0a226645728607aec2a8b3b",
+   "case": "tasks/ihp-sg13g2/analog-db/cases/vref_001_vgs/case.toml"
+  },
+  {
+   "id": "module_1_bandgap_reference.part_3_layout.OTA_layout.full_OTA",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "940a3388ce4d7ef0a93e9230bae7b501d55d4b7c5e9df9cf2fdcba97549b2a98",
+   "case": "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/full_OTA/case.toml"
+  },
+  {
+   "id": "module_1_bandgap_reference.part_3_layout.OTA_layout.input_pair",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "13438f89337d7d0f854869c101254285c779ea4cd6d20c5896f7679b5ff99ea8",
+   "case": "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/input_pair/case.toml"
+  },
+  {
+   "id": "module_1_bandgap_reference.part_3_layout.OTA_layout.output_stage",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "20fe81a03b2a671f105bbfdbd72659787b0fbedde7b1a777fa69ca1e59a0548a",
+   "case": "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/output_stage/case.toml"
+  },
+  {
+   "id": "module_3_8_bit_SAR_ADC.part_5_analog_layout.comparator",
+   "pdk": "ihp-sg13g2",
+   "core": false,
+   "task_sha256": "6e07d16e026819171d2fce21ac9cb46e31e9a0bae5e68eac20e288b94c101eb0",
+   "case": "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/comparator/case.toml"
+  },
+  {
+   "id": "sky130A.OpenFASOC.current_mirror",
+   "pdk": "sky130A",
+   "core": false,
+   "task_sha256": "1c4fcb7e8d35554e42d1ddfb7586709b599010d70a610925864370c68170d3cd",
+   "case": "tasks/sky130A/OpenFASOC/cases/current_mirror/case.toml"
+  },
+  {
+   "id": "sky130A.OpenFASOC.two_stage_opamp",
+   "pdk": "sky130A",
+   "core": false,
+   "task_sha256": "850fc015e9f95ac5143207640ef46cf94a6680c67c5b62e0206c6d4ceba8e2d3",
+   "case": "tasks/sky130A/OpenFASOC/cases/two_stage_opamp/case.toml"
+  },
+  {
+   "id": "sky130A.sky130_ef_ip__ccomp3v.ccomp3v",
+   "pdk": "sky130A",
+   "core": true,
+   "task_sha256": "84f65a49c127f0ce3b6b57952bcf62b4ddfbd64c5cdebda2cf6a0ce30f893853",
+   "case": "tasks/sky130A/sky130_ef_ip__ccomp3v/cases/ccomp3v/case.toml"
+  },
+  {
+   "id": "sky130A.sky130_ef_ip__opamp.opamp",
+   "pdk": "sky130A",
+   "core": false,
+   "task_sha256": "a200350eed1920b8ec2d4a2d7d11caf1cbf438a4c3d1d5fc098b1f954d881779",
+   "case": "tasks/sky130A/sky130_ef_ip__opamp/cases/opamp/case.toml"
+  },
+  {
+   "id": "sky130A.sky130_ef_ip__rdac3v_8bit.rdac3v_8bit",
+   "pdk": "sky130A",
+   "core": true,
+   "task_sha256": "d83b636052b47c113e474cac5326a2f5d83dc04caffabf755f79b58a9282f29b",
+   "case": "tasks/sky130A/sky130_ef_ip__rdac3v_8bit/cases/rdac3v_8bit/case.toml"
+  },
+  {
+   "id": "sky130A.sky130_ef_ip__samplehold.samplehold",
+   "pdk": "sky130A",
+   "core": true,
+   "task_sha256": "b4c84eadb1d8e3656fa44eda56a3aeb1b9fe9d3448acbe9dd553183e6136411a",
+   "case": "tasks/sky130A/sky130_ef_ip__samplehold/cases/samplehold/case.toml"
+  },
+  {
+   "id": "sky130A.sky130_ef_ip__simple_por.simple_por",
+   "pdk": "sky130A",
+   "core": true,
+   "task_sha256": "04f6a700ac5c9189ba9ce46e80025be5dfdd21ae81910f4d597acc33f6218ba0",
+   "case": "tasks/sky130A/sky130_ef_ip__simple_por/cases/simple_por/case.toml"
+  }
+ ],
+ "semiconductor_agent": [
+  {
+   "id": "envsplit-eval-0001",
+   "task_id": "aiida_ge_eos_001--single-agent-20261022-001",
+   "rubric_sha256": "3a67219c0c5b53c50d60b8db93b4e95b3e219fa833da12fb1cafd1ff87b779d2",
+   "prompt_sha256": "8691ff80304a8047d3ceb63af43a5683973aaa364d75ad00b64c823032ad84d2"
+  },
+  {
+   "id": "envsplit-eval-0002",
+   "task_id": "ald_btbas_control_research--single-agent-20261022-001",
+   "rubric_sha256": "5ffe00b2346d69fe0f36f44437aeeb33640f7a25f324f9affa802c95357700c7",
+   "prompt_sha256": "79128b0a9314cf1a5249a82fc2e9805fb6dabc8346089ded566a7806071923c1"
+  },
+  {
+   "id": "envsplit-eval-0003",
+   "task_id": "aln_photo_epr_defect_assignment--single-agent-20261022-001",
+   "rubric_sha256": "f11ec93194cc5f958ae01bb4df509e1c6a33bf9b453ee5d92d209e468a6e82a5",
+   "prompt_sha256": "a448fc2337babcfc97be19c468b3771a36c59756c25c3f8d9386f6e70943a83a"
+  },
+  {
+   "id": "envsplit-eval-0004",
+   "task_id": "amaranth_rtl_simulation--single-agent-20261022-001",
+   "rubric_sha256": "8bec57393f905f45fe3e0b766a7c9db5a5597f29ac60d6ff95fb928b42530a78",
+   "prompt_sha256": "ee6662a0f1f172ecf4835d06e812e72ce5ec856169b94a20190f140c2a9bfcb7"
+  },
+  {
+   "id": "envsplit-eval-0005",
+   "task_id": "asic_timing_signoff_workspace--single-agent-20261022-001",
+   "rubric_sha256": "b437529fc279a8514655b484027fdf7a356e036d0b186dc85cbc290cc94b4b95",
+   "prompt_sha256": "43b67e23f5a5c108bc818f3ff9f24b748db8452cf4bc48b5f3802bcfaf14dc08"
+  },
+  {
+   "id": "envsplit-eval-0006",
+   "task_id": "automotive_pressure_sensor_failure_2024--single-agent-20261022-001",
+   "rubric_sha256": "210330bd413237e6ad4a90ba492163e15d42bb8444c54258f4d1bcf160d15d12",
+   "prompt_sha256": "debb90b0506a8a6fe1ddf5da0948aa7fe4fe0b2f423eefe8ff9be214c393e676"
+  },
+  {
+   "id": "envsplit-eval-0007",
+   "task_id": "b1500_ruo2_cv_lab--single-agent-20261022-002",
+   "rubric_sha256": "92cc57200975d82887439066027b18aa2443ac5c965fab4d762710b05d461b52",
+   "prompt_sha256": "16283bb20425c5ba4d6285c7c8c2063f877759ee1bab0d8abb616e36b91a9023"
+  },
+  {
+   "id": "envsplit-eval-0008",
+   "task_id": "backblaze_reliability_2013_2016--single-agent-20261022-001",
+   "rubric_sha256": "224203b97c31e6bff66d7c819e6b55b4df1a50e6fdcbd8cd14347d004c6b28c5",
+   "prompt_sha256": "209e308d601e5f6decc6be58e2776502147c192e15e2910a0fe74d4dfe5028f6"
+  },
+  {
+   "id": "envsplit-eval-0009",
+   "task_id": "beta_ga2o3_thermal_transport--single-agent-20261022-001",
+   "rubric_sha256": "5184ca0deb1ad723dad41fb3308103d8fe4a98e1b0e49c81ecbf8400f4bbb598",
+   "prompt_sha256": "2d73dce26fb7a7222476f86e50cfe695084aeef53371a5d89cb55044b75bd777"
+  },
+  {
+   "id": "envsplit-eval-0010",
+   "task_id": "bi2o2se_anisotropic_ion_migration--single-agent-20261022-001",
+   "rubric_sha256": "5bf47ad42f51bec8d337cf58feee54d36c7d388ec96b6e9d9d95d0c4a48a4b9d",
+   "prompt_sha256": "298b39488ea8bf79e26e69ab1b441a59d5941aa0d36b958ec17c870f0693347b"
+  },
+  {
+   "id": "envsplit-eval-0011",
+   "task_id": "caravel_layout_lvs_workspace--single-agent-20261022-001",
+   "rubric_sha256": "1d0b7d2da691badd327e1863ba7b61ddc75c80c5d72f31420b8ef51a5e6bc118",
+   "prompt_sha256": "e215efff609f92ea0c94ce49ba5b5bca68a9eab5aafc2007497703a6f09ddca4"
+  },
+  {
+   "id": "envsplit-eval-0012",
+   "task_id": "carbon_isotope_thermal_acceptance_0046--single-agent-20261022-001",
+   "rubric_sha256": "ca53bcfdacbccfab8bee9d687bb50a1c9f89869e8dc6ccacf8e4cc299e7c7e1d",
+   "prompt_sha256": "8a195711d4f79e655d0b5f865cfb18af1b64e5d635cb171136043604636d5e56"
+  },
+  {
+   "id": "envsplit-eval-0013",
+   "task_id": "cdte_defect_thermodynamics_scan--single-agent-20261022-001",
+   "rubric_sha256": "efbc7315803956484ef356d34391cb11bf267da3c7106ffd243083cfc6e90ad9",
+   "prompt_sha256": "b74cc46df8c013ca6349ab7a5f2b3f4af2b818ced77cb104d54719c5816c389a"
+  },
+  {
+   "id": "envsplit-eval-0014",
+   "task_id": "cnfet_reliability_measurement--single-agent-20261022-001",
+   "rubric_sha256": "4c6974ee76d2844cd78524ae4dffa6c470fb7f6fe4b9cc4e540a2496742bd0c0",
+   "prompt_sha256": "602384b80864ec4f799051d8f1b49bf0369bfc4072c0d19e62ed5b3e355271e0"
+  },
+  {
+   "id": "envsplit-eval-0015",
+   "task_id": "computational_lithography_dev--single-agent-20261022-001",
+   "rubric_sha256": "fcbcd04b804fa87bf8aea3f7f0ca5fa88ec86ba72ea84a896aa3126e0372a1e4",
+   "prompt_sha256": "e4def8a0cf30aa9c2139cfb699216f2b3cf47fe3f00b39e515c1f41e21efdc29"
+  },
+  {
+   "id": "envsplit-eval-0016",
+   "task_id": "computational_lithography_lele_workspace--single-agent-20261022-001",
+   "rubric_sha256": "571e7fd896f2f530e51bdd751ad193c8ea104b6d7bc136a3514ad8ae347d8351",
+   "prompt_sha256": "7bdc2ad1bc571bac7bfdd9b41dadcf3f5beda738b9afd49c24dcbdf839a97235"
+  },
+  {
+   "id": "envsplit-eval-0017",
+   "task_id": "coralnpu_axi_tlul_verification--single-agent-20261022-002",
+   "rubric_sha256": "0131bc650f77010ea66a9655634d0b5e7790c08aff8c34c6f5db5b07829d00e5",
+   "prompt_sha256": "46e48b3aa535d2a8a46a230ccefd5bd7277be235e9e43cd241961592881d8b49"
+  },
+  {
+   "id": "envsplit-eval-0018",
+   "task_id": "cryogenic_mosfet_rtn_lab--single-agent-20261022-001",
+   "rubric_sha256": "ae3cb8388388fd6819e73cfa2a8d0a4c9bf282369e07bf2c458b7a1f4391c441",
+   "prompt_sha256": "15f63460cedcbf9331db8c8188d9999e76137dd89df31fbdf1cfac412668c963"
+  },
+  {
+   "id": "envsplit-eval-0019",
+   "task_id": "cu_cu_thermal_cycling_2021--single-agent-20261022-001",
+   "rubric_sha256": "409c24e33dd3776a2233560485a4e0aac61c9c00ec5c538f9d9f3c7a0510f38e",
+   "prompt_sha256": "e5a0bb480c5b1a175c8fe1497c08b0a78b4659802e73cee91485b82a99a0d0a7"
+  },
+  {
+   "id": "envsplit-eval-0020",
+   "task_id": "dstem_calibration_evidence--single-agent-20261022-002",
+   "rubric_sha256": "b9f23fa52c59606d6393dc0155dead860da698286b3e064a4c77ad1e1b4a91f8",
+   "prompt_sha256": "18b1866926efbe95a96c10fd07671561fe2390ad92ced9c89830ede3de6cecce"
+  },
+  {
+   "id": "envsplit-eval-0021",
+   "task_id": "ebsd_boundary_review--single-agent-20261022-001",
+   "rubric_sha256": "3c3610447b75a9e2c8d365a815e574804ab3657cdc202c5b84bf6f455307332d",
+   "prompt_sha256": "0743ecb962aac67c02b64b0fb31a1c63769b033456b5f0a14c265eb756e64ff0"
+  },
+  {
+   "id": "envsplit-eval-0022",
+   "task_id": "eds_calibration_workspace--single-agent-20261022-001",
+   "rubric_sha256": "34a2c42a1b25d16855e2c52531ce0af9e2171e2b332c329b8b0fc9be439b7717",
+   "prompt_sha256": "d139c952da036c95f696808cc55da0577aebc1e8464df0163869cce9fa479c68"
+  },
+  {
+   "id": "envsplit-eval-0023",
+   "task_id": "eds_spectroscopy_fit_workspace--single-agent-20261022-001",
+   "rubric_sha256": "b3a60604176d6d05531f2b8d002493666a54a088f0ad1ae4f42f0845278991a6",
+   "prompt_sha256": "7532095226def5974a483d356701c4c75139ac9cd3bca6abe765a824f237a6d3"
+  },
+  {
+   "id": "envsplit-eval-0024",
+   "task_id": "eels_batch_qc_001--single-agent-20261022-001",
+   "rubric_sha256": "969f27442dbc792037158dfbcd1df098a89dafc69a9eb51b245453da4c40bb21",
+   "prompt_sha256": "b2d25544dc1970de3741cbb63b0501a667de116ed9e92255c01eec0fb812922c"
+  },
+  {
+   "id": "envsplit-eval-0025",
+   "task_id": "electron_4dstem_strain_workspace--single-agent-20261022-002",
+   "rubric_sha256": "5679937b1c6fb61f40ff175614214422e1ec68ebed01e7b2dd74bfd4bd4c9974",
+   "prompt_sha256": "2046a1267b3e62b1a4cb0682ba351d6c9a8f606d2c35cfa7c447192675713fbc"
+  },
+  {
+   "id": "envsplit-eval-0026",
+   "task_id": "fe3o4_nio_bilayer_analysis--single-agent-20261022-002",
+   "rubric_sha256": "274f2f5cd3a85b43cfaeb6b90148e74954d2348b63cb0146116adf73d12cfa72",
+   "prompt_sha256": "dd1dacf4caa208eda7ffca4b7edfccb3fa0a4efc91c986236580a1357efdbca0"
+  },
+  {
+   "id": "envsplit-eval-0027",
+   "task_id": "foup_verification_replay--single-agent-20261022-001",
+   "rubric_sha256": "678b1510adf2013cf0828b3a16c8739ed8c9e138ae392642e7b07b34eb7c1fbc",
+   "prompt_sha256": "4f23ddc350c1ae75441898ff9f42975c39978c9f2dbab4045aa472d648839889"
+  },
+  {
+   "id": "envsplit-eval-0028",
+   "task_id": "four_d_stem_archive_reanalysis--single-agent-20261022-001",
+   "rubric_sha256": "2a52b3cae0122848bd24bac6d4a5069fcaaf5a1a8fec9d88e7ee0cde33829cd4",
+   "prompt_sha256": "6ed41fef40d15f706858d57465673273ec0041cbfd8f167d2e97796cd6659d61"
+  },
+  {
+   "id": "envsplit-eval-0029",
+   "task_id": "gaasbi_stem_eels_analysis--single-agent-20261022-001",
+   "rubric_sha256": "fa0892e63b0c760ee0a041702a835711dc7bf2407870b019b855a3d5e972b6f7",
+   "prompt_sha256": "aeefeafa3d178bd4bdbaf6312a2c2501970c03bfaf78ded73dea9bfd11071236"
+  },
+  {
+   "id": "envsplit-eval-0030",
+   "task_id": "gan_diamond_thermal_handoff--single-agent-20261022-001",
+   "rubric_sha256": "f7743df27a167c4bee42a3827323ab6445761b00dabdef6e95746bd7ce22448a",
+   "prompt_sha256": "2a202f622c3e5f88f94ec7957ee2d7647f6596b26f62d0178389b5eb538dad01"
+  },
+  {
+   "id": "envsplit-eval-0031",
+   "task_id": "gan_dislocation_correlation_001--single-agent-20261022-001",
+   "rubric_sha256": "f52415dea5a38447b46bc157b4685d959b14f4c8e346ba9165c6308f9c5cdfd6",
+   "prompt_sha256": "77e6866381001feaa509a164ae6c5b68ef1596c67df62d6750d93525d296e360"
+  },
+  {
+   "id": "envsplit-eval-0032",
+   "task_id": "gan_hemt_failure_analysis_0454--single-agent-20261022-001",
+   "rubric_sha256": "f127cf7365003006ff1dc05ae728f231ba0cc2639833830bd4507761153632b2",
+   "prompt_sha256": "198652a97fee7ae9caca3bfeea20e2febd8d26ff04a0ecc504902199ef185a2e"
+  },
+  {
+   "id": "envsplit-eval-0033",
+   "task_id": "gan_nanowire_cbed_polarity_review--single-agent-20261022-002",
+   "rubric_sha256": "e8d8dc25c5af2bb4fdf151d1e0a22cbdf84dc26f3df3fb6b3ebf4714f93420c0",
+   "prompt_sha256": "8a5fbb2931414fd46a7e82541ab84e0b32a56c10233d1fe35cdc68544d7c4ab3"
+  },
+  {
+   "id": "envsplit-eval-0034",
+   "task_id": "graphene_quantum_capacitance_dos--single-agent-20261022-001",
+   "rubric_sha256": "e0be400c267e29aa041b300c73224d2d61c7851c29a35357ef47132f632d0f55",
+   "prompt_sha256": "072102eb1f81a41ca74ce6657a66680e4ddc9b520e727808f32479f1d353fbbf"
+  },
+  {
+   "id": "envsplit-eval-0035",
+   "task_id": "hrebsd_review_handoff_001--single-agent-20261022-001",
+   "rubric_sha256": "87e77335d13a51666c189e5fc779a340ebd92ec8af7778fd2e9c1ffe50d62c3d",
+   "prompt_sha256": "615d6231cd084cd609aa189edc7210441b02a77247856150a5e9b240f873cd0d"
+  },
+  {
+   "id": "envsplit-eval-0036",
+   "task_id": "ihp_sg13g2_drc_conflict_review--single-agent-20261022-001",
+   "rubric_sha256": "9bd53e776228dca0a2a7ed93c11f2464e2842413a24a4628a58c0a0adcdd2a9f",
+   "prompt_sha256": "a4b81f62481858eebe37701d011e462312810de4d12958773503bd6227298b68"
+  },
+  {
+   "id": "envsplit-eval-0037",
+   "task_id": "inas_gasb_superlattice_001--single-agent-20261022-001",
+   "rubric_sha256": "0942c6f52d12c3ff1a822ea68f48a1628b6557cebc1baa2298b5912984b8aa8f",
+   "prompt_sha256": "db1dfc0f7ac220010571448bee3e86cdc09db0e686379dedb72ceead55a842b0"
+  },
+  {
+   "id": "envsplit-eval-0038",
+   "task_id": "inpbi_correlative_microscopy_2017--single-agent-20261022-001",
+   "rubric_sha256": "eca2b3e860c8b1f1418dc3a586ba86b36e2545ef3f37a4862af1f12421849aa2",
+   "prompt_sha256": "7185e401a4cdbe1d8e10a8c9117e116bdd0f3ecbddf99127a4b1386a98435b28"
+  },
+  {
+   "id": "envsplit-eval-0039",
+   "task_id": "integrated_photonics_wdm_robustness--single-agent-20261022-001",
+   "rubric_sha256": "66691903a5257b84682d60752a948055aa426b06d6dd80cf599f0b35422d4f92",
+   "prompt_sha256": "941bb16d5e484ed3256aeb59131cef72ae527f7d5fbd8c444c98845f246eadd0"
+  },
+  {
+   "id": "envsplit-eval-0040",
+   "task_id": "ip62_drc_signoff_environment--single-agent-20261022-001",
+   "rubric_sha256": "c49a09c9f16e112a9371e9f4a88fc969bcd16c3507c9efd08e5feedab4461660",
+   "prompt_sha256": "51127b1cd716914c5c9496174a179752c9c4d1138241ccd2147e42cf849c2455"
+  },
+  {
+   "id": "envsplit-eval-0041",
+   "task_id": "kikuchipy_ebsd_integration--single-agent-20261022-001",
+   "rubric_sha256": "0bf3f704060b1f1eff8d05a682a500acd078074e1ad79fb5cb7be22bf2afa184",
+   "prompt_sha256": "5fa20f04698cac36957e68d19b98e670955488d718e30ccbaea737714dc9d4f8"
+  },
+  {
+   "id": "envsplit-eval-0042",
+   "task_id": "kwant_static_transport_workspace--single-agent-20261022-001",
+   "rubric_sha256": "e335df3f484d28196232b49bb6ea71ce941f29ceda81fe306cd428f47d74292b",
+   "prompt_sha256": "5ced5a94915e8bc8222b86cb7a59893f1028d6a1f26a6b6f07b5bb8541ee7896"
+  },
+  {
+   "id": "envsplit-eval-0043",
+   "task_id": "kwant_tkwant_transient_review--single-agent-20261022-001",
+   "rubric_sha256": "9562b5cf920c4a49a31e5555a1dca49b8dec0796ec695ca3f3727bfbff1dc744",
+   "prompt_sha256": "e96579903782fe3af2e0ee91a5b8235472e817f2f7793f4fc0ffeaf1ae849654"
+  },
+  {
+   "id": "envsplit-eval-0044",
+   "task_id": "lsmo_sto_low_loss_eels--single-agent-20261022-001",
+   "rubric_sha256": "db8d073512ec2d5f71b06751a76be768beb0343fe0821af4ca14339eb7760b2c",
+   "prompt_sha256": "9bef8baa32ca595dac57e7713fdcf5357a364e92711436499d2a22865109c9e2"
+  },
+  {
+   "id": "envsplit-eval-0045",
+   "task_id": "materials_historical_structure_recovery--single-agent-20261022-001",
+   "rubric_sha256": "adb81b77d05ba441522e84a1d6445cc5c1494ebb1f009b533b907ff4cbd8bd31",
+   "prompt_sha256": "3b0fdd2afb5b830c274a91c20cf5697e1ce341353d99952bd1e7a06f6d6b05e9"
+  },
+  {
+   "id": "envsplit-eval-0046",
+   "task_id": "monolayer_mos2_absorption_review--single-agent-20261022-003",
+   "rubric_sha256": "24a9b15200ab236a8e46d01293da7cbdc7f0cda37df965747fe4483b5fe2c26b",
+   "prompt_sha256": "d99586bd6169247d68998dbf284209cc09edde75fd44d46393f4ccd13f7540a0"
+  },
+  {
+   "id": "envsplit-eval-0047",
+   "task_id": "multimask_lithography_analysis--single-agent-20261022-001",
+   "rubric_sha256": "3be5c31bc0b67fb97079b0e2897d5e0b6b9923495c2cd7bb4a93447daac05c34",
+   "prompt_sha256": "e1434534616cb1e49e9f40ed7944e587a56b4bc1d0fbf63871ed9b065fb18727"
+  },
+  {
+   "id": "envsplit-eval-0048",
+   "task_id": "nife2o4_oxide_spintronics_2020--single-agent-20261022-002",
+   "rubric_sha256": "576a92ce0c4075a380bb78de3425c205de50d9e9ccb5dbdc89cb034ae4d8f37e",
+   "prompt_sha256": "334ee90da719efafac04a255df7052133cd63161b105074cea0856542ff88893"
+  },
+  {
+   "id": "envsplit-eval-0049",
+   "task_id": "opentitan_rom_ctrl_verification--single-agent-20261022-001",
+   "rubric_sha256": "771712d5bd10ea6a987832a241eda1a478465150a1ee76400b987514cabd117e",
+   "prompt_sha256": "b9b8cc54f3bd16236bbfab49689339b86e57852ecb3187c848ef74d8e1df9d2a"
+  },
+  {
+   "id": "envsplit-eval-0050",
+   "task_id": "oqmd_zno_gan_candidate_screening--single-agent-20261022-001",
+   "rubric_sha256": "a1539af76c9f773d5c7d63d2627517cfa3e13fed42cb799d3632f2e843cf639c",
+   "prompt_sha256": "b776e041f72d1b9137107c02277d8fd47b4ceca5f2826ca9283fa73e2f454f45"
+  },
+  {
+   "id": "envsplit-eval-0051",
+   "task_id": "organic_overlayer_xrr_001--single-agent-20261022-002",
+   "rubric_sha256": "4412cfefe5b041b5f391d5e782f5161d4006e8950d975a4b31b59d3a15e672d9",
+   "prompt_sha256": "48611e86bc5ba133250e97e74d7ffbaaa8c95e9b45a60c419cf9896fa7612d39"
+  },
+  {
+   "id": "envsplit-eval-0052",
+   "task_id": "peled_interfacial_analysis--single-agent-20261022-001",
+   "rubric_sha256": "90d2b35d98dd960b90bbca6b9700f6072d4468bda727d03181c1e8d3b95a74b9",
+   "prompt_sha256": "5f30912d489e1bf512c00b5f68f5e1c1e7f249cf591be124503308f2fabeb21d"
+  },
+  {
+   "id": "envsplit-eval-0053",
+   "task_id": "perovskite_stem_alignment_0425--single-agent-20261022-001",
+   "rubric_sha256": "03b16b32f1c8526cc8e2997e2a05fd7ace0333c7fcbe2c826d7f5cbf96b2e1ae",
+   "prompt_sha256": "00a44b6d2f6b38c8845328f84858807bf29432d060d6e098fd45d0dc0a075d7e"
+  },
+  {
+   "id": "envsplit-eval-0054",
+   "task_id": "phonon_transport_review--single-agent-20261022-002",
+   "rubric_sha256": "49f050a4bbff316dead69cb9704faab8ccc82e2c344806a146353c73d55f720c",
+   "prompt_sha256": "da6c4cc485ad1931eeeaa4e43e23bebc6148df7683dd044a1949081343a47c5d"
+  },
+  {
+   "id": "envsplit-eval-0055",
+   "task_id": "phonopy_harmonic_review--single-agent-20261022-001",
+   "rubric_sha256": "6bb4af186a3b66a116cf035e521aa72a89a1334170e2c75272992fa4a949dd4a",
+   "prompt_sha256": "d88700a8e99463b0fc030c57a0e74ab2135a5633b95adbde8b0dbcd86c64a056"
+  },
+  {
+   "id": "envsplit-eval-0056",
+   "task_id": "photon_mask_test_handoff--single-agent-20261022-001",
+   "rubric_sha256": "cf5d411c29362d4ea33e8bd93e82705efe93b2ee776adf33ba0c4550cbedb36e",
+   "prompt_sha256": "a979a39071402854703cff4d211cd94dd691524a27ff2402c9ac2e31cb9d07fc"
+  },
+  {
+   "id": "envsplit-eval-0057",
+   "task_id": "photonics_fdtd_diagnostics--single-agent-20261022-001",
+   "rubric_sha256": "8330e9bd29c3ad8b995c54fcc479c5feb5d915559d274534dc3ac015f4b0cba4",
+   "prompt_sha256": "857777f3bb1dcb1a131e51377b598cba3d85d4055f522ead17768b0a2c6ff590"
+  },
+  {
+   "id": "envsplit-eval-0058",
+   "task_id": "photonics_layout_budget_workspace--single-agent-20261022-003",
+   "rubric_sha256": "6bcaa72a9ba742dd372457874d0227197798ac0df8f9175ff790ba5957d28908",
+   "prompt_sha256": "27bca45405ff7f1731aa24cfc2c29ee448cb1a8253bf174ed5b469b362e9f551"
+  },
+  {
+   "id": "envsplit-eval-0059",
+   "task_id": "photonics_mode_overlap_001--single-agent-20261022-001",
+   "rubric_sha256": "9f625717d9b4334fce63d95e2b7520a3df763eb4fb7083b99de13980b4e3215e",
+   "prompt_sha256": "a0a81485e62d7abba8b26ee1bdca50424ac820e15890b0f441b307566737e16d"
+  },
+  {
+   "id": "envsplit-eval-0060",
+   "task_id": "photonics_sparam_modeling_workspace--single-agent-20261022-001",
+   "rubric_sha256": "8feb312e41f10beb392db256cb4aaa9738bc9e40eeb2ed1a1427a0893a5a432a",
+   "prompt_sha256": "4ec221f64d66403dcc53d343e9e5097088904244676b2a413850ea20c282c816"
+  },
+  {
+   "id": "envsplit-eval-0062",
+   "task_id": "renesas_naka_fire_capa_2021--single-agent-20261022-001",
+   "rubric_sha256": "3ccbf27b11faa303a46d2e66c14e51fffd02c328978ab44b13e043d057f120fb",
+   "prompt_sha256": "85179c2f02b7b0af2d4c57c55030926558066222c7968a7065f78f63ce05c110"
+  },
+  {
+   "id": "envsplit-eval-0063",
+   "task_id": "rf_multiport_reconstruction_001--single-agent-20261022-001",
+   "rubric_sha256": "82e83ea484575cc68a8272be13532f4f4f9b182676434fe0579b5a53d26c251b",
+   "prompt_sha256": "3bd7ccae6b530fb1ef87070d73ca5377963849ae955109ffc6102b28dae1d8f5"
+  },
+  {
+   "id": "envsplit-eval-0064",
+   "task_id": "rf_nport_macro_model_workspace--single-agent-20261022-001",
+   "rubric_sha256": "601d9d139d027999a5c761a3d9becd7d237af564cab7b5d3e21285c69a71558e",
+   "prompt_sha256": "e5e336aa6ab8541b67f7da63396afcb0f08196ed5d97b6237dea5f5f813bf728"
+  },
+  {
+   "id": "envsplit-eval-0065",
+   "task_id": "rf_receiver_linearity_review--single-agent-20261022-001",
+   "rubric_sha256": "29c87a8ff336be246740a5ecaaddd9e2e00ac0d1aaa6c69e4a5dc399153347d3",
+   "prompt_sha256": "efcd6da72414f4561b1341bdb40a011a246cc81c94bdf1ad477a133cae7be3cd"
+  },
+  {
+   "id": "envsplit-eval-0066",
+   "task_id": "rf_vna_mult_port_workspace--single-agent-20261022-002",
+   "rubric_sha256": "942e3e5d47623a56a67f4462dc0ec5be465fd7b7e665e94eef26f970c6058220",
+   "prompt_sha256": "fe845d20b03a5a38dc0de13d5c4944e0283a9a8eb65939db47fbec554a32624f"
+  },
+  {
+   "id": "envsplit-eval-0067",
+   "task_id": "rhombohedral_trilayer_phase_analysis--single-agent-20261022-001",
+   "rubric_sha256": "7dc54d33ca4543c089ff46cd9f7bbbbf0030eaaf854e9680f4e35ce30e3ff25c",
+   "prompt_sha256": "e2f9a3760f1113666ecacf3d4b6e1599ba6817e76ec894d203d627e557d843a8"
+  },
+  {
+   "id": "envsplit-eval-0068",
+   "task_id": "rp_oxide_epitaxy_mult_probe--single-agent-20261022-001",
+   "rubric_sha256": "88413a0bd5fe088365fb51bb2d3d111f7cb68654ba4a59168206573ab6d10a1f",
+   "prompt_sha256": "c0a890affe3b863fa099b381ed856bfa6d86104fe8bad1793bf2f4ef5779f033"
+  },
+  {
+   "id": "envsplit-eval-0069",
+   "task_id": "saw_opc_closed_loop_validation--single-agent-20261022-001",
+   "rubric_sha256": "4d487ecacb3d4feaa242e861b6f1faf3f8450215505b491f4ab57cbc88fbe3ae",
+   "prompt_sha256": "50cc3225ac7bc90e104747f7b2ed7f5ba9a425076ae21b77a92269e1b363f6c7"
+  },
+  {
+   "id": "envsplit-eval-0070",
+   "task_id": "secs_gem_consistency_workspace--single-agent-20261022-001",
+   "rubric_sha256": "7fe73af3d2b5441f4b1e4736b5c7cfa6f0932986391d2f3318c816f52420c510",
+   "prompt_sha256": "a69e43342126b5ebb7b70fabf7fe89908f16e94fec2ad68545d64af6fad47dea"
+  },
+  {
+   "id": "envsplit-eval-0071",
+   "task_id": "semiconductor_4dstem_workspace--single-agent-20261022-001",
+   "rubric_sha256": "c9fa4c95059de791eddac247f56a6a0daba7e7b810f829c059c5cfc7e07791c2",
+   "prompt_sha256": "a8d9b478836fd3348ab16449a6b0470f6470c65cea9992b2f4d4b97c34362735"
+  },
+  {
+   "id": "envsplit-eval-0072",
+   "task_id": "semiconductor_ate_retest_01--single-agent-20261022-002",
+   "rubric_sha256": "4e75cad0e0f0c5848cba3c4fe92c0d3322c8c4a155006ee3499c7e7a72dddb4d",
+   "prompt_sha256": "f401d3913a386b50fdf38def27d1112c043d31818376eaf323d83ac32eb98c69"
+  },
+  {
+   "id": "envsplit-eval-0073",
+   "task_id": "semiconductor_ate_yield_review--single-agent-20261022-001",
+   "rubric_sha256": "0227be3d46b0336d9ce37b12bd0302cfdddc1727f088494de10798c444b4c134",
+   "prompt_sha256": "7fc61f284f0283d6f2287f04f748c682141adf5f7f2145f8df3dbaaeeb0336cd"
+  },
+  {
+   "id": "envsplit-eval-0074",
+   "task_id": "semiconductor_band_postprocessing--single-agent-20261022-001",
+   "rubric_sha256": "66c6b7420aed57e85e461ab51cbd6482605c788c7bb47428298d940cd7631e14",
+   "prompt_sha256": "f4173160a53d03cf1ae20dd7b27287440cfe45340a645bdabaa2c91e8d6b69f1"
+  },
+  {
+   "id": "envsplit-eval-0075",
+   "task_id": "semiconductor_band_review_0062--single-agent-20261022-002",
+   "rubric_sha256": "cafe70f3f3b104bde1b240bb826e9de43ab6184447c3abe7a83fa4397cfa0966",
+   "prompt_sha256": "2fafcc8fc736051799f8fbd11a32a6cff00dd295cc7f7056ed84dcac643f3da7"
+  },
+  {
+   "id": "envsplit-eval-0076",
+   "task_id": "semiconductor_bn_eels_review--single-agent-20261022-001",
+   "rubric_sha256": "9cea0d4964229818be66c92c4b29852d556f23342513ba6a431806289718319e",
+   "prompt_sha256": "5339040b94c1305d2c24d0cf989a9ef66c0e7338ca54f5c462823bf9acdc51fd"
+  },
+  {
+   "id": "envsplit-eval-0077",
+   "task_id": "semiconductor_calibration_deembedding_1--single-agent-20261022-002",
+   "rubric_sha256": "e04abb129b307138b755569278fd0fce007df37200963a0e1dbc0c06b6882a83",
+   "prompt_sha256": "0d5299b30c597244ca8b9963165fccb4da53b0516471745a640d30d40066674d"
+  },
+  {
+   "id": "envsplit-eval-0078",
+   "task_id": "semiconductor_candidate_materials_v1--single-agent-20261022-003",
+   "rubric_sha256": "0ee3790202901a533551067ae63f8a7dbeb82a44b4e84f7190aae1bd63bf1da5",
+   "prompt_sha256": "cb4ba242ffa0cd381912c6dc8f91c0f8aa79b62c45ec191a68ed4e2d8c133504"
+  },
+  {
+   "id": "envsplit-eval-0079",
+   "task_id": "semiconductor_cloud_fdtd_1--single-agent-20261022-001",
+   "rubric_sha256": "7dd549760b3d6b65eaf98c41e83fc92add45d8d3f30fe53dba361f3c47138483",
+   "prompt_sha256": "376a8f67e62c8f494f2e8b32223146dff9b22daba0b7c0fc910aa00f46830cab"
+  },
+  {
+   "id": "envsplit-eval-0080",
+   "task_id": "semiconductor_crystal_symmetry_01--single-agent-20261022-001",
+   "rubric_sha256": "2db9441ceaf4327500ca714b6a4344c4a8810f2f7e319bde676ed9d49b0a6cdc",
+   "prompt_sha256": "568ef0d6083ab1fbec3a59a1ca06268384dc49d84f6fa82c2b37bc1d973598d3"
+  },
+  {
+   "id": "envsplit-eval-0081",
+   "task_id": "semiconductor_defect_reconstruction_workspace--single-agent-20261022-001",
+   "rubric_sha256": "87544f58243c9a8226ff4b27c9969e1522e116a1a9f3ce13092428729bb6a170",
+   "prompt_sha256": "61ba6ff17caca7aa5f88dec73589d1b2c026886847eec16de0bfebdd3f86213d"
+  },
+  {
+   "id": "envsplit-eval-0082",
+   "task_id": "semiconductor_defect_review--single-agent-20261022-001",
+   "rubric_sha256": "e91263be914a15cce1c680784e16ded29573320b5141e61fd543337aaef9fc5a",
+   "prompt_sha256": "49d244f3dd4c5d2684129e7a66688d8bb4e7b412d83d5f201e60ca4d01b54e59"
+  },
+  {
+   "id": "envsplit-eval-0083",
+   "task_id": "semiconductor_defect_review_0036--single-agent-20261022-001",
+   "rubric_sha256": "a6f038fb4ae5fcfe43ce8fe5f2160520eed400683a558f06d8afb70bf3a6ea98",
+   "prompt_sha256": "4478d467d566c26dd3826743dce8d20c00f52d4cbb4d72d88806dc324b44b493"
+  },
+  {
+   "id": "envsplit-eval-0084",
+   "task_id": "semiconductor_defect_thermo_quench--single-agent-20261022-002",
+   "rubric_sha256": "b5cc205d8199a6a3ec757a9defdbaafd2a7432d3b8c439aa8b411057d3a91e95",
+   "prompt_sha256": "260c154d31c8404a41a0a3d8e641e9e4c9652ca77a9c9e5aaea5c03b469a6918"
+  },
+  {
+   "id": "envsplit-eval-0085",
+   "task_id": "semiconductor_defect_thermodynamics_workspace--single-agent-20261022-001",
+   "rubric_sha256": "cde7665c05a34741ca474f09e9a62c18866158462986dc8d24d2c6194b1f13cd",
+   "prompt_sha256": "7a1eac3a903e8c729ce00c54ce94e020de16b4a51c0f1654c6e7cf477d280b15"
+  },
+  {
+   "id": "envsplit-eval-0086",
+   "task_id": "semiconductor_defect_traceability_070705--single-agent-20261022-001",
+   "rubric_sha256": "5587c82d7f16fc3cdd8516d5738c1db1ccd50a417384a2a31a5fbcdd1bfc27bc",
+   "prompt_sha256": "daf530519641edbb36ca724c7ba01cbb2b37a0f69dcf424aa6e73fc96a20151d"
+  },
+  {
+   "id": "envsplit-eval-0087",
+   "task_id": "semiconductor_diffusion_reaction_pde_1--single-agent-20261022-001",
+   "rubric_sha256": "925065d5a26ecd8ce8a1a5c466b86368d9cb3056c61cdddfcc22faeb634ec810",
+   "prompt_sha256": "eefb0b7f6e3e9483452e6f8f052e4ce3dd6ee5ce94f402aa41652698df96c7b6"
+  },
+  {
+   "id": "envsplit-eval-0088",
+   "task_id": "semiconductor_dlts_dft_evidence--single-agent-20261022-001",
+   "rubric_sha256": "a61a8b87ef6819353f87b7a7c7800b9979816e82e0dbd6075f8065e6441a717b",
+   "prompt_sha256": "fe78ef093c1c84cbe75c93e66589145f425bb36f6b6eb9929faf6f0737086a0b"
+  },
+  {
+   "id": "envsplit-eval-0089",
+   "task_id": "semiconductor_effmass_v230--single-agent-20261022-001",
+   "rubric_sha256": "9660b31c1b54b5cfc5cab1e41effa5693028abc177cb279fd2c7e6056b683484",
+   "prompt_sha256": "c0a7ce5201617ce2450f99676a7cbfe22a3eeaf5bf48ba5281d360f3313834ec"
+  },
+  {
+   "id": "envsplit-eval-0090",
+   "task_id": "semiconductor_eigenmode_1--single-agent-20261022-001",
+   "rubric_sha256": "3cade715084e92b18a16f961cd352e389828a2b0201930b7d46a79a2aee74348",
+   "prompt_sha256": "4e73838fd3b23bba5246a28f0580043ecbc6a9d9b436b3c322516637fce547a0"
+  },
+  {
+   "id": "envsplit-eval-0091",
+   "task_id": "semiconductor_electronic_unfolding_review--single-agent-20261022-001",
+   "rubric_sha256": "a34ec5e791249497e4e27cc61c96ff78133b04ffb270d0293a48b94a23d5bcf3",
+   "prompt_sha256": "777684900a77d178557d7a998e30a22ab9d062f5c69d294c3128c1d533b8275c"
+  },
+  {
+   "id": "envsplit-eval-0092",
+   "task_id": "semiconductor_ellipsometry_workspace--single-agent-20261022-001",
+   "rubric_sha256": "112e7fbd49b5afd216b587dc4a16843c35c7ac51a10f9b6e7d2fcd3fae50c496",
+   "prompt_sha256": "e35ab7bc683598e75e9ffda39f067418e99bf031068b6b02f784a42ba844ac7b"
+  },
+  {
+   "id": "envsplit-eval-0093",
+   "task_id": "semiconductor_eme_propagation_1--single-agent-20261022-001",
+   "rubric_sha256": "cde7814f423d1fa1f12ebb90d7a89dd7071f38397c3e35d938416eb5ded0df38",
+   "prompt_sha256": "eeec653ed36d5f4dc478f4c2844204090aa894092168c7aa7fb278d81e5ec6ef"
+  },
+  {
+   "id": "envsplit-eval-0094",
+   "task_id": "semiconductor_etch_particle_investigation--single-agent-20261022-001",
+   "rubric_sha256": "d53cf18dfa26565ddeaf3139cf5b3eb32a8db14e331e6b051139f0ee09d483e7",
+   "prompt_sha256": "f327bb35ba5c3c88b0013f11edec5d801d4e9ee502f06705419bf89353c7ff5d"
+  },
+  {
+   "id": "envsplit-eval-0095",
+   "task_id": "semiconductor_event_lineage_08_02_01--single-agent-20261022-002",
+   "rubric_sha256": "3371c836e4ea46069edf6e884987ed43ac51e3b7cdc8236d8d7903bcc8ef1b85",
+   "prompt_sha256": "0713af3cbf20944b3fd6d5ddcd45cedff1221416ebf09340984849286fc03ffd"
+  },
+  {
+   "id": "envsplit-eval-0096",
+   "task_id": "semiconductor_fab_dispatch_analysis--single-agent-20261022-001",
+   "rubric_sha256": "40486aa060cbfe79ac11b7cd77d4e9dd84e2dae2bdc56d3b288d9d7abaa6acd3",
+   "prompt_sha256": "ada94aa92607be5b5e1f3f30dd44de9fdc0607fcd8dc6ac7c2e7bf719419d366"
+  },
+  {
+   "id": "envsplit-eval-0097",
+   "task_id": "semiconductor_fdc_model_maintenance--single-agent-20261022-001",
+   "rubric_sha256": "9672e3237dc51e78f88e9f72b91136567a8690459de053bd58ad648794214ed2",
+   "prompt_sha256": "fa72e4112afe54fd182869da7f0f0650e759553d021f78b6f76d29054834dd45"
+  },
+  {
+   "id": "envsplit-eval-0098",
+   "task_id": "semiconductor_fdc_trace_analysis--single-agent-20261022-001",
+   "rubric_sha256": "efafeacbfb80037330b7a122a790bde71f2c540f0349312098cc208249ba50f8",
+   "prompt_sha256": "565de944e33f4ea9859686d04e602408cc43dae00d1beded3a41cbe9f4c70aaa"
+  },
+  {
+   "id": "envsplit-eval-0099",
+   "task_id": "semiconductor_generic_fem_pde_1--single-agent-20261022-001",
+   "rubric_sha256": "f4e99ffa9cc08057724f85c731e7f416055574249d315af544b1e0fe5037d803",
+   "prompt_sha256": "e8b40bb9f61d8ed83e61dd29856cf8ebd2c2929727af336d2901591a914ff314"
+  },
+  {
+   "id": "envsplit-eval-0100",
+   "task_id": "semiconductor_geometry_construction_1--single-agent-20261022-002",
+   "rubric_sha256": "2005895fb0f5beeec023ab34df1d68e7aa74be09434856143423451679b03996",
+   "prompt_sha256": "2b25ab9998010d0153d767f96217589c2ad4dd1cc04d527d4ab3e45779e2370d"
+  },
+  {
+   "id": "envsplit-eval-0102",
+   "task_id": "semiconductor_heterostructure_quantum_device_1--single-agent-20261022-001",
+   "rubric_sha256": "6656e15b91357112777ab447858a629b2e88c4e68e143a905ce6c55ffe1b94f3",
+   "prompt_sha256": "56dfd86e129742d1ed167e80cf428c0075de9e0c701db09953684961547a48e8"
+  },
+  {
+   "id": "envsplit-eval-0103",
+   "task_id": "semiconductor_ilt_review--single-agent-20261022-002",
+   "rubric_sha256": "7bd15d85eea542a7596cc0c752e35b8bcb1444c2eb3c5a4e0b2f4f2154d60495",
+   "prompt_sha256": "04bbc101c8354baa2986e18fcd11e5ea7e45100c15610ae506709152428366cb"
+  },
+  {
+   "id": "envsplit-eval-0104",
+   "task_id": "semiconductor_iv_validity_0314--single-agent-20261022-001",
+   "rubric_sha256": "218afb34cbc1539b9fed52f0aff96902416b95be6a6f338a391788d2d1395e78",
+   "prompt_sha256": "8cd93fd0fc81b685bf8101229e5bab4fd3292f6fd8f97ae60fc6fec166ec9e17"
+  },
+  {
+   "id": "envsplit-eval-0105",
+   "task_id": "semiconductor_iv_workspace--single-agent-20261022-001",
+   "rubric_sha256": "0aca48464539af84da74860602a6e0fba87a2ae43eaaed115477779ba86cc0a4",
+   "prompt_sha256": "2c42ff813c30c077b4966b63669e9ff64e0bbe72567b4e299faa92ae30d96299"
+  },
+  {
+   "id": "envsplit-eval-0106",
+   "task_id": "semiconductor_kp_domain--single-agent-20261022-002",
+   "rubric_sha256": "076c9a0fe32fed12a1294e1fed2493a41f9914b7b96d113ecc16dc31bca44ad7",
+   "prompt_sha256": "8e308729ae11b53919f16bbcc3e5695e6a3d3cf7c8e6e3e9f6aebc3138f0f2ed"
+  },
+  {
+   "id": "envsplit-eval-0107",
+   "task_id": "semiconductor_laser_anneal_eels_01--single-agent-20261022-003",
+   "rubric_sha256": "9a1fc518bf30c32e6728eba65674827242fea9dc61bd4210c824417f9b25afdc",
+   "prompt_sha256": "22dc87f9ec3589c849edcb540b41d245c8413ffaa5d5164b9a35bea4c5367497"
+  },
+  {
+   "id": "envsplit-eval-0108",
+   "task_id": "semiconductor_layout_integration--single-agent-20261022-001",
+   "rubric_sha256": "eaac6fb253077aadecd48c904788d6b2e4ebb0e4fc581550adbcc65737b9a09c",
+   "prompt_sha256": "62ea0f23267aacdf2c510c3ece043c8e313e7e8c88205aa2592219b2025bc716"
+  },
+  {
+   "id": "envsplit-eval-0109",
+   "task_id": "semiconductor_lithography_epe_env--single-agent-20261022-004",
+   "rubric_sha256": "4c7c9a001581cfebcdf28fa75f4aa8c2747a4d2f29be05e5b39faf84cabc155d",
+   "prompt_sha256": "5cf4f0565459c42fcf973a40a7c23f466125f6288b5bf012a44f882c76bbd767"
+  },
+  {
+   "id": "envsplit-eval-0110",
+   "task_id": "semiconductor_loto_control--single-agent-20261022-001",
+   "rubric_sha256": "032fdd2bee31450b1e1057bdc1d4b4ee111bd350f8c6fec5abfa2df27eaed400",
+   "prompt_sha256": "605132b4efb8c58d1c355afffbd0b597b29b760e3e22ce78418c75ef6a669f71"
+  },
+  {
+   "id": "envsplit-eval-0111",
+   "task_id": "semiconductor_material_thermal_workspace--single-agent-20261022-001",
+   "rubric_sha256": "d10863e0a46d930c4820a8ef8644d4068161fffe3f909032fb154043ff995066",
+   "prompt_sha256": "7dbbd912a4343aa4a5c76b02b58ff061abead2f6d3e0858b8c749fca1117688c"
+  },
+  {
+   "id": "envsplit-eval-0112",
+   "task_id": "semiconductor_mesh_interchange_1--single-agent-20261022-004",
+   "rubric_sha256": "cce35231dd5e662ad7a67f74e0f2bd10d0bc659a3c372b41b87c90eba6beb637",
+   "prompt_sha256": "8335b8dba477e16f7bd226f23eb08c4e9ed27cc76de784639270a2855742f067"
+  },
+  {
+   "id": "envsplit-eval-0113",
+   "task_id": "semiconductor_mobility_scattering_1--single-agent-20261022-001",
+   "rubric_sha256": "9c83823326ca871426b78808e936bfb38f0c91478abc3bc0fa78a254ef3458a4",
+   "prompt_sha256": "e0071b0b35f1a6b1966f8500e884de30b581e4f8417d1ab4a40ceadb2530c24d"
+  },
+  {
+   "id": "envsplit-eval-0114",
+   "task_id": "semiconductor_rf_vna_measurements--single-agent-20261022-002",
+   "rubric_sha256": "dfd1b46e3a134084ad01c401c3f1cbb4a578bb709db66f81c65777fcef13b3fd",
+   "prompt_sha256": "60626901a5c59725e0057bfc283e60d25a205bed754bcea459ffa27c1fcfbc21"
+  },
+  {
+   "id": "envsplit-eval-0115",
+   "task_id": "semiconductor_scenario_01_01_01_0002--single-agent-20261022-001",
+   "rubric_sha256": "78a68d8722a4ef13e384f8c2bec828ca38277839ffb7a77af73f0b6ad72c822d",
+   "prompt_sha256": "92cc1e53e1a9027195b7af01b72226e51d6146777d431ec97acb2642595d7cc4"
+  },
+  {
+   "id": "envsplit-eval-0116",
+   "task_id": "semiconductor_scenario_01_01_02--single-agent-20261022-001",
+   "rubric_sha256": "eca37e349045bad04138d9b0cca4255ecd201b912059137b6dee16f278bdb854",
+   "prompt_sha256": "ec0aa7f79b36fc9d21d75a70e2cb1b29d108262b0b77e6aba2a33b81b7c4e66e"
+  },
+  {
+   "id": "envsplit-eval-0117",
+   "task_id": "semiconductor_scenario_01_01_02_0006--single-agent-20261022-001",
+   "rubric_sha256": "88068e8b2849a1f6c84c2a099eab8ad2ac8b025d2e99a752b5c69ea0633fb91e",
+   "prompt_sha256": "92e368159779c28e8e2490d8da5dde2666f5df0dfd4a884d5747e4e87462f77d"
+  },
+  {
+   "id": "envsplit-eval-0118",
+   "task_id": "semiconductor_scenario_01_01_04--single-agent-20261022-002",
+   "rubric_sha256": "a225f233b92f014c9be80833ba3a15ea64924e60040516d2d974096e5df6a998",
+   "prompt_sha256": "5341edc0801d44d653f11118688c40187cabc88fdbf3475c1844a14a29918e8c"
+  },
+  {
+   "id": "envsplit-eval-0119",
+   "task_id": "semiconductor_scenario_01_02_01_0016--single-agent-20261022-001",
+   "rubric_sha256": "d09caec393d538bda75e16bdd266e1708dcd739bd87b58b51cda08f0a14fa627",
+   "prompt_sha256": "b32803ef9e670da1c81a4e0a44e2a8a43f8a5802e2202556c56232ca140845fb"
+  },
+  {
+   "id": "envsplit-eval-0120",
+   "task_id": "semiconductor_scenario_01_02_02--single-agent-20261022-001",
+   "rubric_sha256": "9f0cf60bf4378bfc2b682d7680b53e7d57b5bb01da574455b19fa522f3514b7b",
+   "prompt_sha256": "65a0aceb9fbb0316a91f548a6c400b9539e101f303b606c0177122df16e8f12d"
+  },
+  {
+   "id": "envsplit-eval-0121",
+   "task_id": "semiconductor_scenario_01_02_02_0017--single-agent-20261022-001",
+   "rubric_sha256": "91b8a9e50287ff59eb76041985e4eef1fcb70e785d5947c746cc7e185895e55f",
+   "prompt_sha256": "fcaf6a683dc10758f5df6aefb9bbedce16673f09a2597f197f8c47cd2dd9f61b"
+  },
+  {
+   "id": "envsplit-eval-0122",
+   "task_id": "semiconductor_scenario_01_03_02--single-agent-20261022-001",
+   "rubric_sha256": "4ed40eb119d9502e854a286350bb75ca38a774b1cf3f68f2bf0dce9d791ba000",
+   "prompt_sha256": "b2616be44df69c4150a60e654f3a2a28ebdd70488e1ef0dcdd32450f8d8c107a"
+  },
+  {
+   "id": "envsplit-eval-0123",
+   "task_id": "semiconductor_scenario_01_04_01--single-agent-20261022-002",
+   "rubric_sha256": "65e007931c516d5e912751f9d446d8446cae56efced85d0bd496a0cdf741c933",
+   "prompt_sha256": "476150d4a5bef71a80aa8cdd2a1eca2c900cc80f8be0ced5cd44384c2cd4ca41"
+  },
+  {
+   "id": "envsplit-eval-0124",
+   "task_id": "semiconductor_scenario_01_04_03--single-agent-20261022-001",
+   "rubric_sha256": "6a9ba01ff632907065af8f0a915d3573d0557561d727ff85bd5e8d1c2dd83560",
+   "prompt_sha256": "e598dcae8019ea33b09659aa5e64e382b3dc289301fbb598d725a21ae43fe98e"
+  },
+  {
+   "id": "envsplit-eval-0125",
+   "task_id": "semiconductor_scenario_01_05_01--single-agent-20261022-001",
+   "rubric_sha256": "f04588db6e0c1134bd5e2441240096d98b3308e5cd874cd1bb89c6d2f598af84",
+   "prompt_sha256": "25b0624cc1ab53c583602032d0215f22baa242c93e7e6c4d8e97c7fd6077bab9"
+  },
+  {
+   "id": "envsplit-eval-0126",
+   "task_id": "semiconductor_scenario_01_05_02--single-agent-20261022-001",
+   "rubric_sha256": "1eb02e43ef6ecddf7a27e653712db904734812547b24ad4d34a22d83f10f8f22",
+   "prompt_sha256": "4e1719f8ce2375de1d691885ba36621a928798e3e4fb68095a4bb5a2ec4a3f0e"
+  },
+  {
+   "id": "envsplit-eval-0127",
+   "task_id": "semiconductor_scenario_01_05_02_0053--single-agent-20261022-002",
+   "rubric_sha256": "c7c47a87deaa9f1db91923508614fbba78adf9a0001d9fc8910d76abcaab364b",
+   "prompt_sha256": "9035834f8ea54c980fa75a7022c5e2f28696f4dde10dba0459867f4fe4ded574"
+  },
+  {
+   "id": "envsplit-eval-0128",
+   "task_id": "semiconductor_scenario_01_05_03--single-agent-20261022-001",
+   "rubric_sha256": "a3acc2ac62503104235551f243f543dee9059ef4926cf0303aba76ee67f48406",
+   "prompt_sha256": "dc1603e497e598e105e4da2de9cee62bf4390f72149bfd600306d051a33c8d7b"
+  },
+  {
+   "id": "envsplit-eval-0129",
+   "task_id": "semiconductor_scenario_01_06_01--single-agent-20261022-001",
+   "rubric_sha256": "47815ee7809fec68d5728bb62615ceb0d6f202268d81b480e4cc11c255b405cb",
+   "prompt_sha256": "0286653aa1c6ef5626d706296f986d56e12addc6a620827290d0f8ddcc1b4170"
+  },
+  {
+   "id": "envsplit-eval-0130",
+   "task_id": "semiconductor_scenario_01_06_03--single-agent-20261022-001",
+   "rubric_sha256": "dfbe4ef9cb6ce546702beb540db940cec54ec71179541e1de85f204d7767fc64",
+   "prompt_sha256": "0e7e47a4a6806655d951d6a6f4d473503dee282b5643c3eb4c6b770af002bd31"
+  },
+  {
+   "id": "envsplit-eval-0131",
+   "task_id": "semiconductor_scenario_01_07_01--single-agent-20261022-002",
+   "rubric_sha256": "47ad24c8db8decbd6ba930add81d9b532ee64c962aed529072000d2c1f155819",
+   "prompt_sha256": "cf07536e43a400413bb858f7627b5acb1b94312f71c8f43b06a21faa8d87a677"
+  },
+  {
+   "id": "envsplit-eval-0132",
+   "task_id": "semiconductor_scenario_01_08_01--single-agent-20261022-001",
+   "rubric_sha256": "c283ae9525d2013d96a50e1549630756e9621699475a8f6228d32b21e921c007",
+   "prompt_sha256": "36fce683ba60f07b793794275becec06c98195df6db04bf6a6f598e6460b7318"
+  },
+  {
+   "id": "envsplit-eval-0133",
+   "task_id": "semiconductor_scenario_01_08_01_0074--single-agent-20261022-001",
+   "rubric_sha256": "d75db18267eea2ccfdbdc3942f3da923af66a5ddc774b459e879650d5eb974a7",
+   "prompt_sha256": "5722ed503b16b438a4d6667231537996c90e7a1ada6c9dcc686e5e4632ef70b5"
+  },
+  {
+   "id": "envsplit-eval-0134",
+   "task_id": "semiconductor_scenario_01_08_02--single-agent-20261022-002",
+   "rubric_sha256": "10b1cf2dfded1715ab3d13319248fa77bdb3700d916754b2854d7539a80d0a20",
+   "prompt_sha256": "64605c0d62e58b58e591f6a1c18a80a404b8395bc333ba59ad6ca128d7af6d0a"
+  },
+  {
+   "id": "envsplit-eval-0135",
+   "task_id": "semiconductor_scenario_01_08_02_0077--single-agent-20261022-001",
+   "rubric_sha256": "db231b47a476795a315655f3789ea34b8ade1194402943234c9977441efedf0c",
+   "prompt_sha256": "229e743631f3bfef80fb62ea31b540a3904b4e93b402a6bffb3bf51ca95cdb7a"
+  },
+  {
+   "id": "envsplit-eval-0136",
+   "task_id": "semiconductor_scenario_01_09_01--single-agent-20261022-001",
+   "rubric_sha256": "778ba63a159820ec1e6ebe3d9da5f1a3fe85182e5c4ce2352b7a18ba87e45067",
+   "prompt_sha256": "89e6737188bfb4478a1071186196b071f926a2e56573d9254ee9d8ece2710018"
+  },
+  {
+   "id": "envsplit-eval-0137",
+   "task_id": "semiconductor_scenario_01_09_02--single-agent-20261022-002",
+   "rubric_sha256": "f3bbc4fb7a7d6b30ba846fcf2bc018cfc81d801ca4a9cad14af6b8c271df401f",
+   "prompt_sha256": "239868fcb5703fc82b8b1a8a73b621bf3733c45cfdecb3e91eb939b09375005f"
+  },
+  {
+   "id": "envsplit-eval-0138",
+   "task_id": "semiconductor_scenario_01_09_03_0089--single-agent-20261022-003",
+   "rubric_sha256": "9e0c86902f49277a83a1ccc952fe9da38d1cd4653005a75cd7e043af9dcc6150",
+   "prompt_sha256": "5ad43b744fb947c482095711ab15c9d9922d0ccf6a3520bb05de744544bd4b1f"
+  },
+  {
+   "id": "envsplit-eval-0139",
+   "task_id": "semiconductor_scenario_02_06_01_0144--single-agent-20261022-001",
+   "rubric_sha256": "91b4c21edb38b49da71919705309610ef886383b6e3e06ca3a5e8751e8920a72",
+   "prompt_sha256": "671a83e5be3df2bed06d8a2f8c4e39ebdee705ae41e584b68ccf758a05376ef8"
+  },
+  {
+   "id": "envsplit-eval-0140",
+   "task_id": "semiconductor_scenario_02_06_01_0145--single-agent-20261022-001",
+   "rubric_sha256": "9cdd1735eb81bd5c5f108ba0312a9d72fce1a6bf3f4edcbccf9130cfc0e6625b",
+   "prompt_sha256": "239f30f1253d300028f191d2a5d26cedadac25425d6cdbc0daa1af7a8114ee36"
+  },
+  {
+   "id": "envsplit-eval-0141",
+   "task_id": "semiconductor_scenario_02_06_02_0153--single-agent-20261022-001",
+   "rubric_sha256": "490ef7747de624738f2308b70fb61c00178aec37df62e01db65403755630787a",
+   "prompt_sha256": "45b7d2006126c358b41f910231dcd83e3d17cef7f0a5c7ac556f3d3fd4f6d320"
+  },
+  {
+   "id": "envsplit-eval-0142",
+   "task_id": "semiconductor_scenario_02_07_01_0162--single-agent-20261022-001",
+   "rubric_sha256": "51eab263d8b1b585f1f9a8307dd788631843df2ffba0c267d15c35fddf51e760",
+   "prompt_sha256": "0f9a71ef84085c53268576f2b53314f5d7a8c864f6cb8feb6750ceca80f281b0"
+  },
+  {
+   "id": "envsplit-eval-0143",
+   "task_id": "semiconductor_scenario_02_10_01_0181--single-agent-20261022-002",
+   "rubric_sha256": "a816315fe28c7edbc212151dd332af32546596120b58bb0975a09d884959b2b0",
+   "prompt_sha256": "a2f7e3e8c9c9142657a5811edb3a9943f1b36287f6a210a062b90b9f696ec69c"
+  },
+  {
+   "id": "envsplit-eval-0144",
+   "task_id": "semiconductor_scenario_02_11_01_0192--single-agent-20261022-001",
+   "rubric_sha256": "c8ea767de83a0155d905ded45ca290a3a44473b47935b4a2bf7fa0d89b772fed",
+   "prompt_sha256": "63426b0ed94cd849376fc8a0893b0a40c6ae77bc555cb18a2e7699b6c803a739"
+  },
+  {
+   "id": "envsplit-eval-0145",
+   "task_id": "semiconductor_scenario_03_01_01--single-agent-20261022-001",
+   "rubric_sha256": "1de9f09e834b6dca4e98bcf4be1005b38457501d17dc7b3b18dfd70f38724c5f",
+   "prompt_sha256": "0740b9b95c1c6cc4572b85872c92a2b87c5b07e3d962f416a2258e799bb4e1ab"
+  },
+  {
+   "id": "envsplit-eval-0146",
+   "task_id": "semiconductor_scenario_03_01_02--single-agent-20261022-003",
+   "rubric_sha256": "318f9a2beb30533a1fa4e84255a318a833592ee06ef55f368a578573ae7f7639",
+   "prompt_sha256": "de01677aa258d86bab6d1f5ff704a5ef3c5a04343da23b9a4407ccc066e7c571"
+  },
+  {
+   "id": "envsplit-eval-0147",
+   "task_id": "semiconductor_scenario_03_02_02--single-agent-20261022-001",
+   "rubric_sha256": "f50dd78663f5a66a7339d078845638fb6ddc223cfb386585a69b3de898aed00b",
+   "prompt_sha256": "31bcad1d0a68b584b2bed718b5c178bfb5c0c8b0a6b8b0ace11569b4d0120392"
+  },
+  {
+   "id": "envsplit-eval-0148",
+   "task_id": "semiconductor_scenario_03_04_01--single-agent-20261022-001",
+   "rubric_sha256": "8bc70e83481772a33228d187a1d2ca09fd4d756ae409f11bd8469b84d425dbf8",
+   "prompt_sha256": "f30fbe9ff1d80d5893eece2a48a85668728cf929aee3750dc215657ca818007a"
+  },
+  {
+   "id": "envsplit-eval-0149",
+   "task_id": "semiconductor_scenario_03_04_02--single-agent-20261022-001",
+   "rubric_sha256": "4166c7b0fa791ba5b7186b90a4ec5915cd8fc1376dd4e482436b42b0ac223086",
+   "prompt_sha256": "22a8e052fedff540c6c7e028dac0141cfd9e01e10cf95f306a102871acae107c"
+  },
+  {
+   "id": "envsplit-eval-0150",
+   "task_id": "semiconductor_scenario_03_05_01--single-agent-20261022-001",
+   "rubric_sha256": "e59b99b9e7ce6370efac5cce155f1a568b6a09443abdf437c818db6e80a452f0",
+   "prompt_sha256": "ac67c4096a75eb7f9dcb5f2af07ef6c56cc1fe3513480f709207a29b44a44ba3"
+  },
+  {
+   "id": "envsplit-eval-0151",
+   "task_id": "semiconductor_scenario_03_08_01--single-agent-20261022-001",
+   "rubric_sha256": "1fea146f98e312306a440d8ef188a69fad6a725be745af3aedd42b29762e5f1c",
+   "prompt_sha256": "73a5b151f1a9a2b9ee2e967c39a4fbfdfdf3f19488cb10f4c3c4ad78375e3aa2"
+  },
+  {
+   "id": "envsplit-eval-0152",
+   "task_id": "semiconductor_scenario_03_11_01--single-agent-20261022-001",
+   "rubric_sha256": "f248c0d9f386c17832f41b4e5f2583fdc3e0a8201b28a5e2868ff514216ecaaf",
+   "prompt_sha256": "f646aabeff226c425d35894da5e6310544135ef5b86fbde76a9d7b0ce9343ccf"
+  },
+  {
+   "id": "envsplit-eval-0153",
+   "task_id": "semiconductor_scenario_03_11_02_0292--single-agent-20261022-001",
+   "rubric_sha256": "e60f83039f9a0796628f21d7620252b225c736b71c0b66797d7445c4bdf6ef15",
+   "prompt_sha256": "ccf8898ae5237ddbd626ad71a63bc4c4980116c70e97d68358fb85bfc14384e7"
+  },
+  {
+   "id": "envsplit-eval-0154",
+   "task_id": "semiconductor_scenario_03_12_01--single-agent-20261022-001",
+   "rubric_sha256": "0d444b9bcac567c85fa8cc16fe643da8169b0f86af3f75bac4b0b93b6b8faec7",
+   "prompt_sha256": "929b5f7fdea0ed2aaa1e2ea8904ec64898edae373030d66583baae458d6a850e"
+  },
+  {
+   "id": "envsplit-eval-0155",
+   "task_id": "semiconductor_scenario_03_12_01_0298--single-agent-20261022-001",
+   "rubric_sha256": "f09e4ba19dd62ac8e625c30ee167a4ec1a29e2c9764d87808885e447e00f55ef",
+   "prompt_sha256": "104c14eb2ec544d0de534962bf88c89b8a78e0af3342f5adcbd0ee1c51df7768"
+  },
+  {
+   "id": "envsplit-eval-0156",
+   "task_id": "semiconductor_scenario_03_12_02--single-agent-20261022-002",
+   "rubric_sha256": "3019e6a374722451fee00ff7f6d20e2eb5ae1583cd44ee759e209773a7038b25",
+   "prompt_sha256": "5e388baf12c69aff18b3ea4661f4ba99deaadbe9acf3226e07c6335b29b54263"
+  },
+  {
+   "id": "envsplit-eval-0157",
+   "task_id": "semiconductor_scenario_03_12_02_0302--single-agent-20261022-001",
+   "rubric_sha256": "9cb8596078d3ce3a218c57912ce1b31ed49dd689751ee3064da36334d2e140ab",
+   "prompt_sha256": "666bc6bed32767b9b16310fe100447bc20eeddb2c2635a4429c66a9c0201b0d6"
+  },
+  {
+   "id": "envsplit-eval-0158",
+   "task_id": "semiconductor_scenario_03_12_04--single-agent-20261022-002",
+   "rubric_sha256": "293fa64e683afb696a49f796595919dffb5e3ff63e289b791d1fd1d9eae6e77c",
+   "prompt_sha256": "2eb09d3957234b7aa814698f770880b9ff244563cb4e80fbfa581b1d9a9290b1"
+  },
+  {
+   "id": "envsplit-eval-0159",
+   "task_id": "semiconductor_scenario_04_01_02--single-agent-20261022-001",
+   "rubric_sha256": "61878874f0577743120fe265776fe9fa3668dbaa46b40efc0ed9feb1f272e828",
+   "prompt_sha256": "e59423db3bf8bbd9e4e18cb38d97b7894651c8f57efc15111a62f31fc1d39a4a"
+  },
+  {
+   "id": "envsplit-eval-0160",
+   "task_id": "semiconductor_scenario_04_01_02_0316--single-agent-20261022-002",
+   "rubric_sha256": "f5b731d517b1f48cc4dc7e85a941517068fabb1bb05150117e1f7e01e5821c21",
+   "prompt_sha256": "696dba25f2f96411733bc160bed4728902b488338876433a3d286a86c77ad25a"
+  },
+  {
+   "id": "envsplit-eval-0161",
+   "task_id": "semiconductor_scenario_04_01_03--single-agent-20261022-001",
+   "rubric_sha256": "220f3e5cf6a4df41395536c979663cac87bf53e384f7cfd0040e6a93e0612b16",
+   "prompt_sha256": "635a978614edfcaefb6ec8e351f8bbe16976c173a62acf7902e50e12674ea547"
+  },
+  {
+   "id": "envsplit-eval-0162",
+   "task_id": "semiconductor_scenario_04_02_01--single-agent-20261022-002",
+   "rubric_sha256": "97c02747aa8a3bd39c525d1575eeab949499de52cf47e0a1d4c14ed425b6b418",
+   "prompt_sha256": "34d85c6380b361875c4ce445aa095920cb52704402de2540b0918ef74116c269"
+  },
+  {
+   "id": "envsplit-eval-0163",
+   "task_id": "semiconductor_scenario_04_03_01--single-agent-20261022-002",
+   "rubric_sha256": "60ab6d56800363bd386e601aa27e037b6a5614b4523230e1ee8f60c87412fee8",
+   "prompt_sha256": "cfa5338f9775f6a49dc1f56bf89f4820f96b601d1e857e1226502c9e5059abb9"
+  },
+  {
+   "id": "envsplit-eval-0164",
+   "task_id": "semiconductor_scenario_05_02_01--single-agent-20261022-001",
+   "rubric_sha256": "b965e22c31230aaf6a0040eea05bb6f78686b6c27b1c88c0cd1281be73479dc7",
+   "prompt_sha256": "90766229ce2a5b1e3f1e0ce4a179d2f8479c98f87b879cf25cd6569efcad717d"
+  },
+  {
+   "id": "envsplit-eval-0165",
+   "task_id": "semiconductor_scenario_05_02_02_0335--single-agent-20261022-002",
+   "rubric_sha256": "dba19ee275bb279c5c48898e700a20a97d9fae50f9551ea12895880d759803e2",
+   "prompt_sha256": "af96b12a9441df966c56cdef5f5e14eda7517f7afc8105b649c579055314bdc0"
+  },
+  {
+   "id": "envsplit-eval-0166",
+   "task_id": "semiconductor_scenario_05_05_01_0352--single-agent-20261022-003",
+   "rubric_sha256": "4129b5848916b8562a4dc71ba12ca9ded7e6e159cebd01f0a2e1fd34f44d9ba5",
+   "prompt_sha256": "ab89cdb414a888c8626804f2a9febbb0a6d46e5d084c7b364a73780003803286"
+  },
+  {
+   "id": "envsplit-eval-0167",
+   "task_id": "semiconductor_scenario_06_02_01--single-agent-20261022-001",
+   "rubric_sha256": "167c67fbfcd123e373c444f4982d6d3e36e1174a1a868e9023f3a1a8833e0e75",
+   "prompt_sha256": "35cef68464652d46930aa83a4583a4956884565acbec1f9bf347936b47a61a72"
+  },
+  {
+   "id": "envsplit-eval-0168",
+   "task_id": "semiconductor_scenario_06_02_04--single-agent-20261022-002",
+   "rubric_sha256": "4bee6048ea4b1e7b7fad73f3ced29227e846301bbea83c1bffc36cdae799cd2c",
+   "prompt_sha256": "62562c79e382463947ae7546e0dbc60e420201b3a5f3263fb00711f1828e162e"
+  },
+  {
+   "id": "envsplit-eval-0169",
+   "task_id": "semiconductor_scenario_06_03_01--single-agent-20261022-003",
+   "rubric_sha256": "f1479aa100833bfd225de49bc2d5d940c13373540e6df36028dfed9e620f751d",
+   "prompt_sha256": "9c660fba666a167cbde305e3cbaaa943e3e86abcd27cfdc529200fb2172ce9b1"
+  },
+  {
+   "id": "envsplit-eval-0170",
+   "task_id": "semiconductor_scenario_06_03_02--single-agent-20261022-001",
+   "rubric_sha256": "44fc200dd845b83068bfc048ffbe2db0a23bf4c96fe24549dd656be7f09ee9cc",
+   "prompt_sha256": "611b93ea4c47cbe26b1ae7954e446cdb0d05b9c9d345232acdae68e4c993c945"
+  },
+  {
+   "id": "envsplit-eval-0171",
+   "task_id": "semiconductor_scenario_06_03_02_0392--single-agent-20261022-001",
+   "rubric_sha256": "85cc8b6d300eb1f6f9ef4791880926c01bc493daab66d5fe5768c8c05d57d974",
+   "prompt_sha256": "418898d1f681912f6725edf97cd2eb5c987a2c2970e31c97a15987c25b855882"
+  },
+  {
+   "id": "envsplit-eval-0172",
+   "task_id": "semiconductor_scenario_06_03_03--single-agent-20261022-001",
+   "rubric_sha256": "ad9fd80b560acfce9656b72677c3fce58b6cd77097e3bb62fedeff288b74768c",
+   "prompt_sha256": "0d13a188a1646eb713c4e5e67b2eed64d4b84d9bcffc44da9dd61e7760a97165"
+  },
+  {
+   "id": "envsplit-eval-0173",
+   "task_id": "semiconductor_scenario_06_04_02--single-agent-20261022-001",
+   "rubric_sha256": "aa396fcbac30ef60c1964a9decc8040e8868182a0cc080baa9614769ee52dd66",
+   "prompt_sha256": "75ef9b55f8c6d03874011e5bde9f5cc8c6eec7ca2c1a734381050301086ab3ad"
+  },
+  {
+   "id": "envsplit-eval-0174",
+   "task_id": "semiconductor_scenario_06_04_03--single-agent-20261022-001",
+   "rubric_sha256": "38eb9e19b67430c08702b787fd1363b51c2b4b09b3a45ac4aaa3193a2717de56",
+   "prompt_sha256": "6bbbf28638b915914f8add0e9d20f627fe32d39ce3c6301255674d723016e558"
+  },
+  {
+   "id": "envsplit-eval-0175",
+   "task_id": "semiconductor_scenario_06_05_05--single-agent-20261022-002",
+   "rubric_sha256": "9b2d8745dcfabc0454938b73a6c452808290602b674084a74b8af0077d19b933",
+   "prompt_sha256": "f5283c1737f65b9e0b228595f75b9f7281e3ca20e93df646998e2eaceb7df035"
+  },
+  {
+   "id": "envsplit-eval-0176",
+   "task_id": "semiconductor_scenario_06_05_06--single-agent-20261022-001",
+   "rubric_sha256": "7403c2a31a95d1bd9d73a34c0d24c053137b2427444120af6ec19ee6e8efa3d6",
+   "prompt_sha256": "bdf26cfc8ff440a1b2a84e6ea9b0ca155b05cce03fc9b720e2a3b8d5e6073e8c"
+  },
+  {
+   "id": "envsplit-eval-0177",
+   "task_id": "semiconductor_scenario_06_05_07--single-agent-20261022-002",
+   "rubric_sha256": "e2d794f6a28a643077e9d19df21d4fc80234bcd17a10db9b38f8ea40671ac65e",
+   "prompt_sha256": "db637bb8f6732f3ec4664d324e4b5b7957f3f248ab35deb5019e5dcb026defb2"
+  },
+  {
+   "id": "envsplit-eval-0178",
+   "task_id": "semiconductor_scenario_06_06_02--single-agent-20261022-001",
+   "rubric_sha256": "458770378a0d9f26504d0c27f8587691a809902e3dc9dc8125a0491476654d98",
+   "prompt_sha256": "f476b56f2b506203c6ce0da49dbaeb5077a98aad6d6053416b453665f4fb3bb7"
+  },
+  {
+   "id": "envsplit-eval-0179",
+   "task_id": "semiconductor_scenario_06_06_03--single-agent-20261022-001",
+   "rubric_sha256": "5d0cacbb7e579d1e0e1c55789c5a2a25de268c4dd65422557de4467305a7b74c",
+   "prompt_sha256": "67b4c8d4b263881ad18b69d564ce8f4a4b4fb69ce1902ae7485e2d11d5b9d7ba"
+  },
+  {
+   "id": "envsplit-eval-0180",
+   "task_id": "semiconductor_scenario_06_06_05--single-agent-20261022-002",
+   "rubric_sha256": "5e35a58a375e4812579e9d4c638e5e179a41ca87b876f929740e322421ec4cac",
+   "prompt_sha256": "8d392c01260be1bd97a0656fdba74d7bc0f2a0f3ea951c8c73922067dfb428dd"
+  },
+  {
+   "id": "envsplit-eval-0181",
+   "task_id": "semiconductor_scenario_07_01_01--single-agent-20261022-001",
+   "rubric_sha256": "86b76511832d66f278c3460934a672bb0fc4e03eb68c3e02a44370508251d27d",
+   "prompt_sha256": "576265c6aee162468fbf187ec6c39fa0f25eb52e21eb09bdb8e68a54d60082de"
+  },
+  {
+   "id": "envsplit-eval-0182",
+   "task_id": "semiconductor_scenario_07_01_02--single-agent-20261022-003",
+   "rubric_sha256": "5df43dd2f3acd2dd685bd016329580338d9088ee56e18a8ea00421ba79c87526",
+   "prompt_sha256": "4970d34d5f2fd1f99aafff3f44f39133e6b86ee86dd2c7e2345c55ac27b2aafd"
+  },
+  {
+   "id": "envsplit-eval-0183",
+   "task_id": "semiconductor_scenario_07_02_01--single-agent-20261022-001",
+   "rubric_sha256": "8ac6a66197fb1f7bc0e652c0cad5da048cef0c46a10c833a42284d8167e26c0e",
+   "prompt_sha256": "d2a3c2f8d2be77f9925d4883cfce7e1be66b508b481a356d85178464b9cb9338"
+  },
+  {
+   "id": "envsplit-eval-0184",
+   "task_id": "semiconductor_scenario_07_02_03--single-agent-20261022-001",
+   "rubric_sha256": "ff09068e237045d8f3a8d12b484f2e2f7300687d92f82193b125438a41a9674e",
+   "prompt_sha256": "e54c103fdb1a20a6354e4c109d05f32f8e88fca95268dc8a4e4df99c69d9831e"
+  },
+  {
+   "id": "envsplit-eval-0185",
+   "task_id": "semiconductor_scenario_07_02_04_0430--single-agent-20261022-002",
+   "rubric_sha256": "fe30c54de2d9c507b2fd75646d2013c3eece5eedbb3d5dca658cb0ff3efdd11d",
+   "prompt_sha256": "16cf35f5a0d88325171f5fad8cf9ccd21178acf708a5f6b2571dde585ee006f1"
+  },
+  {
+   "id": "envsplit-eval-0186",
+   "task_id": "semiconductor_scenario_07_03_01--single-agent-20261022-002",
+   "rubric_sha256": "ad6334b5668e0339656ab5e789d1288932a1dce39d608a1941315973e07da85c",
+   "prompt_sha256": "b276ea37cdea4be2ab95a5e70b2193719a2f2c61fa50cd1cd5143bed6ed0c3cd"
+  },
+  {
+   "id": "envsplit-eval-0187",
+   "task_id": "semiconductor_scenario_07_03_03--single-agent-20261022-003",
+   "rubric_sha256": "db4478216e4fa1af75041aeada1816c5b84f3df48b09e2e42af2434f93f1a42d",
+   "prompt_sha256": "55ad3570d6417c739db0b9cd27638603f923faf1b23e847d96b6ea696b078859"
+  },
+  {
+   "id": "envsplit-eval-0188",
+   "task_id": "semiconductor_scenario_07_04_01--single-agent-20261022-001",
+   "rubric_sha256": "96eec15f16e7d3b8c584dd346fbfe06b4e915878d780c1ffc1245fa0c5ac0039",
+   "prompt_sha256": "93266ddaa585c3eb927c234c20277f13c4b89880be51f01f896b2ce1bea8e1fa"
+  },
+  {
+   "id": "envsplit-eval-0189",
+   "task_id": "semiconductor_scenario_07_04_01_0446--single-agent-20261022-001",
+   "rubric_sha256": "6a70d66f9f54eeb2d772d75511d56ec7b5115211b8149c62abdb4ffa60d52fcd",
+   "prompt_sha256": "86d22dc84adf08c065f639d9cd64fc78fcb2629ec00f47b4b818862ea54a883e"
+  },
+  {
+   "id": "envsplit-eval-0190",
+   "task_id": "semiconductor_scenario_07_04_03--single-agent-20261022-001",
+   "rubric_sha256": "e3db423fd5a5c240552d0d7e95bf429fd5f5e8928f1457f678df70cfa5fef85a",
+   "prompt_sha256": "289b731ccbc54fff473a8ccfa3d7193d35a49d8c3578f6115ef31219d10fbd27"
+  },
+  {
+   "id": "envsplit-eval-0191",
+   "task_id": "semiconductor_scenario_07_05_01--single-agent-20261022-001",
+   "rubric_sha256": "f7af5f0d468d7a228aacb2605323376b9db13cc74d52665ec98fc04160880a0a",
+   "prompt_sha256": "f06178e2f9eaedc3d0f8d94667e94ba23fe79de0039de0c39787d7c106265b65"
+  },
+  {
+   "id": "envsplit-eval-0192",
+   "task_id": "semiconductor_scenario_07_05_02_0463--single-agent-20261022-002",
+   "rubric_sha256": "64ce6ad238c6bfe6d3dfdccdc7bfc3fe155bd038413014379aa746b02062230d",
+   "prompt_sha256": "c62c300cca1514927664d44b07a664edead84cc927cc6fd777a01a839eea0262"
+  },
+  {
+   "id": "envsplit-eval-0193",
+   "task_id": "semiconductor_scenario_07_05_04--single-agent-20261022-001",
+   "rubric_sha256": "9c7b7f3963eeec03252c79f88aa2bac44191aad6ceea8461024c0982dd6626f7",
+   "prompt_sha256": "88de7698dd245d1cb26d358e85841802afabe75185987f1eaaf02952fdc7ccee"
+  },
+  {
+   "id": "envsplit-eval-0194",
+   "task_id": "semiconductor_scenario_07_06_01--single-agent-20261022-001",
+   "rubric_sha256": "bedd73230c6e1f41f81d273d5027a783330f6f890f0e696b3289624141144951",
+   "prompt_sha256": "98717b8ce551792c3686bf7a75eb0bdba1d0f0a99dc41f4556d98176e4731c86"
+  },
+  {
+   "id": "envsplit-eval-0195",
+   "task_id": "semiconductor_scenario_07_06_03--single-agent-20261022-001",
+   "rubric_sha256": "e02f6e187e9de77d6b4ed4faba86093c47b92ba06e30c2bed7d4ad903da68b5e",
+   "prompt_sha256": "a3e7ad0baedf0dfa2212e2547da3bac8beaac4c2e5ef81eef0a01930341a2a37"
+  },
+  {
+   "id": "envsplit-eval-0196",
+   "task_id": "semiconductor_scenario_07_06_05--single-agent-20261022-001",
+   "rubric_sha256": "d257b5911139e841df3028fe69ef09e203ae719f737677d70e108479feec2e9c",
+   "prompt_sha256": "0df7e08dbcdd7732eca20b3a9a87485996647fdaf0b7c51e69358594be312bcc"
+  },
+  {
+   "id": "envsplit-eval-0197",
+   "task_id": "semiconductor_scenario_07_07_03--single-agent-20261022-001",
+   "rubric_sha256": "b7c90fcb43431eb6773673a6b0d66c5485964c6b5879d8c1efe1f39b2a79279b",
+   "prompt_sha256": "003da666b1090702a8f60ed80e7bbdb608af1c04be28b10995ac29c03f231de7"
+  },
+  {
+   "id": "envsplit-eval-0198",
+   "task_id": "semiconductor_scenario_08_01_01_0489--single-agent-20261022-001",
+   "rubric_sha256": "912ae8b07e90f035a73fe4f3ab0d37b6376af46f2d4713ede08e60a8f2eb40fe",
+   "prompt_sha256": "00279dc989d5205ebeb2fd3813e9b8684313a2c1b4e6931c5d6f1e3e8f3bd558"
+  },
+  {
+   "id": "envsplit-eval-0200",
+   "task_id": "sic_color_center_defect_environment--single-agent-20261022-001",
+   "rubric_sha256": "30a674c49079b43d06498731462743f09f574ab418db0f104d0a60ff2604ede0",
+   "prompt_sha256": "d7cbfa5556df4033b0d19d11f098492f41271bd40e7b1ffa04c08a898248ac92"
+  }
+ ]
+}

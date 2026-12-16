@@ -1,0 +1,18 @@
+{
+  "sqlglot/expressions.py": [
+    [
+      "class Cast(Func):\n    arg_types = {\n        \"this\": True,\n        \"to\": True,\n        \"format\": False,\n        \"safe\": False,\n        \"action\": False,\n        \"default\": False,\n    }",
+      "class Cast(Func):\n    arg_types = {\n        \"this\": True,\n        \"to\": True,\n        \"format\": False,\n        \"safe\": False,\n        \"action\": False,\n        \"default\": False,\n        \"is_type_literal\": False,\n    }"
+    ]
+  ],
+  "sqlglot/dialects/trino.py": [
+    [
+      "    class Parser(Presto.Parser):\n        FUNCTION_PARSERS = {",
+      "    class Parser(Presto.Parser):\n        # Trino infers the time zone and precision from a TIMESTAMP literal. An explicit\n        # CAST to TIMESTAMP drops the zone and uses the type's default precision.\n        TYPE_LITERAL_PARSERS = {\n            **Presto.Parser.TYPE_LITERAL_PARSERS,\n            exp.DataType.Type.TIMESTAMP: lambda self, this, data_type: self.expression(\n                exp.Cast, this=this, to=data_type, is_type_literal=True\n            ),\n        }\n\n        FUNCTION_PARSERS = {"
+    ],
+    [
+      "        def jsonextract_sql(self, expression: exp.JSONExtract) -> str:",
+      "        def cast_sql(self, expression: exp.Cast, safe_prefix: t.Optional[str] = None) -> str:\n            if expression.args.get(\"is_type_literal\") and expression.this.is_string:\n                return f\"{self.sql(expression, 'to')} {self.sql(expression, 'this')}\"\n\n            return super().cast_sql(expression, safe_prefix=safe_prefix)\n\n        def jsonextract_sql(self, expression: exp.JSONExtract) -> str:"
+    ]
+  ]
+}

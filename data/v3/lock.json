@@ -1,0 +1,2657 @@
+{
+ "git": {
+  "ic": {
+   "repository": "lizhangmai/ICLayout-Bench",
+   "revision": "1f11ef9109a191ef121a2a6ac168eb86b7c4fd75",
+   "path": "ic.tgz",
+   "size": 990154,
+   "sha256": "b7f4812c13093292b0bf8653f822f7a0850ef66b182dc0a49ad5ac1ddf95ddfc",
+   "tree": "bbd255ce9a89058e4fc204c7acfba3e9637cecd4919f7081358c3abc502d5d70",
+   "url": "https://codeload.github.com/lizhangmai/ICLayout-Bench/tar.gz/1f11ef9109a191ef121a2a6ac168eb86b7c4fd75"
+  },
+  "mi": {
+   "repository": "Zhiman-BJ/Micius-Flash",
+   "revision": "90568f69f806710642b71d3ec21f8588db814a4a",
+   "path": "mi.tgz",
+   "size": 1593641,
+   "sha256": "32fe822e11e3a62b75160bff88817ec40348b53fbefb6494bb8e1b325d3bd24e",
+   "tree": "286c83b0533e6d04795b231507b86ad8272a9566032ea78f8f84d589d1724181",
+   "url": "https://codeload.github.com/Zhiman-BJ/Micius-Flash/tar.gz/90568f69f806710642b71d3ec21f8588db814a4a"
+  },
+  "si": {
+   "repository": "hkust-zhiyao/SiliconBench",
+   "revision": "00013f96c553e33902b1dfb569c1933facf8bf05",
+   "path": "si.tgz",
+   "size": 171131071,
+   "sha256": "01f6f9873377dfc44e7be06873bd962818ca2082b753853f70f9dff6a9e52454",
+   "tree": "7c201f186c558e08100d90a02ccc80b3fae5daa8e07cb490ffef2b2154cf98e1",
+   "url": "https://codeload.github.com/hkust-zhiyao/SiliconBench/tar.gz/00013f96c553e33902b1dfb569c1933facf8bf05"
+  },
+  "ef": {
+   "repository": "tohnee/agent-eval-console",
+   "revision": "1570db9868d13299b7429e655f80b6c72b94f84d",
+   "path": "ef.tgz",
+   "size": 114963,
+   "sha256": "40e9095f265f4de4877e24ffa7ac85799c410318f8df79769794e1a16c73c526",
+   "tree": "add8c5e4f0642194d057f57755ca6226f85956601592584318a5e87f7390fe4d",
+   "url": "https://codeload.github.com/tohnee/agent-eval-console/tar.gz/1570db9868d13299b7429e655f80b6c72b94f84d"
+  },
+  "pdk": {
+   "repository": "rjordans/freepdk45-open-pdks",
+   "revision": "784b1a483a5f4de362d6f3629378de1199453f3c",
+   "path": "pdk.tgz",
+   "size": 10345246,
+   "sha256": "799d2e2a114f73d63d75f942d570ccc108186d4d559e47bbf74eb5938bc59d7e",
+   "tree": "53b176f7bb6093d8c7903e4213e9a8141a379d2302f191f02fe0b7fc5b8986bc",
+   "url": "https://codeload.github.com/rjordans/freepdk45-open-pdks/tar.gz/784b1a483a5f4de362d6f3629378de1199453f3c"
+  }
+ },
+ "groups": {
+  "icdata": {
+   "revision": "f4eaa1dbae749edfa234721822cfa184ec029f78",
+   "url": "https://huggingface.co/datasets/lizhangmai/ICLayout-Bench/resolve/f4eaa1dbae749edfa234721822cfa184ec029f78/",
+   "files": {
+    ".gitattributes": [
+     10811,
+     "abdc9727a5becd9febb110cf859c577d856b036a7ab656ff321083d85cc1dca7"
+    ],
+    "LICENSE": [
+     1082,
+     "53ad90c39de8bfbf55bc3d1fba147a258fc9fc8be8c92f94cf9fb23f73396e3d"
+    ],
+    "README.md": [
+     11655,
+     "aba3fc7a5925499ea4368c6932feaf4fc25d268c187de13ba132c43a41fafd5c"
+    ],
+    "data.parquet": [
+     189417,
+     "ad3515ccb9e87b6efe79be0fd29e9c619876654b16587563587e9311a7552af1"
+    ],
+    "tasks/freepdk45/CircuitOpt/LICENSE": [
+     1061,
+     "3ccb655fff093f4a7d1fc846f90bcc67dedef1b9765a0dcf57f36c40a8d84faf"
+    ],
+    "tasks/freepdk45/CircuitOpt/NOTICE": [
+     493,
+     "325f3eb10c78e6bb9d4155d0c2d9bbc92d1e48a7edff6889df42d2b3ebe7e6ac"
+    ],
+    "tasks/freepdk45/CircuitOpt/cases/fd_ota/case.toml": [
+     12324,
+     "7bc611a90d6f56e759b940094c42b1f7de257a3023a1f4f77ba5e1b89a0d81ac"
+    ],
+    "tasks/freepdk45/CircuitOpt/cases/fd_ota/materials/circuit.spice": [
+     976,
+     "4d3b70dc4275dec002434649f56fba42859326b377859bcc74dedaaab983502e"
+    ],
+    "tasks/freepdk45/CircuitOpt/cases/fd_ota/materials/ngspice.spiceinit": [
+     18,
+     "2ef8c1ce0b4d65b62053c99e75b2bad1d1158582c6ca6cfc19b1e255c84ecfbc"
+    ],
+    "tasks/freepdk45/CircuitOpt/cases/fd_ota/materials/testbench.spice": [
+     1242,
+     "0c04fa4998e29e6f1de255c970bf8af57f7d68669464892bd80f1adad0a12859"
+    ],
+    "tasks/freepdk45/CircuitOpt/cases/fd_ota/problem.md": [
+     8751,
+     "f3705a052d7b0aace8143dc8c96cf045194f810216f23ee1e406105b19143ea3"
+    ],
+    "tasks/freepdk45/OpenRAM/LICENSE": [
+     37116,
+     "d29a6a57d1e1d9d206bd89c9d38bd54cdd1161b436158599fbaf0ca48bafe693"
+    ],
+    "tasks/freepdk45/OpenRAM/NOTICE": [
+     2665,
+     "5173819a05b68826dbd7ba83a651115fdead5bd3af2508d67b69231d4aded10c"
+    ],
+    "tasks/freepdk45/OpenRAM/cases/cell_6t/case.toml": [
+     13880,
+     "10bcbea3238ea99a97b1dc5bc51b28383f6e14db8544f717041469c545d6decd"
+    ],
+    "tasks/freepdk45/OpenRAM/cases/cell_6t/materials/circuit.spice": [
+     327,
+     "18518f33516076c2bdca25c7036319734470c7757e3b1a2ab5c8e93b21fb4488"
+    ],
+    "tasks/freepdk45/OpenRAM/cases/cell_6t/materials/ngspice.spiceinit": [
+     18,
+     "2ef8c1ce0b4d65b62053c99e75b2bad1d1158582c6ca6cfc19b1e255c84ecfbc"
+    ],
+    "tasks/freepdk45/OpenRAM/cases/cell_6t/materials/testbench.spice": [
+     1711,
+     "0a3d7da8d4b28efb89658f97f8d843aab8c737d5d116ec2a47a105d449d8d87c"
+    ],
+    "tasks/freepdk45/OpenRAM/cases/cell_6t/problem.md": [
+     13968,
+     "85c1c69642a0b50e190f4c5ee5a29e5bf683cc41cbd38aaf3e0c43e5d9ee8cc6"
+    ],
+    "tasks/freepdk45/OpenRAM/cases/sense_amp/case.toml": [
+     11517,
+     "8f8d4dfc174b7c7ebf7ad51d83d8dca4c193c9c701304f4e415b0931737ecaae"
+    ],
+    "tasks/freepdk45/OpenRAM/cases/sense_amp/materials/circuit.spice": [
+     607,
+     "aa8c8a52cd50d1be8021feb86d1b9a3b88b0b0d800f68ea7283b7a26b2c46312"
+    ],
+    "tasks/freepdk45/OpenRAM/cases/sense_amp/materials/ngspice.spiceinit": [
+     18,
+     "2ef8c1ce0b4d65b62053c99e75b2bad1d1158582c6ca6cfc19b1e255c84ecfbc"
+    ],
+    "tasks/freepdk45/OpenRAM/cases/sense_amp/materials/testbench.spice": [
+     824,
+     "6bbd7f16171f5c43c18147741f947ac4b837a050adc17e20ad2cf75ab28ab865"
+    ],
+    "tasks/freepdk45/OpenRAM/cases/sense_amp/problem.md": [
+     12907,
+     "fe4a781f9cd20c80410d8ea8d13907605bef7e70314e9a7d3edad00d315e6f17"
+    ],
+    "tasks/freepdk45/OpenRAM/cases/write_driver/case.toml": [
+     14483,
+     "e0d4a1ae8a941260611d660197ea3b52bf6d6e4d113323888b6e8fc899676c1f"
+    ],
+    "tasks/freepdk45/OpenRAM/cases/write_driver/materials/circuit.spice": [
+     875,
+     "40cf5d0d27b138b06a7b6b0bbdffefbf6a0569fae6092f1fd6d64c5501a952b4"
+    ],
+    "tasks/freepdk45/OpenRAM/cases/write_driver/materials/ngspice.spiceinit": [
+     18,
+     "2ef8c1ce0b4d65b62053c99e75b2bad1d1158582c6ca6cfc19b1e255c84ecfbc"
+    ],
+    "tasks/freepdk45/OpenRAM/cases/write_driver/materials/testbench.spice": [
+     1270,
+     "19a9877fbcf0ba3dd24ac064665d1f0badc540fea356e02e9f7ec9a0a3ad74a7"
+    ],
+    "tasks/freepdk45/OpenRAM/cases/write_driver/problem.md": [
+     13451,
+     "63070a75a4385087881103dfe8feb690e95ad5f6700d7f84ac0e65228e0b8e7d"
+    ],
+    "tasks/freepdk45/nangate45-pdk/LICENSE": [
+     10174,
+     "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    ],
+    "tasks/freepdk45/nangate45-pdk/NOTICE": [
+     2677,
+     "9effab549be19dc2dd9368a81fc6fdc3e9e202a83533c852cfcd9b25f456ec29"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/AOI21_X1/case.toml": [
+     24847,
+     "69bddbdc2d8a50540e9feec896e5f8b1ad9d94815a22382280f550132c9ceb1b"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/AOI21_X1/materials/circuit.spice": [
+     3610,
+     "07d8b2857f5ecd7bde8d5b3e231b16b6819272db2d19c1ee4882094e04bc909e"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/AOI21_X1/materials/ngspice.spiceinit": [
+     18,
+     "2ef8c1ce0b4d65b62053c99e75b2bad1d1158582c6ca6cfc19b1e255c84ecfbc"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/AOI21_X1/materials/testbench.spice": [
+     3700,
+     "c2fb1a459803e00bf8a0ac73abbabf13d2766484261bd7a3234ef3b8f03ef1c8"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/AOI21_X1/problem.md": [
+     14905,
+     "7c58000485977b076ae1800b792062c00e986ba518b65e8a0015ff41ccdcc6a4"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/INV_X1/case.toml": [
+     18819,
+     "2ba382b84243af824b29f1229ad54bd58cb382eb27f4658f710faec41cba288c"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/INV_X1/materials/circuit.spice": [
+     3354,
+     "18da14e782ffbc06bb5abf382f3f3b66cb4dfdb0e71d706668c1149819d22ca1"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/INV_X1/materials/ngspice.spiceinit": [
+     18,
+     "2ef8c1ce0b4d65b62053c99e75b2bad1d1158582c6ca6cfc19b1e255c84ecfbc"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/INV_X1/materials/testbench.spice": [
+     2594,
+     "26aef05423b9db2f142c8ee97d02df7a2c77c6c619cb454cbdf3fe683d256fb0"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/INV_X1/problem.md": [
+     8799,
+     "f6a42e6af3c3ee5cfbbac4ea2540d2599a62cdf2ee0e923a4bc7da29d078ae75"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/NAND2_X1/case.toml": [
+     19537,
+     "4e93035732d86963c7b7900677b1cfe5cac60faa44c10ab6491b89eaa254cb54"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/NAND2_X1/materials/circuit.spice": [
+     3487,
+     "1decfdcffa5a7f962e26c0831e9a219521670f282df72e465fd61ebccdba12b0"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/NAND2_X1/materials/ngspice.spiceinit": [
+     18,
+     "2ef8c1ce0b4d65b62053c99e75b2bad1d1158582c6ca6cfc19b1e255c84ecfbc"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/NAND2_X1/materials/testbench.spice": [
+     2016,
+     "a3d0653d2301fd586e6cc81d6872b67dbe054d256590fea030b50174898ce542"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/NAND2_X1/problem.md": [
+     15170,
+     "ff582389c5b89fe49606edc1ad3cb22647c316f0f5c3bac09d1bf35b6030d255"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/NOR2_X1/case.toml": [
+     17249,
+     "f2468a139926e47ad8b98f164023e7e3c2a35c1b2194cdb7f27d4bb8888cf738"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/NOR2_X1/materials/circuit.spice": [
+     3486,
+     "6521472bc3714e83d5fcf0ffa0e462c2439d863f31a7b20e6141056f2232c1cd"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/NOR2_X1/materials/ngspice.spiceinit": [
+     18,
+     "2ef8c1ce0b4d65b62053c99e75b2bad1d1158582c6ca6cfc19b1e255c84ecfbc"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/NOR2_X1/materials/testbench.spice": [
+     2023,
+     "957c9c12aaa2f46c49a4e9e69767d5a990de650227af3f1a7f5b0db40c34d3a0"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/NOR2_X1/problem.md": [
+     8888,
+     "4a4e0670359ccaf1bc8d514ce6141359fe7e46f9d4595e7d0f8eb2ca702fe1d1"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/XOR2_X1/case.toml": [
+     18846,
+     "f85afb632252e658c3eb06d20d97b1b8e8677e3ead35474aba62951a3abbc59e"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/XOR2_X1/materials/circuit.spice": [
+     3841,
+     "d887f609291cad55b09d6ed77c06e2a327923084dfd4ff356abf53ece7a18f37"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/XOR2_X1/materials/ngspice.spiceinit": [
+     18,
+     "2ef8c1ce0b4d65b62053c99e75b2bad1d1158582c6ca6cfc19b1e255c84ecfbc"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/XOR2_X1/materials/testbench.spice": [
+     2727,
+     "067b446567c9c56779342c18febb1f572d50829e45ed4c6ae27a0413f077b55a"
+    ],
+    "tasks/freepdk45/nangate45-pdk/cases/XOR2_X1/problem.md": [
+     8873,
+     "e0d56be2456fd4a5bd5281caf9e7250bad5ce38b72bd5d503a36a0ac0ba3ee84"
+    ],
+    "tasks/freepdk45/pdk.toml": [
+     13485,
+     "742a50ec359f9e94a045dd7d38fa0c1312f38b8a415fb1b59b91eb28f1468700"
+    ],
+    "tasks/gf180mcuD/2AMLogic-sar-adc/LICENSE": [
+     11340,
+     "15d2f103b1977f0f7406dbb20944453b53acb5f40966bf4aa5262a972f90d25b"
+    ],
+    "tasks/gf180mcuD/2AMLogic-sar-adc/cases/track_switch/case.toml": [
+     13716,
+     "5f7ba8851a8cb1baba1d2dc452a1eec090a1919dcc47b882b5812d7ea8d76ba3"
+    ],
+    "tasks/gf180mcuD/2AMLogic-sar-adc/cases/track_switch/materials/circuit.spice": [
+     375,
+     "24b64a7a410681352d4ec80b0fead64d6c1987ebd375acde58af33e7832f30dd"
+    ],
+    "tasks/gf180mcuD/2AMLogic-sar-adc/cases/track_switch/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/2AMLogic-sar-adc/cases/track_switch/materials/testbench.spice": [
+     1009,
+     "5c3b694ddb37a78754b959db89bf22b9e8001b2c019b8a19de30be264d27cbaf"
+    ],
+    "tasks/gf180mcuD/2AMLogic-sar-adc/cases/track_switch/problem.md": [
+     12997,
+     "60b3421dfdd26e737babc32616de689de2854d62c945663b37accb01d01349ca"
+    ],
+    "tasks/gf180mcuD/Chipathon2023_ADC/LICENSE": [
+     12437,
+     "0d78190e67754a137ad66a551971e32b4d7e2268824c93aeb87175dea9634792"
+    ],
+    "tasks/gf180mcuD/Chipathon2023_ADC/cases/comparator/case.toml": [
+     14773,
+     "0f6f51d12714ab25dd6e8b6e76373a993723f1b25517ba4f13cba21fd3f66be2"
+    ],
+    "tasks/gf180mcuD/Chipathon2023_ADC/cases/comparator/materials/circuit.spice": [
+     4026,
+     "0f529f8162a367b1408730f5dee3b06847de139a770fc41be1bd38e92c056e3d"
+    ],
+    "tasks/gf180mcuD/Chipathon2023_ADC/cases/comparator/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/Chipathon2023_ADC/cases/comparator/materials/testbench.spice": [
+     899,
+     "86cd9a4f6a2c2e91096e470c35c48877d43120353a0e90810b214f8fea5d44ef"
+    ],
+    "tasks/gf180mcuD/Chipathon2023_ADC/cases/comparator/problem.md": [
+     11892,
+     "f17acb54002a2b0c83ad0ef26471f89358d82c105080693efffea26ba7444ab0"
+    ],
+    "tasks/gf180mcuD/Jianxun-OTA/LICENSE": [
+     1068,
+     "0d57a40237ce82f3e8d39464ce0bda0348504454c0eb79e335e9d87259bd2d5f"
+    ],
+    "tasks/gf180mcuD/Jianxun-OTA/cases/ota_5t/case.toml": [
+     109475,
+     "8321ef0ffebcd7bbcfec7fb8debbbe2b98f604f6d740abb10f02073ad1315e6a"
+    ],
+    "tasks/gf180mcuD/Jianxun-OTA/cases/ota_5t/materials/analysis.spice": [
+     3589,
+     "2a17c9b97631331628d3c12a7d8de32f256c15a09bb11a5491002e14d0aa13c8"
+    ],
+    "tasks/gf180mcuD/Jianxun-OTA/cases/ota_5t/materials/circuit.spice": [
+     640,
+     "bc1134661971fadcf11456a92623990a941c1966eebb0483328fb7febc2787ee"
+    ],
+    "tasks/gf180mcuD/Jianxun-OTA/cases/ota_5t/materials/dc.spice": [
+     5167,
+     "df60072edcfbfcf8d6b5c1fbe2a531e5b3f0891a2d7ca21b5eca0d8d88fd39b8"
+    ],
+    "tasks/gf180mcuD/Jianxun-OTA/cases/ota_5t/materials/linearity.spice": [
+     3013,
+     "b50beb471d5e86d514f38e6b4efdd246c8484a0552041fafee7134f1ffb72964"
+    ],
+    "tasks/gf180mcuD/Jianxun-OTA/cases/ota_5t/materials/models_ff.spice": [
+     316,
+     "5cf916b206f2893c26e8f58b605a771265c64c718dfed6c0bc3d5030a4119374"
+    ],
+    "tasks/gf180mcuD/Jianxun-OTA/cases/ota_5t/materials/models_fs.spice": [
+     316,
+     "54c2aac85462801ffb5d620a8e85878f36262019c4889a36255bf01855856e77"
+    ],
+    "tasks/gf180mcuD/Jianxun-OTA/cases/ota_5t/materials/models_sf.spice": [
+     316,
+     "ca40057d60cb55c8c87d6380391c766140b3c0528b19b44fef94a3bab051f784"
+    ],
+    "tasks/gf180mcuD/Jianxun-OTA/cases/ota_5t/materials/models_ss.spice": [
+     316,
+     "b5c9d417ef9ab37a5c5d33c9b7980d2a42c04733581e85e3af3b25e273dfd441"
+    ],
+    "tasks/gf180mcuD/Jianxun-OTA/cases/ota_5t/materials/models_tt.spice": [
+     321,
+     "a9cf761ebde94cc7b2e4980bfa1c4a8484d0a3accaaecce10354554646a55109"
+    ],
+    "tasks/gf180mcuD/Jianxun-OTA/cases/ota_5t/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/Jianxun-OTA/cases/ota_5t/materials/substrate_fixture.gds": [
+     12220,
+     "d0164cc6b16bff2faa85b4ac04ce6264e8cff5eb0b9dd47ab32ebc47bfcd24b8"
+    ],
+    "tasks/gf180mcuD/Jianxun-OTA/cases/ota_5t/materials/substrate_noise.spice": [
+     1075,
+     "3fd2d15a7823435b7ef6dba98d04ce862ea82765d434a29c53075733f7ed702c"
+    ],
+    "tasks/gf180mcuD/Jianxun-OTA/cases/ota_5t/materials/transient.spice": [
+     3542,
+     "1549b84f4e97548369a5f1f17991d5ff18075cc98e1ce7971cc54ee58fd5d658"
+    ],
+    "tasks/gf180mcuD/Jianxun-OTA/cases/ota_5t/problem.md": [
+     18359,
+     "d20dfd7582ef35fb5cc784db40c22f16430d6425c1ca829bc0f83e990753bc58"
+    ],
+    "tasks/gf180mcuD/analog-db/LICENSE": [
+     19977,
+     "d6c09a4fa902f192f05e697110788e520f294a97446ababab65986137c16fceb"
+    ],
+    "tasks/gf180mcuD/analog-db/NOTICE": [
+     14695,
+     "75d61165620fd72b89f65e52c2b6c85b73d410bd293062873390bd20ab820a41"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_004_folded_cascode/case.toml": [
+     21307,
+     "8a6e12bcf10b30f2c32d17e8bd453122fa23169eb060bf1d1f6113d4d5a58f8f"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_004_folded_cascode/materials/circuit.spice": [
+     1063,
+     "0e1b5d28435e858dd108e6213f90505a7a33e067d9e9c728acbd5f61087912df"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_004_folded_cascode/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_004_folded_cascode/materials/testbench.spice": [
+     1362,
+     "867e06618851d283d1a7168ace766fe61555a9731b679d1113ee6f00dd3895b9"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_004_folded_cascode/problem.md": [
+     12463,
+     "5fd83b4259cfc17a7c9e8a5e86e5d9062d872c49194c3c4c6df7a7e3248e2a0e"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_017_tan_clia/case.toml": [
+     22234,
+     "9c7c5f054a8f2f4bfbbcb768ebd968b50c7d8628db77a1eebbe606750b66ea7c"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_017_tan_clia/materials/ac.spice": [
+     1287,
+     "ea58b044625ddaf7271702818dd32b1aa3a05ee1b87b34c229f47e35dcd58483"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_017_tan_clia/materials/circuit.cdl": [
+     27917,
+     "59a4d962ade70da8bbdc21dffc81adf077c84baa2057b100deaed0c5f34e7dc2"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_017_tan_clia/materials/circuit.spice": [
+     28247,
+     "2432efcec874fc55326016d1151de89251a450a6f5b654aff6b18cd47feca69d"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_017_tan_clia/materials/ngspice.spiceinit": [
+     77,
+     "f24646d5f0bbdaaff2c62c9d5099ea8ec3d8bde8d96605321cd62858fe4179d8"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_017_tan_clia/materials/testbench.spice": [
+     1586,
+     "0e5756b0cbc5918dfcef84793fa753572ffc10f03241637b15d14eb07eeef0ec"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_017_tan_clia/problem.md": [
+     14086,
+     "241cb5ee42cb8809b4b6d27c295559a50ee6362ae7324edacab3f5d143dbbf70"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_018_telescopic_cascode/case.toml": [
+     21425,
+     "2fc8f7746a89efc353cd4930e51ec9a7be463e58a73c67c9b4feed46b9c2f01a"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_018_telescopic_cascode/materials/circuit.spice": [
+     911,
+     "6df66ed141e0b188eafe3f66c153bcd81d2b4186c9eb20f9f821bbe4f8d006fa"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_018_telescopic_cascode/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_018_telescopic_cascode/materials/testbench.spice": [
+     1298,
+     "405113825032465968c433cbc0455b2b2559a882cbeed7ad9c026fe33eabb100"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_018_telescopic_cascode/problem.md": [
+     11702,
+     "ed73b6a0e23bed905d8d27b88a6e4b5bc41278041c45648919ad17b7c55c8bec"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_019_ti_ldo_error/case.toml": [
+     25819,
+     "ed1d41f7750ef9ab4c0611978ef7fd2113101023f2594ef19972ee2c1344de6b"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_019_ti_ldo_error/materials/circuit.cdl": [
+     2848,
+     "3af8b547c72e7e34d0f919ace84d1eafff32f9c4b7f1b6a0e60ca6d45bab8fcc"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_019_ti_ldo_error/materials/circuit.spice": [
+     3876,
+     "ec3a97de4fb8f781d5a42035ff95bb7c910c14ea2ab5cd49e0000485b0f487b9"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_019_ti_ldo_error/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_019_ti_ldo_error/materials/testbench.spice": [
+     1586,
+     "e7090fe1ecf213024906b4c49336f37f0911e3e19e3638782a1e53e9a384b68f"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_019_ti_ldo_error/problem.md": [
+     13944,
+     "ae5327eb5856c97f283e33e4c62b6c395d69bc1a4cd3492e9f21a5f2bc4ab0fa"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_032_ti_ldo_error_selfbias/case.toml": [
+     19099,
+     "e3ed0eb0558c23c432af44a127dff75a32eeb4e2fbef3df32f681e882114e9db"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_032_ti_ldo_error_selfbias/materials/circuit.cdl": [
+     2154,
+     "9e9cb685378e09c43bf827a69c0189e83fb9ef47b6d96655c466e1bfa411b7d1"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_032_ti_ldo_error_selfbias/materials/circuit.spice": [
+     2802,
+     "a4588c07e691e659295ea2c802bf5795511f4d5c17b5590ca0855de92c6e8a6d"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_032_ti_ldo_error_selfbias/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_032_ti_ldo_error_selfbias/materials/testbench.spice": [
+     1387,
+     "5559d835e09f6e61f2f6e7cabd5b6733112a57259885735f693c19e7b4f74c72"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_032_ti_ldo_error_selfbias/problem.md": [
+     12187,
+     "d43a9662566cd37ca18a218c4c41ca7ded6074ba7e9b05e908fc1a7530d6623b"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_033_ti_ldo_ref_selfbias/case.toml": [
+     19089,
+     "6f0787550bf3a8ff2dfcdd63551903978ec7e6d08b775c60c9446c6e5fd1835f"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_033_ti_ldo_ref_selfbias/materials/circuit.cdl": [
+     969,
+     "9b965341e7687a517833fa3ffa030c708a3bcb2622a922f5edb74e959bbff646"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_033_ti_ldo_ref_selfbias/materials/circuit.spice": [
+     1139,
+     "e1481981e0bc58b0b42d7555131b589b018621c5d807bd56ca70c866e384419f"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_033_ti_ldo_ref_selfbias/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_033_ti_ldo_ref_selfbias/materials/testbench.spice": [
+     1385,
+     "80eb49186e3ed297a2ea882d7df818f92786d41d9d96efdd5bc0981e0f242ab9"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/amp_033_ti_ldo_ref_selfbias/problem.md": [
+     12184,
+     "20b6bd5dfb69a76f870e99e9b5d5c0cf28dc83a802fc2f029ed30610c16114a5"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/cmfb_003_5t_nmos_input/case.toml": [
+     23250,
+     "625910a0950a3dbed4a2d0c65ec0c53a50d747750ec79cb2b777eed8741a4c14"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/cmfb_003_5t_nmos_input/materials/circuit.spice": [
+     3324,
+     "ed1848c64b323f669f0af718f61dce96c389bfff34576f91940950242a100c5a"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/cmfb_003_5t_nmos_input/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/cmfb_003_5t_nmos_input/materials/testbench.spice": [
+     1336,
+     "4e9e1f63c98d807bd0669bb340b8439b96dc30ff4b0a02ddffeec79bd4269ad5"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/cmfb_003_5t_nmos_input/problem.md": [
+     12958,
+     "576e5a206af8043b2f9bc36e55a492167e370ba22bd3fe380b4d1de70cabb837"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/cmp_001_hyst_diffpair/case.toml": [
+     19839,
+     "99b3342d32761bcef94e39a8874e4ec14deef27dc602e74aacdddb25d0a7102c"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/cmp_001_hyst_diffpair/materials/circuit.spice": [
+     1084,
+     "cdca67d855bfc4b89e55bcd53d1cab7a1c46a2fd78e97f3d1cc7b574c4f1dadd"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/cmp_001_hyst_diffpair/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/cmp_001_hyst_diffpair/materials/testbench.spice": [
+     1012,
+     "5e46fa8923661c6c11125dc2ea36b89ae6a1aac766e6e2bc21c756c28ec952b1"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/cmp_001_hyst_diffpair/problem.md": [
+     11937,
+     "85696fb530862f8d80105489e7f4b4cd94c8028c88cc82defdc9fa3356872c3e"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/cmp_002_strongarm/case.toml": [
+     57562,
+     "60aebf17c1230d8a8196990eee6fcdfbdf7188d01c17b43dd442f808875c186f"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/cmp_002_strongarm/materials/circuit.cdl": [
+     1030,
+     "5b80e3a40ab19415481d51b8e6b4e4bcf45c4517ccc5071aa1b342038c94e14c"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/cmp_002_strongarm/materials/circuit.spice": [
+     1030,
+     "36d51c97acf4f0c0c6c65fedab51f34d64af9aaa291f8bb71964cd5163b9739b"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/cmp_002_strongarm/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/cmp_002_strongarm/materials/testbench.spice": [
+     1179,
+     "f56588c0d463344c77566035d3189e88b43f3c11664c12f127872022495ad466"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/cmp_002_strongarm/problem.md": [
+     12077,
+     "0ee56778f181ab8478bccf8f2755d1f96b15c48c4b555c03f51a90847dbd7139"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/dp_001_resistive_load/case.toml": [
+     22621,
+     "0a02c290a821a2fcb4ad04bfbd826d77a4e04a60e91b2119ecaf95a46e8e031f"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/dp_001_resistive_load/materials/circuit.spice": [
+     663,
+     "15f8f3ea58d21ec06d4a72fb79abe6f7be80102d06ae9819a892ac0ab96e2c71"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/dp_001_resistive_load/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/dp_001_resistive_load/materials/testbench.spice": [
+     1443,
+     "9557ba7b677e9326433f6ce11fb97bc78e2fc578b6617388d593b43317d77827"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/dp_001_resistive_load/problem.md": [
+     12953,
+     "bca57f155e244a935ecda285edf2c9e9be4fff38988e46be7c2d4c0e4e9dbbc9"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/gs_001_cascode_cs/case.toml": [
+     19030,
+     "74d4cbd9ffa6ed1bd40947900979ee4fe5034a465e77849c588ed17a14ff1179"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/gs_001_cascode_cs/materials/circuit.spice": [
+     799,
+     "59d815c21e17878429aab496b999cfcde2168c09f125d99e8b91644f5fd70299"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/gs_001_cascode_cs/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/gs_001_cascode_cs/materials/testbench.spice": [
+     1021,
+     "8b2e3997b35ceb8c2ad239964261ee2eb396120180d96629524185f808bef1b0"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/gs_001_cascode_cs/problem.md": [
+     11786,
+     "ea667316415854135433b1266f2b969bc0f9244ca58fa41fa2929cd3a82b0505"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_002_analoggym_folded_cascode/case.toml": [
+     39875,
+     "7ee0d5daa9cc5860d60b5c5b3ac7b0854a68c2233ba0ef6443c4c0f60bc6070f"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_002_analoggym_folded_cascode/materials/circuit.cdl": [
+     13586,
+     "7463ac0a1cc09ec1f522693a4e4e03b348a693a698cdfb71cade504ca6ff4681"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_002_analoggym_folded_cascode/materials/circuit.spice": [
+     13706,
+     "714fb591ed0e943cc084fccffdc210dac36b5396ab8311e5bdbf8b26c41c4c4b"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_002_analoggym_folded_cascode/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_002_analoggym_folded_cascode/materials/regulation.spice": [
+     1405,
+     "a1f927483855326dcd99ba976faa43cb849e7203dae377c2d130ee32cdf54405"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_002_analoggym_folded_cascode/materials/startup.spice": [
+     1036,
+     "e312fac16e3b136e4ad735eeef13a833dd93e2562c309143ce67edd8832c38f9"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_002_analoggym_folded_cascode/materials/testbench.spice": [
+     1787,
+     "36e214accf01a3883d995fe68becd654458d1d421fcf3edc57d467a1172f3ba9"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_002_analoggym_folded_cascode/problem.md": [
+     14957,
+     "8d6b9755e716093ecda4bd9b107ed09d47f2afc94ebb0dde34b4ed7107ba5c0c"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_003_analoggym_simple/case.toml": [
+     31937,
+     "7ffcc12b145b6466c1b68194d50eee5e2e0c251d5ccba5e881ef616abb80a31c"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_003_analoggym_simple/materials/circuit.cdl": [
+     18941,
+     "b3ed893165850ba59c078460a0c50ca3d808d92aeef5f73d166600b54f2cc176"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_003_analoggym_simple/materials/circuit.spice": [
+     19035,
+     "a12abf9c431f1396d03564b2cf0d7a5041dc87e93059c53d441693e110314219"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_003_analoggym_simple/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_003_analoggym_simple/materials/startup.spice": [
+     939,
+     "f565dbef00c58b39509c8e0621c10d11c4ff123211a24a261ee51cc974c41dac"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_003_analoggym_simple/materials/sweep.spice": [
+     1109,
+     "476862ea0efbc522e095af6b57a2158b40b98e488e6861009c8ca66d138f4df3"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_003_analoggym_simple/materials/testbench.spice": [
+     1674,
+     "411245186ef8c9ad7beb3d4427c6a944d47d3bb31b52091d0300bbc62f311929"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_003_analoggym_simple/problem.md": [
+     15372,
+     "a259819f3a08519182bada38d2679aa4a5d8c93742e30ccbaa63532d5bc04d23"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_004_basic_pmos/case.toml": [
+     48489,
+     "a9ab5008191a575124118a3e314a299c6e31b4796d36c525f567d08040471b04"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_004_basic_pmos/materials/circuit.spice": [
+     719,
+     "c6f1d28094341b66381edd0a83bc3d284c7ba5e2b5deb1e6996dba84a9daec35"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_004_basic_pmos/materials/dropout.spice": [
+     788,
+     "36fed49292659791b109141d8c773cc68a302e2a8261b24457df62cc3cafa4df"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_004_basic_pmos/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_004_basic_pmos/materials/testbench.spice": [
+     1410,
+     "d06121fffada1b07d31fe02bf3a42cfa3a5f7c185a0828f3e1b97bf2522daf5a"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_004_basic_pmos/materials/transient.spice": [
+     1016,
+     "03e3843d99149df55f5d14ea0844ae36996fe308e22f0fd9fc650e1ae40df975"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_004_basic_pmos/problem.md": [
+     15329,
+     "aace47662f8f9e726aba817b4bfeaa025d1a5bf39c2f779926952686d6a752ef"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_005_buffered_ref/case.toml": [
+     26323,
+     "f3111f46d929e01850ce3886186f51824b2e16d5bbdb157bf5d18a402a76b666"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_005_buffered_ref/materials/circuit.cdl": [
+     3745,
+     "1e1c14a91036bf5d0069bcc2a22f99e65c5f6a0a963377cc1e0ff2120293c9ff"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_005_buffered_ref/materials/circuit.spice": [
+     4729,
+     "6c6e1a98fcbc973243d976044bf8537eca4610acf7525954c480789629ed5b5f"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_005_buffered_ref/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_005_buffered_ref/materials/testbench.spice": [
+     1135,
+     "67e7f42357a755e2d70649fc1a444994db5767c9c10828967a9cf2d5572b96f7"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_005_buffered_ref/problem.md": [
+     12530,
+     "a520a05093fe3138c53609c8867808f2fd5f0471ef7f0c2f8f78cd14385a7587"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_006_stub/case.toml": [
+     21222,
+     "64be8a467dc2ac63399eff3b18d6ce8ab1381fafa601b9b21ed324e1c89ec933"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_006_stub/materials/circuit.cdl": [
+     408,
+     "b2cbf5b0cf0497af8ad62bded31556d61ed2d15ff665966e7e8e5e7772a58aa3"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_006_stub/materials/circuit.spice": [
+     464,
+     "3c6789457bc622df1c4811b6fa2436d31b314999e060bdfc0443b84766570c0a"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_006_stub/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_006_stub/materials/testbench.spice": [
+     1134,
+     "a37f31a266b753b64359c25d7a9923f6be5d1bc27fd1406e193e4d4e0bfdd774"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_006_stub/problem.md": [
+     10931,
+     "62da67c196103603d2b117d68b14eb3bdb1d9d108163432e11be7c2b12f185d1"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_007_pmos/case.toml": [
+     43843,
+     "d8e697f914ed13bc7ebbce272277d1866f3146abee0876e6572725f8f1d9af0a"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_007_pmos/materials/circuit.cdl": [
+     11124,
+     "4b3f01ca7600933022e7730cc7cfb614b7abcc2808f7ef777b0019b27514382a"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_007_pmos/materials/circuit.spice": [
+     13296,
+     "e5d2e14418cc92ea27f4c6b197e6cae06a5e66cf1e225f60a5bb090c74a42d69"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_007_pmos/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_007_pmos/materials/regulation.spice": [
+     1361,
+     "585f7fc57d4114d56d8d79d50495b1697074708cf96b89351be6fab935b85514"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_007_pmos/materials/startup.spice": [
+     993,
+     "7bcf79ce12b9fc3730b13304c938805414a08c82dbd69d973accfed252f4e691"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_007_pmos/materials/testbench.spice": [
+     1726,
+     "ebf8e34363006189b2ec8aa254d26703e1a448f7eaa6d31cf7a9562cedf4ba7e"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_007_pmos/materials/upstream_load_step.spice": [
+     1255,
+     "1c87246692ebf41ca87bd9faccacb6abbd2d8c09dec08abfe92d687f8973cbb4"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/ldo_007_pmos/problem.md": [
+     15830,
+     "2ecb6797afdc1bb859e51467adba3d020ec39e2c785321253179d9d4cb84fd06"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/sup_001_vcm_detector/case.toml": [
+     22576,
+     "1a91a4a4207535e1fed89177c711c5387adfac3520751c960c045174900f7cb1"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/sup_001_vcm_detector/materials/circuit.cdl": [
+     2406,
+     "c0cdf0e12dbdbfc2e7d1fd9fe3c061a29f745efd8656e1a85e100036489db523"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/sup_001_vcm_detector/materials/circuit.spice": [
+     2966,
+     "944820f6938c6c618a1c6c178d730c23f613e5f83cff5539ace671a1db64356a"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/sup_001_vcm_detector/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/sup_001_vcm_detector/materials/testbench.spice": [
+     1626,
+     "21564b840af3a061adf76053f5902f9578e96ed924cc44c41534e97649ec6453"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/sup_001_vcm_detector/problem.md": [
+     12019,
+     "3f73852d7e1014afe59fae6f158486f56fad68af992b31eefd03dc45c3310acd"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/tsn_001_ptat_2t/case.toml": [
+     20881,
+     "55127d4c4d25e0aa91c7c198fb3b3939cc08108b3094e354b7c82c312656e0c0"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/tsn_001_ptat_2t/materials/circuit.cdl": [
+     905,
+     "534d2b4bdfe4354bd80c0db81495c5d60a73fe20912ba79f3ccb749fadaf7efc"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/tsn_001_ptat_2t/materials/circuit.spice": [
+     905,
+     "659c035dbae30f070c26ddc944ba6d79737771d6b3f806d36fce8fcf21a88859"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/tsn_001_ptat_2t/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/tsn_001_ptat_2t/materials/temperature.spice": [
+     2680,
+     "42d6e0f200c196cfa934ffd974111c379f162c36dd4e6e9a8c102b751479397c"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/tsn_001_ptat_2t/problem.md": [
+     11994,
+     "0084a28041b3ad0ca996b4380a3435be2b6c3bed032931cce5272e4bb576e41e"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/tsn_002_ptat_classic/case.toml": [
+     76145,
+     "2250c0913805ffb1186dcc8a767279436301c20afd4d597e7f34988f334340fc"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/tsn_002_ptat_classic/materials/circuit.cdl": [
+     925,
+     "1efc6b4da14d95c12ff19bd3a1e8a10a8c986a97befff37dadb44ce6f10ef5ea"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/tsn_002_ptat_classic/materials/circuit.spice": [
+     922,
+     "bd0c82d0bdfa7c4041d6a043d9482e71472ea1319a71704ac3ffbbcdcb9d6652"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/tsn_002_ptat_classic/materials/ngspice.spiceinit": [
+     166,
+     "623e8fd163edafec086b3e2454ed535567d4d6469620acaba35896b0598b22fd"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/tsn_002_ptat_classic/materials/startup.spice": [
+     1092,
+     "bb4c77772bb9b01331652d446630e992d51baefbf31b02e21810c5b396fac4da"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/tsn_002_ptat_classic/materials/temperature.spice": [
+     1051,
+     "deb4fd6e3d0c0e078ff33dab63ad562ec9735441dd42aed05ffa99582d4f8d3a"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/tsn_002_ptat_classic/problem.md": [
+     16219,
+     "52f339eea3eab502ae045ae4605aee3595674cf7ae7b414bd8852523828b61ee"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/tsn_003_ptat_4t_xcoupled/case.toml": [
+     25027,
+     "fe2069734f6f29a77972986161dfc033d9928ad6e0eb0229a8df7c6694ab9259"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/tsn_003_ptat_4t_xcoupled/materials/circuit.spice": [
+     498,
+     "f24cecfbc159437e3d72e808142dda1333ac70ddd16a0a956a9caee218b37c09"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/tsn_003_ptat_4t_xcoupled/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/tsn_003_ptat_4t_xcoupled/materials/testbench.spice": [
+     1057,
+     "61dd81a265f3a8f86aaa119f0bc42ac2dfaf2069147b8791c0e8aadbe4413371"
+    ],
+    "tasks/gf180mcuD/analog-db/cases/tsn_003_ptat_4t_xcoupled/problem.md": [
+     13580,
+     "2c1e9aa4a67feea53c6e0ec645491d77be7c41919f0516584a8bc084041bd1ca"
+    ],
+    "tasks/gf180mcuD/gf-r2r-dac/LICENSE": [
+     11357,
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ],
+    "tasks/gf180mcuD/gf-r2r-dac/cases/r2r/case.toml": [
+     33805,
+     "c3384731043b4eb3f1e52ed2700e90d2c8ab141fde182f62cc148ec0e582c66a"
+    ],
+    "tasks/gf180mcuD/gf-r2r-dac/cases/r2r/materials/circuit.spice": [
+     1837,
+     "64ee316b7953b9444c61d2ac5639e4ac4b32ddd83323e1cc5b190e4865e97957"
+    ],
+    "tasks/gf180mcuD/gf-r2r-dac/cases/r2r/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/gf-r2r-dac/cases/r2r/materials/static_transfer.spice": [
+     1407,
+     "dfb0660b21ada2db511ab19311806d2ec4224d28426cdc10c77359b0719973cb"
+    ],
+    "tasks/gf180mcuD/gf-r2r-dac/cases/r2r/materials/testbench.spice": [
+     1218,
+     "2a1f85a848fdcc172f84fe01d759392956fa2179734db8fd7c42bc112a452139"
+    ],
+    "tasks/gf180mcuD/gf-r2r-dac/cases/r2r/problem.md": [
+     14175,
+     "28b23c1b62d1a872b8608c358a273c5dd2db5fc4305ca1ed4263809be6098d13"
+    ],
+    "tasks/gf180mcuD/pdk.toml": [
+     13580,
+     "3196d1de2a96306dde8689c7a9002b79a71fda79f6905e9597675b821a1cd246"
+    ],
+    "tasks/gf180mcuD/tt_tnt_gf_vco/LICENSE": [
+     12437,
+     "0d78190e67754a137ad66a551971e32b4d7e2268824c93aeb87175dea9634792"
+    ],
+    "tasks/gf180mcuD/tt_tnt_gf_vco/cases/vco/case.toml": [
+     88499,
+     "0032b344698effb0d82ef51eb21ad35a432cf62d1061181003d82a3bfc7ce2b5"
+    ],
+    "tasks/gf180mcuD/tt_tnt_gf_vco/cases/vco/materials/circuit.spice": [
+     5379,
+     "021943933973e205dfb533131232917d18d1ffe8b24bedc5e45534992e2a1615"
+    ],
+    "tasks/gf180mcuD/tt_tnt_gf_vco/cases/vco/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/tt_tnt_gf_vco/cases/vco/materials/testbench.spice": [
+     6523,
+     "4e208ba7f6f544d5c405d397af6c8f9a74042d8a53428c58ea8d8a8d3d543dc6"
+    ],
+    "tasks/gf180mcuD/tt_tnt_gf_vco/cases/vco/problem.md": [
+     15287,
+     "5a1087aee7717d24001ebdebebdad8e4851abfd8bc6f7861a6d14e24dac19b07"
+    ],
+    "tasks/gf180mcuD/voidwalkers-scandff/LICENSE": [
+     13546,
+     "fe67984ccf0be46e2c48fdd10fad66455106975db30512fd19718be03d0d2813"
+    ],
+    "tasks/gf180mcuD/voidwalkers-scandff/cases/scan_dff/case.toml": [
+     23000,
+     "5081d11dd11c00d9e4e68af638198db19f0693ae4eaa52137ff73d9009821d8e"
+    ],
+    "tasks/gf180mcuD/voidwalkers-scandff/cases/scan_dff/materials/circuit.spice": [
+     11113,
+     "659e961943b07c6a7665d4e640a037508fc255ce66752c02ca5de94ae1d07e58"
+    ],
+    "tasks/gf180mcuD/voidwalkers-scandff/cases/scan_dff/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/gf180mcuD/voidwalkers-scandff/cases/scan_dff/materials/testbench.spice": [
+     2880,
+     "87fd21af8dffd4899ae5ea081a5d38f2e8086820c828efceab2d936aec334a11"
+    ],
+    "tasks/gf180mcuD/voidwalkers-scandff/cases/scan_dff/problem.md": [
+     15124,
+     "414619d7c58420bcc1bb42e08a30301789f7cc453d2e35c048d9c9f263dacded"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/LICENSE": [
+     11357,
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/comparator/case.toml": [
+     27806,
+     "6e07d16e026819171d2fce21ac9cb46e31e9a0bae5e68eac20e288b94c101eb0"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/comparator/materials/circuit.cdl": [
+     1016,
+     "0fe0279db5d2975dec32196670118a05d0dd9a240e7f70b642c94e0a7ec80a4c"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/comparator/materials/circuit.spice": [
+     1152,
+     "daffa3508cb005a2a96651e48ec56909c94596208d48cbc099e24702f8f72221"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/comparator/materials/ngspice.spiceinit": [
+     330,
+     "69ebdc2a33da6eb4418923b72b122bf1eb98a3c766a50effb27a0d83bfd2a0a6"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/comparator/materials/testbench.spice": [
+     2356,
+     "61d8165d7b359539cebe3a94815dcbd22cede35ca87c393e345832523f3c4c8e"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/comparator/problem.md": [
+     13312,
+     "ac1857d921a5858f294876299eca36be7e6ecb98fbd9753c078f36521e4445da"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/full_OTA/case.toml": [
+     12474,
+     "940a3388ce4d7ef0a93e9230bae7b501d55d4b7c5e9df9cf2fdcba97549b2a98"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/full_OTA/materials/circuit.cdl": [
+     1128,
+     "b26120b95af66cc4075ac9d12a25444b6badbe7e2c96b50d7a1bd7a15b0cf409"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/full_OTA/materials/circuit.spice": [
+     1295,
+     "2c82bb396be0377ae24ee933e5402f87edf9e5da5f2c509774e6ff5c50705a20"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/full_OTA/materials/ngspice.spiceinit": [
+     330,
+     "69ebdc2a33da6eb4418923b72b122bf1eb98a3c766a50effb27a0d83bfd2a0a6"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/full_OTA/materials/testbench.spice": [
+     1303,
+     "52b7c144f113f3fd175235e912d8ee6212d541f81492122181f9aca045e48c20"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/full_OTA/problem.md": [
+     13611,
+     "448627efbeb264bceb36c2d64c3353cb3f326fd62a41bbf7264be8e8a7a5021b"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/input_pair/case.toml": [
+     13370,
+     "13438f89337d7d0f854869c101254285c779ea4cd6d20c5896f7679b5ff99ea8"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/input_pair/materials/circuit.cdl": [
+     754,
+     "25456f0316c22ee5586ad3e306f0d513fd35e48f32ee67ce9cb0dc373d306f3d"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/input_pair/materials/circuit.spice": [
+     725,
+     "cde9a2075fbac6afcf32fd02baf847398de1e9d179b3d3a87762534adfd8bd2b"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/input_pair/materials/ngspice.spiceinit": [
+     330,
+     "69ebdc2a33da6eb4418923b72b122bf1eb98a3c766a50effb27a0d83bfd2a0a6"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/input_pair/materials/testbench.spice": [
+     1234,
+     "72c2f7c4f272b1797d936a09ff51ce7d2715f0569d4bd11f6d31d23e9f64b4b0"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/input_pair/problem.md": [
+     13599,
+     "1cd95f6dd0bd249253ae7f7c85e1f247c3291ce45ef692b76bb3c407dd5ba06e"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/output_stage/case.toml": [
+     12273,
+     "20fe81a03b2a671f105bbfdbd72659787b0fbedde7b1a777fa69ca1e59a0548a"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/output_stage/materials/circuit.cdl": [
+     657,
+     "81620ebba529edccd1beddbcb1349c0e3e7ee58b9e3749d8235433610bd98ad5"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/output_stage/materials/circuit.spice": [
+     719,
+     "d5c4009de00efbc07ad6c612fb371ef8cd7a837a49bec1a27f1d1729a2d8440d"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/output_stage/materials/ngspice.spiceinit": [
+     330,
+     "69ebdc2a33da6eb4418923b72b122bf1eb98a3c766a50effb27a0d83bfd2a0a6"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/output_stage/materials/testbench.spice": [
+     1071,
+     "93b5c000491d8575e5b3b545fe48405e685d1412efa48b9a0551637877d1320b"
+    ],
+    "tasks/ihp-sg13g2/IHP-AnalogAcademy/cases/output_stage/problem.md": [
+     13284,
+     "d790978dc9fd4775c2254755d08935007124524130ca753ad06684f81dd4f7fe"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/LICENSE": [
+     11357,
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/160GHz_LNA/case.toml": [
+     37111,
+     "7a323efaad3ae30073541d5d7ea82373dffbb4df1880f7d2bb1e83b93fa5f7b8"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/160GHz_LNA/materials/circuit.cdl": [
+     1610,
+     "00e866300b2c9d1018953b42777a5bc4ededde075018d3ad27a5dc5281110cbd"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/160GHz_LNA/materials/circuit.spice": [
+     1574,
+     "3b387c0ffbf0dad0c5f21f112664e6a256a2254e7309747dfe8cc3e1992472f4"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/160GHz_LNA/materials/ngspice.spiceinit": [
+     290,
+     "ac9f990ce0551e72cb61b09e10b0f61bb02362c3dac80a65fa92917391034719"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/160GHz_LNA/materials/rf-macros.gds": [
+     505330,
+     "9e0ed664452aa800d1c053b08a136735a28bfd721c61f66eabeb44ebd28b4f2b"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/160GHz_LNA/materials/rf-macros.json": [
+     15759,
+     "40b82bb91749d4dc168326c7f685068a99ffb3838a72c6c504281288675e5039"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/160GHz_LNA/materials/rf-models.spice": [
+     4900014,
+     "3e859f58343179cb7b030bb691ec887dbc1895e10c2fc8e3ba5749b7a8c445aa"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/160GHz_LNA/materials/testbench.spice": [
+     1216,
+     "01f68e8b01aacc4d71fd875b19bc6d25c7e26c5ecbd0fb7998a706104abe2d77"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/160GHz_LNA/problem.md": [
+     8948,
+     "f83af343b4fb684cc41c7d4da60f620a32619b31288280226c90fb3b945e1d33"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/40_GHZ_LOW_NOISE_TIA/case.toml": [
+     87811,
+     "76ec7ef875658f5bc5215863623027fa7ef1fb5465dff98355aadd25db33b778"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/40_GHZ_LOW_NOISE_TIA/materials/circuit.cdl": [
+     711,
+     "8e3468e6bc2e76ffa89b05c2d930cfbb20f52cb5792adef45c05b907430afd74"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/40_GHZ_LOW_NOISE_TIA/materials/circuit.spice": [
+     677,
+     "fd20408cf70cfab1bbc8d3e73a28bf2cf4f34f6caa945457f22feeaffea0f6ed"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/40_GHZ_LOW_NOISE_TIA/materials/ngspice.spiceinit": [
+     290,
+     "ac9f990ce0551e72cb61b09e10b0f61bb02362c3dac80a65fa92917391034719"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/40_GHZ_LOW_NOISE_TIA/materials/rf-macros.gds": [
+     5703282,
+     "f1155e835fbdeaafffa240099bd85d62d5980dcb5da0d29a7b10d854cbbc6acd"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/40_GHZ_LOW_NOISE_TIA/materials/rf-macros.json": [
+     5451,
+     "4adf387b6a9499f06bf341c18693106d89f821879ce01cacd1668b2f1167ece8"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/40_GHZ_LOW_NOISE_TIA/materials/rf-models.spice": [
+     533494,
+     "750c7dd7587982fea07290aac6b05067f9fdb98933c9bcdad948cf9abf494dcc"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/40_GHZ_LOW_NOISE_TIA/materials/testbench.spice": [
+     1305,
+     "2478797d022e38fc1e9794ee70f183f2882e43cb3e889278ff80ee98ce3d186f"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/40_GHZ_LOW_NOISE_TIA/problem.md": [
+     8454,
+     "569e1731356c8e6a4f474f43b457324f118b6f6fe7d66be05008c537e08068aa"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/97_GHZ_LINEAR_TIA/case.toml": [
+     40961,
+     "200ab934f03c05f248f33ca7259d6f5b210a66081d428fb88ce3f76e6b9d74cf"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/97_GHZ_LINEAR_TIA/materials/circuit.cdl": [
+     1821,
+     "a800da94fdddc248fa99d5c1db78dba66cff45958fd81db2b5503575a6c50f74"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/97_GHZ_LINEAR_TIA/materials/circuit.spice": [
+     1673,
+     "07e66c038341379841da4ff8a1e33b9d3e8c72425ec587c2b2e4b42ae922419e"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/97_GHZ_LINEAR_TIA/materials/ngspice.spiceinit": [
+     290,
+     "ac9f990ce0551e72cb61b09e10b0f61bb02362c3dac80a65fa92917391034719"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/97_GHZ_LINEAR_TIA/materials/rf-macros.gds": [
+     5431094,
+     "37589e24147922515cf3f11437f410495f394d6ed27aa924f2ff9652a6b786a5"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/97_GHZ_LINEAR_TIA/materials/rf-macros.json": [
+     10637,
+     "7d1c91ed9e5b58127c02a60415136dd9f077275f1fc9d26ee2221dbc0f132e36"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/97_GHZ_LINEAR_TIA/materials/rf-models.spice": [
+     1343764,
+     "718812a76b74697de7e2af9d66da99b7e27e2772893a90ce044aa1884251415d"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/97_GHZ_LINEAR_TIA/materials/testbench.spice": [
+     1271,
+     "2725ce9ef01ab0f5335701ff9ebf006f5af0c59dc11799d2ed66abc71901c27d"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/97_GHZ_LINEAR_TIA/problem.md": [
+     9639,
+     "d863309032f006dcba4fd1071bf4477f35c955dffcdf7b2031c1d5d3d1ab4583"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/DC_to_130_GHz_TIA.design_1/case.toml": [
+     16103,
+     "ddbf9dfef06307c63bd4b91ca60a10069a6b0e05e06a27301b42f884e0c9ee8c"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/DC_to_130_GHz_TIA.design_1/materials/circuit.cdl": [
+     536,
+     "df5d58d4a21821e81487226b43886f19f673e6cbec3f7f2ae708a91a0103870c"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/DC_to_130_GHz_TIA.design_1/materials/circuit.spice": [
+     510,
+     "8b410bdf348d3c38be950afa8d164ed0d6ad0f8e919f6c5c5bcb44592216192a"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/DC_to_130_GHz_TIA.design_1/materials/ngspice.spiceinit": [
+     290,
+     "ac9f990ce0551e72cb61b09e10b0f61bb02362c3dac80a65fa92917391034719"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/DC_to_130_GHz_TIA.design_1/materials/rf-macros.gds": [
+     12550,
+     "2f3e1590fdedf35f72dba248fb090f11bb62a0d57ae28f433e481ca8b0d2a972"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/DC_to_130_GHz_TIA.design_1/materials/rf-macros.json": [
+     5445,
+     "c107eb6d149dd3d1cb608d47493ddd0748f56da67a357525e86c2dffbcc8bc97"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/DC_to_130_GHz_TIA.design_1/materials/rf-models.spice": [
+     807896,
+     "6d44dae9be613e6ba818b1f08e544f3265032e910f57f038e60699bc4fc8c1f2"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/DC_to_130_GHz_TIA.design_1/materials/testbench.spice": [
+     1264,
+     "f0d3f59b09f67f1b9b5d8ee4c5992a8a0aff355186433491ae6e7ea4d316e812"
+    ],
+    "tasks/ihp-sg13g2/TO_Apr2025/cases/DC_to_130_GHz_TIA.design_1/problem.md": [
+     8882,
+     "e55e57a2dc2d67dd461956df7f8c829a6d6b73244937197d150193e4308e0967"
+    ],
+    "tasks/ihp-sg13g2/analog-db/LICENSE": [
+     20000,
+     "644dd511526bc2da77ee7c74714118315db91255376d0ea93a1975b4dbfbfb3d"
+    ],
+    "tasks/ihp-sg13g2/analog-db/NOTICE": [
+     24150,
+     "69f7110d12f142806dfdd53f516082a82032da57d1ad47d0bc792d3a68329145"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/adc_001_inv1b/case.toml": [
+     12308,
+     "80c9619bde6a8ff4343ad1854f8ef6d8214070e952abfde7c59285b33156c51a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/adc_001_inv1b/materials/circuit.cdl": [
+     305,
+     "abab97e938d458243277604a5dec9c2ac7a9648acc260d5012da4d4564b3c0ec"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/adc_001_inv1b/materials/circuit.spice": [
+     305,
+     "ee03d6f36d20c2d937b292d0246c72585e9c32999596a273f9782b3c9518aa08"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/adc_001_inv1b/materials/ngspice.spiceinit": [
+     330,
+     "69ebdc2a33da6eb4418923b72b122bf1eb98a3c766a50effb27a0d83bfd2a0a6"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/adc_001_inv1b/materials/testbench.spice": [
+     3394,
+     "7305f7b68fdb3c41a8e397a24b229aa79cd228e6d8e261654e9803d208ff84c0"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/adc_001_inv1b/problem.md": [
+     11749,
+     "8cecf0ca2241ebcd4898b4370c72b07a9ce0d75233a662cd6a093b74b8d7f332"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_001_5t/case.toml": [
+     13108,
+     "d4cb0a8f3ef869ad43f8ae2392c2fa4f2b834e60632aa7e90b1f23fac19121f4"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_001_5t/materials/circuit.cdl": [
+     774,
+     "55016e668fdcbc3087c98af6d92f196225fd586da3a9a8e049200fd0419c119f"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_001_5t/materials/circuit.spice": [
+     774,
+     "08afdd756d9a1bb7409ddee1ef5a525ec1a0f0261eda6a49db150c1618cb853c"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_001_5t/materials/ngspice.spiceinit": [
+     376,
+     "009eccd8bdd25397dc654784be47959999ec9412402a0a1d99a6ba277613551e"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_001_5t/materials/testbench.spice": [
+     1056,
+     "b661d0d87ce39aac3222d2378bf1e8353f985f6aac729965e318d99882f92a19"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_001_5t/problem.md": [
+     12419,
+     "5b16db7a5e309f7a9ff84d5bb0606a2352d7dd8615d867f0b9521a34a8a3893f"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_002_alfio_raffc/case.toml": [
+     25411,
+     "a10294d55edc830fd9280eb4902bac6c4bdf1cd88bb96ecffc6f68c9552ad58d"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_002_alfio_raffc/materials/circuit.cdl": [
+     2056,
+     "da8813082f4c6fb73b07d677efa730e1f1c250c9ebd438233f3f725346ac88f9"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_002_alfio_raffc/materials/circuit.spice": [
+     2056,
+     "101a8960de9230e887bc5e29cc5bb91b87749f88793a888baaa41529051c6469"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_002_alfio_raffc/materials/ngspice.spiceinit": [
+     426,
+     "1337568202796340ea8c0601f1c77ee273d110e073fac6a81eff79ea418a2916"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_002_alfio_raffc/materials/testbench.spice": [
+     1668,
+     "5d1f948c2dd4a670cdfe512beb0fc0902c9bc1fd02f56a1d8e8d62bbc8d7d0fe"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_002_alfio_raffc/problem.md": [
+     15317,
+     "33212a5341c5bbfbaa4777e189d55db60d11e252d948535b777f7da6db18262a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_003_fan_smc/case.toml": [
+     25397,
+     "49bf963db4d459e12b8fbbc9ff50c745c978513096aaa951af3ee8dd23eeabcd"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_003_fan_smc/materials/circuit.cdl": [
+     1907,
+     "5c0aa44f171b64424a7dc717a4d76f332bc9da6b39923f4ae527433622c43601"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_003_fan_smc/materials/circuit.spice": [
+     1907,
+     "2d129c21487a4415c752ba2bc08b7d102d8684cb55dc89915576a913c88ddf3d"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_003_fan_smc/materials/ngspice.spiceinit": [
+     422,
+     "8e2094fd7e716116b50ca21929f001f74d451cef700efaea95544300784f4498"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_003_fan_smc/materials/testbench.spice": [
+     1668,
+     "e6d4c2a9874f561b9380ff84f9273879d3d81fc1f6c23e9df84c2d26bba9d15d"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_003_fan_smc/problem.md": [
+     15022,
+     "66d6eda99df8bdae396d77c2f5c4d8d382610ac5d7f9f7b787aba4c269261338"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_005_hoilee_affc/case.toml": [
+     25401,
+     "cc958e223f918479430e2387f9c3da6487702281e5d98e71c349e3e3395bfb3d"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_005_hoilee_affc/materials/circuit.cdl": [
+     2666,
+     "d16b4edb2bff902499a0519b595961ad69cf940221b11f12a423ef2863685757"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_005_hoilee_affc/materials/circuit.spice": [
+     2666,
+     "a7f6474ca6f0e759aeff40e257a68bc2e025b555071c91f11016e14dba0bdebe"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_005_hoilee_affc/materials/ngspice.spiceinit": [
+     426,
+     "bc0a4a8ea1a1f2df26d07e98fb3f0ba69ccce254034d28f47ed8f33655051664"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_005_hoilee_affc/materials/testbench.spice": [
+     1678,
+     "2e1695c274b79b8d01a40dae609dfa4c5f3209698e6d74527477f41833e8ce32"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_005_hoilee_affc/problem.md": [
+     15298,
+     "4ccc91322eb4fb96d6b994389700d9cd7c177701c236f1cf637ca786548f1fd2"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_006_leung_dfcfc1/case.toml": [
+     61959,
+     "482962b1f16e21fcc5e23692925132a50829b7207e8a24db773c3976e7a72529"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_006_leung_dfcfc1/materials/circuit.cdl": [
+     1838,
+     "bd35a8a0dd5ae4b3b413ee2074eaa9fb35c8393daed8a1c38a55582d9dc10cc8"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_006_leung_dfcfc1/materials/circuit.spice": [
+     1840,
+     "c8f461164e1aef84e48c608e9a738aab28f8820c9bbdf954d27352749f7efbe5"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_006_leung_dfcfc1/materials/ngspice.spiceinit": [
+     427,
+     "a7e232358a510ccbeef8405768072d1bca0c7da1dc92aad6f4525b660722cc04"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_006_leung_dfcfc1/materials/testbench.spice": [
+     4487,
+     "a5b45c97e631bf280622e926ad7928d90aebfd0a3e0d97bf052859b2ec3fc8fa"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_006_leung_dfcfc1/problem.md": [
+     22116,
+     "f804c18f7b84a1f20e3a45f84dfe348d6e043033504e4832866409a179a9c3dd"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_007_leung_dfcfc2/case.toml": [
+     25407,
+     "9339422f28394c2fb49e9a32e9fcb543e7fd07be7e98ea60eb4cea21375cd033"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_007_leung_dfcfc2/materials/circuit.cdl": [
+     2395,
+     "3e1d203a196d5cf5f13d15a6c347fcf8c2a907ccddd8b352a845f0fbeff664c0"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_007_leung_dfcfc2/materials/circuit.spice": [
+     2395,
+     "304a3e485dc4fd66ba644b2711c3382c5987aa54f4f4435916eb937d0f74583f"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_007_leung_dfcfc2/materials/ngspice.spiceinit": [
+     427,
+     "678e4c28943504821155a2ae65fcd7e6ff9202a22e139a265edd460243723a06"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_007_leung_dfcfc2/materials/testbench.spice": [
+     1673,
+     "9f8cc2a768280232416381f758bcee51d6db79511d2f23e0c482e15968b421bd"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_007_leung_dfcfc2/problem.md": [
+     15349,
+     "8630737887d8230d13e2f0060978ccdc127c199abbe266ad4b604d6cf10edec4"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_008_leung_nmcf/case.toml": [
+     25394,
+     "09e00433a46e2a0fa5c134578580b7cf5d436a512838a05a4e9705c4d2b52f98"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_008_leung_nmcf/materials/circuit.cdl": [
+     2112,
+     "8e12afdcc86858f64dc3dab7effa448ef1cb877a1c235001b3db1406d36d132a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_008_leung_nmcf/materials/circuit.spice": [
+     2112,
+     "83c0f27d8572d8f66464cf059498770165bd31996e4203ce44a7e1926c5b1618"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_008_leung_nmcf/materials/ngspice.spiceinit": [
+     425,
+     "7cf6bb762f0aa8ec6b31e5748e733991db64ea1b9284af0389ce52b6d13bd5e2"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_008_leung_nmcf/materials/testbench.spice": [
+     1677,
+     "5b2fe559e73867bb348ef54c056da88cea84782fcc3503629a7ad6d688e77c61"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_008_leung_nmcf/problem.md": [
+     15011,
+     "5b160b3048085fa1ddc2417c11b9b495cc650af200bd1629449811bbcb91938b"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_009_leung_nmcnr/case.toml": [
+     25412,
+     "cf9235aca6f1a526c1f2bcef7ed9df14c2fba379e433908c502a7dd0826a8cf2"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_009_leung_nmcnr/materials/circuit.cdl": [
+     2015,
+     "68c55b7866f4dd6640069867385394c0ed2c9b8c026a215df0b2dd381faab6ef"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_009_leung_nmcnr/materials/circuit.spice": [
+     2015,
+     "0cf900f6dc2376b1130143762316acda64e0c624b284feb2919c4551f6b4cf34"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_009_leung_nmcnr/materials/ngspice.spiceinit": [
+     426,
+     "52e730f0515b49b59a80ccfdb3941e7e0b5247929a080072e58e3dbf4bccd5e3"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_009_leung_nmcnr/materials/testbench.spice": [
+     1672,
+     "dca76f1d4fa0494c9b96140ead138e58cf977e6bbc88b0a8f2e0b3857a736a2f"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_009_leung_nmcnr/problem.md": [
+     15119,
+     "94d8a1684f7645a0e3105b18cbc9fb2c261c3445dcb759dfb714de4bb5cfd655"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_010_peng_acbc/case.toml": [
+     25363,
+     "f20d3edcc55ad9cd510f603a0de145ce3af67214dfc687cd944b3db2ca535457"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_010_peng_acbc/materials/circuit.cdl": [
+     2440,
+     "e8fcd5473160b4dd336813dfb86122e023e06285c6878100e717abe9a4f6aa6f"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_010_peng_acbc/materials/circuit.spice": [
+     2440,
+     "093c21f46a744564280df3aa5a1de6a88cc1e276949ae623795c7c8b20b0cb47"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_010_peng_acbc/materials/ngspice.spiceinit": [
+     424,
+     "db69bd7f6f9a89f004a7f316dc3cca3b80d14f8c1396e4ce8f5bc887c2a8e708"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_010_peng_acbc/materials/testbench.spice": [
+     1689,
+     "baf04212076fbe4ffd53008cbeaa26492954ebf1f6e4ab17d8e360f2fa89a424"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_010_peng_acbc/problem.md": [
+     15289,
+     "9aaaf48b17246f0548fb495a266f9d741df457d82e06bc27907dc8943253e73e"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_011_peng_iac/case.toml": [
+     19802,
+     "898221a507327441364dcdab94d6ab4d021c396c9b8343aacb80ebe9a50a1d57"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_011_peng_iac/materials/ac.spice": [
+     1198,
+     "558697e9c13b7f453fab1289010b503b4332241b0bed67b121b74ad214848f3e"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_011_peng_iac/materials/circuit.cdl": [
+     2533,
+     "e96cbf2422a28df546809a5b96a0039dc081caef58fc61c63a65d622bd042fda"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_011_peng_iac/materials/circuit.spice": [
+     2535,
+     "648c8e73a066f480669f9c769df43a897665f4d0d7dff2c3c6977f0fd538cac5"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_011_peng_iac/materials/ngspice.spiceinit": [
+     423,
+     "14001cf72d03f4a9683f9b8a7bcf8c73af8adad3642b4e3c9ecb73cca329579f"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_011_peng_iac/materials/testbench.spice": [
+     1627,
+     "d45426dafee5833b944f1a54bc1a27877ae797d06922f2c6fa6a57c73a33cc90"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_011_peng_iac/problem.md": [
+     15008,
+     "954d3a24110832a3d112066db7870b7fcbdc5e45a476ee05a5d207d2d58a2ca6"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_012_peng_tcfc/case.toml": [
+     50133,
+     "540ee8a163e130b07bb502599bbf5b06160d13a3fd6904bb9e7438eac0a4901b"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_012_peng_tcfc/materials/circuit.cdl": [
+     2192,
+     "164eba92a9ddf29a58abf956176b9008d07e746968e502e3c0a5926c888b08a2"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_012_peng_tcfc/materials/circuit.spice": [
+     2195,
+     "956dbf3786a54cf70df7740e85583627191450120902623b9b2715271eb03d52"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_012_peng_tcfc/materials/ngspice.spiceinit": [
+     424,
+     "81c6b80b579b4481c5bc16d53cea264847b4b39537276b1e8fa55014fa2bb45f"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_012_peng_tcfc/materials/testbench.spice": [
+     2612,
+     "71a6cf9e24749b49c887f59c5de978c42191951e74b066c265d8c99ade94f1a4"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_012_peng_tcfc/problem.md": [
+     17467,
+     "a5419bab31ccd5b25738db5e52aec4db9c9a033d4daec29a71571895aa6f27d6"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_013_qu2017_azc/case.toml": [
+     19879,
+     "f3f4f538c4d529ab7bdbe196f84220aba18927cfce31a7d9c42a06f4dfeea413"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_013_qu2017_azc/materials/ac.spice": [
+     1191,
+     "758aa46451c448bb5ea8b6fcbcd40695197aafcfa5df33384de2ddc79eb2ebf1"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_013_qu2017_azc/materials/circuit.cdl": [
+     1934,
+     "f1c405743131712ff44eafdf85b9f6e40c61ac65c538182a4bec0cf44579e616"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_013_qu2017_azc/materials/circuit.spice": [
+     1937,
+     "2f1a9caf95517f4c602959f192e6ff099282069f497f868c5f49d9e7357e328b"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_013_qu2017_azc/materials/ngspice.spiceinit": [
+     425,
+     "14b9876067fcff11abcf2ced24a5112e016e1a446faa8e7cae799248a832d355"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_013_qu2017_azc/materials/testbench.spice": [
+     7527,
+     "c160b300a8f070147997df2a000cbfd7ef09ffe28ce93aa2b4d5d33a828d00ff"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_013_qu2017_azc/problem.md": [
+     15492,
+     "43f7eb588731e5d2e52b631913e0970b2e51bacfc930b3ec82cf0e082c0aaa09"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_014_ramos_pfc/case.toml": [
+     40828,
+     "b0847902c101769a0b79528a86c87cb634b758559f86a34f98136afbf9b83e27"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_014_ramos_pfc/materials/ac.spice": [
+     1184,
+     "a9369ade66569d730d74f7a5061966effa5efc27829392e1dfa21cc73712f12f"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_014_ramos_pfc/materials/circuit.cdl": [
+     1563,
+     "e68e4f2e2edd7f40f8c8087573462ffe9bbaa53f3e47db84932e0880233677c1"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_014_ramos_pfc/materials/circuit.spice": [
+     1565,
+     "d914949e92bae3b144dea0fee043cdbea2caf84ac1d745d604287256d61aea23"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_014_ramos_pfc/materials/ngspice.spiceinit": [
+     383,
+     "1ab097553126e0dd1d5ae0bf62e1a16ef523a07e6f04b2cffb4c85833c754aab"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_014_ramos_pfc/materials/stability.spice": [
+     1042,
+     "9a3bf00df3361c76388b22c14491f33e0a3bd306b9e93fc61e17e42979a7c6d5"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_014_ramos_pfc/materials/testbench.spice": [
+     1771,
+     "6dafd1581086352b90146a1231038dc3a965b02523c7824d4a9bdf369a9d0a34"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_014_ramos_pfc/problem.md": [
+     17253,
+     "d2897be16871e079fd03e2483f018bec1eaa5fe7a788424e985466ff0512ee9a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_015_sau_cfcc/case.toml": [
+     50108,
+     "59590c253ec74812e4438784f116a71bc54132994bfd6b955e12bc9763f7d71e"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_015_sau_cfcc/materials/circuit.cdl": [
+     1755,
+     "97d4a622ebdbebdeed5e1050e29ca4c1ab7496c39596180bec3270f7efc79901"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_015_sau_cfcc/materials/circuit.spice": [
+     1758,
+     "2e781482f91c6295ecac0743dbca6070dcf2b8126e7344bf99c9f7e6c2d00259"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_015_sau_cfcc/materials/ngspice.spiceinit": [
+     423,
+     "b838c8fd6aa7ff465f59ad4f1bd0bd551258bf48f2ab9eef01c17c4ec25bc2be"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_015_sau_cfcc/materials/testbench.spice": [
+     2625,
+     "1800a671db4d09db7b3fbfd0da2ac9842fdf2ac9316684556bd78377dd0fd69a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_015_sau_cfcc/problem.md": [
+     17451,
+     "aa2df70f9135b151d5f6e152bc8530768bb454df6787932fb4082564e1542155"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_016_song_dacfc/case.toml": [
+     19770,
+     "53498e438487aa02a02b9e75f0b1a61959141e593a4716d135a27a2d8cbf0275"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_016_song_dacfc/materials/ac.spice": [
+     1189,
+     "bd58d5fef7c72e008a56888d98175601bb2c59bd439ee7a7c4281d03d718f1cf"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_016_song_dacfc/materials/circuit.cdl": [
+     2242,
+     "5658b9596b3ed2b28c97f87fc0b7df00533cd950b6a70a61b6d64a8d4f4701e3"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_016_song_dacfc/materials/circuit.spice": [
+     2244,
+     "9f0e9f4dc6c61bac1265af4dd7080136da53b15901da907b5c80bbe1a66f8810"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_016_song_dacfc/materials/ngspice.spiceinit": [
+     384,
+     "f530bc3bd040ef6216bb71e89c350283d0d36833e84e03f89cde5edb3dd8f7d9"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_016_song_dacfc/materials/testbench.spice": [
+     1620,
+     "38aa2c96d47fdfb664ed7c4bba002d9803750c3f39fe757233717875690726b4"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_016_song_dacfc/problem.md": [
+     14879,
+     "0f9ffa873d7dae3a6b9139ff7b119a7d488d9a6437c4e58cd9432cf532b034a9"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_021_yan_az/case.toml": [
+     19847,
+     "a54a588b616aae87fb479537bb831af62bd65690987088ca07bcd1e3a2f0c76f"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_021_yan_az/materials/ac.spice": [
+     1211,
+     "4532059d5ba64de59640959b7bc575b54e05a5a3a4b004693d7473d009703754"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_021_yan_az/materials/circuit.cdl": [
+     2040,
+     "bdff9e4ee79809ab2499f77c52d9269d6728db8319af616d650ed4a3163f4696"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_021_yan_az/materials/circuit.spice": [
+     2042,
+     "1fad82ccf87c21e498498a1535463416537fef228d0d39c865154203e745a0a1"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_021_yan_az/materials/ngspice.spiceinit": [
+     421,
+     "97d3b482406c3b96085959faa1904dfdd81bd0961c4a7b4955bedbaf48b0bf4b"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_021_yan_az/materials/testbench.spice": [
+     7547,
+     "9f75639b2743d2baa4082fed0b37af7d0fdfacc129c3d0b35cbd5dabf0f11a49"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_021_yan_az/problem.md": [
+     15454,
+     "83a07b8ab55ff19862bd19de786d78473c2e15c985ea570cc2ab2184d4ca4b92"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_022_fer_two_stage/case.toml": [
+     20353,
+     "be7f93f9d0474c490217af221feefa404a1892adbf63c35fcab147097919d24b"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_022_fer_two_stage/materials/ac.spice": [
+     1424,
+     "dd9fa8ad91be9eefef87a58e0bd003930b65bd2ad3ebe04de8c2956a060bd633"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_022_fer_two_stage/materials/circuit.cdl": [
+     766,
+     "2a25c4caa82f7908ba955e77031391b2d2a98888c2a6f8e96643fc49802a0ab4"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_022_fer_two_stage/materials/circuit.spice": [
+     767,
+     "a43c293bbe4b69ebdd75a1fd656e3575ea1b88f7ab87640a79eb80bef12ca32b"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_022_fer_two_stage/materials/ngspice.spiceinit": [
+     428,
+     "c42315d4f6e23ea779162c7e59eddc0896c0db161d43c3b84f4c42430bb4da95"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_022_fer_two_stage/materials/testbench.spice": [
+     7760,
+     "fa1586ca940d04a748a07be107907892cf57e1474aa8244a331cdd06da7708ea"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_022_fer_two_stage/problem.md": [
+     14388,
+     "f36270154d4d6607f43097ce0cf9a6ef901767f8b9ecdaf43f782ccbc875fe29"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_023_fer_fd2s/case.toml": [
+     92529,
+     "ecf9008269dc18f3a3a5d07384e26b152b89c57f2fb2d9296a7cfbdce650c4d8"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_023_fer_fd2s/materials/circuit.cdl": [
+     2906,
+     "4c52bdbbe491a400eff644efb33e0e97af38d50073ccb1a5a5a76964931f569c"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_023_fer_fd2s/materials/circuit.spice": [
+     2906,
+     "8e4962faa96a876bdd66262cef8b12e8c803727b611f77b7e7804d22db58955c"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_023_fer_fd2s/materials/ngspice.spiceinit": [
+     423,
+     "290fccb9c58b4ce9ba2a82bfd714b68349d2a2975ea9229fb61520f9a3429b1a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_023_fer_fd2s/materials/performance_85c.spice": [
+     3653,
+     "99f3f9ab5792655ca9aeb165e7f8d3d78ee2133f10ef1916f6eb309dd814cc6b"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_023_fer_fd2s/materials/testbench.spice": [
+     3653,
+     "f68bf56fc9bcc7c9beab729cc9daea0e2b242d3fd705cfb7e3287dc1ad30b2c1"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_023_fer_fd2s/problem.md": [
+     19429,
+     "e91e6da40cee799d04bafe195fda01377ba7eedfe5a02df28caed22af564c88c"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_024_smcnr/case.toml": [
+     25316,
+     "a621ce86af6fe64c25ef2127310a22cdf20870db975b52dddb46ecda19508147"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_024_smcnr/materials/circuit.cdl": [
+     1048,
+     "0b9a0afed61b6479a3c7cb1b8c6581ab8ad8623db88c3d5515137be83de4399c"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_024_smcnr/materials/circuit.spice": [
+     1048,
+     "a9f03044f32db18922ca45b0be885cb244657cfc8e78a5653a00f4a2ff73c6ae"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_024_smcnr/materials/ngspice.spiceinit": [
+     420,
+     "a9d05bada94c57af04799a8765e74a697d6787ccc8750fc8acbcd1f78924416c"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_024_smcnr/materials/testbench.spice": [
+     1671,
+     "df1de313bfccc4f4e3d928aeedb370257c601c3e003e40a95f1d053685ff8dad"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_024_smcnr/problem.md": [
+     14408,
+     "857920976ca0342f96b7f10e6deb3b81df5c8aa9225867685f6e5f42ddcdfa6b"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_026_fan_chopper_ota/case.toml": [
+     26743,
+     "99d060a933a43f6fefb613c57cb4312499514c304caef11f598225ebc0f433e6"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_026_fan_chopper_ota/materials/circuit.cdl": [
+     1601,
+     "e7f02597a0b80263ce7707ffcc520cd7cda3b89f5580fd1b7d5df215585b1158"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_026_fan_chopper_ota/materials/circuit.spice": [
+     1603,
+     "3ad24015a858b686138732e0b7d6de9905a67ad66ae7658ed4691ea43cdc1f47"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_026_fan_chopper_ota/materials/ngspice.spiceinit": [
+     389,
+     "bf0845680f74cd16e4b19651175142a719c3080e27bd84ac501f59171afab8e8"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_026_fan_chopper_ota/materials/testbench.spice": [
+     1999,
+     "b1d5cb0367382cf561131e06c2b217e9a91b32684bc9509bbd7a6ebb42b2c91e"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_026_fan_chopper_ota/problem.md": [
+     13500,
+     "2581632b8750cf2c21dc9ea4e0a951cf0428cd8485be573ee0e3d6d97688e4cd"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_027_fan_rrl_ota/case.toml": [
+     27281,
+     "c298dc0392a7821ac2d7d5aafb9850d5d0cdd1fed5ca71a757258c267d40b647"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_027_fan_rrl_ota/materials/circuit.cdl": [
+     1120,
+     "4bf3794124ddb9251f09ad02d608e6f4b15a5a4e57260a94676911b5904a9ddb"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_027_fan_rrl_ota/materials/circuit.spice": [
+     1120,
+     "246776344765a23cf7fd75de424a955089146fdc0569c26f63a85573c98eb2d0"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_027_fan_rrl_ota/materials/ngspice.spiceinit": [
+     385,
+     "7612786367c48ceab994b7d172eb9df791219c26cfcabe23ccacf5209cd5bd57"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_027_fan_rrl_ota/materials/testbench.spice": [
+     1921,
+     "1942581a01fefbde8ea2c5f53eb7bb1184814f9f6e6aa85954cace0b2bc2181a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_027_fan_rrl_ota/problem.md": [
+     13607,
+     "b2c86b776ec40a96adc28d39f387655804ceb8f13316d3ec9cafa52ddf8fedf8"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_029_two_stage_miller_comp/case.toml": [
+     17428,
+     "ffae4cdf702286969870c946286ba891b6a9b9b2c20395868b72adb104fe612a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_029_two_stage_miller_comp/materials/ac.spice": [
+     1332,
+     "3f317035de9a6d81fd41593f17828a4c860e8cddfcd8f5b7d3ee78fa975494e9"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_029_two_stage_miller_comp/materials/circuit.cdl": [
+     966,
+     "c8709463f9bc4f0c0d858b246823449bf36470ad5e9fe9e067f3557936ef02cd"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_029_two_stage_miller_comp/materials/circuit.spice": [
+     968,
+     "dedb95f8c4d70f2c600d80e317b53865954206f4de82e363e261016445947fee"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_029_two_stage_miller_comp/materials/ngspice.spiceinit": [
+     436,
+     "f481bffc817235f5e61f99fe6bc5c9eeeee9087821f63cb7bbb2591e708cd88e"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_029_two_stage_miller_comp/materials/testbench.spice": [
+     1692,
+     "9830791d6e155fb24767e2be07ffd0e21eefd446a5145a4360cf0784d57d7c46"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_029_two_stage_miller_comp/problem.md": [
+     13973,
+     "5e8c3be0c7fa0d59f62624c8c6559d044726022dc1d2af457e835c96267a5dff"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_034_fan_chopper_cmfb/case.toml": [
+     39631,
+     "d328ca96247d002c7d2a62fd8c0858bc1c79f2c8d51c2a94b774fef3e43c085d"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_034_fan_chopper_cmfb/materials/ac.spice": [
+     2026,
+     "1736398f413762ed95f591bc91ab8acc55c245376cc41aa840f9a0178510324f"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_034_fan_chopper_cmfb/materials/circuit.cdl": [
+     3461,
+     "dcbb83aa8b8f5e038343c1bc8a52e4882169995747e809442136379ba0f33896"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_034_fan_chopper_cmfb/materials/circuit.spice": [
+     3470,
+     "c85b096e1dc61f51e9458d8534ae95db7a144ca0ccea8018d37e42612ee4758f"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_034_fan_chopper_cmfb/materials/ngspice.spiceinit": [
+     431,
+     "afb922110f250c01cd7ecbb7b106a8aefe0775d921a4bdb9b144be4eed6fd2f3"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_034_fan_chopper_cmfb/materials/testbench.spice": [
+     21678,
+     "53b7fd97e1fce73ec5827052a6a33416a10b9920d7046da23c5a45814ed67d4a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_034_fan_chopper_cmfb/problem.md": [
+     19496,
+     "e1a22f504ace95f2b92dc007fd5b263599bca1910c96ca1bfab48ae295732df4"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_035_fan_chopper_cmfb_dual/case.toml": [
+     39969,
+     "e2ccae130587962b3630a80c078d8c99b9baca450d9c16a3f2d2a77eb92cf7e1"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_035_fan_chopper_cmfb_dual/materials/ac.spice": [
+     2100,
+     "412511ca23585e19e5dd371b13aae4c24bc93bd6e468886ee2648bfc2c35ed81"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_035_fan_chopper_cmfb_dual/materials/circuit.cdl": [
+     36770,
+     "49c446a5ec68bdad0a70299c813709ca45fb59a4a99330d217c8d29e74a06af3"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_035_fan_chopper_cmfb_dual/materials/circuit.spice": [
+     36773,
+     "3881bd55697e62dc5d608ff25e2ba5c4421f85735d7f206d853ee1ecc7496a8d"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_035_fan_chopper_cmfb_dual/materials/ngspice.spiceinit": [
+     436,
+     "11c1b720a3970c44115888c65182ab4c47783fca8aea4f1baa4af1711008cc20"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_035_fan_chopper_cmfb_dual/materials/testbench.spice": [
+     21758,
+     "d44740562add873b61fe5eaea67d3d9278e0e63b8cf1f35c61262200842d43b6"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/amp_035_fan_chopper_cmfb_dual/problem.md": [
+     19447,
+     "3367e3fcc4906a4dc7f08c772c7d47205349a60fd6e1c4816645c4681b2d1500"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/buf_001_super_follower/case.toml": [
+     21967,
+     "88f47cbf09940b7d388a7921fc030fa45a9e10ca53efd54d7a5915fef9d794ae"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/buf_001_super_follower/materials/circuit.cdl": [
+     820,
+     "2f617c485f1bd1d94d47a1fc21c6c1e815fb9f4a4278ee93c2a1eb80b80a4404"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/buf_001_super_follower/materials/circuit.spice": [
+     820,
+     "22bf73ad16559aea6b4482e36e4df035bcaec1c52f195d55c10dc26d97c6a8cd"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/buf_001_super_follower/materials/ngspice.spiceinit": [
+     388,
+     "52b51eef47e47f13717980c488f80a2e743dd28abc068d217242a293f2d8eaf7"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/buf_001_super_follower/materials/testbench.spice": [
+     1348,
+     "01b7ad7974c48a26567dc775d05c2db30e66d007227a32005cb905906a0fb41f"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/buf_001_super_follower/problem.md": [
+     12690,
+     "dc575432af20e518ef6d2b7b2e472c181e37384a6552d40bd7f1942f09d8a625"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/cmfb_002_5t_pmos_input/case.toml": [
+     33552,
+     "42f1e6e014c24888c31f466fedac9aed65450e6a082894e94a5114b9b1a95f0c"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/cmfb_002_5t_pmos_input/materials/circuit.cdl": [
+     1059,
+     "e2c671312003fc7e6f8e86f593c3e04db6016f676dfa064a275c95fba54b641e"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/cmfb_002_5t_pmos_input/materials/circuit.spice": [
+     1059,
+     "d540d6438c1abb58618a36e9dd6422b6246afd7a74131ee5d0f6a07cae141cc0"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/cmfb_002_5t_pmos_input/materials/ngspice.spiceinit": [
+     429,
+     "64684bce9a519ac402591d88deb4c9dbd6f7572e02014992dd18dc2cb1338add"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/cmfb_002_5t_pmos_input/materials/testbench.spice": [
+     1857,
+     "713b8af7eb91ced63acb01b10267bedc66c3f1d8f2827a3e98084948c18d948b"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/cmfb_002_5t_pmos_input/problem.md": [
+     13991,
+     "86810aeaffcece3f6db181cb7fc809c68cbf4ed5ff60b79f068fbe45ac0cc9c8"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/cmfb_004_output_switched_cap/case.toml": [
+     22424,
+     "5c7cd316726ed0e8e118a0a66a1ba0801dbc3f119a990cf6a577e3e2b5e6ebe5"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/cmfb_004_output_switched_cap/materials/circuit.cdl": [
+     1675,
+     "3a3ca59eef1a93dd54f0e78087fccb7e250f354833ec52950e1b0f425daef481"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/cmfb_004_output_switched_cap/materials/circuit.spice": [
+     1675,
+     "30effeca3d0300192851a604f3302b78a994c351bade58c076d73ad0d211c1ea"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/cmfb_004_output_switched_cap/materials/ngspice.spiceinit": [
+     394,
+     "6fd51808927f09ac66a2bc816cb1f9a6131c369e9a4b04c21b504a70c3576f8e"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/cmfb_004_output_switched_cap/materials/testbench.spice": [
+     2396,
+     "637c51fd5621aa12bf5bac72c0dbeebdbd97a39447508d87e7d8f375ffab302c"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/cmfb_004_output_switched_cap/problem.md": [
+     11144,
+     "7ab8c1bb1aafda9d029ae28721fdd13d3e5c6ea02da3e2aad408083318ac3a0e"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/case.toml": [
+     19052,
+     "4ebf851b43fd9da96c8468312c39c9a41bb2c1443b9dbd2c7c5e9b11b1f6dcdf"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/circuit.cdl": [
+     1567,
+     "310d1f67d5d237cfc88525f26568c5bcf45680bb2e8141982600669ee81a2ead"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/circuit.spice": [
+     1409,
+     "54e5da9d47efea6a63e92298f62b20b24f4c6654b21f48fcadf88bf1dfdeda3a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/ngspice.spiceinit": [
+     309,
+     "7b362405210ac1c328927af05b6e84f876a075f008b55dd68d513b1209319b4b"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/provenance.json": [
+     5916,
+     "5e63639ea4f3741a3fe802b45ceef5e8401d93e4396d3d13028d779cd03cbd06"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/testbench.spice": [
+     2794,
+     "55a8c9dfe3ef9ea19426b35540ccedfe835804d59177295b24f656ec606b6072"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/upstream/abstract/params.yaml": [
+     1295,
+     "8172c026e922770e079f2d62b5e1709341b314883c374c574acdd19706547574"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/upstream/circuit.yaml": [
+     2721,
+     "92420c12fbb461938459797fbb2159033798e13827a72f218596818f01ca034b"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/upstream/datasheet.yaml": [
+     7019,
+     "19a5ac43dc5041b8e54d50a5b3e8cfad30a5681d24f6fa3eed39a22692a25cc7"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/upstream/pdk/ihp-sg13g2/corners.yaml": [
+     488,
+     "a7a7c751cfdb5184dd86da6e1106deb97c5c1dcc40e52d2722de236519aa960e"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/upstream/pdk/ihp-sg13g2/layout-001-inductorless-cascode/layout.yaml": [
+     10743,
+     "1b0222cd7ff6621ce990a1727de43df38b8ba1c8dee41d40323e3da92f54e4f3"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/upstream/pdk/ihp-sg13g2/layout-001-inductorless-cascode/out/dut_pam4_lvs.spice": [
+     1507,
+     "956e007f757835e994777a1e30e55a2b1df678831e8da41bc86c16a40e9f06e4"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/upstream/pdk/ihp-sg13g2/layout-001-inductorless-cascode/out/dut_pam4_sim.spice": [
+     1409,
+     "54e5da9d47efea6a63e92298f62b20b24f4c6654b21f48fcadf88bf1dfdeda3a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/upstream/pdk/ihp-sg13g2/netlist.spice": [
+     1204,
+     "cd2e2440b0856783ab28b66525fb626374fcfea5fdefe07deacd3522633435ce"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/upstream/pdk/ihp-sg13g2/sizing.yaml": [
+     2954,
+     "ea29506686940e2c8442eabe3137bb732f6c6b69e7422b232688cff57be796ea"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/upstream/testbenches/.spiceinit": [
+     414,
+     "7bc18341ee5c7854a263b671fa9273bf42ca2d66580c90f91ea0bda2d043216a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/upstream/testbenches/dut.spice": [
+     1789,
+     "803c7bd8d6affb39b1f98518d3c39c8973738386195d8f78600b5f28c00747fa"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/upstream/testbenches/tb_bias.spice": [
+     1486,
+     "19079d7ffe444119fe9ad8d805fc2db336e5b8c5a181772616075a52ecdfbbce"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/upstream/testbenches/tb_gain_lsb.spice": [
+     1155,
+     "ad03e54695165725b0817a4b0b8736ff57c1d99e8a72e40ff8053dbedabddf36"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/upstream/testbenches/tb_gain_msb.spice": [
+     1255,
+     "c8cef8fd20c48a410bd7519bee1cbeef5468cad36b74777f91a75c7ca48ede1c"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/upstream/testbenches/tb_s11.spice": [
+     1248,
+     "7bb6a74b89b65b925be4b44bffa9a4df07038d3b26939cb7036fa472aef12ffb"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/upstream/testbenches/tb_s22.spice": [
+     1297,
+     "78169d798a27efa6847bb7db38204f7cba31e215b341db8b5f5a5696d3a8c6e6"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/materials/upstream/testbenches/tb_swing.spice": [
+     1773,
+     "8bf9f563b72ce67a98505d19c2793cf42d04bb677f27959fc83cc2a0cd5ed56e"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/drv_001_pam4_sige_dac/problem.md": [
+     13657,
+     "af17c4a5ae711f5d27462e59c7950d50b3facfc70af8acf69597a751bcb819d3"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ia_002_fan_chopper_simple/case.toml": [
+     22376,
+     "a01197f127c3a3bcac2eb7681074bafa4f2e0fc2a5dd80e161a79574de8f3aaa"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ia_002_fan_chopper_simple/materials/circuit.cdl": [
+     7502,
+     "6849882e48941049efe869b0bb83e337b62e1f76d3d6d22a14038931fa7cdaa7"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ia_002_fan_chopper_simple/materials/circuit.spice": [
+     7508,
+     "ff13c9849022e5fe1e2c7516e757e74f06c8945954ad49fb784755ed01e5e640"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ia_002_fan_chopper_simple/materials/ngspice.spiceinit": [
+     432,
+     "eead42c145fcaa1570fd0f7607ee1658fe78a0f1b226db9d4a0198449fe0644c"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ia_002_fan_chopper_simple/materials/testbench.spice": [
+     4243,
+     "7c7b3e282ada822a7d87552e96248624fd602187240ced57b548dd0ad272ef80"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ia_002_fan_chopper_simple/problem.md": [
+     15606,
+     "08aa6edc8213067927af88b41d0d4cc872da39a242f209898a00c8ce38f4496d"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ia_003_fan_chopper_pf/case.toml": [
+     22956,
+     "b4cefe83707df7e391602e210083d85b92cb68559d5c20163d51b4bf9e6229ec"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ia_003_fan_chopper_pf/materials/circuit.cdl": [
+     8138,
+     "2b15a77345aceac980332a2c9cab0e148238b01d04ddc633de4f178426b4e78c"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ia_003_fan_chopper_pf/materials/circuit.spice": [
+     8146,
+     "7e08f86e67a58d704856b173025db645022c117f187a6697ff3d082cc32e3db7"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ia_003_fan_chopper_pf/materials/ngspice.spiceinit": [
+     428,
+     "287f999c0522085d7b62a965ee83eabdd8b8b2b85566e49592c36287ed2bd65d"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ia_003_fan_chopper_pf/materials/testbench.spice": [
+     4635,
+     "778f3eddd82a0829495c94a56e4a0d48adca09b2e7969829f8033cbc91242d04"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ia_003_fan_chopper_pf/problem.md": [
+     15860,
+     "684bd93f6b27f91c2a1e5e55f19bc436d287e4659a6ce2eb8b2cdc2baec500b2"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ia_006_fan_chopper_cmfb/case.toml": [
+     42483,
+     "4000d3d2bebb206476a3144014e42aa3d8cf6262065b173cc2b6b24fea90c455"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ia_006_fan_chopper_cmfb/materials/circuit.cdl": [
+     9302,
+     "e5049836e133e951c36c34dd5eed0fe1c2492f1671930153c97cf4ccae786f1d"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ia_006_fan_chopper_cmfb/materials/circuit.spice": [
+     9302,
+     "0bcfd15c384f9f2a804e139cf1b9da63ae8915d6cc857b8001cc07c85630968c"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ia_006_fan_chopper_cmfb/materials/cm_disturbance.spice": [
+     4086,
+     "295c571a95fd08302ffdf52471f652113fe27911ae9aa39ff5b4fbe376cd9b78"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ia_006_fan_chopper_cmfb/materials/ngspice.spiceinit": [
+     430,
+     "041c1f829b8fb34d8de1218441297a97f9d4465817c12857d26e2fa4136804dd"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ia_006_fan_chopper_cmfb/materials/testbench.spice": [
+     3957,
+     "fab7e5093d129e451f3d1f3203860b3884b42e0d5fb09aa464b3d49e85edecfd"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ia_006_fan_chopper_cmfb/problem.md": [
+     19700,
+     "71668f335b0e52428d896a4f3e214142bebf3094d90dba946592ed6f391770e8"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_001_analoggym_basic/case.toml": [
+     68881,
+     "231bfc3d7a45ff5ce3dd1969e74e024d720cdd35ccd37b9722a3e741abace1d6"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_001_analoggym_basic/materials/circuit.cdl": [
+     2348,
+     "46bc249c1f72b4d0162bcef20f66deea9b729be29d63babe3c2f53cb47320796"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_001_analoggym_basic/materials/circuit.spice": [
+     2350,
+     "2458df821525c8dd286f3642ef9ecfc7fdbcea679fe5b3c850ac2b8ba78b238f"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_001_analoggym_basic/materials/ngspice.spiceinit": [
+     371,
+     "8cb13d5c9e048813e68cb3f2971dc9db0633e497f36a35be450dad94185ca11a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_001_analoggym_basic/materials/startup.spice": [
+     937,
+     "aa70d7d0598b0440d74931d76518cf55acae9241833aa7692bfa77d09de6761d"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_001_analoggym_basic/materials/sweeps.spice": [
+     1205,
+     "d222de54ff3743322617628cf4f21675a38ee63043ee845c255c709fe20955ab"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_001_analoggym_basic/materials/testbench.spice": [
+     3055,
+     "f7a1e178ce2bdfc55a194b29f6ef34ede9df9330b966b4d5236d3273d276270e"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_001_analoggym_basic/problem.md": [
+     20495,
+     "70bf1b6228d4533315484c0a58f8460ede45f7499210611129d4045ac7465e79"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_008_fer_mirror_ota/case.toml": [
+     88925,
+     "e146d3c6628e26adf2e75321b0f9fc5e195b8c9bfabb500f722a40cf129b263f"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_008_fer_mirror_ota/materials/circuit.cdl": [
+     2932,
+     "810d7fc0b63340bbd097f338e2a5c7fed29aaa5a51370abe30fc28b80297e1db"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_008_fer_mirror_ota/materials/circuit.spice": [
+     2932,
+     "67f9c975c8755cd714b85ac3975e2951cb731addcfd3caf8baa3640235afeb99"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_008_fer_mirror_ota/materials/fast.spice": [
+     900,
+     "19a534910443f4fdebc71130c309d510c22ce80e03a17b4fccade01d9ce5465f"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_008_fer_mirror_ota/materials/ngspice.spiceinit": [
+     371,
+     "8cb13d5c9e048813e68cb3f2971dc9db0633e497f36a35be450dad94185ca11a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_008_fer_mirror_ota/materials/psrr.spice": [
+     784,
+     "fafeed362ed7060883e4900e29433ba90ccf45c6a29c0b77316045803093eb70"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_008_fer_mirror_ota/materials/startup.spice": [
+     908,
+     "c45b11e62e4f587496f0b280fd9b7b623371a021bef6bb2f6eb4f795127f129a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_008_fer_mirror_ota/materials/sweeps.spice": [
+     1144,
+     "edbcd5a9a41617351ff255002ab3fad040614ddd1f4d7d8710c422aaa030f663"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_008_fer_mirror_ota/materials/testbench.spice": [
+     2513,
+     "ab48ff03c75420371cfbd2ed534417b4f4c664f22e5331dee65a5ad598474157"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_008_fer_mirror_ota/materials/upstream_load_step.spice": [
+     1268,
+     "72dc5023d1187864914022cd41e54313a8a72a0dca273556d5e7977c2c917b30"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_008_fer_mirror_ota/materials/upstream_psrr.spice": [
+     1100,
+     "a81ee2217eeaa654964ae53a18f6187f3fe831fc36b14c20c2866ea8601beaf6"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_008_fer_mirror_ota/problem.md": [
+     22663,
+     "465d1c8f62ddda4ce20403f3f75b5f347cbacf80bc4f478a2267223076da082a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_009_fer_5t_pass/case.toml": [
+     58113,
+     "dbd4c10b28860a39833343dc1cf2836bb2d370b5105f0d8a37553f940f02555e"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_009_fer_5t_pass/materials/circuit.cdl": [
+     2017,
+     "1788fa17f1811dd7e6596e6edc5c2edde837c878b590084fd239855c89ba50a4"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_009_fer_5t_pass/materials/circuit.spice": [
+     2017,
+     "d92b6fe6a5f22380be4b7663ffcaaef72f5a0c76e79177a57801c24554157a54"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_009_fer_5t_pass/materials/ngspice.spiceinit": [
+     371,
+     "8cb13d5c9e048813e68cb3f2971dc9db0633e497f36a35be450dad94185ca11a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_009_fer_5t_pass/materials/startup.spice": [
+     902,
+     "0e92bcbeba0c8e7ba39bcd5ba0ed0061fda2ad6439a9847e11b74cc8c825b132"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_009_fer_5t_pass/materials/sweeps.spice": [
+     1053,
+     "1eca6b13dc3c9c0bea2e27060c11dfb192cb7fc8d8e5d3ed4c41ec7978783c01"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_009_fer_5t_pass/materials/testbench.spice": [
+     1571,
+     "2f5773c21c686c495a1d8aa1e0c5bca1f9412065ad4093fa5ce6d7600708a25c"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/ldo_009_fer_5t_pass/problem.md": [
+     17494,
+     "c15a70079c1b425852b6a70067ef5323e06f9f2febcee928fd58b1e8f9cd4ae2"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/smp_001_nmos_th/case.toml": [
+     93054,
+     "98d1aab044a7fb4a5e0b7dbdce0c615b38245bffb376a5f53c78336ab40480b1"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/smp_001_nmos_th/materials/circuit.cdl": [
+     412,
+     "846cb6797fae4bca4b793d23239e778299f46ec0b3342e44d2a014ca5d6b3802"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/smp_001_nmos_th/materials/circuit.spice": [
+     412,
+     "b88ed0b1d826360f9471c1f7d3e55d4b0d758905af675e5148e7f30b9f13e648"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/smp_001_nmos_th/materials/ngspice.spiceinit": [
+     371,
+     "8cb13d5c9e048813e68cb3f2971dc9db0633e497f36a35be450dad94185ca11a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/smp_001_nmos_th/materials/testbench.spice": [
+     1844,
+     "253df689e8283642887f50f1aed1a112d925c74db89f0d39cef500a626a076f0"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/smp_001_nmos_th/problem.md": [
+     15715,
+     "3c252bd96391fccfac75612daf4352e5e14bc8719de7cb71eb34c85b183a2560"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/sw_001_transmission_gate_pair/case.toml": [
+     49436,
+     "90edc7ef6f938b0cc0e6b7e0fe9427df1e069e2b4f8daba2f8aacd1ad2965747"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/sw_001_transmission_gate_pair/materials/circuit.cdl": [
+     370,
+     "876abf23efe2510080ab3e623bc794339d8920bf8a7d30a476b80cdad91e027a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/sw_001_transmission_gate_pair/materials/circuit.spice": [
+     370,
+     "c5a3d9b82ed9eeb42d2c231cf9e39da2e761143253f8cd752b121d1d64da03e4"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/sw_001_transmission_gate_pair/materials/forward.spice": [
+     1602,
+     "d8ea737f5eb6ecf9db58db71c05a6dc11b214eaa01dec971b3526a9f55647d4c"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/sw_001_transmission_gate_pair/materials/ngspice.spiceinit": [
+     330,
+     "69ebdc2a33da6eb4418923b72b122bf1eb98a3c766a50effb27a0d83bfd2a0a6"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/sw_001_transmission_gate_pair/materials/reverse.spice": [
+     1602,
+     "6ddd7fbfd989ab09a10c4127ca4746a6b93f33e5469bb63375bf39c904ecafe2"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/sw_001_transmission_gate_pair/materials/testbench.spice": [
+     981,
+     "864061d38ce90c87d8f9d9dd0025a54bc4f7f2932a45828b1c5bb20f4c6d4c0c"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/sw_001_transmission_gate_pair/problem.md": [
+     14733,
+     "7178bccd6b511df0337f1bbf889c4297c97fe1334f05dea746622067d3118157"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/sw_002_chopper_diff/case.toml": [
+     27382,
+     "1d6d6daca4f608f227696097f4f3eb7294c37a2f95ce5ccf667ef4784a3b6a5a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/sw_002_chopper_diff/materials/circuit.cdl": [
+     855,
+     "e0b1c58cdd6e35af46612beae826db9d950ca0e83ddb0297ee224699fd9c3c7a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/sw_002_chopper_diff/materials/circuit.spice": [
+     855,
+     "d3d5b57dbbdf26ff26fd6ed6ab2db414bfbe43c847b48847b66218d6177a1e09"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/sw_002_chopper_diff/materials/ngspice.spiceinit": [
+     330,
+     "69ebdc2a33da6eb4418923b72b122bf1eb98a3c766a50effb27a0d83bfd2a0a6"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/sw_002_chopper_diff/materials/testbench.spice": [
+     1908,
+     "56552f53a6c413353809e94a6e7eb1da810ededa26403501cfa0a3bac29cb67d"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/sw_002_chopper_diff/problem.md": [
+     13189,
+     "d521230563e6f5892e496315dd0e2567edb29ce6d6db9c086aff33880ee2a26d"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/sw_003_binary_capbank/case.toml": [
+     39702,
+     "19a4e8e69d93f93c166857a6ded6ec5be314c5c7700a89b137cc6b4445cc66f4"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/sw_003_binary_capbank/materials/circuit.cdl": [
+     1515,
+     "dec8a6b73b1345482fdf6cf69f3065c000b7cf50ddebe04ee1738603f0b24c77"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/sw_003_binary_capbank/materials/circuit.spice": [
+     1515,
+     "0385c1b450e49529f85643ca78e130f0f969b0694f186b5c18588e2a1179400d"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/sw_003_binary_capbank/materials/ngspice.spiceinit": [
+     330,
+     "69ebdc2a33da6eb4418923b72b122bf1eb98a3c766a50effb27a0d83bfd2a0a6"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/sw_003_binary_capbank/materials/testbench.spice": [
+     1469,
+     "0d3129c813ea890f885d3c4333da4313af3a0cd7e92e1f04b7c2ab8fed69b8ad"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/sw_003_binary_capbank/materials/transition.spice": [
+     1197,
+     "78b48b82937ed5e28306b52c1a2c960d513b81c4daf76f4f6972573adf234f7c"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/sw_003_binary_capbank/problem.md": [
+     15088,
+     "5cf053852cc0c11186d50cdd03aac3687957f0c33205592415c33daf0d06aaae"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/trm_001_vcr/case.toml": [
+     51681,
+     "08111d670d71c1f94cb29426c685bca1ad74ff37f04f0c47c4ced85974551e31"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/trm_001_vcr/materials/circuit.cdl": [
+     788,
+     "ed94062ae8c8856ffe51593d5134a9926c266e6620767f13d491a21ad288136a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/trm_001_vcr/materials/circuit.spice": [
+     788,
+     "50783e7f3277c5a395028e57b2754bae806f316b1af65da289e30fe04401e57c"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/trm_001_vcr/materials/ngspice.spiceinit": [
+     371,
+     "8cb13d5c9e048813e68cb3f2971dc9db0633e497f36a35be450dad94185ca11a"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/trm_001_vcr/materials/testbench.spice": [
+     1669,
+     "ad571b8394e5dae6fb5f992cd00c8864bd01881b71f7f90d2a8c54d3edfb6567"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/trm_001_vcr/problem.md": [
+     14245,
+     "9874e7c082b5f61bae09d9d054ea985d25a22f953bc43a523673ae5e8975c135"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/vref_001_vgs/case.toml": [
+     66532,
+     "14783d5bce35ac88d882f4e869611cfe0b1b75a2a0a226645728607aec2a8b3b"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/vref_001_vgs/materials/circuit.cdl": [
+     386,
+     "4352aeb85c2a7bfb00181738a742d0ccbd5033b422393bafa6a82bd84c1e84b9"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/vref_001_vgs/materials/circuit.spice": [
+     467,
+     "adf8fa7eabe990285cd2e7317bd93a5e7c749bc47881e92fdadb45ec5896fe26"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/vref_001_vgs/materials/ngspice.spiceinit": [
+     218,
+     "90ff0d71f5032b6c022cb8a6214c0d059d31c7e2dca497228e00182390e61d84"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/vref_001_vgs/materials/testbench.spice": [
+     1931,
+     "6b030a347f17808327f462bc90d6f2564f8d0953f7dd96c02da9e82b3fa9ad92"
+    ],
+    "tasks/ihp-sg13g2/analog-db/cases/vref_001_vgs/problem.md": [
+     15756,
+     "3077e9bd4c6235c1c5b83636c42d1d872423a798340fac643376f8900241674e"
+    ],
+    "tasks/ihp-sg13g2/pdk.toml": [
+     45412,
+     "1fb1fbbb8b52e9d240308e24b43563185f5ee27f76567d8114f86988d89de1f3"
+    ],
+    "tasks/sky130A/OpenFASOC/LICENSE": [
+     11357,
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ],
+    "tasks/sky130A/OpenFASOC/NOTICE": [
+     253,
+     "274e13ad9458d0418773bacdfe05d6d45e4905da7c930cae0a376b7a33d8ed26"
+    ],
+    "tasks/sky130A/OpenFASOC/cases/current_mirror/case.toml": [
+     14139,
+     "1c4fcb7e8d35554e42d1ddfb7586709b599010d70a610925864370c68170d3cd"
+    ],
+    "tasks/sky130A/OpenFASOC/cases/current_mirror/materials/circuit.spice": [
+     282,
+     "d4466dab26872619dd7ef0f5e9848ad2af1d517836be300a7f49a531d5047c42"
+    ],
+    "tasks/sky130A/OpenFASOC/cases/current_mirror/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/sky130A/OpenFASOC/cases/current_mirror/materials/testbench.spice": [
+     510,
+     "c5e080b3530fd83b2614533b7087c311de558edc8f84c041a36503ec87d60cfd"
+    ],
+    "tasks/sky130A/OpenFASOC/cases/current_mirror/problem.md": [
+     8941,
+     "2aa2c31d021e41ea63a4dfb4aa9b94e5c3178b96ea0d3560fd7728d2d7abfa8f"
+    ],
+    "tasks/sky130A/OpenFASOC/cases/two_stage_opamp/case.toml": [
+     16387,
+     "850fc015e9f95ac5143207640ef46cf94a6680c67c5b62e0206c6d4ceba8e2d3"
+    ],
+    "tasks/sky130A/OpenFASOC/cases/two_stage_opamp/materials/circuit.spice": [
+     1741,
+     "f49f855271aef32cc4b890fd261f376a632d2d389b936a73f944de8d50503b89"
+    ],
+    "tasks/sky130A/OpenFASOC/cases/two_stage_opamp/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/sky130A/OpenFASOC/cases/two_stage_opamp/materials/testbench.spice": [
+     949,
+     "ad5131d4c3c67af1c85ccd9df95ac5e2e30bad50fc837b447fe5c96f85d8fe49"
+    ],
+    "tasks/sky130A/OpenFASOC/cases/two_stage_opamp/problem.md": [
+     8721,
+     "3fd148f68a4c54028d448082e18a89e0cc2b33d3549ae9147d11362dcb3afe0c"
+    ],
+    "tasks/sky130A/pdk.toml": [
+     5863,
+     "8fdd94c1914f1335123ea06e0014aee00f1384d5ceaa055cccf3373320e3096d"
+    ],
+    "tasks/sky130A/sky130_ef_ip__ccomp3v/LICENSE": [
+     11357,
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ],
+    "tasks/sky130A/sky130_ef_ip__ccomp3v/NOTICE": [
+     289,
+     "4fa7879a6fd41071e7f7917a13568fb1e34979e1464bece17b9d2a50c5a61153"
+    ],
+    "tasks/sky130A/sky130_ef_ip__ccomp3v/cases/ccomp3v/case.toml": [
+     16991,
+     "84f65a49c127f0ce3b6b57952bcf62b4ddfbd64c5cdebda2cf6a0ce30f893853"
+    ],
+    "tasks/sky130A/sky130_ef_ip__ccomp3v/cases/ccomp3v/materials/circuit.spice": [
+     14299,
+     "7fd17ed297a1e263a2169ee7965be2d7dcb5adfb9efc97ec1d62a17f9d9d59c5"
+    ],
+    "tasks/sky130A/sky130_ef_ip__ccomp3v/cases/ccomp3v/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/sky130A/sky130_ef_ip__ccomp3v/cases/ccomp3v/materials/testbench.spice": [
+     1441,
+     "0fb81b583a8cf6197eff435498498e872ae041e3dc9b09a99dad7fc4b1fb45cb"
+    ],
+    "tasks/sky130A/sky130_ef_ip__ccomp3v/cases/ccomp3v/problem.md": [
+     9146,
+     "a4883e97df285991c8e7e01d61a313a31e0cde56a0249c8378ada0c4726eb742"
+    ],
+    "tasks/sky130A/sky130_ef_ip__opamp/LICENSE": [
+     11357,
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ],
+    "tasks/sky130A/sky130_ef_ip__opamp/NOTICE": [
+     246,
+     "f4ff343814afa59fa99383dca7ea70ba3e5e64edd3eb0a2e67c2dc803bec8400"
+    ],
+    "tasks/sky130A/sky130_ef_ip__opamp/cases/opamp/case.toml": [
+     26212,
+     "a200350eed1920b8ec2d4a2d7d11caf1cbf438a4c3d1d5fc098b1f954d881779"
+    ],
+    "tasks/sky130A/sky130_ef_ip__opamp/cases/opamp/materials/circuit.spice": [
+     6273,
+     "12b9a110d6e630c1d51f61891154997f19672dce63c6d65883c740d4ae67882a"
+    ],
+    "tasks/sky130A/sky130_ef_ip__opamp/cases/opamp/materials/dynamics.spice": [
+     997,
+     "841b554a5ce1a0a6c2c697bb18cc57ed23775e2cba4e886e1bc08ca1df33c6fd"
+    ],
+    "tasks/sky130A/sky130_ef_ip__opamp/cases/opamp/materials/ngspice.spiceinit": [
+     88,
+     "c5a15fed06d2e19bfc89afc71ba7171bf5978cbbc2fca79a8963b8d43c1973bd"
+    ],
+    "tasks/sky130A/sky130_ef_ip__opamp/cases/opamp/materials/testbench.spice": [
+     866,
+     "91c3d81b090411f035022bcf3049f2e73173a26924146db5b292f39ed571a989"
+    ],
+    "tasks/sky130A/sky130_ef_ip__opamp/cases/opamp/problem.md": [
+     7783,
+     "c28b57d4b118cd0b0b28441eebec5733eb53d4e44a45b434d2aa341b3a39089f"
+    ],
+    "tasks/sky130A/sky130_ef_ip__rdac3v_8bit/LICENSE": [
+     11357,
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ],
+    "tasks/sky130A/sky130_ef_ip__rdac3v_8bit/NOTICE": [
+     370,
+     "ee75cb98c412df3b716dc5c2809967e0a8363abcfaa1843108d6307dfb54f078"
+    ],
+    "tasks/sky130A/sky130_ef_ip__rdac3v_8bit/cases/rdac3v_8bit/case.toml": [
+     21513,
+     "d83b636052b47c113e474cac5326a2f5d83dc04caffabf755f79b58a9282f29b"
+    ],
+    "tasks/sky130A/sky130_ef_ip__rdac3v_8bit/cases/rdac3v_8bit/materials/circuit.spice": [
+     19031,
+     "1b3ee3925d5039310ed0b43b71db844f42f701245c81f6b90094a60e1b6d03e5"
+    ],
+    "tasks/sky130A/sky130_ef_ip__rdac3v_8bit/cases/rdac3v_8bit/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/sky130A/sky130_ef_ip__rdac3v_8bit/cases/rdac3v_8bit/materials/testbench_dc.spice": [
+     2277,
+     "3632880c36571ee02ee09f3f49ba5cccb4f1d0e258085ca8c0a23e993ecd104e"
+    ],
+    "tasks/sky130A/sky130_ef_ip__rdac3v_8bit/cases/rdac3v_8bit/materials/testbench_transient.spice": [
+     1643,
+     "2c093fadbe790533797442b62b5f9401b265d5a7068d44a7bfd1fb403b1c438e"
+    ],
+    "tasks/sky130A/sky130_ef_ip__rdac3v_8bit/cases/rdac3v_8bit/problem.md": [
+     10773,
+     "0aeb320fa0e913f8a7dfe92020f8da96173f625a23fb08ae6228a574b4053159"
+    ],
+    "tasks/sky130A/sky130_ef_ip__samplehold/LICENSE": [
+     11357,
+     "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    ],
+    "tasks/sky130A/sky130_ef_ip__samplehold/NOTICE": [
+     209,
+     "b046a311a33e45d722e31317dd6604e8744991bd82b2f566729d7277398a632b"
+    ],
+    "tasks/sky130A/sky130_ef_ip__samplehold/cases/samplehold/case.toml": [
+     13868,
+     "b4c84eadb1d8e3656fa44eda56a3aeb1b9fe9d3448acbe9dd553183e6136411a"
+    ],
+    "tasks/sky130A/sky130_ef_ip__samplehold/cases/samplehold/materials/circuit.spice": [
+     11699,
+     "a21526db3ce690a5ba08ef84f7af7a3679523c79024654357708880e0801f8cb"
+    ],
+    "tasks/sky130A/sky130_ef_ip__samplehold/cases/samplehold/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/sky130A/sky130_ef_ip__samplehold/cases/samplehold/materials/testbench.spice": [
+     1218,
+     "63a378b91187cc51639ba4f95edb111f514fe2933d9e40fa2b954c4559a6ff59"
+    ],
+    "tasks/sky130A/sky130_ef_ip__samplehold/cases/samplehold/problem.md": [
+     9500,
+     "7dbf24a7b9b9f8bf80139987e641bfa17cd6693f01d265f852fd1db79a441f8a"
+    ],
+    "tasks/sky130A/sky130_ef_ip__simple_por/LICENSE": [
+     11358,
+     "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    ],
+    "tasks/sky130A/sky130_ef_ip__simple_por/NOTICE": [
+     242,
+     "cff79f1ddc6177878e5273992c69435a08e72d6f9b5ea55209ebd62ddc1e351b"
+    ],
+    "tasks/sky130A/sky130_ef_ip__simple_por/cases/simple_por/case.toml": [
+     17688,
+     "04f6a700ac5c9189ba9ce46e80025be5dfdd21ae81910f4d597acc33f6218ba0"
+    ],
+    "tasks/sky130A/sky130_ef_ip__simple_por/cases/simple_por/materials/circuit.spice": [
+     7381,
+     "f90ab6095d6c49a8009519251c598c9ed91da9a69c08b0b55f6ed0bf14780bda"
+    ],
+    "tasks/sky130A/sky130_ef_ip__simple_por/cases/simple_por/materials/ngspice.spiceinit": [
+     77,
+     "b6f64e3d8212d75c099e8571264bc5ee242d1418ebbb227992496b8ebfcb5426"
+    ],
+    "tasks/sky130A/sky130_ef_ip__simple_por/cases/simple_por/materials/testbench.spice": [
+     900,
+     "0af1905d073054a0a0714b809988db4c5f1f52f29b9a41b6345eea28c5986def"
+    ],
+    "tasks/sky130A/sky130_ef_ip__simple_por/cases/simple_por/problem.md": [
+     9947,
+     "5c52c8fba58522429a6c10b391e43a326d79a1b4ebc2b62d0bc326d664aba125"
+    ]
+   }
+  },
+  "midata": {
+   "revision": "627d2d344240a39ea2520b6c7aa090718c248ded",
+   "url": "https://huggingface.co/datasets/zhiman-ai/Micius-Flash-Bench/resolve/627d2d344240a39ea2520b6c7aa090718c248ded/semiconductor_agent/",
+   "files": {
+    "archives/SHA256SUMS": [
+     280,
+     "39d7d6a21a4054b4c06a3cbf6feebd5ab42876910b18aa33bcd6470a14d5835b"
+    ],
+    "manifest.json": [
+     165,
+     "74e669778b9603582746fa34513fb2b723aa36a1e5f49a1a70993b2356007905"
+    ],
+    "tasks.jsonl": [
+     49572,
+     "c2c632102446a43d06b7696eba17d6b840a9731c7e2c5cba6191ec594c9ff2d3"
+    ],
+    "archives/environments.tar.zst.part-000": [
+     6623793291,
+     "9d793fb877e39ab60b2cab8578ec37e520be323396233e808f25f1ec06272a43"
+    ],
+    "archives/runtimes.tar.zst.part-000": [
+     21474836480,
+     "f72e46e91f279bfeb311544d7cf87ffb10b0b14a548806d720672775bb4eca78"
+    ],
+    "archives/runtimes.tar.zst.part-001": [
+     13388374218,
+     "2a24600ffb4be1a7d8cd5c318dd0614b76e3626c021f30430138949acbb80866"
+    ]
+   }
+  },
+  "board": {
+   "revision": "719f93cdf9b9b2a86eff3c30a26b95333a4a88ee",
+   "url": "https://raw.githubusercontent.com/siliconbench/siliconbench.github.io/719f93cdf9b9b2a86eff3c30a26b95333a4a88ee/data/v1.0/",
+   "files": {
+    "tasks.json": [
+     32461,
+     "3ea3099338779a566c487790d39b80c59c353f07798306434b075500c02c9bca"
+    ],
+    "leaderboard.json": [
+     8363,
+     "e0d0798490a46032ac8d3b0d89488432e53d13238a8368e952b3ec8efd9e7593"
+    ]
+   }
+  }
+ }
+}

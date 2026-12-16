@@ -1,0 +1,49 @@
+{
+  "instructions": "Four independent, full small repositories. For each issue submit an object mapping at least two changed existing Python filenames to full replacement text. No new files. Python 3.13 standard library only. Return a single JSON object keyed by warehouse,calendar,registry,stream.",
+  "tasks": {
+    "warehouse": {
+      "issue": "Field report: quantities on the stock ledger occasionally disagree between file import, dashboard and shipment export. Duplicate transmissions are being charged twice. Repair end to end. A CSV line is event ID, SKU, signed integer units. Normalize surrounding spaces and SKU to uppercase everywhere. IDs are case-sensitive after trimming. At each public ledger-consuming interface keep only the first occurrence of each ID even when it is redelivered with a different payload. Preserve order and zero-net SKUs. Movement history must contain the accepted events exactly once. The dashboard is a mapping SKU -> units. Export as sorted SKU,units lines, no header or trailing newline. Direct calls with legacy lists (rows of [id,sku,int], not yet normalized or deduplicated) remain supported. Empty input is valid. Preserve all public signatures and data formats.",
+      "tree": {
+        "billing.py": "def charge(n,price):\n    return max(n,0)*price\n",
+        "ledger.py": "def balances(rows):\n    d = {}\n    for key, sku, n in rows:\n        d[sku] = d.get(sku,0)+n\n    return d\n",
+        "readers.py": "def ingest(text):\n    rows = []\n    for line in text.splitlines():\n        k, sku, units = line.split(',')\n        rows.append([k.strip(),sku.strip(),int(units)])\n    return rows\n",
+        "shipping.py": "def dump(rows):\n    return '\\n'.join(f'{s},{n}' for _,s,n in rows)\n",
+        "theme.py": "def foreground():\n    return 'cyan'\n",
+        "ui.py": "from readers import ingest\nfrom ledger import balances\nfrom shipping import dump\ndef view(csv):\n    rows = ingest(csv)\n    return {'history':rows, 'dashboard':balances(rows), 'export':dump(rows)}\n"
+      }
+    },
+    "calendar": {
+      "issue": "Implement a new maintenance-window mode for a slot booking service. In addition to existing 'begin:end' half-open reservations now accept '!begin:end' closures. Inputs are integer minutes within 0..1440, begin < end. The parse operation must keep pairs for reservations, represent closures as tuples (begin,end,'closed'). Every public slot-query interface, including direct calls on parsed tuples, returns only free STARTS that are multiples of step from zero, whose full length fits within [0,limit), never intersecting either type. Duplicates, nested and unsorted intervals are valid. Count only reservations in the public report's existing count field and add a 'closures' count (lines, before union). The new key must also appear with zero. Preserve previous defaults and field names. Ignore blank lines.",
+      "tree": {
+        "client.py": "from report import summary\ndef first(text,**options):\n    starts=summary(text,**options)['starts']\n    return starts[0] if starts else None\n",
+        "codec.py": "def parse(s):\n    return [tuple(map(int, line.split(':'))) for line in s.splitlines() if line.strip()]\n",
+        "names.py": "DAYS='MTWTFSS'\n",
+        "report.py": "from codec import parse\nfrom slots import available\ndef summary(text,**opts):\n    w = parse(text)\n    return {'count':len(w),'starts':available(w,**opts)}\n",
+        "slots.py": "def available(windows,limit=60,step=10,length=10):\n    return [i for i in range(0,limit,step) if not any(a<=i<b for a,b in windows)]\n",
+        "styles.py": "DEFAULT_EXPIRE=45\n"
+      }
+    },
+    "registry": {
+      "issue": "Fix rollout of pre-release builds and restore the CLI and direct API contract. A valid release is exactly three ASCII decimal integers separated by dots, each without leading zeros unless zero; optionally '-rc.N' where N follows the same integer rule. Every other string must be ignored by list-taking operations, and rejected by valid(). For every supported direct operation and CLI list, deduplicate exact strings and sort DESCENDING, comparing major/minor/patch numerically then final ahead of its RCs, larger RC first. New stable=True option on select and show excludes RCs before applying limit (None means unlimited, nonnegative integer otherwise). Preserve show output as space-separated and preserve prior positional limit argument. latest now accepts stable=False too and returns None if none qualify. No external packages.",
+      "tree": {
+        "api.py": "from rollout import latest\ndef choose(tags):\n    return latest(tags)\n",
+        "check.py": "def valid(s):\n    return len(s.split('.'))==3\n",
+        "console.py": "from rollout import select\ndef show(tags,limit=None):\n    return ' '.join(select(tags,limit))\n",
+        "paths.py": "CACHE='registry.v1'\n",
+        "policy.py": "def experimental(user):\n    return user=='developer'\n",
+        "rollout.py": "from check import valid\ndef select(tags,limit=None):\n    return sorted([x for x in tags if valid(x)], reverse=True)[:limit]\ndef latest(tags):\n    return select(tags)[0]\n"
+      }
+    },
+    "stream": {
+      "issue": "Add explicit delete events and out-of-order handling to our replicated preference store. Input is a list of JSON lines containing a string key, nonnegative integer revision rev, and either value (any JSON including null/false) or delete:true. Keep the raw event objects, including tombstones, unchanged. At each key, the largest revision wins. At equal revision deletion beats writes; among writes last arrival wins. The persisted checkpoint mapping key->winning event must retain tombstones across all boundaries, including direct calls with two successive batches. Only the client snapshot mapping key->value omits tombstones. Existing mapping arguments must never be mutated. Keep API names and defaults. Empty inputs are valid.",
+      "tree": {
+        "audit.py": "def tag(event):\n    return event['rev']\n",
+        "health.py": "def alive():\n    return True\n",
+        "runner.py": "from transport import receive\nfrom state import merge\nfrom views import render\ndef replay(batches):\n    cache={}\n    for lines in batches:\n        cache=merge(cache,receive(lines))\n    return render(cache)\n",
+        "state.py": "def merge(base, events):\n    for e in events:\n        base[e['key']]=e\n    return base\n",
+        "transport.py": "import json\ndef receive(lines):\n    return [j for j in map(json.loads,lines) if j.get('value')]\n",
+        "views.py": "def render(base):\n    return {k:v['value'] for k,v in base.items()}\n"
+      }
+    }
+  }
+}

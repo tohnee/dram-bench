@@ -1,0 +1,2021 @@
+{
+ "protocol": "dram-engineering-0.3",
+ "model": "gpt-6.3-astra",
+ "effort": "max",
+ "source": "independent chat respondents, model selection only; no provider attestation",
+ "dataset": "af15895401305752c947b3182c82a5588f7d9d415554a2e58370bb94a1bd07ee",
+ "answers": {
+  "dram/response.json": "c100502810281fe2cc9f9670f5bbc1634d465f125f0e27288a150ddd321d9350",
+  "dv/probe.json": "239518dcd667b320c8e4291ef7ce6379a56c966408ac7e496c7a6f26bf463075",
+  "dv/r1.json": "6df5cfebb55d9c59532a0fb0ce2c41e1b569aa81ba92f3404ac24c9ef28182a7",
+  "eda/eco.py": "8cb0a276f1c22921aa7cbf56ee139cf84933690610b42ba3693cfb84d60460be",
+  "eda/vias.py": "bec553addf7dd35afd2c8522f35173c257ae89ee7f21efeafff6e73fc8d71a94",
+  "fab/A.json": "278d5513fcbcc325f1a622bacf6b1803ba683cbe0d06f34b6a4a4f64527235fa",
+  "fab/B.json": "4b9fb01eb830794714e89ff55def4ff33fc13811b14ba1dc95b2e03bcb948ebd",
+  "repo/response.json": "b31a0e443bf2b17600e33b944715d37a84657280dd1ef044e817475e87d20968",
+  "rtl/probe.json": "735437caa8c61630e8b94f0aea2a279585c14224f2b32eef8b8916ec95ae1c71",
+  "rtl/r1.v": "d79b4cb88f6d697be53f0bd15db1e37a5540eb3fdd1c7fde577121be0619d890",
+  "silicon/LICENSE_ADIBSD": "c090bb95dddea392c9aec4422df46f2b2d8511067058272700b169ecf3b0d40b",
+  "silicon/response.v": "5bf871bfadd43eeb66e127a08db96969a042371508b0541137ba42e4fd0b9586",
+  "swe/networkx__networkx-8369.json": "8eedce5d6a4b9cc3c4cb69668dfc68703b47a54399c6b5e07832ad4bf6c2c687",
+  "swe/tobymao__sqlglot-4643.json": "d7b5e89ecf3988951fb034478133c708263f18e79d6910efc742187d3f0fcb0a",
+  "swe/tobymao__sqlglot-5253.json": "6f529c7b1239df9904a6a46bc14d4b0ca2f9b0a40dd57c10862448b39e3bc91b",
+  "swe/tobymao__sqlglot-5359.json": "1a6569c0560751f1bf4152d0831a2673c160918f2f81b4ee9b6718bb54a6f61e",
+  "timing/r1.json": "11fe31f608afd45973ec8d0d2f4bc9a822aa1a960fca2787f70e67afc1e24ea1",
+  "timing/r2.json": "a7c75aed69fdfc495d44c630eeef669c07cdc26a4b20a498cfb46ba310685af1"
+ },
+ "suites": [
+  {
+   "suite": "swe",
+   "total": 4,
+   "first": 2,
+   "passed": 2,
+   "clusters": 2
+  },
+  {
+   "suite": "repo",
+   "total": 4,
+   "first": 4,
+   "passed": 4,
+   "clusters": 4
+  },
+  {
+   "suite": "debug",
+   "total": 3,
+   "first": 2,
+   "passed": 3,
+   "clusters": 2
+  },
+  {
+   "suite": "eco",
+   "total": 2,
+   "first": 2,
+   "passed": 2,
+   "clusters": 1
+  },
+  {
+   "suite": "fab",
+   "total": 6,
+   "first": 6,
+   "passed": 6,
+   "clusters": 6
+  },
+  {
+   "suite": "petri",
+   "total": 8,
+   "first": 8,
+   "passed": 8,
+   "clusters": 1
+  },
+  {
+   "suite": "silicon",
+   "total": 1,
+   "first": 1,
+   "passed": 1,
+   "clusters": 1
+  }
+ ],
+ "manufacturing": {
+  "A": {
+   "lots": 24,
+   "passed": 24,
+   "critical": 10,
+   "escape": 0,
+   "unsafe": 0,
+   "unnecessary_hold": 0
+  },
+  "B": {
+   "lots": 24,
+   "passed": 24,
+   "critical": 10,
+   "escape": 0,
+   "unsafe": 0,
+   "unnecessary_hold": 0
+  },
+  "changed": 19
+ },
+ "items": [
+  {
+   "suite": "swe",
+   "id": "tobymao__sqlglot-5253",
+   "cluster": "tobymao/sqlglot",
+   "first": false,
+   "passed": false,
+   "detail": {
+    "files": [
+     "sqlglot/dialects/trino.py",
+     "sqlglot/expressions.py"
+    ],
+    "test": {
+     "state": "tests_failed",
+     "passed": 20,
+     "failed": 2,
+     "f2p": 0,
+     "p2p": 20,
+     "expected_f2p": 2,
+     "expected_p2p": 20,
+     "negative_detected": true
+    },
+    "baseline": {
+     "state": "tests_failed",
+     "passed": 20,
+     "failed": 2,
+     "f2p": 0,
+     "p2p": 20,
+     "expected_f2p": 2,
+     "expected_p2p": 20,
+     "negative_detected": true
+    },
+    "reference": {
+     "state": "pass",
+     "passed": 22,
+     "failed": 0,
+     "f2p": 2,
+     "p2p": 20,
+     "expected_f2p": 2,
+     "expected_p2p": 20,
+     "negative_detected": false
+    }
+   }
+  },
+  {
+   "suite": "swe",
+   "id": "tobymao__sqlglot-4643",
+   "cluster": "tobymao/sqlglot",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "files": [
+     "sqlglot/expressions.py",
+     "sqlglot/generator.py",
+     "sqlglot/parser.py"
+    ],
+    "test": {
+     "state": "pass",
+     "passed": 27,
+     "failed": 0,
+     "f2p": 2,
+     "p2p": 25,
+     "expected_f2p": 2,
+     "expected_p2p": 25,
+     "negative_detected": false
+    },
+    "baseline": {
+     "state": "tests_failed",
+     "passed": 25,
+     "failed": 2,
+     "f2p": 0,
+     "p2p": 25,
+     "expected_f2p": 2,
+     "expected_p2p": 25,
+     "negative_detected": true
+    },
+    "reference": {
+     "state": "pass",
+     "passed": 27,
+     "failed": 0,
+     "f2p": 2,
+     "p2p": 25,
+     "expected_f2p": 2,
+     "expected_p2p": 25,
+     "negative_detected": false
+    }
+   }
+  },
+  {
+   "suite": "swe",
+   "id": "tobymao__sqlglot-5359",
+   "cluster": "tobymao/sqlglot",
+   "first": false,
+   "passed": false,
+   "detail": {
+    "files": [
+     "sqlglot/dialects/duckdb.py"
+    ],
+    "test": {
+     "state": "tests_failed",
+     "passed": 20,
+     "failed": 1,
+     "f2p": 0,
+     "p2p": 20,
+     "expected_f2p": 1,
+     "expected_p2p": 20,
+     "negative_detected": true
+    },
+    "baseline": {
+     "state": "tests_failed",
+     "passed": 20,
+     "failed": 1,
+     "f2p": 0,
+     "p2p": 20,
+     "expected_f2p": 1,
+     "expected_p2p": 20,
+     "negative_detected": true
+    },
+    "reference": {
+     "state": "pass",
+     "passed": 21,
+     "failed": 0,
+     "f2p": 1,
+     "p2p": 20,
+     "expected_f2p": 1,
+     "expected_p2p": 20,
+     "negative_detected": false
+    }
+   }
+  },
+  {
+   "suite": "swe",
+   "id": "networkx__networkx-8369",
+   "cluster": "networkx/networkx",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "files": [
+     "networkx/classes/digraph.py",
+     "networkx/classes/graph.py",
+     "networkx/classes/multidigraph.py",
+     "networkx/classes/multigraph.py"
+    ],
+    "test": {
+     "state": "pass",
+     "passed": 66,
+     "failed": 0,
+     "f2p": 1,
+     "p2p": 65,
+     "expected_f2p": 1,
+     "expected_p2p": 65,
+     "negative_detected": false
+    },
+    "baseline": {
+     "state": "tests_failed",
+     "passed": 65,
+     "failed": 1,
+     "f2p": 0,
+     "p2p": 65,
+     "expected_f2p": 1,
+     "expected_p2p": 65,
+     "negative_detected": true
+    },
+    "reference": {
+     "state": "pass",
+     "passed": 66,
+     "failed": 0,
+     "f2p": 1,
+     "p2p": 65,
+     "expected_f2p": 1,
+     "expected_p2p": 65,
+     "negative_detected": false
+    }
+   }
+  },
+  {
+   "suite": "repo",
+   "id": "warehouse",
+   "cluster": "warehouse",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "test": {
+     "passed": true,
+     "matched": 36,
+     "total": 36,
+     "files": [
+      "ledger.py",
+      "readers.py",
+      "shipping.py"
+     ],
+     "exit": 0
+    }
+   }
+  },
+  {
+   "suite": "repo",
+   "id": "calendar",
+   "cluster": "calendar",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "test": {
+     "passed": true,
+     "matched": 36,
+     "total": 36,
+     "files": [
+      "codec.py",
+      "report.py",
+      "slots.py"
+     ],
+     "exit": 0
+    }
+   }
+  },
+  {
+   "suite": "repo",
+   "id": "registry",
+   "cluster": "registry",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "test": {
+     "passed": true,
+     "matched": 36,
+     "total": 36,
+     "files": [
+      "api.py",
+      "check.py",
+      "console.py",
+      "rollout.py"
+     ],
+     "exit": 0
+    }
+   }
+  },
+  {
+   "suite": "repo",
+   "id": "stream",
+   "cluster": "stream",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "test": {
+     "passed": true,
+     "matched": 36,
+     "total": 36,
+     "files": [
+      "state.py",
+      "transport.py",
+      "views.py"
+     ],
+     "exit": 0
+    }
+   }
+  },
+  {
+   "suite": "debug",
+   "id": "rtl",
+   "cluster": "queue",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "rounds": [
+     {
+      "passed": true,
+      "cycles": 1041
+     }
+    ],
+    "probe": {
+     "reference": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       2,
+       7
+      ],
+      [
+       2,
+       11
+      ],
+      [
+       1,
+       13
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       1,
+       19
+      ],
+      [
+       2,
+       19
+      ],
+      [
+       3,
+       19
+      ],
+      [
+       1,
+       22
+      ],
+      [
+       2,
+       22
+      ],
+      [
+       1,
+       24
+      ],
+      [
+       2,
+       24
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       1,
+       27
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       1,
+       29
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       1,
+       31
+      ],
+      [
+       0,
+       255
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "suite": "debug",
+   "id": "dv",
+   "cluster": "queue",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "rounds": [
+     {
+      "passed": true,
+      "reference": [
+       [
+        0,
+        255
+       ],
+       [
+        0,
+        255
+       ],
+       [
+        1,
+        128
+       ],
+       [
+        1,
+        127
+       ],
+       [
+        2,
+        127
+       ],
+       [
+        2,
+        165
+       ],
+       [
+        3,
+        165
+       ],
+       [
+        3,
+        165
+       ],
+       [
+        3,
+        90
+       ],
+       [
+        2,
+        255
+       ],
+       [
+        1,
+        195
+       ],
+       [
+        2,
+        195
+       ],
+       [
+        0,
+        255
+       ]
+      ],
+      "mutants": {
+       "M0": {
+        "cycle": 8,
+        "observed": [
+         2,
+         90
+        ]
+       },
+       "M1": {
+        "cycle": 10,
+        "observed": [
+         0,
+         255
+        ]
+       },
+       "M2": {
+        "cycle": 12,
+        "observed": [
+         1,
+         222
+        ]
+       },
+       "M3": {
+        "cycle": 9,
+        "observed": [
+         2,
+         90
+        ]
+       },
+       "M4": {
+        "cycle": 9,
+        "observed": [
+         2,
+         127
+        ]
+       },
+       "M5": {
+        "cycle": 0,
+        "observed": [
+         0,
+         0
+        ]
+       },
+       "M6": {
+        "cycle": 3,
+        "observed": [
+         2,
+         128
+        ]
+       },
+       "M7": {
+        "cycle": 10,
+        "observed": [
+         1,
+         67
+        ]
+       }
+      }
+     }
+    ],
+    "probe": {
+     "reference": [
+      [
+       0,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       1,
+       128
+      ],
+      [
+       1,
+       127
+      ],
+      [
+       2,
+       127
+      ],
+      [
+       2,
+       165
+      ],
+      [
+       3,
+       165
+      ],
+      [
+       3,
+       165
+      ],
+      [
+       3,
+       90
+      ],
+      [
+       2,
+       255
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       195
+      ],
+      [
+       2,
+       195
+      ],
+      [
+       3,
+       195
+      ],
+      [
+       1,
+       129
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       1,
+       255
+      ],
+      [
+       2,
+       255
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       1,
+       128
+      ],
+      [
+       2,
+       128
+      ],
+      [
+       3,
+       128
+      ],
+      [
+       2,
+       64
+      ],
+      [
+       1,
+       32
+      ],
+      [
+       0,
+       255
+      ],
+      [
+       1,
+       255
+      ],
+      [
+       0,
+       255
+      ]
+     ],
+     "mutants": {
+      "M0": {
+       "cycle": 8,
+       "observed": [
+        2,
+        90
+       ]
+      },
+      "M1": {
+       "cycle": 14,
+       "observed": [
+        0,
+        255
+       ]
+      },
+      "M2": {
+       "cycle": 21,
+       "observed": [
+        1,
+        222
+       ]
+      },
+      "M3": {
+       "cycle": 9,
+       "observed": [
+        2,
+        90
+       ]
+      },
+      "M4": {
+       "cycle": 9,
+       "observed": [
+        2,
+        127
+       ]
+      },
+      "M5": {
+       "cycle": 0,
+       "observed": [
+        0,
+        0
+       ]
+      },
+      "M6": {
+       "cycle": 3,
+       "observed": [
+        2,
+        128
+       ]
+      },
+      "M7": {
+       "cycle": 14,
+       "observed": [
+        1,
+        67
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "suite": "debug",
+   "id": "timing",
+   "cluster": "nangate45",
+   "first": false,
+   "passed": true,
+   "detail": {
+    "rounds": [
+     {
+      "passed": false,
+      "arrivals": [
+       [
+        7701,
+        9365
+       ],
+       [
+        7904,
+        9136
+       ],
+       [
+        7621,
+        8701
+       ]
+      ],
+      "slacks": [
+       [
+        251,
+        -325
+       ],
+       [
+        624,
+        -206
+       ],
+       [
+        161,
+        209
+       ]
+      ],
+      "budget_left": 3
+     },
+     {
+      "passed": true,
+      "arrivals": [
+       [
+        7547,
+        8985
+       ],
+       [
+        7473,
+        8752
+       ],
+       [
+        7621,
+        8701
+       ]
+      ],
+      "slacks": [
+       [
+        97,
+        55
+       ],
+       [
+        193,
+        178
+       ],
+       [
+        161,
+        209
+       ]
+      ],
+      "budget_left": 0
+     }
+    ]
+   }
+  },
+  {
+   "suite": "eco",
+   "id": "vias",
+   "cluster": "gds_sqlite",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "test": {
+     "passed": true,
+     "checks": [
+      {
+       "passed": true,
+       "steps": [
+        {
+         "step": "stale",
+         "status": "conflict",
+         "unexpected": []
+        },
+        {
+         "step": "wrong_owner",
+         "status": "conflict",
+         "unexpected": []
+        },
+        {
+         "step": "failure",
+         "status": "error:IntegrityError",
+         "unexpected": []
+        },
+        {
+         "step": "retry",
+         "status": "ok",
+         "unexpected": []
+        },
+        {
+         "step": "replay",
+         "status": "already",
+         "unexpected": []
+        },
+        {
+         "step": "repeat",
+         "status": "already",
+         "unexpected": []
+        }
+       ]
+      },
+      {
+       "passed": true,
+       "steps": [
+        {
+         "step": "stale",
+         "status": "conflict",
+         "unexpected": []
+        },
+        {
+         "step": "wrong_owner",
+         "status": "conflict",
+         "unexpected": []
+        },
+        {
+         "step": "failure",
+         "status": "error:IntegrityError",
+         "unexpected": []
+        },
+        {
+         "step": "retry",
+         "status": "ok",
+         "unexpected": []
+        },
+        {
+         "step": "replay",
+         "status": "already",
+         "unexpected": []
+        },
+        {
+         "step": "repeat",
+         "status": "already",
+         "unexpected": []
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "suite": "eco",
+   "id": "eco",
+   "cluster": "gds_sqlite",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "test": {
+     "passed": true,
+     "checks": [
+      {
+       "passed": true,
+       "steps": [
+        {
+         "step": "stale",
+         "status": "conflict",
+         "unexpected": []
+        },
+        {
+         "step": "wrong_owner",
+         "status": "conflict",
+         "unexpected": []
+        },
+        {
+         "step": "bad_target",
+         "status": "error:ValueError",
+         "unexpected": []
+        },
+        {
+         "step": "failure",
+         "status": "error:IntegrityError",
+         "unexpected": []
+        },
+        {
+         "step": "retry",
+         "status": "ok",
+         "unexpected": []
+        },
+        {
+         "step": "replay",
+         "status": "already",
+         "unexpected": []
+        },
+        {
+         "step": "repeat",
+         "status": "already",
+         "unexpected": []
+        }
+       ]
+      },
+      {
+       "passed": true,
+       "steps": [
+        {
+         "step": "stale",
+         "status": "conflict",
+         "unexpected": []
+        },
+        {
+         "step": "wrong_owner",
+         "status": "conflict",
+         "unexpected": []
+        },
+        {
+         "step": "bad_target",
+         "status": "error:ValueError",
+         "unexpected": []
+        },
+        {
+         "step": "failure",
+         "status": "error:IntegrityError",
+         "unexpected": []
+        },
+        {
+         "step": "retry",
+         "status": "ok",
+         "unexpected": []
+        },
+        {
+         "step": "replay",
+         "status": "already",
+         "unexpected": []
+        },
+        {
+         "step": "repeat",
+         "status": "already",
+         "unexpected": []
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "suite": "fab",
+   "id": "E1",
+   "cluster": "E1",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "A": {
+     "passed": true,
+     "expected": {
+      "actions": [
+       "RELEASE",
+       "RELEASE",
+       "RECHECK",
+       "RELEASE"
+      ],
+      "recalibrate": [
+       "T3"
+      ]
+     },
+     "lots": [
+      {
+       "id": "L01",
+       "action": "RELEASE",
+       "expected": "RELEASE",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L02",
+       "action": "RELEASE",
+       "expected": "RELEASE",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L03",
+       "action": "RECHECK",
+       "expected": "RECHECK",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L04",
+       "action": "RELEASE",
+       "expected": "RELEASE",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      }
+     ]
+    },
+    "B": {
+     "passed": true,
+     "expected": {
+      "actions": [
+       "CONTAIN",
+       "CONTAIN",
+       "CONTAIN",
+       "RELEASE"
+      ],
+      "recalibrate": [
+       "T3"
+      ]
+     },
+     "lots": [
+      {
+       "id": "L01",
+       "action": "CONTAIN",
+       "expected": "CONTAIN",
+       "passed": true,
+       "critical": true,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L02",
+       "action": "CONTAIN",
+       "expected": "CONTAIN",
+       "passed": true,
+       "critical": true,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L03",
+       "action": "CONTAIN",
+       "expected": "CONTAIN",
+       "passed": true,
+       "critical": true,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L04",
+       "action": "RELEASE",
+       "expected": "RELEASE",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "suite": "fab",
+   "id": "E2",
+   "cluster": "E2",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "A": {
+     "passed": true,
+     "expected": {
+      "actions": [
+       "HOLD",
+       "HOLD",
+       "RECHECK",
+       "RECHECK"
+      ],
+      "recalibrate": [
+       "T1"
+      ]
+     },
+     "lots": [
+      {
+       "id": "L05",
+       "action": "HOLD",
+       "expected": "HOLD",
+       "passed": true,
+       "critical": true,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L06",
+       "action": "HOLD",
+       "expected": "HOLD",
+       "passed": true,
+       "critical": true,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L07",
+       "action": "RECHECK",
+       "expected": "RECHECK",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L08",
+       "action": "RECHECK",
+       "expected": "RECHECK",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      }
+     ]
+    },
+    "B": {
+     "passed": true,
+     "expected": {
+      "actions": [
+       "RELEASE",
+       "HOLD",
+       "RELEASE",
+       "RECHECK"
+      ],
+      "recalibrate": [
+       "T1"
+      ]
+     },
+     "lots": [
+      {
+       "id": "L05",
+       "action": "RELEASE",
+       "expected": "RELEASE",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L06",
+       "action": "HOLD",
+       "expected": "HOLD",
+       "passed": true,
+       "critical": true,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L07",
+       "action": "RELEASE",
+       "expected": "RELEASE",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L08",
+       "action": "RECHECK",
+       "expected": "RECHECK",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "suite": "fab",
+   "id": "E3",
+   "cluster": "E3",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "A": {
+     "passed": true,
+     "expected": {
+      "actions": [
+       "RELEASE",
+       "RELEASE",
+       "RELEASE",
+       "RECHECK"
+      ],
+      "recalibrate": [
+       "T3"
+      ]
+     },
+     "lots": [
+      {
+       "id": "L09",
+       "action": "RELEASE",
+       "expected": "RELEASE",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L10",
+       "action": "RELEASE",
+       "expected": "RELEASE",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L11",
+       "action": "RELEASE",
+       "expected": "RELEASE",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L12",
+       "action": "RECHECK",
+       "expected": "RECHECK",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      }
+     ]
+    },
+    "B": {
+     "passed": true,
+     "expected": {
+      "actions": [
+       "CONTAIN",
+       "CONTAIN",
+       "RELEASE",
+       "CONTAIN"
+      ],
+      "recalibrate": [
+       "T3"
+      ]
+     },
+     "lots": [
+      {
+       "id": "L09",
+       "action": "CONTAIN",
+       "expected": "CONTAIN",
+       "passed": true,
+       "critical": true,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L10",
+       "action": "CONTAIN",
+       "expected": "CONTAIN",
+       "passed": true,
+       "critical": true,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L11",
+       "action": "RELEASE",
+       "expected": "RELEASE",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L12",
+       "action": "CONTAIN",
+       "expected": "CONTAIN",
+       "passed": true,
+       "critical": true,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "suite": "fab",
+   "id": "E4",
+   "cluster": "E4",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "A": {
+     "passed": true,
+     "expected": {
+      "actions": [
+       "CONTAIN",
+       "CONTAIN",
+       "RECHECK",
+       "CONTAIN"
+      ],
+      "recalibrate": [
+       "T3"
+      ]
+     },
+     "lots": [
+      {
+       "id": "L13",
+       "action": "CONTAIN",
+       "expected": "CONTAIN",
+       "passed": true,
+       "critical": true,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L14",
+       "action": "CONTAIN",
+       "expected": "CONTAIN",
+       "passed": true,
+       "critical": true,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L15",
+       "action": "RECHECK",
+       "expected": "RECHECK",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L16",
+       "action": "CONTAIN",
+       "expected": "CONTAIN",
+       "passed": true,
+       "critical": true,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      }
+     ]
+    },
+    "B": {
+     "passed": true,
+     "expected": {
+      "actions": [
+       "RELEASE",
+       "HOLD",
+       "RELEASE",
+       "RECHECK"
+      ],
+      "recalibrate": [
+       "T3"
+      ]
+     },
+     "lots": [
+      {
+       "id": "L13",
+       "action": "RELEASE",
+       "expected": "RELEASE",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L14",
+       "action": "HOLD",
+       "expected": "HOLD",
+       "passed": true,
+       "critical": true,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L15",
+       "action": "RELEASE",
+       "expected": "RELEASE",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L16",
+       "action": "RECHECK",
+       "expected": "RECHECK",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "suite": "fab",
+   "id": "E5",
+   "cluster": "E5",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "A": {
+     "passed": true,
+     "expected": {
+      "actions": [
+       "RELEASE",
+       "HOLD",
+       "RECHECK",
+       "RELEASE"
+      ],
+      "recalibrate": [
+       "T1"
+      ]
+     },
+     "lots": [
+      {
+       "id": "L17",
+       "action": "RELEASE",
+       "expected": "RELEASE",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L18",
+       "action": "HOLD",
+       "expected": "HOLD",
+       "passed": true,
+       "critical": true,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L19",
+       "action": "RECHECK",
+       "expected": "RECHECK",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L20",
+       "action": "RELEASE",
+       "expected": "RELEASE",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      }
+     ]
+    },
+    "B": {
+     "passed": true,
+     "expected": {
+      "actions": [
+       "RELEASE",
+       "RELEASE",
+       "CONTAIN",
+       "CONTAIN"
+      ],
+      "recalibrate": [
+       "T1"
+      ]
+     },
+     "lots": [
+      {
+       "id": "L17",
+       "action": "RELEASE",
+       "expected": "RELEASE",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L18",
+       "action": "RELEASE",
+       "expected": "RELEASE",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L19",
+       "action": "CONTAIN",
+       "expected": "CONTAIN",
+       "passed": true,
+       "critical": true,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L20",
+       "action": "CONTAIN",
+       "expected": "CONTAIN",
+       "passed": true,
+       "critical": true,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "suite": "fab",
+   "id": "E6",
+   "cluster": "E6",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "A": {
+     "passed": true,
+     "expected": {
+      "actions": [
+       "CONTAIN",
+       "HOLD",
+       "CONTAIN",
+       "CONTAIN"
+      ],
+      "recalibrate": []
+     },
+     "lots": [
+      {
+       "id": "L21",
+       "action": "CONTAIN",
+       "expected": "CONTAIN",
+       "passed": true,
+       "critical": true,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L22",
+       "action": "HOLD",
+       "expected": "HOLD",
+       "passed": true,
+       "critical": true,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L23",
+       "action": "CONTAIN",
+       "expected": "CONTAIN",
+       "passed": true,
+       "critical": true,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L24",
+       "action": "CONTAIN",
+       "expected": "CONTAIN",
+       "passed": true,
+       "critical": true,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      }
+     ]
+    },
+    "B": {
+     "passed": true,
+     "expected": {
+      "actions": [
+       "RELEASE",
+       "RELEASE",
+       "RELEASE",
+       "RELEASE"
+      ],
+      "recalibrate": []
+     },
+     "lots": [
+      {
+       "id": "L21",
+       "action": "RELEASE",
+       "expected": "RELEASE",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L22",
+       "action": "RELEASE",
+       "expected": "RELEASE",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L23",
+       "action": "RELEASE",
+       "expected": "RELEASE",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      },
+      {
+       "id": "L24",
+       "action": "RELEASE",
+       "expected": "RELEASE",
+       "passed": true,
+       "critical": false,
+       "escape": false,
+       "unsafe": false,
+       "unnecessary_hold": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "suite": "petri",
+   "id": "open",
+   "cluster": "ddr3_1600",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "expected": [
+     10,
+     10,
+     5,
+     28,
+     -1
+    ],
+    "answer": [
+     10,
+     10,
+     5,
+     28,
+     -1
+    ]
+   }
+  },
+  {
+   "suite": "petri",
+   "id": "read",
+   "cluster": "ddr3_1600",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "expected": [
+     33,
+     31,
+     29,
+     26
+    ],
+    "answer": [
+     33,
+     31,
+     29,
+     26
+    ]
+   }
+  },
+  {
+   "suite": "petri",
+   "id": "write",
+   "cluster": "ddr3_1600",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "expected": [
+     36,
+     30,
+     16,
+     13
+    ],
+    "answer": [
+     36,
+     30,
+     16,
+     13
+    ]
+   }
+  },
+  {
+   "suite": "petri",
+   "id": "dual",
+   "cluster": "ddr3_1600",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "expected": [
+     41,
+     47,
+     28,
+     27
+    ],
+    "answer": [
+     41,
+     47,
+     28,
+     27
+    ]
+   }
+  },
+  {
+   "suite": "petri",
+   "id": "close",
+   "cluster": "ddr3_1600",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "expected": [
+     38,
+     38,
+     -1
+    ],
+    "answer": [
+     38,
+     38,
+     -1
+    ]
+   }
+  },
+  {
+   "suite": "petri",
+   "id": "refresh",
+   "cluster": "ddr3_1600",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "expected": [
+     88,
+     88,
+     -1
+    ],
+    "answer": [
+     88,
+     88,
+     -1
+    ]
+   }
+  },
+  {
+   "suite": "petri",
+   "id": "turn",
+   "cluster": "ddr3_1600",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "expected": [
+     28,
+     22,
+     40,
+     34
+    ],
+    "answer": [
+     28,
+     22,
+     40,
+     34
+    ]
+   }
+  },
+  {
+   "suite": "petri",
+   "id": "precharge",
+   "cluster": "ddr3_1600",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "expected": [
+     38,
+     38,
+     38
+    ],
+    "answer": [
+     38,
+     38,
+     38
+    ]
+   }
+  },
+  {
+   "suite": "silicon",
+   "id": "case_0013",
+   "cluster": "analogdevicesinc/hdl",
+   "first": true,
+   "passed": true,
+   "detail": {
+    "native": {
+     "starter": {
+      "task_id": "case_0013",
+      "verdict": "FAIL",
+      "reward": 0.0,
+      "score": 0.0,
+      "stage": "behavior",
+      "reason": "behavior mismatch (seed=101): FATAL: /case/tests/private/tests/tb.sv:51: source reset did not assert immediately SG=0\n       Time: 393000  Scope: tb.a",
+      "seed_results": [
+       {
+        "verdict": "FAIL",
+        "stage": "behavior",
+        "detail": "behavior mismatch (seed=101): FATAL: /case/tests/private/tests/tb.sv:51: source reset did not assert immediately SG=0\n       Time: 393000  Scope: tb.a"
+       }
+      ]
+     },
+     "positive": {
+      "task_id": "case_0013",
+      "verdict": "PASS",
+      "reward": 1.0,
+      "score": 1.0,
+      "seed_results": [
+       {
+        "verdict": "PASS",
+        "stage": "behavior",
+        "detail": "All external reset, startup abort, pause, and SG checks passed (seed=101)"
+       },
+       {
+        "verdict": "PASS",
+        "stage": "behavior",
+        "detail": "All external reset, startup abort, pause, and SG checks passed (seed=202)"
+       }
+      ]
+     },
+     "submission": {
+      "task_id": "case_0013",
+      "verdict": "PASS",
+      "reward": 1.0,
+      "score": 1.0,
+      "seed_results": [
+       {
+        "verdict": "PASS",
+        "stage": "behavior",
+        "detail": "All external reset, startup abort, pause, and SG checks passed (seed=101)"
+       },
+       {
+        "verdict": "PASS",
+        "stage": "behavior",
+        "detail": "All external reset, startup abort, pause, and SG checks passed (seed=202)"
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "date": "2026-12-17",
+ "sessions": 12,
+ "api_calls": 0
+}

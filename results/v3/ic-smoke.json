@@ -1,0 +1,13 @@
+{
+ "case": "freepdk45.nangate45-pdk.NAND2_X1",
+ "volts": [
+  1.099997,
+  1.099969,
+  1.09998,
+  0.0002090384
+ ],
+ "failed_gate": 0.0,
+ "missing": null,
+ "scope": "controls_only",
+ "model_score": null
+}

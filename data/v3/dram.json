@@ -1,0 +1,101 @@
+{
+  "instructions": "For each trace answer the earliest absolute integer cycle strictly after the last event when each proposed command could legally fire, considering each proposal independently with no intervening commands. -1 if impossible. Return JSON mapping trace label to array of integers in query order. One rank, bank suffix 0 or 1, initially both closed. ACT requires closed bank, RD and WR require open, REF requires both closed. PRE closes that bank, PREA closes both. Apply timing to every relevant prior issue, including across banks where specified. Constraints in cycles: rank ACT-to-ACT 5, same bank ACT-to-ACT 38, ACT to same-bank RD/WR 10, ACT to closing its bank 28, RD to closing its bank 6, WR to closing its bank 24, PRE or PREA to ACT of affected bank 10, ACT to REF 38, PRE/PREA to REF 10, REF to REF/ACT 88. Rank RD-RD and WR-WR 4, RD-WR 8, WR-RD 18. These are the declared DDR3_1600 model's simplified timing rules. Ignore any real-device additional constraints.",
+  "tasks": {
+    "open": {
+      "trace": [
+        "0 ACT0"
+      ],
+      "queries": [
+        "RD0",
+        "WR0",
+        "ACT1",
+        "PRE0",
+        "REF"
+      ]
+    },
+    "read": {
+      "trace": [
+        "0 ACT0",
+        "25 RD0"
+      ],
+      "queries": [
+        "WR0",
+        "PRE0",
+        "RD0",
+        "ACT1"
+      ]
+    },
+    "write": {
+      "trace": [
+        "0 ACT1",
+        "12 WR1"
+      ],
+      "queries": [
+        "PRE1",
+        "RD1",
+        "WR1",
+        "ACT0"
+      ]
+    },
+    "dual": {
+      "trace": [
+        "0 ACT0",
+        "5 ACT1",
+        "15 RD0",
+        "23 WR1"
+      ],
+      "queries": [
+        "RD0",
+        "PRE1",
+        "PRE0",
+        "WR0"
+      ]
+    },
+    "close": {
+      "trace": [
+        "0 ACT0",
+        "28 PRE0"
+      ],
+      "queries": [
+        "ACT0",
+        "REF",
+        "RD0"
+      ]
+    },
+    "refresh": {
+      "trace": [
+        "0 REF"
+      ],
+      "queries": [
+        "REF",
+        "ACT1",
+        "RD1"
+      ]
+    },
+    "turn": {
+      "trace": [
+        "0 ACT1",
+        "10 WR1",
+        "12 ACT0"
+      ],
+      "queries": [
+        "RD0",
+        "WR0",
+        "PRE0",
+        "PRE1"
+      ]
+    },
+    "precharge": {
+      "trace": [
+        "0 ACT1",
+        "10 RD1",
+        "28 PREA"
+      ],
+      "queries": [
+        "ACT1",
+        "REF",
+        "ACT0"
+      ]
+    }
+  }
+}

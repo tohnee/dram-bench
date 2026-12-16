@@ -118,57 +118,61 @@ def test(case, vault, mode="candidate", answer=None, verbose=False):
                 return dict(state="format")
         elif mode != "base":
             raise ValueError("mode")
-        args = [
-            "python3",
-            "-S",
-            "-m",
-            "pytest",
-            "-q",
-            "-rA",
-            "-c",
-            "/dev/null",
-            "--rootdir=/work",
-            "--tb=line",
-            "--color=no",
-            "-p",
-            "no:cacheprovider",
-            *case["test_files"],
-        ]
-        if case["repo"] == "fabfuel/circuitbreaker":
-            args[4:4] = ["-p", "pytest_mock", "-p", "pytest_asyncio.plugin"]
-        try:
-            r = box.run(args, src, timeout=45)
-        except subprocess.TimeoutExpired:
-            return dict(state="timeout")
-        if verbose:
-            print(
-                case["id"],
-                mode,
-                (r.stdout + r.stderr)[-870:],
-                file=sys.stderr,
-                flush=True,
-            )
-        passed = set(re.findall("^PASSED (.+)$", r.stdout, re.M))
-        failed = set(re.findall("^FAILED (.*?)(?: - .*)?$", r.stdout, re.M))
-        f, p = set(case["fail_to_pass"]), set(case["pass_to_pass"])
-        ready = r.returncode in (0, 1) and p <= passed and f <= passed | failed
-        success = r.returncode == 0 and bool(f) and f | p <= passed
-        return dict(
-            state="pass"
-            if success
-            else "regression"
-            if not p <= passed
-            else "tests_failed"
-            if r.returncode == 1
-            else "harness_error",
-            passed=len(passed),
-            failed=len(failed),
-            f2p=len(f & passed),
-            p2p=len(p & passed),
-            expected_f2p=len(f),
-            expected_p2p=len(p),
-            negative_detected=bool(ready and f <= failed and r.returncode == 1),
+        return run_tests(case, src, mode, verbose)
+
+
+def run_tests(case, src, mode, verbose=False):
+    args = [
+        "python3",
+        "-S",
+        "-m",
+        "pytest",
+        "-q",
+        "-rA",
+        "-c",
+        "/dev/null",
+        "--rootdir=/work",
+        "--tb=line",
+        "--color=no",
+        "-p",
+        "no:cacheprovider",
+        *case["test_files"],
+    ]
+    if case["repo"] == "fabfuel/circuitbreaker":
+        args[4:4] = ["-p", "pytest_mock", "-p", "pytest_asyncio.plugin"]
+    try:
+        r = box.run(args, src, timeout=45)
+    except subprocess.TimeoutExpired:
+        return dict(state="timeout")
+    if verbose:
+        print(
+            case["id"],
+            mode,
+            (r.stdout + r.stderr)[-870:],
+            file=sys.stderr,
+            flush=True,
         )
+    passed = set(re.findall("^PASSED (.+)$", r.stdout, re.M))
+    failed = set(re.findall("^FAILED (.*?)(?: - .*)?$", r.stdout, re.M))
+    f, p = set(case["fail_to_pass"]), set(case["pass_to_pass"])
+    ready = r.returncode in (0, 1) and p <= passed and f <= passed | failed
+    success = r.returncode == 0 and bool(f) and f | p <= passed
+    return dict(
+        state="pass"
+        if success
+        else "regression"
+        if not p <= passed
+        else "tests_failed"
+        if r.returncode == 1
+        else "harness_error",
+        passed=len(passed),
+        failed=len(failed),
+        f2p=len(f & passed),
+        p2p=len(p & passed),
+        expected_f2p=len(f),
+        expected_p2p=len(p),
+        negative_detected=bool(ready and f <= failed and r.returncode == 1),
+    )
 
 
 def controls(cases, vault, verbose=False):

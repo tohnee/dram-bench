@@ -1,0 +1,12 @@
+{
+  "sqlglot/dialects/duckdb.py": [
+    [
+      "        def _parse_expression(self) -> t.Optional[exp.Expression]:",
+      "        def _parse_lambda(self, alias: bool = False) -> t.Optional[exp.Expression]:\n            index = self._index\n            if self._match(TokenType.VAR, advance=False) and self._match_text_seq(\"LAMBDA\"):\n                expressions = []\n                while self._match_set(self.ID_VAR_TOKENS, advance=False):\n                    expressions.append(self._parse_lambda_arg())\n                    if self._match(TokenType.COLON):\n                        node = self.LAMBDAS[TokenType.ARROW](self, expressions)\n                        node.meta[\"duckdb_lambda\"] = True\n                        return node\n                    if not self._match(TokenType.COMMA):\n                        break\n\n                # LAMBDA can also be an ordinary identifier.\n                self._retreat(index)\n\n            return super()._parse_lambda(alias=alias)\n\n        def _parse_expression(self) -> t.Optional[exp.Expression]:"
+    ],
+    [
+      "        def countif_sql(self, expression: exp.CountIf) -> str:",
+      "        def lambda_sql(self, expression: exp.Lambda, arrow_sep: str = \"->\") -> str:\n            if expression.meta.get(\"duckdb_lambda\") and self.dialect.version >= Version(\"1.3\"):\n                args = self.expressions(expression, flat=True)\n                return f\"LAMBDA {args}: {self.sql(expression, 'this')}\"\n\n            return super().lambda_sql(expression, arrow_sep)\n\n        def countif_sql(self, expression: exp.CountIf) -> str:"
+    ]
+  ]
+}

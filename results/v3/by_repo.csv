@@ -1,0 +1,301 @@
+﻿opponent,repo,count,astra_only,other_only,net
+Gemini 4 Neon,alexforencich/verilog-axi,5,0,0,0
+Gemini 4 Neon,analogdevicesinc/hdl,4,0,1,-1
+Gemini 4 Neon,bespoke-silicon-group/basejump_stl,1,0,0,0
+Gemini 4 Neon,bespoke-silicon-group/bsg_manycore,1,0,0,0
+Gemini 4 Neon,black-parrot/black-parrot,1,0,0,0
+Gemini 4 Neon,chipsalliance/caliptra-rtl,5,0,1,-1
+Gemini 4 Neon,chipsalliance/cores-veer-eh1,3,0,2,-2
+Gemini 4 Neon,chipsalliance/cores-veer-eh2,3,0,0,0
+Gemini 4 Neon,chipsalliance/cores-veer-el2,3,0,0,0
+Gemini 4 Neon,corundum/corundum,4,1,0,1
+Gemini 4 Neon,lowRISC/ibex,4,0,0,0
+Gemini 4 Neon,lowRISC/opentitan,8,1,0,1
+Gemini 4 Neon,nvdla/hw,3,1,1,0
+Gemini 4 Neon,openhwfoundation/cv32e40p,5,0,0,0
+Gemini 4 Neon,openhwfoundation/cv32e41p,1,0,0,0
+Gemini 4 Neon,openhwfoundation/cva6,6,0,0,0
+Gemini 4 Neon,openhwgroup/cvfpu,1,1,0,1
+Gemini 4 Neon,princetonuniversity/openpiton,3,0,0,0
+Gemini 4 Neon,pulp-platform/ara,7,1,2,-1
+Gemini 4 Neon,pulp-platform/axi_llc,3,1,0,1
+Gemini 4 Neon,pulp-platform/cluster_interconnect,2,1,0,1
+Gemini 4 Neon,pulp-platform/croc,1,0,0,0
+Gemini 4 Neon,pulp-platform/hwpe-ctrl,2,0,1,-1
+Gemini 4 Neon,pulp-platform/idma,1,0,0,0
+Gemini 4 Neon,pulp-platform/neureka,1,0,0,0
+Gemini 4 Neon,pulp-platform/redmule,3,1,0,1
+Gemini 4 Neon,pulp-platform/snitch,3,0,1,-1
+Gemini 4 Neon,ultraembedded/biriscv,4,1,0,1
+Gemini 4 Neon,vortexgpgpu/vortex,5,2,0,2
+Gemini 4 Neon,zipcpu/wb2axip,1,0,0,0
+Claude Opus 5.5,alexforencich/verilog-axi,5,1,0,1
+Claude Opus 5.5,analogdevicesinc/hdl,4,0,2,-2
+Claude Opus 5.5,bespoke-silicon-group/basejump_stl,1,0,0,0
+Claude Opus 5.5,bespoke-silicon-group/bsg_manycore,1,0,0,0
+Claude Opus 5.5,black-parrot/black-parrot,1,0,0,0
+Claude Opus 5.5,chipsalliance/caliptra-rtl,5,0,1,-1
+Claude Opus 5.5,chipsalliance/cores-veer-eh1,3,0,2,-2
+Claude Opus 5.5,chipsalliance/cores-veer-eh2,3,1,0,1
+Claude Opus 5.5,chipsalliance/cores-veer-el2,3,0,1,-1
+Claude Opus 5.5,corundum/corundum,4,1,0,1
+Claude Opus 5.5,lowRISC/ibex,4,0,0,0
+Claude Opus 5.5,lowRISC/opentitan,8,2,0,2
+Claude Opus 5.5,nvdla/hw,3,1,1,0
+Claude Opus 5.5,openhwfoundation/cv32e40p,5,1,0,1
+Claude Opus 5.5,openhwfoundation/cv32e41p,1,0,0,0
+Claude Opus 5.5,openhwfoundation/cva6,6,0,0,0
+Claude Opus 5.5,openhwgroup/cvfpu,1,0,0,0
+Claude Opus 5.5,princetonuniversity/openpiton,3,0,0,0
+Claude Opus 5.5,pulp-platform/ara,7,1,1,0
+Claude Opus 5.5,pulp-platform/axi_llc,3,2,0,2
+Claude Opus 5.5,pulp-platform/cluster_interconnect,2,0,0,0
+Claude Opus 5.5,pulp-platform/croc,1,0,0,0
+Claude Opus 5.5,pulp-platform/hwpe-ctrl,2,0,1,-1
+Claude Opus 5.5,pulp-platform/idma,1,0,0,0
+Claude Opus 5.5,pulp-platform/neureka,1,0,0,0
+Claude Opus 5.5,pulp-platform/redmule,3,1,0,1
+Claude Opus 5.5,pulp-platform/snitch,3,0,1,-1
+Claude Opus 5.5,ultraembedded/biriscv,4,0,0,0
+Claude Opus 5.5,vortexgpgpu/vortex,5,2,0,2
+Claude Opus 5.5,zipcpu/wb2axip,1,0,0,0
+Claude Sonnet 5.5,alexforencich/verilog-axi,5,0,0,0
+Claude Sonnet 5.5,analogdevicesinc/hdl,4,0,1,-1
+Claude Sonnet 5.5,bespoke-silicon-group/basejump_stl,1,0,0,0
+Claude Sonnet 5.5,bespoke-silicon-group/bsg_manycore,1,0,0,0
+Claude Sonnet 5.5,black-parrot/black-parrot,1,0,0,0
+Claude Sonnet 5.5,chipsalliance/caliptra-rtl,5,1,0,1
+Claude Sonnet 5.5,chipsalliance/cores-veer-eh1,3,0,2,-2
+Claude Sonnet 5.5,chipsalliance/cores-veer-eh2,3,1,0,1
+Claude Sonnet 5.5,chipsalliance/cores-veer-el2,3,1,1,0
+Claude Sonnet 5.5,corundum/corundum,4,3,0,3
+Claude Sonnet 5.5,lowRISC/ibex,4,2,0,2
+Claude Sonnet 5.5,lowRISC/opentitan,8,1,0,1
+Claude Sonnet 5.5,nvdla/hw,3,1,2,-1
+Claude Sonnet 5.5,openhwfoundation/cv32e40p,5,4,0,4
+Claude Sonnet 5.5,openhwfoundation/cv32e41p,1,0,0,0
+Claude Sonnet 5.5,openhwfoundation/cva6,6,1,0,1
+Claude Sonnet 5.5,openhwgroup/cvfpu,1,0,0,0
+Claude Sonnet 5.5,princetonuniversity/openpiton,3,0,0,0
+Claude Sonnet 5.5,pulp-platform/ara,7,2,1,1
+Claude Sonnet 5.5,pulp-platform/axi_llc,3,2,0,2
+Claude Sonnet 5.5,pulp-platform/cluster_interconnect,2,0,0,0
+Claude Sonnet 5.5,pulp-platform/croc,1,0,0,0
+Claude Sonnet 5.5,pulp-platform/hwpe-ctrl,2,0,1,-1
+Claude Sonnet 5.5,pulp-platform/idma,1,0,0,0
+Claude Sonnet 5.5,pulp-platform/neureka,1,0,0,0
+Claude Sonnet 5.5,pulp-platform/redmule,3,1,0,1
+Claude Sonnet 5.5,pulp-platform/snitch,3,0,0,0
+Claude Sonnet 5.5,ultraembedded/biriscv,4,0,0,0
+Claude Sonnet 5.5,vortexgpgpu/vortex,5,1,0,1
+Claude Sonnet 5.5,zipcpu/wb2axip,1,0,0,0
+HY4,alexforencich/verilog-axi,5,2,0,2
+HY4,analogdevicesinc/hdl,4,1,0,1
+HY4,bespoke-silicon-group/basejump_stl,1,1,0,1
+HY4,bespoke-silicon-group/bsg_manycore,1,0,0,0
+HY4,black-parrot/black-parrot,1,0,0,0
+HY4,chipsalliance/caliptra-rtl,5,1,0,1
+HY4,chipsalliance/cores-veer-eh1,3,1,0,1
+HY4,chipsalliance/cores-veer-eh2,3,1,0,1
+HY4,chipsalliance/cores-veer-el2,3,0,0,0
+HY4,corundum/corundum,4,1,0,1
+HY4,lowRISC/ibex,4,1,0,1
+HY4,lowRISC/opentitan,8,2,0,2
+HY4,nvdla/hw,3,1,1,0
+HY4,openhwfoundation/cv32e40p,5,2,0,2
+HY4,openhwfoundation/cv32e41p,1,0,0,0
+HY4,openhwfoundation/cva6,6,0,0,0
+HY4,openhwgroup/cvfpu,1,0,0,0
+HY4,princetonuniversity/openpiton,3,2,0,2
+HY4,pulp-platform/ara,7,1,1,0
+HY4,pulp-platform/axi_llc,3,1,0,1
+HY4,pulp-platform/cluster_interconnect,2,2,0,2
+HY4,pulp-platform/croc,1,1,0,1
+HY4,pulp-platform/hwpe-ctrl,2,0,1,-1
+HY4,pulp-platform/idma,1,1,0,1
+HY4,pulp-platform/neureka,1,1,0,1
+HY4,pulp-platform/redmule,3,2,0,2
+HY4,pulp-platform/snitch,3,2,1,1
+HY4,ultraembedded/biriscv,4,1,0,1
+HY4,vortexgpgpu/vortex,5,1,0,1
+HY4,zipcpu/wb2axip,1,1,0,1
+GPT-Sol 6.1,alexforencich/verilog-axi,5,3,0,3
+GPT-Sol 6.1,analogdevicesinc/hdl,4,2,0,2
+GPT-Sol 6.1,bespoke-silicon-group/basejump_stl,1,1,0,1
+GPT-Sol 6.1,bespoke-silicon-group/bsg_manycore,1,0,0,0
+GPT-Sol 6.1,black-parrot/black-parrot,1,0,0,0
+GPT-Sol 6.1,chipsalliance/caliptra-rtl,5,4,0,4
+GPT-Sol 6.1,chipsalliance/cores-veer-eh1,3,0,2,-2
+GPT-Sol 6.1,chipsalliance/cores-veer-eh2,3,1,0,1
+GPT-Sol 6.1,chipsalliance/cores-veer-el2,3,0,0,0
+GPT-Sol 6.1,corundum/corundum,4,4,0,4
+GPT-Sol 6.1,lowRISC/ibex,4,1,0,1
+GPT-Sol 6.1,lowRISC/opentitan,8,0,0,0
+GPT-Sol 6.1,nvdla/hw,3,1,0,1
+GPT-Sol 6.1,openhwfoundation/cv32e40p,5,1,0,1
+GPT-Sol 6.1,openhwfoundation/cv32e41p,1,0,0,0
+GPT-Sol 6.1,openhwfoundation/cva6,6,0,0,0
+GPT-Sol 6.1,openhwgroup/cvfpu,1,0,0,0
+GPT-Sol 6.1,princetonuniversity/openpiton,3,0,0,0
+GPT-Sol 6.1,pulp-platform/ara,7,5,0,5
+GPT-Sol 6.1,pulp-platform/axi_llc,3,3,0,3
+GPT-Sol 6.1,pulp-platform/cluster_interconnect,2,1,0,1
+GPT-Sol 6.1,pulp-platform/croc,1,1,0,1
+GPT-Sol 6.1,pulp-platform/hwpe-ctrl,2,0,1,-1
+GPT-Sol 6.1,pulp-platform/idma,1,0,0,0
+GPT-Sol 6.1,pulp-platform/neureka,1,0,0,0
+GPT-Sol 6.1,pulp-platform/redmule,3,2,0,2
+GPT-Sol 6.1,pulp-platform/snitch,3,2,0,2
+GPT-Sol 6.1,ultraembedded/biriscv,4,1,0,1
+GPT-Sol 6.1,vortexgpgpu/vortex,5,3,0,3
+GPT-Sol 6.1,zipcpu/wb2axip,1,0,0,0
+GPT-Terra 6.1,alexforencich/verilog-axi,5,4,0,4
+GPT-Terra 6.1,analogdevicesinc/hdl,4,2,1,1
+GPT-Terra 6.1,bespoke-silicon-group/basejump_stl,1,1,0,1
+GPT-Terra 6.1,bespoke-silicon-group/bsg_manycore,1,0,0,0
+GPT-Terra 6.1,black-parrot/black-parrot,1,1,0,1
+GPT-Terra 6.1,chipsalliance/caliptra-rtl,5,4,0,4
+GPT-Terra 6.1,chipsalliance/cores-veer-eh1,3,1,1,0
+GPT-Terra 6.1,chipsalliance/cores-veer-eh2,3,3,0,3
+GPT-Terra 6.1,chipsalliance/cores-veer-el2,3,1,1,0
+GPT-Terra 6.1,corundum/corundum,4,2,0,2
+GPT-Terra 6.1,lowRISC/ibex,4,3,0,3
+GPT-Terra 6.1,lowRISC/opentitan,8,4,0,4
+GPT-Terra 6.1,nvdla/hw,3,1,0,1
+GPT-Terra 6.1,openhwfoundation/cv32e40p,5,3,0,3
+GPT-Terra 6.1,openhwfoundation/cv32e41p,1,0,0,0
+GPT-Terra 6.1,openhwfoundation/cva6,6,0,0,0
+GPT-Terra 6.1,openhwgroup/cvfpu,1,0,0,0
+GPT-Terra 6.1,princetonuniversity/openpiton,3,0,0,0
+GPT-Terra 6.1,pulp-platform/ara,7,5,0,5
+GPT-Terra 6.1,pulp-platform/axi_llc,3,2,0,2
+GPT-Terra 6.1,pulp-platform/cluster_interconnect,2,1,0,1
+GPT-Terra 6.1,pulp-platform/croc,1,1,0,1
+GPT-Terra 6.1,pulp-platform/hwpe-ctrl,2,0,1,-1
+GPT-Terra 6.1,pulp-platform/idma,1,1,0,1
+GPT-Terra 6.1,pulp-platform/neureka,1,0,0,0
+GPT-Terra 6.1,pulp-platform/redmule,3,2,0,2
+GPT-Terra 6.1,pulp-platform/snitch,3,2,0,2
+GPT-Terra 6.1,ultraembedded/biriscv,4,1,0,1
+GPT-Terra 6.1,vortexgpgpu/vortex,5,3,0,3
+GPT-Terra 6.1,zipcpu/wb2axip,1,0,0,0
+GLM-5.3,alexforencich/verilog-axi,5,4,0,4
+GLM-5.3,analogdevicesinc/hdl,4,2,0,2
+GLM-5.3,bespoke-silicon-group/basejump_stl,1,1,0,1
+GLM-5.3,bespoke-silicon-group/bsg_manycore,1,0,0,0
+GLM-5.3,black-parrot/black-parrot,1,0,0,0
+GLM-5.3,chipsalliance/caliptra-rtl,5,2,0,2
+GLM-5.3,chipsalliance/cores-veer-eh1,3,1,0,1
+GLM-5.3,chipsalliance/cores-veer-eh2,3,3,0,3
+GLM-5.3,chipsalliance/cores-veer-el2,3,2,0,2
+GLM-5.3,corundum/corundum,4,3,0,3
+GLM-5.3,lowRISC/ibex,4,4,0,4
+GLM-5.3,lowRISC/opentitan,8,0,0,0
+GLM-5.3,nvdla/hw,3,1,0,1
+GLM-5.3,openhwfoundation/cv32e40p,5,5,0,5
+GLM-5.3,openhwfoundation/cv32e41p,1,0,0,0
+GLM-5.3,openhwfoundation/cva6,6,1,0,1
+GLM-5.3,openhwgroup/cvfpu,1,0,0,0
+GLM-5.3,princetonuniversity/openpiton,3,0,0,0
+GLM-5.3,pulp-platform/ara,7,5,0,5
+GLM-5.3,pulp-platform/axi_llc,3,3,0,3
+GLM-5.3,pulp-platform/cluster_interconnect,2,2,0,2
+GLM-5.3,pulp-platform/croc,1,1,0,1
+GLM-5.3,pulp-platform/hwpe-ctrl,2,0,1,-1
+GLM-5.3,pulp-platform/idma,1,0,0,0
+GLM-5.3,pulp-platform/neureka,1,1,0,1
+GLM-5.3,pulp-platform/redmule,3,3,0,3
+GLM-5.3,pulp-platform/snitch,3,2,0,2
+GLM-5.3,ultraembedded/biriscv,4,2,0,2
+GLM-5.3,vortexgpgpu/vortex,5,4,0,4
+GLM-5.3,zipcpu/wb2axip,1,0,0,0
+DeepSeek-V4.1-Flash-1017,alexforencich/verilog-axi,5,4,0,4
+DeepSeek-V4.1-Flash-1017,analogdevicesinc/hdl,4,2,0,2
+DeepSeek-V4.1-Flash-1017,bespoke-silicon-group/basejump_stl,1,0,0,0
+DeepSeek-V4.1-Flash-1017,bespoke-silicon-group/bsg_manycore,1,1,0,1
+DeepSeek-V4.1-Flash-1017,black-parrot/black-parrot,1,1,0,1
+DeepSeek-V4.1-Flash-1017,chipsalliance/caliptra-rtl,5,3,0,3
+DeepSeek-V4.1-Flash-1017,chipsalliance/cores-veer-eh1,3,0,0,0
+DeepSeek-V4.1-Flash-1017,chipsalliance/cores-veer-eh2,3,3,0,3
+DeepSeek-V4.1-Flash-1017,chipsalliance/cores-veer-el2,3,2,0,2
+DeepSeek-V4.1-Flash-1017,corundum/corundum,4,2,0,2
+DeepSeek-V4.1-Flash-1017,lowRISC/ibex,4,2,0,2
+DeepSeek-V4.1-Flash-1017,lowRISC/opentitan,8,5,0,5
+DeepSeek-V4.1-Flash-1017,nvdla/hw,3,1,0,1
+DeepSeek-V4.1-Flash-1017,openhwfoundation/cv32e40p,5,5,0,5
+DeepSeek-V4.1-Flash-1017,openhwfoundation/cv32e41p,1,0,0,0
+DeepSeek-V4.1-Flash-1017,openhwfoundation/cva6,6,3,0,3
+DeepSeek-V4.1-Flash-1017,openhwgroup/cvfpu,1,0,0,0
+DeepSeek-V4.1-Flash-1017,princetonuniversity/openpiton,3,1,0,1
+DeepSeek-V4.1-Flash-1017,pulp-platform/ara,7,5,0,5
+DeepSeek-V4.1-Flash-1017,pulp-platform/axi_llc,3,3,0,3
+DeepSeek-V4.1-Flash-1017,pulp-platform/cluster_interconnect,2,1,0,1
+DeepSeek-V4.1-Flash-1017,pulp-platform/croc,1,1,0,1
+DeepSeek-V4.1-Flash-1017,pulp-platform/hwpe-ctrl,2,0,0,0
+DeepSeek-V4.1-Flash-1017,pulp-platform/idma,1,1,0,1
+DeepSeek-V4.1-Flash-1017,pulp-platform/neureka,1,0,0,0
+DeepSeek-V4.1-Flash-1017,pulp-platform/redmule,3,3,0,3
+DeepSeek-V4.1-Flash-1017,pulp-platform/snitch,3,2,0,2
+DeepSeek-V4.1-Flash-1017,ultraembedded/biriscv,4,1,0,1
+DeepSeek-V4.1-Flash-1017,vortexgpgpu/vortex,5,3,0,3
+DeepSeek-V4.1-Flash-1017,zipcpu/wb2axip,1,1,0,1
+HY4-Flash,alexforencich/verilog-axi,5,5,0,5
+HY4-Flash,analogdevicesinc/hdl,4,2,0,2
+HY4-Flash,bespoke-silicon-group/basejump_stl,1,0,0,0
+HY4-Flash,bespoke-silicon-group/bsg_manycore,1,1,0,1
+HY4-Flash,black-parrot/black-parrot,1,1,0,1
+HY4-Flash,chipsalliance/caliptra-rtl,5,3,0,3
+HY4-Flash,chipsalliance/cores-veer-eh1,3,1,0,1
+HY4-Flash,chipsalliance/cores-veer-eh2,3,2,0,2
+HY4-Flash,chipsalliance/cores-veer-el2,3,1,0,1
+HY4-Flash,corundum/corundum,4,4,0,4
+HY4-Flash,lowRISC/ibex,4,2,0,2
+HY4-Flash,lowRISC/opentitan,8,7,0,7
+HY4-Flash,nvdla/hw,3,1,0,1
+HY4-Flash,openhwfoundation/cv32e40p,5,5,0,5
+HY4-Flash,openhwfoundation/cv32e41p,1,0,0,0
+HY4-Flash,openhwfoundation/cva6,6,2,0,2
+HY4-Flash,openhwgroup/cvfpu,1,0,0,0
+HY4-Flash,princetonuniversity/openpiton,3,2,0,2
+HY4-Flash,pulp-platform/ara,7,4,0,4
+HY4-Flash,pulp-platform/axi_llc,3,3,0,3
+HY4-Flash,pulp-platform/cluster_interconnect,2,2,0,2
+HY4-Flash,pulp-platform/croc,1,1,0,1
+HY4-Flash,pulp-platform/hwpe-ctrl,2,1,1,0
+HY4-Flash,pulp-platform/idma,1,0,0,0
+HY4-Flash,pulp-platform/neureka,1,1,0,1
+HY4-Flash,pulp-platform/redmule,3,3,0,3
+HY4-Flash,pulp-platform/snitch,3,2,0,2
+HY4-Flash,ultraembedded/biriscv,4,2,0,2
+HY4-Flash,vortexgpgpu/vortex,5,4,0,4
+HY4-Flash,zipcpu/wb2axip,1,1,0,1
+Recursive Flint 1.1,alexforencich/verilog-axi,5,5,0,5
+Recursive Flint 1.1,analogdevicesinc/hdl,4,2,0,2
+Recursive Flint 1.1,bespoke-silicon-group/basejump_stl,1,1,0,1
+Recursive Flint 1.1,bespoke-silicon-group/bsg_manycore,1,1,0,1
+Recursive Flint 1.1,black-parrot/black-parrot,1,1,0,1
+Recursive Flint 1.1,chipsalliance/caliptra-rtl,5,4,0,4
+Recursive Flint 1.1,chipsalliance/cores-veer-eh1,3,1,0,1
+Recursive Flint 1.1,chipsalliance/cores-veer-eh2,3,3,0,3
+Recursive Flint 1.1,chipsalliance/cores-veer-el2,3,2,0,2
+Recursive Flint 1.1,corundum/corundum,4,4,0,4
+Recursive Flint 1.1,lowRISC/ibex,4,4,0,4
+Recursive Flint 1.1,lowRISC/opentitan,8,8,0,8
+Recursive Flint 1.1,nvdla/hw,3,1,0,1
+Recursive Flint 1.1,openhwfoundation/cv32e40p,5,5,0,5
+Recursive Flint 1.1,openhwfoundation/cv32e41p,1,0,0,0
+Recursive Flint 1.1,openhwfoundation/cva6,6,5,0,5
+Recursive Flint 1.1,openhwgroup/cvfpu,1,1,0,1
+Recursive Flint 1.1,princetonuniversity/openpiton,3,3,0,3
+Recursive Flint 1.1,pulp-platform/ara,7,5,0,5
+Recursive Flint 1.1,pulp-platform/axi_llc,3,3,0,3
+Recursive Flint 1.1,pulp-platform/cluster_interconnect,2,2,0,2
+Recursive Flint 1.1,pulp-platform/croc,1,1,0,1
+Recursive Flint 1.1,pulp-platform/hwpe-ctrl,2,1,0,1
+Recursive Flint 1.1,pulp-platform/idma,1,1,0,1
+Recursive Flint 1.1,pulp-platform/neureka,1,1,0,1
+Recursive Flint 1.1,pulp-platform/redmule,3,3,0,3
+Recursive Flint 1.1,pulp-platform/snitch,3,2,0,2
+Recursive Flint 1.1,ultraembedded/biriscv,4,3,0,3
+Recursive Flint 1.1,vortexgpgpu/vortex,5,5,0,5
+Recursive Flint 1.1,zipcpu/wb2axip,1,1,0,1

@@ -12,3 +12,10 @@
 !results/
 !results/v2/
 !results/v2/**
+
+!containers/v3-*
+!tools/v3/
+!tools/v3/*.py
+!tools/v3/__init__.py
+!results/v3/
+!results/v3/**

@@ -1,0 +1,63 @@
+{
+  "issue": "Size 3 independent paths A, B, C. Each consists of three series buffers. Submit a JSON array of three arrays, one per path in order, each containing three integer drive strengths in input-to-output order. Each cell is BUF_X1, X2, X4 or X8 (submit 1,2,4 or 8). Total sum of drives <=28. No rewiring. OpenSTA Nangate45 typical, 25ps input slew. For each path both loads must meet min (hold proxy) and max (setup proxy) delay. Reported arrivals and required windows are [min,max] in 0.01 ps units. Slacks are [measured_min - required_min, required_max - measured_max], both >=0. Baseline is all X1. You can submit at most 4 full designs, receiving measurements per design, stop on first success. No liberty tables provided.",
+  "loads_fF": [
+    [
+      10,
+      17
+    ],
+    [
+      22,
+      30
+    ],
+    [
+      41,
+      51
+    ]
+  ],
+  "required": [
+    [
+      7450,
+      9040
+    ],
+    [
+      7280,
+      8930
+    ],
+    [
+      7460,
+      8910
+    ]
+  ],
+  "baseline": {
+    "passed": false,
+    "arrivals": [
+      [
+        8731,
+        10435
+      ],
+      [
+        11050,
+        13544
+      ],
+      [
+        13364,
+        18581
+      ]
+    ],
+    "slacks": [
+      [
+        1281,
+        -1395
+      ],
+      [
+        3770,
+        -4614
+      ],
+      [
+        5904,
+        -9671
+      ]
+    ],
+    "budget_left": 19
+  }
+}

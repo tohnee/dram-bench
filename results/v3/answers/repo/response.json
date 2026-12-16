@@ -1,0 +1,23 @@
+{
+  "warehouse": {
+    "ledger.py": "def accepted(rows):\n    seen = set()\n    for key, sku, units in rows:\n        key = key.strip()\n        if key in seen:\n            continue\n        seen.add(key)\n        yield [key, sku.strip().upper(), int(units)]\n\n\ndef balances(rows):\n    totals = {}\n    for _, sku, units in accepted(rows):\n        totals[sku] = totals.get(sku, 0) + units\n    return totals\n",
+    "readers.py": "from ledger import accepted\n\n\ndef ingest(text):\n    rows = (line.split(',') for line in text.splitlines() if line.strip())\n    return list(accepted(rows))\n",
+    "shipping.py": "from ledger import balances\n\n\ndef dump(rows):\n    return '\\n'.join(f'{sku},{units}' for sku, units in sorted(balances(rows).items()))\n"
+  },
+  "calendar": {
+    "codec.py": "def parse(s):\n    windows = []\n    for line in s.splitlines():\n        line = line.strip()\n        if not line:\n            continue\n        begin, end = map(int, line.removeprefix('!').split(':'))\n        if line.startswith('!'):\n            windows.append((begin, end, 'closed'))\n        else:\n            windows.append((begin, end))\n    return windows\n",
+    "slots.py": "def available(windows, limit=60, step=10, length=10):\n    blocked = [(w[0], w[1]) for w in windows]\n    return [\n        start for start in range(0, limit - length + 1, step)\n        if not any(start < end and begin < start + length for begin, end in blocked)\n    ]\n",
+    "report.py": "from codec import parse\nfrom slots import available\n\n\ndef summary(text, **opts):\n    windows = parse(text)\n    closures = sum(len(window) == 3 for window in windows)\n    return {\n        'count': len(windows) - closures,\n        'closures': closures,\n        'starts': available(windows, **opts),\n    }\n"
+  },
+  "registry": {
+    "check.py": "import re\n\n\n_NUMBER = r'(?:0|[1-9][0-9]*)'\n_RELEASE = re.compile(rf'{_NUMBER}\\.{_NUMBER}\\.{_NUMBER}(?:-rc\\.{_NUMBER})?')\n\n\ndef valid(s):\n    return isinstance(s, str) and _RELEASE.fullmatch(s) is not None\n",
+    "rollout.py": "from check import valid\n\n\ndef _number(digits):\n    # Canonical decimal strings compare numerically by length, then by digits.\n    return len(digits), digits\n\n\ndef _order(tag):\n    version, marker, rc = tag.partition('-rc.')\n    return tuple(map(_number, version.split('.'))), not marker, _number(rc)\n\n\ndef select(tags, limit=None, stable=False):\n    eligible = {tag for tag in tags if valid(tag) and (not stable or '-rc.' not in tag)}\n    return sorted(eligible, key=_order, reverse=True)[:limit]\n\n\ndef latest(tags, stable=False):\n    matches = select(tags, 1, stable=stable)\n    return matches[0] if matches else None\n",
+    "console.py": "from rollout import select\n\n\ndef show(tags, limit=None, stable=False):\n    return ' '.join(select(tags, limit, stable=stable))\n",
+    "api.py": "from rollout import latest\n\n\ndef choose(tags, stable=False):\n    return latest(tags, stable=stable)\n"
+  },
+  "stream": {
+    "transport.py": "import json\n\n\ndef receive(lines):\n    return [json.loads(line) for line in lines]\n",
+    "state.py": "def merge(base, events):\n    result = dict(base)\n    for event in events:\n        key = event['key']\n        current = result.get(key)\n        if current is not None:\n            if event['rev'] < current['rev']:\n                continue\n            if event['rev'] == current['rev'] and current.get('delete') is True:\n                continue\n        result[key] = event\n    return result\n",
+    "views.py": "def render(base):\n    return {\n        key: event['value']\n        for key, event in base.items()\n        if event.get('delete') is not True\n    }\n"
+  }
+}

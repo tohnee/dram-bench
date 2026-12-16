@@ -1,0 +1,28 @@
+{
+  "sqlglot/expressions.py": [
+    [
+      "class XMLTable(Func):\n    arg_types = {\"this\": True, \"passing\": False, \"columns\": False, \"by_ref\": False}",
+      "class XMLDefaultNamespace(Expression):\n    pass\n\n\nclass XMLTable(Func):\n    arg_types = {\n        \"this\": True,\n        \"passing\": False,\n        \"columns\": False,\n        \"by_ref\": False,\n        \"namespaces\": False,\n    }"
+    ]
+  ],
+  "sqlglot/parser.py": [
+    [
+      "    def _parse_xml_table(self) -> exp.XMLTable:\n        this = self._parse_string()",
+      "    def _parse_xml_namespace(self) -> t.Optional[exp.Expression]:\n        if self._match(TokenType.DEFAULT):\n            return self.expression(exp.XMLDefaultNamespace, this=self._parse_assignment())\n\n        namespace = self._parse_alias(self._parse_assignment(), explicit=True)\n        if not isinstance(namespace, exp.Alias):\n            self.raise_error(\"Expected a namespace URI followed by AS and a prefix\")\n        return namespace\n\n    def _parse_xml_table(self) -> exp.XMLTable:\n        namespaces = None\n        if self._match_text_seq(\"XMLNAMESPACES\"):\n            namespaces = self._parse_wrapped_csv(self._parse_xml_namespace)\n            if not self._match(TokenType.COMMA):\n                self.raise_error(\"Expected comma after XMLNAMESPACES\")\n\n        this = self._parse_string()"
+    ],
+    [
+      "            exp.XMLTable, this=this, passing=passing, columns=columns, by_ref=by_ref",
+      "            exp.XMLTable,\n            this=this,\n            namespaces=namespaces,\n            passing=passing,\n            columns=columns,\n            by_ref=by_ref,"
+    ]
+  ],
+  "sqlglot/generator.py": [
+    [
+      "    def xmltable_sql(self, expression: exp.XMLTable) -> str:\n        this = self.sql(expression, \"this\")",
+      "    def xmldefaultnamespace_sql(self, expression: exp.XMLDefaultNamespace) -> str:\n        return f\"DEFAULT {self.sql(expression, 'this')}\"\n\n    def xmltable_sql(self, expression: exp.XMLTable) -> str:\n        namespaces = self.expressions(expression, key=\"namespaces\")\n        if namespaces:\n            namespaces = (\n                f\"XMLNAMESPACES({self.sep('')}{namespaces}{self.seg('),', sep='')}{self.sep()}\"\n            )\n        this = self.sql(expression, \"this\")"
+    ],
+    [
+      "        return f\"XMLTABLE({self.sep('')}{self.indent(this + passing + by_ref + columns)}{self.seg(')', sep='')}\"",
+      "        body = self.indent(namespaces + this + passing + by_ref + columns)\n        return f\"XMLTABLE({self.sep('')}{body}{self.seg(')', sep='')}\""
+    ]
+  ]
+}

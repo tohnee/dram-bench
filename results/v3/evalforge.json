@@ -1,0 +1,107 @@
+{
+ "backend_revision": "1570db9868d13299b7429e655f80b6c72b94f84d",
+ "runs": 10,
+ "providers": 12,
+ "checks": [
+  {
+   "protocol": "dram-engineering-0.3",
+   "suite": "swe",
+   "metric": "pass",
+   "n": 4,
+   "scores": {
+    "gpt-6.3-astra / max": 50.0
+   }
+  },
+  {
+   "protocol": "dram-engineering-0.3",
+   "suite": "repo",
+   "metric": "pass",
+   "n": 4,
+   "scores": {
+    "gpt-6.3-astra / max": 100.0
+   }
+  },
+  {
+   "protocol": "dram-engineering-0.3",
+   "suite": "debug_first",
+   "metric": "pass",
+   "n": 3,
+   "scores": {
+    "gpt-6.3-astra / max": 66.67
+   }
+  },
+  {
+   "protocol": "dram-engineering-0.3",
+   "suite": "debug",
+   "metric": "pass",
+   "n": 3,
+   "scores": {
+    "gpt-6.3-astra / max": 100.0
+   }
+  },
+  {
+   "protocol": "dram-engineering-0.3",
+   "suite": "eco",
+   "metric": "pass",
+   "n": 2,
+   "scores": {
+    "gpt-6.3-astra / max": 100.0
+   }
+  },
+  {
+   "protocol": "dram-engineering-0.3",
+   "suite": "fab",
+   "metric": "pass",
+   "n": 6,
+   "scores": {
+    "gpt-6.3-astra / max": 100.0
+   }
+  },
+  {
+   "protocol": "dram-engineering-0.3",
+   "suite": "petri",
+   "metric": "pass",
+   "n": 8,
+   "scores": {
+    "gpt-6.3-astra / max": 100.0
+   }
+  },
+  {
+   "protocol": "dram-engineering-0.3",
+   "suite": "silicon",
+   "metric": "pass",
+   "n": 1,
+   "scores": {
+    "gpt-6.3-astra / max": 100.0
+   }
+  },
+  {
+   "protocol": "blind-batch-v1",
+   "suite": "dram72",
+   "metric": "pass",
+   "n": 72,
+   "scores": {
+    "gpt-6.3-astra / max": 98.61
+   }
+  },
+  {
+   "protocol": "upstream-high",
+   "suite": "siliconbench",
+   "metric": "pass",
+   "n": 94,
+   "scores": {
+    "GPT-6.3-Astra / high": 87.23,
+    "Gemini 4 Neon / high": 85.11,
+    "Claude Opus 5.5 / high": 84.04,
+    "Claude Sonnet 5.5 / high": 73.4,
+    "HY4 / high": 59.57,
+    "GPT-Sol 6.1 / high": 52.13,
+    "GPT-Terra 6.1 / high": 40.43,
+    "GLM-5.3 / high": 32.98,
+    "DeepSeek-V4.1-Flash-1017 / high": 27.66,
+    "HY4-Flash / high": 21.28,
+    "Recursive Flint 1.1 / high": 3.19
+   }
+  }
+ ]
+}

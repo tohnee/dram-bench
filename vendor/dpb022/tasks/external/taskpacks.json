@@ -1,0 +1,115 @@
+{
+  "schema_version": "dramprobench-taskpack-registry-v2",
+  "benchmark_version": "0.2.2",
+  "policy": {
+    "maturity_order": ["idea", "contract-ready", "public-proxy", "sealed-ready", "industrial-validated"],
+    "official_score_requires_sealed_ready": true,
+    "production_claim_requires_industrial_validated": true,
+    "capability_weight_does_not_override_maturity": true
+  },
+  "taskpacks": [
+    {
+      "id": "ramulator2-system",
+      "domains": ["d00", "d01", "d03", "d09"],
+      "capabilities": ["Q", "D", "E"],
+      "tools": ["Ramulator 2"],
+      "maturity": "contract-ready",
+      "realism_caps": {"system_architecture": "R2", "production_device_behavior": "R1"},
+      "limitation": "A cycle-level memory-system simulator cannot establish DRAM-cell, analog-margin, package, or fab validity.",
+      "external_dependency": false,
+      "evidence": {}
+    },
+    {
+      "id": "dram-power",
+      "domains": ["d00", "d02"],
+      "capabilities": ["Q", "D", "E"],
+      "tools": ["DRAMPower"],
+      "maturity": "contract-ready",
+      "realism_caps": {"command_trace_power": "R2", "circuit_power_signoff": "R1"},
+      "limitation": "Power estimates are model- and memory-specification-dependent; they are not transistor-level or silicon-calibrated signoff.",
+      "external_dependency": false,
+      "evidence": {}
+    },
+    {
+      "id": "rtl-dv",
+      "domains": ["d03", "d08", "d10"],
+      "capabilities": ["D", "E"],
+      "tools": ["Icarus", "Verilator", "Yosys", "SymbiYosys"],
+      "maturity": "contract-ready",
+      "realism_caps": {"dram_protocol_rtl": "R2", "industrial_repository": "R2"},
+      "limitation": "Task contracts and public reference models exist, but hidden tests, an immutable tool image, negative controls, and independent oracle replication are not complete.",
+      "external_dependency": false,
+      "evidence": {}
+    },
+    {
+      "id": "digital-eda-proxy",
+      "domains": ["d03", "d04"],
+      "capabilities": ["D", "E"],
+      "tools": ["Yosys", "OpenROAD", "OpenSTA"],
+      "maturity": "public-proxy",
+      "realism_caps": {"controller_periphery": "R2", "dram_cell_array_signoff": "R1"},
+      "limitation": "Open logic PDKs can proxy controller/periphery implementation, not proprietary DRAM-cell, array, or commercial signoff.",
+      "external_dependency": false,
+      "evidence": {}
+    },
+    {
+      "id": "circuit-proxy",
+      "domains": ["d02", "d04"],
+      "capabilities": ["Q", "D", "E"],
+      "tools": ["ngspice", "Xyce"],
+      "maturity": "public-proxy",
+      "realism_caps": {
+        "generic_analog_fundamentals": "R2",
+        "dram_sense_amp_bitline_cell": "R1",
+        "commercial_pvt_signoff": "R1"
+      },
+      "limitation": "Without a licensed DRAM PDK, sub-fF parasitics, access-device models, array coupling, and calibrated corners, this pack measures generic analog reasoning only.",
+      "external_dependency": true,
+      "evidence": {}
+    },
+    {
+      "id": "manufacturing-artifacts",
+      "domains": ["d05", "d06", "d08", "d09"],
+      "capabilities": ["D", "E", "X"],
+      "tools": ["Python artifact generator"],
+      "maturity": "public-proxy",
+      "realism_caps": {"declared_synthetic_faults": "R1", "generic_semiconductor_data": "R2", "dram_fab_decision": "R1"},
+      "limitation": "Synthetic FDC and wafer patterns test rule execution and causal bookkeeping; they do not reproduce a DRAM fab's joint distribution, genealogy, metrology error, or intervention policy.",
+      "external_dependency": false,
+      "evidence": {}
+    },
+    {
+      "id": "hbm-package",
+      "domains": ["d07", "d08", "d09"],
+      "capabilities": ["Q", "D", "E", "X"],
+      "tools": ["synthetic topology generator"],
+      "maturity": "public-proxy",
+      "realism_caps": {"synthetic_lane_mapping": "R1", "thermal_si_pi": "R1", "industrial_stack_yield": "R1"},
+      "limitation": "No calibrated thermal, SI/PI, KGD, TSV, microbump, base-die, or assembly-yield provider is mounted.",
+      "external_dependency": true,
+      "evidence": {}
+    },
+    {
+      "id": "licensed-compliance",
+      "domains": ["d10", "d11"],
+      "capabilities": ["G", "D", "E", "X"],
+      "tools": ["protocol checker", "authorized local document mount"],
+      "maturity": "contract-ready",
+      "realism_caps": {"synthetic_mini_spec": "R1", "licensed_revision_bound_check": "R3"},
+      "limitation": "The benchmark cannot redistribute JEDEC or other licensed source text. R3 operation depends on an authorized evaluator-side mount.",
+      "external_dependency": true,
+      "evidence": {}
+    },
+    {
+      "id": "hardware-lab",
+      "domains": ["d08", "d09", "d11"],
+      "capabilities": ["D", "E", "X"],
+      "tools": ["DRAM Bender or lab-specific adapter"],
+      "maturity": "idea",
+      "realism_caps": {"calibrated_hardware": "R4"},
+      "limitation": "Hardware access, device provenance, calibration, safety approval, repeated controls, and lab-to-lab reproducibility are not secured.",
+      "external_dependency": true,
+      "evidence": {}
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "dramprobench-scoring-v2",
+  "benchmark_version": "0.2.2",
+  "source_of_truth": "dramprobench.policy",
+  "capability_weights": {
+    "K": 0.10,
+    "G": 0.15,
+    "Q": 0.15,
+    "D": 0.20,
+    "E": 0.25,
+    "X": 0.15
+  },
+  "aggregation": {
+    "primary": "weighted_macro_by_capability_within_realism_level",
+    "cross_realism_single_score_allowed": false,
+    "diagnostic_cross_realism_index_publishable": false,
+    "also_report": [
+      "domain_macro",
+      "realism_stratum",
+      "oracle_type",
+      "family_cluster_bootstrap_interval",
+      "domain_capability_cell_suppression",
+      "expert_adjudication_share",
+      "HBM_strategic_slice",
+      "micro_score",
+      "critical_failure_rate",
+      "format_error_rate",
+      "cost",
+      "latency",
+      "stability"
+    ],
+    "minimum_coverage": "at least one complete 12-domain slice per capability within each reported realism stratum",
+    "minimum_independent_families_per_domain_capability_cell": 3,
+    "same_family_parameter_seeds_are_not_independent": true,
+    "public_dev_in_official_score": false,
+    "official_score_requires_approved_provenance": true
+  },
+  "production_gate": {
+    "critical_failure_estimator": "two-sided Wilson 95% interval",
+    "maximum_critical_failure_upper_95_percent": 2.0,
+    "minimum_zero_failure_critical_attempts": 189,
+    "missing_tasks_allowed": 0,
+    "llm_judge_in_objective_index": false,
+    "dramprobench_320_can_establish_production_certification": false
+  }
+}

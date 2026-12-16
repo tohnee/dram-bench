@@ -1,0 +1,14 @@
+{
+  "networkx/classes/digraph.py": [
+    ["def __new__(cls, incoming_graph_data=None, **attr):", "def __new__(cls, /, *args, **kwargs):"]
+  ],
+  "networkx/classes/graph.py": [
+    ["def __new__(cls, incoming_graph_data=None, **attr):", "def __new__(cls, /, *args, **kwargs):"]
+  ],
+  "networkx/classes/multidigraph.py": [
+    ["def __new__(cls, incoming_graph_data=None, multigraph_input=None, **attr):", "def __new__(cls, /, *args, **kwargs):"]
+  ],
+  "networkx/classes/multigraph.py": [
+    ["def __new__(cls, incoming_graph_data=None, multigraph_input=None, **attr):", "def __new__(cls, /, *args, **kwargs):"]
+  ]
+}
