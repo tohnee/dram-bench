@@ -1,6 +1,7 @@
 """Build a single offline-capable HTML file, without credentials or private runs."""
 
 import json
+import hashlib
 
 from export import jobs, root
 
@@ -32,7 +33,61 @@ def main():
         )
         for x in load("data/sources.lock.json")
     ]
+    frontier = []
+    for record in load("results/v2/max.json")["scores"]:
+        suite = record["suite"]
+        run = load("results/v2/" + suite + ".json")
+        if suite not in prompts:
+            if suite == "repair14":
+                raw = (root / "data/v2/repair-prompts.jsonl").read_text()
+                prompts[suite] = {
+                    v["id"]: v["prompt"] for v in map(json.loads, raw.splitlines())
+                }
+            else:
+                prompts[suite] = {t["id"]: t["prompt"] for t in jobs(suite)}
+        text = "".join(
+            json.dumps({"id": k, "prompt": v}, ensure_ascii=False) + "\n"
+            for k, v in prompts[suite].items()
+        )
+        assert hashlib.sha256(text.encode()).hexdigest() == run["meta"]["dataset_hash"]
+        a = root / ("results/v2/answers/" + suite + ".jsonl")
+        assert hashlib.sha256(a.read_bytes()).hexdigest() == run["answer_sha256"]
+        answers = {t["id"]: t for t in map(json.loads, a.read_text().splitlines())}
+        items = [
+            [
+                t["id"],
+                t["group"],
+                t["state"],
+                answers[t["id"]]["output"],
+                run.get("execution", {}).get(t["id"], {}),
+                answers[t["id"]]["batch"],
+            ]
+            for t in run["items"]
+            if t["track"] == record["track"]
+        ]
+        assert (
+            len(items) == record["tasks"]
+            and sum(x[2] == "pass" for x in items) == record["passed"]
+        )
+        frontier.append(dict(**record, items=items))
+    extra = load("data/v2/sources.json")
+    for origin in sorted(set(x["origin"] for x in extra)):
+        files = [x for x in extra if x["origin"] == origin]
+        versions = set(x["revision"] for x in files)
+        assets.append(
+            dict(
+                key="v2/" + files[0]["key"],
+                origin=origin,
+                revision=files[0]["revision"]
+                if len(versions) == 1
+                else str(len(versions)) + " versions",
+                size=sum(x["size"] for x in files),
+                count=len(files),
+            )
+        )
     payload = dict(
+        frontier=frontier,
+        v2=load("results/v2/inventory.json"),
         repair=load("results/repair.json"),
         local=local,
         qa=qa,
@@ -46,7 +101,12 @@ def main():
     src = (
         (root / "web/template.html")
         .read_text()
-        .replace("__JS__", (root / "web/app.js").read_text())
+        .replace(
+            "__JS__",
+            (root / "web/app.js")
+            .read_text()
+            .replace("/* FRONT */", (root / "web/frontier.js").read_text()),
+        )
         .replace(
             "__PAYLOAD__",
             json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace(

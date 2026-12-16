@@ -1,13 +1,13 @@
 'use strict';
 const $=s=>document.querySelector(s),data=JSON.parse($('#payload').textContent),
 colors=['#1670d8','#009780','#7654ce','#bc5b13','#ac447b','#007d99','#577236','#5a72b0'],
-titles={overview:['能力对比','模型工程能力对比','公开小样本实测，分开观察代码生成、DRAM 研发与 RTL 设计。'],repair:['控制器修复','刷新逻辑修复实验','从公开仿真到边界复验，观察模型在一次工具反馈后做出的修改。'],datasets:['评测数据','数据集与评测脚本','查看上游快照、版本和下载范围。一个基准可能同时包含题目、运行器和工具依赖。'],models:['模型接入','模型与部署','区分实际使用的量化权重、供应商别名与尚未接入的部署。'],method:['方法与复现','评测方法与复现','模型只接收题面。通过原始输出、固定判题器和版本记录复核每项成绩。']},
+titles={frontier:['前沿实测','GPT-6.3 Astra Max','泛编程、半导体研发与 EDA 自动化 · 2026 年 12 月 16 日'],overview:['本地对比','模型工程能力对比','公开小样本实测，分开观察代码生成、DRAM 研发与 RTL 设计。'],repair:['控制器修复','刷新逻辑修复实验','从公开仿真到边界复验，观察模型在一次工具反馈后做出的修改。'],datasets:['评测数据','数据集与评测脚本','查看上游快照、版本和下载范围。一个基准可能同时包含题目、运行器和工具依赖。'],models:['模型接入','模型与部署','区分实际使用的量化权重、供应商别名与尚未接入的部署。'],method:['方法与复现','评测方法与复现','模型只接收题面。通过原始输出、固定判题器和版本记录复核每项成绩。']},
 names={code:'泛编程',semi:'半导体研发',eda:'EDA 自动化'},
-states={pass:'通过',truncated:'达到上限',test_failure:'断言或运行异常',wrong:'答案错误',compile:'编译失败',mismatch:'仿真不匹配',invalid:'不可执行',format:'格式不符',unsupported:'受限语法',missing:'缺答',timeout:'超时',service_error:'服务异常',syntax:'语法错误',nonstop:'异常结束',simulation:'仿真异常',empty:'空答'},
+states={tests_failed:'目标用例未通过',regression:'回归失败',runtime:'运行失败',pass:'通过',truncated:'达到上限',test_failure:'断言或运行异常',wrong:'答案错误',compile:'编译失败',mismatch:'仿真不匹配',invalid:'不可执行',format:'格式不符',unsupported:'受限语法',missing:'缺答',timeout:'超时',service_error:'服务异常',syntax:'语法错误',nonstop:'异常结束',simulation:'仿真异常',empty:'空答'},
 profiles={main:'公开抽测',pilot:'严格 JSON',structured:'约束解码'},
 notes={main:'Python 与 RTL 各固定抽取 16 题。DRAM 使用 72 道开发题，采用严格 JSON 判分。分母和任务不同，不计算总分。',pilot:'三条赛道各 16 题，共用同一条 JSON 指令。许多回答带代码围栏或仅给出裸数字，格式错误按失败处理。',structured:'与严格 JSON 组使用相同的 48 道题和 128 token 上限。解码器强制输出单字段 JSON 对象，答案仍须通过判题。'};
 const el=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let view='overview',profile='main',series=[],imported=[],sortBy='code',dir=-1,ci=false,filter='',hidden=new Set(),activeTrack='eda',csv=[];
+let view='frontier',profile='main',series=[],imported=[],sortBy='code',dir=-1,ci=false,filter='',hidden=new Set(),activeTrack='eda',csv=[];
 const labels=['Qwen2.5 0.5B','Qwen2.5 Coder 0.5B','Qwen2.5 Coder 1.5B'];
 const short=['通用 0.5B','代码 0.5B','代码 1.5B'];
 const fmt=n=>n==null?'—':Number(n).toFixed(1)+'%',dot=c=>'<i class="dot" style="background:'+c+'"></i>';
@@ -26,7 +26,7 @@ function grouped(){
  return collection
 }
 function select(key){profile=key;hidden.clear();sortBy='code';dir=-1;render()}
-function source(r,k){return r.suite==='dram72'?'DRAM-ProBench · Dev':['sample','human164','verilog155'].includes(r.suite)?(k==='code'?'HumanEval · Python':'VerilogEval V2 · RTL'):'工程诊断 · Pilot'}
+function source(r,k){if(profile==='custom')return el(r.suite);return r.suite==='dram72'?'DRAM-ProBench · Dev':['sample','human164','verilog155'].includes(r.suite)?(k==='code'?'HumanEval · Python':'VerilogEval V2 · RTL'):'工程诊断 · Pilot'}
 function chart(k,rows){
  const r=rows[0].tracks[k];if(!r)return '<div class="chart"><h3>'+names[k]+'</h3><div class="nodata muted">当前批次未覆盖</div></div>';
  const stats=r.groups[k];let lines=[0,25,50,75,100].map(n=>'<div class="grid" style="bottom:'+n+'%"><span>'+n+'%</span></div>').join('');
@@ -86,23 +86,24 @@ function repair(){
 function datasets(){
  const a=data.inventory,items=data.assets.filter(x=>(x.key+' '+x.origin).toLowerCase().includes(filter.toLowerCase()));
  csv=[['id','origin','revision','bytes','files'],...items.map(x=>[x.key,x.origin,x.revision,x.size,x.count])];
- return '<section class="panel">'+bar('数据快照','按原始来源统计。同一项目在不同平台的题目和脚本分别登记。')+'<div class="summary">'+[[a.sources,'批量下载来源'],[a.files,'已核验 SHA-256 的文件'],[(a.bytes/1e9).toFixed(2)+' GB','还原后的文件总量']].map(([n,l])=>'<div class="keyvalue"><b>'+n+'</b><span class="sub">'+l+'</span></div>').join('')+'</div><div class="foot">另附 DRAMBench、Ramulator 2、DRAMPower 和 SGAnalog 四个扩展项目。SWE-smith 的 24 个回放分片单独登记。统计不含容器镜像、授权 PDK 及内部题库。</div></section><section class="panel">'+bar('上游来源 · '+items.length,'点击项目名称查看原始说明和许可。','<input type="search" id="dsfilter" placeholder="搜索名称或来源" value="'+el(filter)+'">')+grid(['项目','版本','文件数','大小','复现 ID'],items.map(x=>htmlrow(['<a rel="noopener" href="'+el(x.origin)+'" target="_blank">'+el(x.origin.replace(/^https:\/\/(github.com|huggingface.co\/datasets)\//,''))+'</a>','<code>'+x.revision.slice(0,10)+'</code>',x.count,(x.size/1e6).toFixed(2)+' MB',x.key])))+'</section>'
+ return '<section class="panel">'+bar('数据快照','按原始来源统计。同一项目在不同平台的题目和脚本分别登记。')+'<div class="summary">'+[[a.sources,'首批来源'],[a.files,'首批文件'],[(a.bytes/1e9).toFixed(2)+' GB','首批还原体积']].map(([n,l])=>'<div class="keyvalue"><b>'+n+'</b><span class="sub">'+l+'</span></div>').join('')+'</div><div class="foot">v0.2 另加 63 份文件，共 452.83 MB。包括 SWE-bench-Live、SWE-rebench、评测框架、14 份仓库快照与 SKY130 器件库。两套软件题库有 38 个重合 ID。另附 DRAMBench、Ramulator 2、DRAMPower 和 SGAnalog 四个扩展项目。SWE-smith 的 24 个回放分片单独登记。统计不含容器镜像、授权 PDK 及内部题库。</div></section><section class="panel">'+bar('上游来源 · '+items.length,'点击项目名称查看原始说明和许可。','<input type="search" id="dsfilter" placeholder="搜索名称或来源" value="'+el(filter)+'">')+grid(['项目','版本','文件数','大小','复现 ID'],items.map(x=>htmlrow(['<a rel="noopener" href="'+el(x.origin)+'" target="_blank">'+el(x.origin.replace(/^https:\/\/(github.com|huggingface.co\/datasets)\//,''))+'</a>','<code>'+x.revision.slice(0,10)+'</code>',x.count,(x.size/1e6).toFixed(2)+' MB',x.key])))+'</section>'
 }
 function models(){
  csv=[['name','id','protocol','status'],...data.models.map((x,i)=>[labels[i],x.model,'ChatML','measured']),...data.targets.map(x=>[x.label,x.model||x.model_env,x.wire,'pending'])];
- return '<section class="panel">'+bar('已实测权重','CPU · llama-cpp-python 0.3.38 · 温度 0 · 6 线程 · 4,096 上下文')+grid(['模型','量化','权重文件 SHA-256','状态'],data.models.map((m,i)=>htmlrow([dot(colors[i])+labels[i],'Q4_K_M','<code>'+m.revision.slice(0,18)+'…</code>','<span class="tag good">已实测</span>'])))+'</section><section class="panel">'+bar('待接入模型','本轮没有付费调用。尚未实测的服务不进入榜单。')+grid(['模型或网关','请求 ID 或环境变量','通信协议','状态'],data.targets.map(m=>htmlrow([el(m.label),'<code>'+el(m.model||m.model_env)+'</code>',el(m.wire),'<span class="tag na">待测</span>'])))+'<div class="foot">服务别名可能随时间变化。正式实验需保存实际返回模型标识、服务版本和运行时间。</div></section>'
+ return '<section class="panel">'+bar('已实测权重','CPU · llama-cpp-python 0.3.38 · 温度 0 · 6 线程 · 4,096 上下文')+grid(['模型','量化','权重文件 SHA-256','状态'],data.models.map((m,i)=>htmlrow([dot(colors[i])+labels[i],'Q4_K_M','<code>'+m.revision.slice(0,18)+'…</code>','<span class="tag good">已实测</span>'])))+'</section><section class="panel">'+bar('远端 API 接入','GPT-6.3 Astra Max 已有独立对话环境盲测记录。下表仅列 API 接入状态，未调用付费 API。')+grid(['模型或网关','请求 ID 或环境变量','通信协议','状态'],data.targets.map(m=>htmlrow([el(m.label),'<code>'+el(m.model||m.model_env)+'</code>',el(m.wire),'<span class="tag na">待测</span>'])))+'<div class="foot">服务别名可能随时间变化。正式实验需保存实际返回模型标识、服务版本和运行时间。</div></section>'
 }
 function method(){
  csv=[['key','value'],['reference_checks',data.ref.match],['total',data.ref.total],['attempts',600]];
- return '<div class="panel copy"><h3>如何看这三列</h3><p>泛编程栏来自 HumanEval 的 Python 函数，半导体栏来自 DRAM-ProBench v0.2.2 公开开发集，EDA 栏来自 VerilogEval V2 的规格转 RTL。它们分别覆盖函数正确性、专业问题和 RTL 行为。仓库级研发、晶圆厂异常处理与完整物理设计仍需独立实测。</p><h3>抽样与复算</h3><p>Python 与 RTL 按固定 SHA-256 排序分别取前 16 题，输出上限 448 token。72 道 DRAM 题全部入样，上限 128 token。每题只生成一次，格式错误、截断与编译失败均保留。95% 区间描述题目抽样不确定性，不能消除污染或同源偏差。</p><h3>判题器检查</h3><p>全部 156 个 VerilogEval 测试台里，155 个能与参考模块配对通过。第 99 题测试台使用 Y2 和 Y4，参考端口为 Y1 和 Y3。该题在抽样前隔离。32 个抽测任务的正确参考均通过，负对照均被拒绝。</p><h3>格式实验</h3><p>48 道自建题分别做自由解码和结构化解码，各模型同题同预算。严格 JSON 直接检查输出对象，约束解码则由推理引擎限定结构。两个实验分别报告，约束带来的变化不能直接归因于知识提升。</p><h3>本机复现</h3><pre>python3 tools/check_data.py\npython3 tools/run.py --suite pilot\npython3 tools/score.py pilot runs/your-run/*.jsonl &gt; report.json</pre><p>导入由评分脚本生成的单套 JSON 即可在本机查看新结果。本站不接收密钥，也不上传导入的文件。</p><p><a href="https://github.com/tohnee/dram-bench/blob/main/docs/protocol.zh.md" target="_blank" rel="noopener">完整方法、任务边界与复现步骤</a></p></div>'
+ return '<div class="panel copy"><h3>前沿模型盲测</h3><p>9 个独立会话接收 10 批题目，共 699 条首次作答。会话内可能共享上下文。只允许读题与写答案，模型没有收到测试和参考补丁。下发配置为 gpt-6.3-astra，推理档位 max，服务端版本、用量和逐题时延无法独立核验。网页按任务展示，不跨难度求平均。<a href="https://github.com/tohnee/dram-bench/blob/main/docs/v2.zh.md">查看分母、环境及边界</a></p><h3>本地模型对比</h3><p>泛编程栏来自 HumanEval 的 Python 函数，半导体栏来自 DRAM-ProBench v0.2.2 公开开发集，EDA 栏来自 VerilogEval V2 的规格转 RTL。它们分别覆盖函数正确性、专业问题和 RTL 行为。仓库级研发、晶圆厂异常处理与完整物理设计仍需独立实测。</p><h3>抽样与复算</h3><p>Python 与 RTL 按固定 SHA-256 排序分别取前 16 题，输出上限 448 token。72 道 DRAM 题全部入样，上限 128 token。每题只生成一次，格式错误、截断与编译失败均保留。95% 区间描述题目抽样不确定性，不能消除污染或同源偏差。</p><h3>判题器检查</h3><p>全部 156 个 VerilogEval 测试台里，155 个能与参考模块配对通过。第 99 题测试台使用 Y2 和 Y4，参考端口为 Y1 和 Y3。该题在抽样前隔离。32 个抽测任务的正确参考均通过，负对照均被拒绝。</p><h3>格式实验</h3><p>48 道自建题分别做自由解码和结构化解码，各模型同题同预算。严格 JSON 直接检查输出对象，约束解码则由推理引擎限定结构。两个实验分别报告，约束带来的变化不能直接归因于知识提升。</p><h3>本机复现</h3><pre>python3 tools/check_data.py\npython3 tools/run.py --suite pilot\npython3 tools/score.py pilot runs/your-run/*.jsonl &gt; report.json</pre><p>导入由评分脚本生成的单套 JSON 即可在本机查看新结果。本站不接收密钥，也不上传导入的文件。</p><p><a href="https://github.com/tohnee/dram-bench/blob/main/docs/protocol.zh.md" target="_blank" rel="noopener">完整方法、任务边界与复现步骤</a></p></div>'
 }
+/* FRONT */
 function render(){
  $('#title').textContent=titles[view][1];$('#subtitle').textContent=titles[view][2];$('#nav').innerHTML=Object.entries(titles).map(([k,v])=>button(k,v[0],view===k)).join('');
- $('#app').innerHTML=({overview,repair,datasets,models,method})[view]();
+ $('#app').innerHTML=({frontier,overview,repair,datasets,models,method})[view]();
  if($('#ci'))$('#ci').onchange=e=>{ci=e.target.checked;render()};
  if($('#dsfilter'))$('#dsfilter').oninput=e=>{filter=e.target.value;render();$('#dsfilter').focus()};
 }
-function go(){view=Object.hasOwn(titles,location.hash.slice(1))?location.hash.slice(1):'overview';render()}
+function go(){view=Object.hasOwn(titles,location.hash.slice(1))?location.hash.slice(1):'frontier';render()}
 addEventListener('hashchange',go);
 document.addEventListener('click',e=>{
  const t=e.target.closest('button');if(!t)return;
@@ -111,6 +112,8 @@ document.addEventListener('click',e=>{
  if(t.closest('#tracks')){activeTrack=t.dataset.key;render()}
  if(t.dataset.sort){dir=sortBy===t.dataset.sort?-dir:-1;sortBy=t.dataset.sort;render()}
  if(t.dataset.detail)detail(t.dataset.detail);
+ if(t.dataset.front!=null)openFront(t.dataset.front);
+ if(t.closest('#focus')){focusTrack=t.dataset.key;render()}
 });
 document.addEventListener('change',e=>{if(e.target.dataset.filter!=null){let i=+e.target.dataset.filter;if(e.target.checked)hidden.delete(i);else hidden.add(i);render()}});
 $('#close').onclick=()=>$('#drawer').close();
@@ -122,7 +125,7 @@ $('#file').onchange=async e=>{
  if(d.version!==1||!Array.isArray(runs)||!runs.length||runs.length>8)throw 1;
  const r0=runs[0],ids=r0.items.map(x=>x.id).sort().join('|');
  for(const r of runs){
- if(typeof r.meta.model!=='string'||!['sample','pilot','dram72','human164','verilog155'].includes(r.suite)||r.suite!==r0.suite||r.meta.dataset_hash!==r0.meta.dataset_hash||r.meta.cap!==r0.meta.cap||r.meta.source!==r0.meta.source||(r.meta.source==='local'&&r.meta.protocol!==r0.meta.protocol)||!Array.isArray(r.flags)||r.items.map(x=>x.id).sort().join('|')!==ids||new Set(r.items.map(t=>t.id)).size!==r.items.length)throw 1;
+ if(typeof r.meta.model!=='string'||!['sample','pilot','dram72','human164','verilog155','repair14','layout158','fab16','rtllm39','semi320','semi3899'].includes(r.suite)||r.suite!==r0.suite||r.meta.dataset_hash!==r0.meta.dataset_hash||r.meta.cap!==r0.meta.cap||r.meta.source!==r0.meta.source||(['blind-batch','local'].includes(r.meta.source)&&r.meta.protocol!==r0.meta.protocol)||!Array.isArray(r.flags)||r.items.map(x=>x.id).sort().join('|')!==ids||new Set(r.items.map(t=>t.id)).size!==r.items.length)throw 1;
  if(!r.items.every(t=>Object.hasOwn(r.groups,t.track)&&typeof t.id==="string"&&typeof t.state==="string")||!Object.keys(r.groups).length||Object.keys(r.groups).sort().join()!==Object.keys(r0.groups).sort().join())throw 1;
  for(let [k,g] of Object.entries(r.groups)){
  let z=r.items.filter(t=>t.track===k);if(!Object.hasOwn(names,k)||g.n!==z.length||g.n<1||g.passed!==z.filter(t=>t.state==='pass').length||!Number.isFinite(g.pct)||Math.abs(g.pct-g.passed*100/g.n)>.01||!Array.isArray(g.ci)||g.ci.length!==2||!g.ci.every(v=>Number.isFinite(v)&&v>=0&&v<=100)||Object.values(g.failures).reduce((n,x)=>n+x,0)!==g.n||!Object.entries(g.failures).every(([key,count])=>count===z.filter(t=>t.state===key).length)||!Object.values(g.failures).every(v=>Number.isInteger(v)&&v>=0&&v<=g.n))throw 1;
