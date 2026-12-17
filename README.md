@@ -1,6 +1,29 @@
 # DRAM Bench
 
-**DRAM 研发与生产评测方法**　｜　v0.4.0　｜　2026-12-17　｜　公开诊断版
+**v0.5.0　｜　2026-12-17　｜　研发回归、判分器审查与标准追溯**
+
+[**JEDEC 完整性与七项外部基准评审**](docs/review-v5.zh.md) · [**复现实验与本地证据审查**](docs/reproduce-v5.zh.md) · [**离线网页**](web/index.html) · [原始提交](results/v5/pilot) · [项目治理](GOVERNANCE.md)
+
+**JEDEC 尚未测全，条款覆盖率不可计算。** 没有经过独立审查的完整适用条款清单，现阶段仅用于公开诊断。模型答题、工具自检、原生参考网、封存企业试验分别记账。没有跨任务综合排名、产品签核或量产放行结论。
+
+## 本版新增
+
+- [DRAMBench 原生网](docs/dram-native-v5.zh.md)覆盖 9 个公开系列。113 组诊断发现 6 组局部不一致。[Ramulator 2 原生回归](docs/ramulator-v5.zh.md)另跑了 185 个上游设备测试、901 组预设，13 组缺参。两套实现对齐 DDR4‑1866 局部条件后，在 28 个探测点中的 4 个给出相反结论。
+- [SiliconBench](docs/silicon-v5.zh.md) 审查 94 题，其中 34 题完成起始解和参考解对照。[CVDP / ChipAgents](docs/cvdp-v5.zh.md) 记录 394 个交叠 ID，并复现控制器错误通过。[物理流程对照](docs/chip-v5.zh.md) 复现路由器零违规而独立 GDS 检查失败，随后完成修复与缺陷注入。官方 Build-A-Chip-Bench 任务没有执行。
+- GPT‑6.3 Astra Max 的独立会话在[时序轨迹](docs/timing-v5.zh.md)上通过 109/109，在[制造追溯](docs/lineage-v5.zh.md)上通过 32/32，在[监视器交付](docs/monitor-v5.zh.md)上通过 1/1。公开合成合同允许编程，存在满分效应。没有跨模型领先证据。
+- [标准台账](data/v5/standards.json)、[外部来源清单](data/v5/external.json)、[DRAM-ProBench 验证](results/v5/probench.json)、[EvalForge 回读](results/v5/evalforge.json)和[评分重放](results/v5/regrade.json)均可检查。
+
+从全新检出运行以下命令。基础重判使用 Python 标准库，无需 API 或下载其他题集。
+
+```bash
+python3 tools/standard.py audit
+python3 -m unittest discover -s tests
+python3 tools/standard.py export runs/v5
+```
+
+私有标准文档、签名材料和原始工单请仅在受控环境使用。不得将公开明文题、模型输出和供应商演示作为封存真值。第三方授权与下载方式见 [NOTICE](NOTICE.md)。
+
+## v0.4.0 归档
 
 [**科学性与企业适用性评审**](docs/review-v4.zh.md) · [**复现与接入手册**](docs/reproduce-v4.zh.md) · [**标准建设章程**](GOVERNANCE.md) · [离线交互网页](web/index.html) · [原始盲测提交](results/v4) · [企业证据审查](docs/decision-v4.zh.md)
 

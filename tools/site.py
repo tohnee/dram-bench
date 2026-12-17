@@ -110,7 +110,15 @@ def main():
             prompt=text[len(prefix4[obj["family"]]) :], answer=ans[obj["submission_id"]]
         )
     numeric = load("results/v4/numeric.json")
+    public5 = load("results/v5/regrade.json")
+    for item in public5["results"].values():
+        item["items"] = [[x["id"], x["family"], x["cluster"]] for x in item["items"]]
+    net = load("results/v5/dram-native.json")
+    net["rows"] = [r for r in net["rows"] if r["id"] in net["disagreements"]]
     payload = dict(
+        review5=dict(spec=load("data/v5/standards.json"), external=load("data/v5/external.json"),
+                     ram=load("results/v5/ramulator.json"), net=net, pilot=public5,
+                     dv=load("results/v5/submission.json"), si=load("results/v5/silicon.json")["by_stage"]),
         prompts4=prompts4,
         prefix4=prefix4,
         trial4=v4,
@@ -138,7 +146,8 @@ def main():
         .replace(
             "__ENGCSS__",
             (root / "web/engineering.css").read_text()
-            + (root / "web/evidence.css").read_text(),
+            + (root / "web/evidence.css").read_text()
+            + (root / "web/standards.css").read_text(),
         )
         .replace(
             "__JS__",
@@ -147,7 +156,8 @@ def main():
             .replace(
                 "/* ENGINEERING */",
                 (root / "web/engineering.js").read_text()
-                + (root / "web/evidence.js").read_text(),
+                + (root / "web/evidence.js").read_text()
+                + (root / "web/standards.js").read_text(),
             )
             .replace("/* FRONT */", (root / "web/frontier.js").read_text()),
         )

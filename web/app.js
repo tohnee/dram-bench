@@ -1,13 +1,13 @@
 'use strict';
 const $=s=>document.querySelector(s),data=JSON.parse($('#payload').textContent),
 colors=['#1670d8','#009780','#7654ce','#bc5b13','#ac447b','#007d99','#577236','#5a72b0'],
-titles={evidence:['专业评审','DRAM 专业能力评审','GPT-6.3 Astra Max · 公开诊断与真实模组测量 · 2026 年 12 月 17 日'],engineering:['工程实测','GPT-6.3 Astra Max · 工程能力','无定位修复、仿真调试、版图变更与制造决策 · 2026 年 12 月 17 日'],frontier:['首轮实测','GPT-6.3 Astra Max','泛编程、半导体研发与 EDA 自动化 · 2026 年 12 月 16 日'],overview:['本地对比','模型工程能力对比','公开小样本实测，分开观察代码生成、DRAM 研发与 RTL 设计。'],repair:['控制器修复','刷新逻辑修复实验','从公开仿真到边界复验，观察模型在一次工具反馈后做出的修改。'],datasets:['评测数据','数据集与评测脚本','查看上游快照、版本和下载范围。一个基准可能同时包含题目、运行器和工具依赖。'],models:['模型接入','模型与部署','区分实际使用的量化权重、供应商别名与尚未接入的部署。'],method:['方法与复现','评测方法与复现','模型只接收题面。通过原始输出、固定判题器和版本记录复核每项成绩。']},
+titles={standards:['标准审查','DRAM 标准覆盖与工程实测','v0.5.0　·　公开诊断　·　2026 年 12 月 17 日'],evidence:['研发诊断','DRAM 专业能力评审','GPT-6.3 Astra Max · 公开诊断与真实模组测量 · 2026 年 12 月 17 日'],engineering:['工程实测','GPT-6.3 Astra Max · 工程能力','无定位修复、仿真调试、版图变更与制造决策 · 2026 年 12 月 17 日'],frontier:['首轮实测','GPT-6.3 Astra Max','泛编程、半导体研发与 EDA 自动化 · 2026 年 12 月 16 日'],overview:['本地对比','模型工程能力对比','公开小样本实测，分开观察代码生成、DRAM 研发与 RTL 设计。'],repair:['控制器修复','刷新逻辑修复实验','从公开仿真到边界复验，观察模型在一次工具反馈后做出的修改。'],datasets:['评测数据','数据集与评测脚本','查看上游快照、版本和下载范围。一个基准可能同时包含题目、运行器和工具依赖。'],models:['模型接入','模型与部署','区分实际使用的量化权重、供应商别名与尚未接入的部署。'],method:['方法与复现','评测方法与复现','模型只接收题面。通过原始输出、固定判题器和版本记录复核每项成绩。']},
 names={code:'泛编程',semi:'半导体研发',eda:'EDA 自动化'},
 states={tests_failed:'目标用例未通过',regression:'回归失败',runtime:'运行失败',pass:'通过',truncated:'达到上限',test_failure:'断言或运行异常',wrong:'答案错误',compile:'编译失败',mismatch:'仿真不匹配',invalid:'不可执行',format:'格式不符',unsupported:'受限语法',missing:'缺答',timeout:'超时',service_error:'服务异常',syntax:'语法错误',nonstop:'异常结束',simulation:'仿真异常',empty:'空答'},
 profiles={main:'公开抽测',pilot:'严格 JSON',structured:'约束解码'},
 notes={main:'Python 与 RTL 各固定抽取 16 题。DRAM 使用 72 道开发题，采用严格 JSON 判分。分母和任务不同，不计算总分。',pilot:'三条赛道各 16 题，共用同一条 JSON 指令。许多回答带代码围栏或仅给出裸数字，格式错误按失败处理。',structured:'与严格 JSON 组使用相同的 48 道题和 128 token 上限。解码器强制输出单字段 JSON 对象，答案仍须通过判题。'};
 const el=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let view='evidence',profile='main',series=[],imported=[],sortBy='code',dir=-1,ci=false,filter='',hidden=new Set(),activeTrack='eda',csv=[];
+let view='standards',profile='main',series=[],imported=[],sortBy='code',dir=-1,ci=false,filter='',hidden=new Set(),activeTrack='eda',csv=[];
 const labels=['Qwen2.5 0.5B','Qwen2.5 Coder 0.5B','Qwen2.5 Coder 1.5B'];
 const short=['通用 0.5B','代码 0.5B','代码 1.5B'];
 const fmt=n=>n==null?'—':Number(n).toFixed(1)+'%',dot=c=>'<i class="dot" style="background:'+c+'"></i>';
@@ -100,11 +100,11 @@ function method(){
 /* FRONT */
 function render(){
  $('#title').textContent=titles[view][1];$('#subtitle').textContent=titles[view][2];$('#nav').innerHTML=Object.entries(titles).map(([k,v])=>button(k,v[0],view===k)).join('');
- $('#app').innerHTML=({evidence,engineering,frontier,overview,repair,datasets,models,method})[view]();
+ $('#app').innerHTML=({standards,evidence,engineering,frontier,overview,repair,datasets,models,method})[view]();
  if($('#ci'))$('#ci').onchange=e=>{ci=e.target.checked;render()};
  if($('#dsfilter'))$('#dsfilter').oninput=e=>{filter=e.target.value;render();$('#dsfilter').focus()};
 }
-function go(){view=Object.hasOwn(titles,location.hash.slice(1))?location.hash.slice(1):'evidence';render()}
+function go(){view=Object.hasOwn(titles,location.hash.slice(1))?location.hash.slice(1):'standards';render()}
 addEventListener('hashchange',go);
 document.addEventListener('click',e=>{
  const t=e.target.closest('button');if(!t)return;
@@ -123,6 +123,7 @@ $('#file').onchange=async e=>{
  try{
  let file=e.target.files[0];if(!file)return;if(file.size>10000000)throw 1;
  const d=JSON.parse(await file.text()),runs=d.runs;
+ if(d.protocol===data.review5.pilot.protocol)return import5(d);
  if(d.protocol===evDemo.protocol)return readEvidence(d);
  if(d.protocol===original.protocol)return ingestEngineering(d);
  if(d.version!==1||!Array.isArray(runs)||!runs.length||runs.length>8)throw 1;
