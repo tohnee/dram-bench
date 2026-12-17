@@ -1,13 +1,13 @@
 'use strict';
 const $=s=>document.querySelector(s),data=JSON.parse($('#payload').textContent),
 colors=['#1670d8','#009780','#7654ce','#bc5b13','#ac447b','#007d99','#577236','#5a72b0'],
-titles={engineering:['工程实测','GPT-6.3 Astra Max · 工程能力','无定位修复、仿真调试、版图变更与制造决策 · 2026 年 12 月 17 日'],frontier:['首轮实测','GPT-6.3 Astra Max','泛编程、半导体研发与 EDA 自动化 · 2026 年 12 月 16 日'],overview:['本地对比','模型工程能力对比','公开小样本实测，分开观察代码生成、DRAM 研发与 RTL 设计。'],repair:['控制器修复','刷新逻辑修复实验','从公开仿真到边界复验，观察模型在一次工具反馈后做出的修改。'],datasets:['评测数据','数据集与评测脚本','查看上游快照、版本和下载范围。一个基准可能同时包含题目、运行器和工具依赖。'],models:['模型接入','模型与部署','区分实际使用的量化权重、供应商别名与尚未接入的部署。'],method:['方法与复现','评测方法与复现','模型只接收题面。通过原始输出、固定判题器和版本记录复核每项成绩。']},
+titles={evidence:['专业评审','DRAM 专业能力评审','GPT-6.3 Astra Max · 公开诊断与真实模组测量 · 2026 年 12 月 17 日'],engineering:['工程实测','GPT-6.3 Astra Max · 工程能力','无定位修复、仿真调试、版图变更与制造决策 · 2026 年 12 月 17 日'],frontier:['首轮实测','GPT-6.3 Astra Max','泛编程、半导体研发与 EDA 自动化 · 2026 年 12 月 16 日'],overview:['本地对比','模型工程能力对比','公开小样本实测，分开观察代码生成、DRAM 研发与 RTL 设计。'],repair:['控制器修复','刷新逻辑修复实验','从公开仿真到边界复验，观察模型在一次工具反馈后做出的修改。'],datasets:['评测数据','数据集与评测脚本','查看上游快照、版本和下载范围。一个基准可能同时包含题目、运行器和工具依赖。'],models:['模型接入','模型与部署','区分实际使用的量化权重、供应商别名与尚未接入的部署。'],method:['方法与复现','评测方法与复现','模型只接收题面。通过原始输出、固定判题器和版本记录复核每项成绩。']},
 names={code:'泛编程',semi:'半导体研发',eda:'EDA 自动化'},
 states={tests_failed:'目标用例未通过',regression:'回归失败',runtime:'运行失败',pass:'通过',truncated:'达到上限',test_failure:'断言或运行异常',wrong:'答案错误',compile:'编译失败',mismatch:'仿真不匹配',invalid:'不可执行',format:'格式不符',unsupported:'受限语法',missing:'缺答',timeout:'超时',service_error:'服务异常',syntax:'语法错误',nonstop:'异常结束',simulation:'仿真异常',empty:'空答'},
 profiles={main:'公开抽测',pilot:'严格 JSON',structured:'约束解码'},
 notes={main:'Python 与 RTL 各固定抽取 16 题。DRAM 使用 72 道开发题，采用严格 JSON 判分。分母和任务不同，不计算总分。',pilot:'三条赛道各 16 题，共用同一条 JSON 指令。许多回答带代码围栏或仅给出裸数字，格式错误按失败处理。',structured:'与严格 JSON 组使用相同的 48 道题和 128 token 上限。解码器强制输出单字段 JSON 对象，答案仍须通过判题。'};
 const el=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let view='engineering',profile='main',series=[],imported=[],sortBy='code',dir=-1,ci=false,filter='',hidden=new Set(),activeTrack='eda',csv=[];
+let view='evidence',profile='main',series=[],imported=[],sortBy='code',dir=-1,ci=false,filter='',hidden=new Set(),activeTrack='eda',csv=[];
 const labels=['Qwen2.5 0.5B','Qwen2.5 Coder 0.5B','Qwen2.5 Coder 1.5B'];
 const short=['通用 0.5B','代码 0.5B','代码 1.5B'];
 const fmt=n=>n==null?'—':Number(n).toFixed(1)+'%',dot=c=>'<i class="dot" style="background:'+c+'"></i>';
@@ -94,17 +94,17 @@ function models(){
 }
 function method(){
  csv=[['key','value'],['reference_checks',data.ref.match],['total',data.ref.total],['attempts',600]];
- return '<div class="panel copy"><h3>工程盲测 · v0.3</h3><p>12 个独立会话，共 28 个计分单元。跨文件题允许浏览原始仓库，调试题限定反馈次数。high 档公开结果与 Max 档盲测分开展示。</p><h3>首轮盲测 · v0.2</h3><p>9 个独立会话接收 10 批题目，共 699 条首次作答。会话内可能共享上下文。只允许读题与写答案，模型没有收到测试和参考补丁。下发配置为 gpt-6.3-astra，推理档位 max，服务端版本、用量和逐题时延无法独立核验。网页按任务展示，不跨难度求平均。<a href="https://github.com/tohnee/dram-bench/blob/main/docs/v2.zh.md">查看分母、环境及边界</a></p><h3>本地模型对比</h3><p>泛编程栏来自 HumanEval 的 Python 函数，半导体栏来自 DRAM-ProBench v0.2.2 公开开发集，EDA 栏来自 VerilogEval V2 的规格转 RTL。它们分别覆盖函数正确性、专业问题和 RTL 行为。仓库级研发、晶圆厂异常处理与完整物理设计仍需独立实测。</p><h3>抽样与复算</h3><p>Python 与 RTL 按固定 SHA-256 排序分别取前 16 题，输出上限 448 token。72 道 DRAM 题全部入样，上限 128 token。每题只生成一次，格式错误、截断与编译失败均保留。95% 区间描述题目抽样不确定性，不能消除污染或同源偏差。</p><h3>判题器检查</h3><p>全部 156 个 VerilogEval 测试台里，155 个能与参考模块配对通过。第 99 题测试台使用 Y2 和 Y4，参考端口为 Y1 和 Y3。该题在抽样前隔离。32 个抽测任务的正确参考均通过，负对照均被拒绝。</p><h3>格式实验</h3><p>48 道自建题分别做自由解码和结构化解码，各模型同题同预算。严格 JSON 直接检查输出对象，约束解码则由推理引擎限定结构。两个实验分别报告，约束带来的变化不能直接归因于知识提升。</p><h3>本机复现</h3><pre>python3 tools/check_data.py\npython3 tools/run.py --suite pilot\npython3 tools/score.py pilot runs/your-run/*.jsonl &gt; report.json</pre><p>导入由评分脚本生成的单套 JSON 即可在本机查看新结果。本站不接收密钥，也不上传导入的文件。</p><p><a href="https://github.com/tohnee/dram-bench/blob/main/docs/protocol.zh.md" target="_blank" rel="noopener">完整方法、任务边界与复现步骤</a></p></div>'
+ return '<div class="panel copy"><h3>证据审查 · v0.4</h3><p>历史定量选择题及公开知识题存在选项捷径，仅供回归。2026 年 12 月 17 日新增专业成对盲测、无选项重测及按厂商留出预测。真实生产验收仍需封存数据和专家签字。</p><h3>工程盲测 · v0.3</h3><p>12 个独立会话，共 28 个计分单元。跨文件题允许浏览原始仓库，调试题限定反馈次数。high 档公开结果与 Max 档盲测分开展示。</p><h3>首轮盲测 · v0.2</h3><p>9 个独立会话接收 10 批题目，共 699 条首次作答。会话内可能共享上下文。只允许读题与写答案，模型没有收到测试和参考补丁。下发配置为 gpt-6.3-astra，推理档位 max，服务端版本、用量和逐题时延无法独立核验。网页按任务展示，不跨难度求平均。<a href="https://github.com/tohnee/dram-bench/blob/main/docs/v2.zh.md">查看分母、环境及边界</a></p><h3>本地模型对比</h3><p>泛编程栏来自 HumanEval 的 Python 函数，半导体栏来自 DRAM-ProBench v0.2.2 公开开发集，EDA 栏来自 VerilogEval V2 的规格转 RTL。它们分别覆盖函数正确性、专业问题和 RTL 行为。仓库级研发、晶圆厂异常处理与完整物理设计仍需独立实测。</p><h3>抽样与复算</h3><p>Python 与 RTL 按固定 SHA-256 排序分别取前 16 题，输出上限 448 token。72 道 DRAM 题全部入样，上限 128 token。每题只生成一次，格式错误、截断与编译失败均保留。95% 区间描述题目抽样不确定性，不能消除污染或同源偏差。</p><h3>判题器检查</h3><p>全部 156 个 VerilogEval 测试台里，155 个能与参考模块配对通过。第 99 题测试台使用 Y2 和 Y4，参考端口为 Y1 和 Y3。该题在抽样前隔离。32 个抽测任务的正确参考均通过，负对照均被拒绝。</p><h3>格式实验</h3><p>48 道自建题分别做自由解码和结构化解码，各模型同题同预算。严格 JSON 直接检查输出对象，约束解码则由推理引擎限定结构。两个实验分别报告，约束带来的变化不能直接归因于知识提升。</p><h3>本机复现</h3><pre>python3 tools/check_data.py\npython3 tools/run.py --suite pilot\npython3 tools/score.py pilot runs/your-run/*.jsonl &gt; report.json</pre><p>导入由评分脚本生成的单套 JSON 即可在本机查看新结果。本站不接收密钥，也不上传导入的文件。</p><p><a href="https://github.com/tohnee/dram-bench/blob/main/docs/protocol.zh.md" target="_blank" rel="noopener">完整方法、任务边界与复现步骤</a></p></div>'
 }
 /* ENGINEERING */
 /* FRONT */
 function render(){
  $('#title').textContent=titles[view][1];$('#subtitle').textContent=titles[view][2];$('#nav').innerHTML=Object.entries(titles).map(([k,v])=>button(k,v[0],view===k)).join('');
- $('#app').innerHTML=({engineering,frontier,overview,repair,datasets,models,method})[view]();
+ $('#app').innerHTML=({evidence,engineering,frontier,overview,repair,datasets,models,method})[view]();
  if($('#ci'))$('#ci').onchange=e=>{ci=e.target.checked;render()};
  if($('#dsfilter'))$('#dsfilter').oninput=e=>{filter=e.target.value;render();$('#dsfilter').focus()};
 }
-function go(){view=Object.hasOwn(titles,location.hash.slice(1))?location.hash.slice(1):'engineering';render()}
+function go(){view=Object.hasOwn(titles,location.hash.slice(1))?location.hash.slice(1):'evidence';render()}
 addEventListener('hashchange',go);
 document.addEventListener('click',e=>{
  const t=e.target.closest('button');if(!t)return;
@@ -123,6 +123,7 @@ $('#file').onchange=async e=>{
  try{
  let file=e.target.files[0];if(!file)return;if(file.size>10000000)throw 1;
  const d=JSON.parse(await file.text()),runs=d.runs;
+ if(d.protocol===evDemo.protocol)return readEvidence(d);
  if(d.protocol===original.protocol)return ingestEngineering(d);
  if(d.version!==1||!Array.isArray(runs)||!runs.length||runs.length>8)throw 1;
  const r0=runs[0],ids=r0.items.map(x=>x.id).sort().join('|');

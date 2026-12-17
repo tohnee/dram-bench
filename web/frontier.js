@@ -5,7 +5,7 @@ const fConfig={
  rtllm39:['RTLLM','39 个可执行设计','50 个测试台中有 5 个编译失败、6 个参考仿真不符。剩余题使用 Icarus 仿真，按上游通过标记判分。'],
  dram72:['DRAM-ProBench','72 道公开开发题','唯一未通过项给出了正确的处置顺序，题面没有明确要求 actions 嵌套层。沿用冻结判分器，保留为格式敏感项。'],
  layout158:['版图与波形脚本','20 类 Python 表达式 · 每题 3 组输入','KLayout 实际读写 GDS，几何用整数网格独立比对。波形来自 ngspice。任务覆盖短脚本，未运行华大九天 PyAether。'],
- semi320:['半导体分层抽测','3,899 题中每组取 20 题','45 个参数化题型，16 个分组。抽测中包含 20 对中英文题。满分表明这一档难以区分前沿模型。'],
+ semi320:['定量选择题 · 仅回归','3,899 题中每组取 20 题','45 个参数化题型，16 个分组。抽测中包含 20 对中英文题。仅根据选项数值即可答对 304/320。退出选型计分。'],
  fab16:['SECOM 分析','制程数据 · SQL','使用 1,567 条公开记录、确定性子集和缺失值扰动。以 Python 独立计算的结果核对分组、窗口、排序和统计量。'],
  pilot:['基础校准','固定 JSON 输出','每个领域 16 题。用于检查协议和工具链，不参与综合排名。']
 };
@@ -29,7 +29,7 @@ function frontier(){
  }).join('');
  let notes=[
  ['仓库修复最能暴露问题','已有文件和行号提示，仍有 3 道未过。SQL 元数据提取和 NetworkX 的接口行为需要进一步检验。','repair14'],
- ['版图与半导体样本出现满分','短脚本和参数题可做基础回归。若要区分前沿模型，需要更多跨文件、工具反馈和故障定位任务。','layout158'],
+ ['版图与半导体样本出现满分','旧知识题固定选首项可通过 12/12，定量题只读选项能过 304/320。若要区分前沿模型，需要更多跨文件、工具反馈和故障定位任务。','layout158'],
  ['严格判分受题面影响','DRAM 唯一失分题的四步处置顺序正确，答案少了一层未明示的 JSON 对象。严格分数保留。','dram72']
  ];
  return control+'<section class="panel">'+bar('分项首次通过率','点击项目查看题面、未修改的首答和判分。各项难度及题型不同，分开报告。','<a href="https://github.com/tohnee/dram-bench/tree/main/results/v2" target="_blank" rel="noopener">原始记录 ↗</a>')+'<div class="fGrid '+(groups.length===1?'fSolo':'')+'">'+cards+'</div><div class="foot">本次使用 9 个独立会话，10 批题面。每批共享上下文，允许读题与写答案。未调用付费 API。与本地单题推理分别展示。</div></section><section class="panel">'+bar('结果解读','查看具体的失败任务和测量边界。')+'<div class="fGrid fNotes">'+notes.map(([title,text,s])=>'<button data-front="'+all.findIndex(x=>x.suite===s)+'"><b>'+title+'　↗</b><p class="sub">'+text+'</p></button>').join('')+'</div></section><div class="foot">配置记录为 gpt-6.3-astra · max。无独立服务端版本证明、逐题 token 或时延数据。<a href="#method">阅读评测协议</a></div>'

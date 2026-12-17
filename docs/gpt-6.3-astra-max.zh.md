@@ -1,5 +1,7 @@
 # GPT‑6.3 Astra 的 DRAM、EDA 与编程能力评测
 
+> **v0.4 复核提示**　原始成绩保留。旧知识题和定量选择题存在答案位置或数值捷径，不再用于选型。请先阅读[有效性审计与新实测](review-v4.zh.md)。
+
 DRAM Bench v0.3.0 · 2026-12-17 · 本地 Max 盲测与第三方 high 对照
 
 [评测集介绍](benchmark-catalog.zh.md) · [复现手册](reproduce-v3.zh.md) · [新一轮提交](../results/v3/answers) · [逐题判分](../results/v3/max.json) · [完整对照矩阵](../results/v3/matrix.csv)

@@ -1,5 +1,7 @@
 # DRAM Bench v0.3.0 评测集介绍与选型方法
 
+> **v0.4 复核提示**　原始成绩保留。旧知识题和定量选择题存在答案位置或数值捷径，不再用于选型。请先阅读[有效性审计与新实测](review-v4.zh.md)。
+
 2026-12-17 · 泛编程、半导体研发、EDA 自动化 · 公开工程诊断版
 
 [项目主页](https://github.com/tohnee/dram-bench) · [GPT‑6.3 能力报告](gpt-6.3-astra-max.zh.md) · [复现与新模型接入](reproduce-v3.zh.md) · [网页入口](../web/index.html) · [材料与许可](../NOTICE.md)

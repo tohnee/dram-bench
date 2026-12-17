@@ -90,7 +90,34 @@ def main():
 
     with (root / "results/v3/comparisons.csv").open(encoding="utf-8-sig") as f:
         comps = list(csv.DictReader(f))
+    from v4 import panel
+    from dramcheck import published
+    import os
+
+    v4 = published()
+    items, _ = panel.collect(panel.SEED)
+    prompts4 = {}
+    prefix4 = {}
+    for row in v4["summary"]:
+        f = row["family"]
+        prefix4[f] = os.path.commonprefix(
+            [x["prompt"] for _, _, x in items.values() if x["family"] == f]
+        )
+    for obj in v4["items"]:
+        ans = load("results/v4/answers/" + obj["batch"] + ".json")
+        text = items[obj["id"]][2]["prompt"]
+        prompts4[obj["id"]] = dict(
+            prompt=text[len(prefix4[obj["family"]]) :], answer=ans[obj["submission_id"]]
+        )
+    numeric = load("results/v4/numeric.json")
     payload = dict(
+        prompts4=prompts4,
+        prefix4=prefix4,
+        trial4=v4,
+        history4=load("results/v4/history.json"),
+        transfer=load("results/v4/transfer.json"),
+        ctrl4=load("results/v4/controls.json"),
+        num4={k: numeric[k] for k in ["main", "en_translation"]},
         engineering=validate(),
         comparisons=comps,
         frontier=frontier,
@@ -108,12 +135,20 @@ def main():
     src = (
         (root / "web/template.html")
         .read_text()
-        .replace("__ENGCSS__", (root / "web/engineering.css").read_text())
+        .replace(
+            "__ENGCSS__",
+            (root / "web/engineering.css").read_text()
+            + (root / "web/evidence.css").read_text(),
+        )
         .replace(
             "__JS__",
             (root / "web/app.js")
             .read_text()
-            .replace("/* ENGINEERING */", (root / "web/engineering.js").read_text())
+            .replace(
+                "/* ENGINEERING */",
+                (root / "web/engineering.js").read_text()
+                + (root / "web/evidence.js").read_text(),
+            )
             .replace("/* FRONT */", (root / "web/frontier.js").read_text()),
         )
         .replace(

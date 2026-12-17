@@ -1,6 +1,31 @@
 # DRAM Bench
 
-**泛编程 · 半导体研发 · EDA 自动化**　｜　v0.3.0　｜　2026-12-17
+**DRAM 研发与生产评测方法**　｜　v0.4.0　｜　2026-12-17　｜　公开诊断版
+
+[**科学性与企业适用性评审**](docs/review-v4.zh.md) · [**复现与接入手册**](docs/reproduce-v4.zh.md) · [**标准建设章程**](GOVERNANCE.md) · [离线交互网页](web/index.html) · [原始盲测提交](results/v4) · [企业证据审查](docs/decision-v4.zh.md)
+
+适合做研发回归、能力诊断与企业影子试验设计。未获行业认证，不用于自主签核、生产写入或批次放行。公开题、真实模组测量、合成任务和企业封存结果分开报告。没有跨领域总排名。
+
+## v0.4 改变了哪些结论
+
+1. **两类历史成绩退出选型。** DRAM-ProBench 公开知识题固定选首项可过 12/12。旧定量题按干扰项规则仅凭选项能过 304/320，给定公开 ID 与生成器还能重建 3,899 题全部正确位置。[捷径和独立性审计](docs/history-v4.zh.md)
+2. **去掉捷径后仍有满分效应。** 允许 Python 标准库，GPT-6.3 Astra Max 在 6 类专业诊断中通过 140/140，70 对全部双过。无选项数值题中文 300/300，独立英文复核 20/20。分属 12 个独立批次，不能据此估计生产通过率。[阵列与 ECC](docs/memory-v4.zh.md) · [制造处置](docs/metrology-v4.zh.md) · [定量复核](docs/quant-v4.zh.md)
+3. **预测真实测量没有稳定超过简单基线。** 用另外 3 个会话按匿名厂商轮流留出，共 30 条 SO-DIMM。预测 0xFF 误码水平时，按厂商等权，模型平均绝对误差 0.4573，直接沿用 0xCC 为 0.4382。按模组等权，模型 0.4701，基线 0.4724。指标已做对数变换，越小越好。这是探索性分析。[逐条结果](results/v4/transfer.json)
+4. **企业授权保持关闭。** 新增审查程序检查冻结计划、配对样本、来源重叠、关键风险上界及缺测。用真实 SaaS 或本地模型时需要另外证明身份、权限和证据来源。没有把厂商数据当作晶圆厂的内部工单。
+
+首次核验不需要模型密钥、联网或仿真软件。从仓库根目录使用 Python 3.12 或 3.13 运行。
+
+```bash
+python3 tools/dramcheck.py audit
+python3 tools/dramcheck.py controls
+python3 tools/dramcheck.py export runs/blank
+```
+
+[实测源表与原始许可](NOTICE.md) · [判分器对照](results/v4/controls.json) · [ngspice 对照](results/v4/spice.json) · [EvalForge 实际回读](results/v4/evalforge.json) · [DRAM-ProBench 注册](results/v4/probench.json)
+
+## v0.3.0 归档 · 2026-12-17
+
+以下保留原协议的实测结果。涉及题目有效性和选型的解释以 v0.4 评审为准。
 
 [**评测集介绍与选型方法**](docs/benchmark-catalog.zh.md) · [**GPT‑6.3 Astra 得分与能力报告**](docs/gpt-6.3-astra-max.zh.md) · [**复现与接入手册**](docs/reproduce-v3.zh.md) · [离线交互网页](web/index.html) · [逐题验收](results/v3/max.json) · [模型提交](results/v3/answers)
 
