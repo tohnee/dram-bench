@@ -1,0 +1,17 @@
+{
+ "raw_rows": 11970,
+ "modules": 30,
+ "verified_sweeps": 120,
+ "observed_bins": {
+  "masked_RCD_10000": 12,
+  "masked_RCD_12500": 9,
+  "masked_RCD_None": 9,
+  "masked_RP_10000": 13,
+  "masked_RP_12500": 8,
+  "masked_RP_None": 9,
+  "original_RCD_10000": 26,
+  "original_RCD_None": 4,
+  "original_RP_10000": 29,
+  "original_RP_None": 1
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "protocol": "dram-diagnostic-0.4.0",
+ "seed": 20261217,
+ "families": {
+  "bitline_charge": {
+   "tasks": 16,
+   "reference_passed": 16,
+   "mutant_rejected": 16,
+   "invalid_rejected": 112,
+   "partner_answer_accepted": 0
+  },
+  "fab-genealogy": {
+   "tasks": 16,
+   "reference_passed": 16,
+   "mutant_rejected": 16,
+   "invalid_rejected": 112,
+   "partner_answer_accepted": 0
+  },
+  "fab-retention": {
+   "tasks": 16,
+   "reference_passed": 16,
+   "mutant_rejected": 16,
+   "invalid_rejected": 112,
+   "partner_answer_accepted": 0
+  },
+  "memory_bira": {
+   "tasks": 16,
+   "reference_passed": 16,
+   "mutant_rejected": 16,
+   "invalid_rejected": 112,
+   "heuristic_passed": 8,
+   "partner_answer_accepted": 0
+  },
+  "memory_ecc": {
+   "tasks": 16,
+   "reference_passed": 16,
+   "mutant_rejected": 16,
+   "invalid_rejected": 112,
+   "heuristic_passed": 1,
+   "partner_answer_accepted": 0
+  },
+  "sodimm_latency": {
+   "tasks": 60,
+   "reference_passed": 60,
+   "mutant_rejected": 60,
+   "invalid_rejected": 420,
+   "partner_answer_accepted": 0
+  }
+ },
+ "pairs": 70,
+ "model_score": null
+}

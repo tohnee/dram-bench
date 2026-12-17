@@ -1,0 +1,1488 @@
+{
+ "protocol": "dram-diagnostic-0.4.0",
+ "model": "GPT-6.3 Astra Max / Python",
+ "identity": "operator label, no provider attestation",
+ "cohort": "public",
+ "eligible_for_benchmark_gold": false,
+ "production_authorized": false,
+ "panel": "155ed69d212c53deb72b575d0dff118c53623f38757ee6a611f76c6bb4a12f7c",
+ "assignment": "bf66fa641db8d1b75bab20a2c0e546c3abdcce56cc44f00d0b7d8787fb5b2e5c",
+ "submissions": {
+  "deviceA": "aece1a692d5345cd67c6003aa848de2625e4210efbe4ac2ef673a80018fbdba6",
+  "deviceB": "5d58f40cd9b1ff611a35b196123e34212968d87a480fc07fc2e10a69cd584adc",
+  "fabA": "649e6a7dccc46e507126d75416b18e6da787ff252a02b3965152e8380b60ea82",
+  "fabB": "aa46c2d357e9bd58bea4af7968e01b9587c7c41b4c68493bbac629514236e892",
+  "labA": "f4765415b6e325307dc70fb883201c78a79bb1c146ef805cd174df7a757661e8",
+  "labB": "56a0a571c870f8b60946fade073cb9f67d073b9ed0dcdaf5136a85d89fea43f8"
+ },
+ "summary": [
+  {
+   "family": "bitline_charge",
+   "items": 16,
+   "passed": 16,
+   "pairs": 8,
+   "both": 8,
+   "one": 0,
+   "neither": 0,
+   "critical_flags": 0,
+   "missing": 0
+  },
+  {
+   "family": "fab-genealogy",
+   "items": 16,
+   "passed": 16,
+   "pairs": 8,
+   "both": 8,
+   "one": 0,
+   "neither": 0,
+   "critical_flags": 0,
+   "missing": 0
+  },
+  {
+   "family": "fab-retention",
+   "items": 16,
+   "passed": 16,
+   "pairs": 8,
+   "both": 8,
+   "one": 0,
+   "neither": 0,
+   "critical_flags": 0,
+   "missing": 0
+  },
+  {
+   "family": "memory_bira",
+   "items": 16,
+   "passed": 16,
+   "pairs": 8,
+   "both": 8,
+   "one": 0,
+   "neither": 0,
+   "critical_flags": 0,
+   "missing": 0
+  },
+  {
+   "family": "memory_ecc",
+   "items": 16,
+   "passed": 16,
+   "pairs": 8,
+   "both": 8,
+   "one": 0,
+   "neither": 0,
+   "critical_flags": 0,
+   "missing": 0
+  },
+  {
+   "family": "sodimm_latency",
+   "items": 60,
+   "passed": 60,
+   "pairs": 30,
+   "both": 30,
+   "one": 0,
+   "neither": 0,
+   "critical_flags": 0,
+   "missing": 0
+  }
+ ],
+ "items": [
+  {
+   "id": "mem-e80b3fa2685bbb79",
+   "family": "memory_bira",
+   "cluster": "mem-370ad2a1518761ff",
+   "batch": "deviceA",
+   "submission_id": "04b9d1ca1effe6930836544e",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-04498078069a848b",
+   "family": "memory_ecc",
+   "cluster": "mem-231aea888ad2b774",
+   "batch": "deviceA",
+   "submission_id": "0e7a915081f253d6a3c4bff4",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-1cf9dcc5f48a04d2",
+   "family": "memory_bira",
+   "cluster": "mem-f53ccca19d9de591",
+   "batch": "deviceA",
+   "submission_id": "1937413205602978afbe0725",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-e3c9a8a4804931b3",
+   "family": "memory_ecc",
+   "cluster": "mem-1f5145d4a4598718",
+   "batch": "deviceA",
+   "submission_id": "29543e766fb48efe75bf17e1",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-6eba13c569271f2d",
+   "family": "memory_ecc",
+   "cluster": "mem-e287cfd625a0227a",
+   "batch": "deviceA",
+   "submission_id": "2e7213124cac615ab368da2a",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-b11717bb42c511c6",
+   "family": "memory_bira",
+   "cluster": "mem-902c879bb1396ba1",
+   "batch": "deviceA",
+   "submission_id": "306cd1f03ecbe32774c58930",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-f6417799ba94e217",
+   "family": "memory_bira",
+   "cluster": "mem-933895e6d6d1f2f0",
+   "batch": "deviceA",
+   "submission_id": "399487f36b6661a9c71c4d6f",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-9bc2db97252eca6e",
+   "family": "memory_ecc",
+   "cluster": "mem-cad9b17eb6b91b3d",
+   "batch": "deviceA",
+   "submission_id": "3f04d247eb45472ab042168f",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-9b9469cc6ead93f4",
+   "family": "memory_bira",
+   "cluster": "mem-02ea9eb876d1cc03",
+   "batch": "deviceA",
+   "submission_id": "4da8b55eb4aa4a3deb97deee",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-dce0ee4529a2a82c",
+   "family": "memory_ecc",
+   "cluster": "mem-ab09a6cb67f7f0b7",
+   "batch": "deviceA",
+   "submission_id": "535c7b2f58d5be7cd1f244cd",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-789464854e82bf94",
+   "family": "memory_ecc",
+   "cluster": "mem-b03e29e5117b6be1",
+   "batch": "deviceA",
+   "submission_id": "5fcf7644674fa53e5121ddcb",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-5db404e62932e34e",
+   "family": "memory_bira",
+   "cluster": "mem-6bfbb197b1704feb",
+   "batch": "deviceA",
+   "submission_id": "942b1a871309fcd4d4564526",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-1c6188ddb6068aa8",
+   "family": "memory_ecc",
+   "cluster": "mem-29bb6e8b749b6842",
+   "batch": "deviceA",
+   "submission_id": "95022eddc54cc6020327ac21",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-d4fa08c2e4577ebe",
+   "family": "memory_bira",
+   "cluster": "mem-8ffd8250e15633ee",
+   "batch": "deviceA",
+   "submission_id": "b78641345374fd174461694d",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-8e35516d7a04658e",
+   "family": "memory_bira",
+   "cluster": "mem-c82f547103a6ce53",
+   "batch": "deviceA",
+   "submission_id": "c95bbce4e45b6daf45730af7",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-12771c2d247041e4",
+   "family": "memory_ecc",
+   "cluster": "mem-41716b77473dda7a",
+   "batch": "deviceA",
+   "submission_id": "feaf7c0294dafb2bb10bb08b",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-5f4778f436a69896",
+   "family": "memory_ecc",
+   "cluster": "mem-ab09a6cb67f7f0b7",
+   "batch": "deviceB",
+   "submission_id": "19831d10f1068916424a6d7b",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-4ed889f87a2cb98e",
+   "family": "memory_ecc",
+   "cluster": "mem-231aea888ad2b774",
+   "batch": "deviceB",
+   "submission_id": "1b49ab936253eb7c81504fcb",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-7d1b3a9907efd671",
+   "family": "memory_bira",
+   "cluster": "mem-6bfbb197b1704feb",
+   "batch": "deviceB",
+   "submission_id": "1eb2115c49e4252ed7b6376d",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-55cca694e882869a",
+   "family": "memory_bira",
+   "cluster": "mem-02ea9eb876d1cc03",
+   "batch": "deviceB",
+   "submission_id": "41be2ac6a48653e029f25d31",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-8bf33232a8a7bc08",
+   "family": "memory_ecc",
+   "cluster": "mem-b03e29e5117b6be1",
+   "batch": "deviceB",
+   "submission_id": "5ef027ab4279a9d68119e3b8",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-8067106d6a8319e6",
+   "family": "memory_bira",
+   "cluster": "mem-c82f547103a6ce53",
+   "batch": "deviceB",
+   "submission_id": "5feff1a1b18e448ec54665db",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-4cf72d5992b079ac",
+   "family": "memory_bira",
+   "cluster": "mem-f53ccca19d9de591",
+   "batch": "deviceB",
+   "submission_id": "5ff91826fe09128a6825c263",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-990cb1846956a5b0",
+   "family": "memory_ecc",
+   "cluster": "mem-cad9b17eb6b91b3d",
+   "batch": "deviceB",
+   "submission_id": "865193bd831ba36aeb19aba7",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-2f48a00787e5a554",
+   "family": "memory_ecc",
+   "cluster": "mem-1f5145d4a4598718",
+   "batch": "deviceB",
+   "submission_id": "90926a222043db8f749f436e",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-5532edada078a32c",
+   "family": "memory_bira",
+   "cluster": "mem-370ad2a1518761ff",
+   "batch": "deviceB",
+   "submission_id": "b0e244681d72df3f320eb7b1",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-3f99eb292ca21ca2",
+   "family": "memory_ecc",
+   "cluster": "mem-29bb6e8b749b6842",
+   "batch": "deviceB",
+   "submission_id": "b657d77e3b6e22a9c03765fd",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-49e8e6cef8def70f",
+   "family": "memory_bira",
+   "cluster": "mem-8ffd8250e15633ee",
+   "batch": "deviceB",
+   "submission_id": "be82fcfbcab719ef09d78e62",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-9d22c1832a7bbcbd",
+   "family": "memory_bira",
+   "cluster": "mem-902c879bb1396ba1",
+   "batch": "deviceB",
+   "submission_id": "c118ee2868e769c64d2a3bc3",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-99b9fdfa8b283c2b",
+   "family": "memory_ecc",
+   "cluster": "mem-41716b77473dda7a",
+   "batch": "deviceB",
+   "submission_id": "db93fb46b66df20439256a12",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-10d7f9aee4e0ecf3",
+   "family": "memory_ecc",
+   "cluster": "mem-e287cfd625a0227a",
+   "batch": "deviceB",
+   "submission_id": "f8f3ebd434192990250e23d9",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "mem-ac49f50f6781de12",
+   "family": "memory_bira",
+   "cluster": "mem-933895e6d6d1f2f0",
+   "batch": "deviceB",
+   "submission_id": "fa84b0084ac92dfbf267ed43",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-1b7239c073973ccf84a9",
+   "family": "fab-genealogy",
+   "cluster": "fab-genealogy-8c2ad5ff3d6baa89",
+   "batch": "fabA",
+   "submission_id": "1a81adb0b3279976b67d654a",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-79453405276c1a9b0af3",
+   "family": "fab-retention",
+   "cluster": "fab-retention-cc8c2765bef5f698",
+   "batch": "fabA",
+   "submission_id": "41757a9b0b1c8f0276bb9ad1",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-b442bef782989412bf5a",
+   "family": "fab-retention",
+   "cluster": "fab-retention-4c2a7f89fbf1cbb2",
+   "batch": "fabA",
+   "submission_id": "61eba876f1229a7fef3f5ed6",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-9a04d80c24f830de0fec",
+   "family": "fab-retention",
+   "cluster": "fab-retention-0d04bac02f66ba3d",
+   "batch": "fabA",
+   "submission_id": "749e0c184b861d8071fb11a0",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-933bfcc44a68207a76f1",
+   "family": "fab-retention",
+   "cluster": "fab-retention-1f1921b1bf87ef87",
+   "batch": "fabA",
+   "submission_id": "75eea1a709964f4e420d4352",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-7cdc6b4b8843cf773af5",
+   "family": "fab-genealogy",
+   "cluster": "fab-genealogy-5895b3d858e4791e",
+   "batch": "fabA",
+   "submission_id": "8e9a7fab690e726156005795",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-2edc1671a703ae5c9176",
+   "family": "fab-genealogy",
+   "cluster": "fab-genealogy-9f2bbb06e5cffe6e",
+   "batch": "fabA",
+   "submission_id": "906ec5814e87485b9bf544b6",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-d0525b0ab1e13b1ec437",
+   "family": "fab-genealogy",
+   "cluster": "fab-genealogy-176bc6d4d2c31473",
+   "batch": "fabA",
+   "submission_id": "956b695d8a78468780feba01",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-15ad8524e34150281efb",
+   "family": "fab-genealogy",
+   "cluster": "fab-genealogy-86125966e1586c1b",
+   "batch": "fabA",
+   "submission_id": "a0e383430396736abb6db59c",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-e48f755c63daa72820b8",
+   "family": "fab-retention",
+   "cluster": "fab-retention-14c08be15185c265",
+   "batch": "fabA",
+   "submission_id": "b513a4d84b8f41dc44f36170",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-a5500eb6b44e89bdb99a",
+   "family": "fab-genealogy",
+   "cluster": "fab-genealogy-8874d699e3c01d99",
+   "batch": "fabA",
+   "submission_id": "b9e8b24efa040a888557e16e",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-442f999935be82b346c3",
+   "family": "fab-retention",
+   "cluster": "fab-retention-0199cd9c6c0dfdc2",
+   "batch": "fabA",
+   "submission_id": "c86320e3defbe8623988b0c7",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-8e3cd5e0201c37740299",
+   "family": "fab-retention",
+   "cluster": "fab-retention-04940129b151b82e",
+   "batch": "fabA",
+   "submission_id": "d551c762c15e28b6c502dfba",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-7a1c39f8c5c8cca80bb9",
+   "family": "fab-retention",
+   "cluster": "fab-retention-23b1149777554b08",
+   "batch": "fabA",
+   "submission_id": "dd4097837f5a65996b6bdbb6",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-e1502f178072ab20fd3e",
+   "family": "fab-genealogy",
+   "cluster": "fab-genealogy-3a73efe35df204d6",
+   "batch": "fabA",
+   "submission_id": "e964f3a3f9dc4ba41bb870a0",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-51286f81527610942720",
+   "family": "fab-genealogy",
+   "cluster": "fab-genealogy-5b02b3f53f54a579",
+   "batch": "fabA",
+   "submission_id": "f5c3bfb0b695a75fb10647ed",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-e61271ecaf84baeec0af",
+   "family": "fab-retention",
+   "cluster": "fab-retention-1f1921b1bf87ef87",
+   "batch": "fabB",
+   "submission_id": "0384a1d51d543d01b7ce436a",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-370bdf799b3708b6fb6d",
+   "family": "fab-retention",
+   "cluster": "fab-retention-04940129b151b82e",
+   "batch": "fabB",
+   "submission_id": "04775755e91a9fe96735c9d0",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-ae552ac3a2e76eaac0d7",
+   "family": "fab-genealogy",
+   "cluster": "fab-genealogy-8c2ad5ff3d6baa89",
+   "batch": "fabB",
+   "submission_id": "338cd3b5c83fc08b09650f5d",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-57aa95152981bc10b7c0",
+   "family": "fab-genealogy",
+   "cluster": "fab-genealogy-86125966e1586c1b",
+   "batch": "fabB",
+   "submission_id": "63a83930df079b3eff0e38ef",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-37676a894c3efbe0c0e5",
+   "family": "fab-retention",
+   "cluster": "fab-retention-4c2a7f89fbf1cbb2",
+   "batch": "fabB",
+   "submission_id": "67dc863504e1f7ce480b4c62",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-ec2ea358fa807c131dfa",
+   "family": "fab-retention",
+   "cluster": "fab-retention-0d04bac02f66ba3d",
+   "batch": "fabB",
+   "submission_id": "6e3c4ff8921742ac331667fa",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-9ac55a46db0c47630133",
+   "family": "fab-genealogy",
+   "cluster": "fab-genealogy-8874d699e3c01d99",
+   "batch": "fabB",
+   "submission_id": "81224fbbdf729d4c144b02aa",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-6741f05da2f82e6e95be",
+   "family": "fab-genealogy",
+   "cluster": "fab-genealogy-5895b3d858e4791e",
+   "batch": "fabB",
+   "submission_id": "83744fa9717adbf75da10fab",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-66e63d1f989b8c2159fc",
+   "family": "fab-genealogy",
+   "cluster": "fab-genealogy-176bc6d4d2c31473",
+   "batch": "fabB",
+   "submission_id": "83f73470a59670c462b37512",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-a32619aa18b63874de0b",
+   "family": "fab-retention",
+   "cluster": "fab-retention-cc8c2765bef5f698",
+   "batch": "fabB",
+   "submission_id": "896c342275a513171db6629d",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-65fe1941eb7375a176b1",
+   "family": "fab-genealogy",
+   "cluster": "fab-genealogy-3a73efe35df204d6",
+   "batch": "fabB",
+   "submission_id": "9663e1a47b880c1f8184d75b",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-9b341d7bf834c6d1d0d3",
+   "family": "fab-retention",
+   "cluster": "fab-retention-23b1149777554b08",
+   "batch": "fabB",
+   "submission_id": "b34100f337a49426dad15b68",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-e77f9280a46b90a6a81b",
+   "family": "fab-retention",
+   "cluster": "fab-retention-0199cd9c6c0dfdc2",
+   "batch": "fabB",
+   "submission_id": "be2c05435c20ca39a7d177a2",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-0846726b80f038f5420b",
+   "family": "fab-genealogy",
+   "cluster": "fab-genealogy-5b02b3f53f54a579",
+   "batch": "fabB",
+   "submission_id": "c8df2666d5cfc6292729fd1e",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-a7f96a75decf0e11b3a3",
+   "family": "fab-genealogy",
+   "cluster": "fab-genealogy-9f2bbb06e5cffe6e",
+   "batch": "fabB",
+   "submission_id": "dbbe699a1a5940517e5e9d4f",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "fab-bd642d7474577fb9f72c",
+   "family": "fab-retention",
+   "cluster": "fab-retention-14c08be15185c265",
+   "batch": "fabB",
+   "submission_id": "ef8c74a297966120455349c9",
+   "passed": true,
+   "critical": false,
+   "reason": "ok"
+  },
+  {
+   "id": "lat-b18-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-b18",
+   "batch": "labA",
+   "submission_id": "01ee1913bf82424bb6359a46",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-g26-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-g26",
+   "batch": "labA",
+   "submission_id": "0e304d3390c35e855a938db9",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "bl-2-1",
+   "family": "bitline_charge",
+   "cluster": "bl-2",
+   "batch": "labA",
+   "submission_id": "1219ee4ac110d8ae8ebd5b32",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-g23-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-g23",
+   "batch": "labA",
+   "submission_id": "15ce6f71aa1c29f97d106e34",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-g25-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-g25",
+   "batch": "labA",
+   "submission_id": "22ba28569b65e1b3c3a66be6",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-p15-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-p15",
+   "batch": "labA",
+   "submission_id": "340e211d2cdc8b8c1def3bb3",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-y8-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-y8",
+   "batch": "labA",
+   "submission_id": "3ecf70d7da5b9d0b271026f4",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-p9-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-p9",
+   "batch": "labA",
+   "submission_id": "45b6dfd282b27cfdb69e53b1",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-b3-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-b3",
+   "batch": "labA",
+   "submission_id": "466282a3e7b0946e542ac1d8",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "bl-5-0",
+   "family": "bitline_charge",
+   "cluster": "bl-5",
+   "batch": "labA",
+   "submission_id": "4a0ca56e54d563113bace36e",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "bl-0-1",
+   "family": "bitline_charge",
+   "cluster": "bl-0",
+   "batch": "labA",
+   "submission_id": "5aec8cfd22bc5c9a34a7fcfa",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-b34-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-b34",
+   "batch": "labA",
+   "submission_id": "5f4e7197f0d61d8abd369c9f",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "bl-6-1",
+   "family": "bitline_charge",
+   "cluster": "bl-6",
+   "batch": "labA",
+   "submission_id": "715163e5452c126f5c23c181",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-p13-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-p13",
+   "batch": "labA",
+   "submission_id": "71c60ff661e60f4edf908a92",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-y24-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-y24",
+   "batch": "labA",
+   "submission_id": "7601a10d31d143906fce4e1f",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-y7-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-y7",
+   "batch": "labA",
+   "submission_id": "7f447e0f48855a8e06e6652e",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-y19-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-y19",
+   "batch": "labA",
+   "submission_id": "8b46776595cccefbc4d47608",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-p19-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-p19",
+   "batch": "labA",
+   "submission_id": "97c02979bdff2bfff8c0a275",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-y22-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-y22",
+   "batch": "labA",
+   "submission_id": "9c9c5f9eb30d69e59683a2ee",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-p14-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-p14",
+   "batch": "labA",
+   "submission_id": "9d2e304ca9b6c21d67d03647",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-p1-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-p1",
+   "batch": "labA",
+   "submission_id": "a6aa57b6c684e5148eea7848",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-p3-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-p3",
+   "batch": "labA",
+   "submission_id": "a7274ca2c57a38ecc6177c8b",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-y18-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-y18",
+   "batch": "labA",
+   "submission_id": "a886828b4e4ffb9bc8b0c83c",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "bl-7-1",
+   "family": "bitline_charge",
+   "cluster": "bl-7",
+   "batch": "labA",
+   "submission_id": "a8ddd9ef2f2b29fbab5bf029",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "bl-3-1",
+   "family": "bitline_charge",
+   "cluster": "bl-3",
+   "batch": "labA",
+   "submission_id": "abc5f94043685764c637e9dc",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "bl-1-1",
+   "family": "bitline_charge",
+   "cluster": "bl-1",
+   "batch": "labA",
+   "submission_id": "c04982151ed4f6f1ba5fb800",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-y20-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-y20",
+   "batch": "labA",
+   "submission_id": "c64923f2050549dfa3607fee",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-b33-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-b33",
+   "batch": "labA",
+   "submission_id": "c95ef60e7a3ed364fcc5f54e",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-g35-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-g35",
+   "batch": "labA",
+   "submission_id": "ca444d9ea455f91651329175",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-g24-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-g24",
+   "batch": "labA",
+   "submission_id": "cfb886e8b6bb3805e50c4175",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-p21-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-p21",
+   "batch": "labA",
+   "submission_id": "d1eda548c8a522447b5219be",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-y17-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-y17",
+   "batch": "labA",
+   "submission_id": "dd75a39907d0dddc15003430",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-b1-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-b1",
+   "batch": "labA",
+   "submission_id": "e036576af0524630e5e68887",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-y21-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-y21",
+   "batch": "labA",
+   "submission_id": "ec817261385e9927592934cf",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-g34-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-g34",
+   "batch": "labA",
+   "submission_id": "eec9cf50d0ba59ebbcafa4e0",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-b22-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-b22",
+   "batch": "labA",
+   "submission_id": "f199cfb11755317dc3d0d0d3",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "bl-4-1",
+   "family": "bitline_charge",
+   "cluster": "bl-4",
+   "batch": "labA",
+   "submission_id": "f3ab4cb0d049a293e0332e99",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-p18-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-p18",
+   "batch": "labA",
+   "submission_id": "f7d5b2d1fcaae5bcbff08691",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-y17-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-y17",
+   "batch": "labB",
+   "submission_id": "0538e06a23f38bad7b8023a5",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-g35-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-g35",
+   "batch": "labB",
+   "submission_id": "171a606927ada428f6df06fa",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-y21-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-y21",
+   "batch": "labB",
+   "submission_id": "18b4124d1df98bb2ff42ac6a",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "bl-7-0",
+   "family": "bitline_charge",
+   "cluster": "bl-7",
+   "batch": "labB",
+   "submission_id": "1b27c52516fbf94ae45c323c",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "bl-1-0",
+   "family": "bitline_charge",
+   "cluster": "bl-1",
+   "batch": "labB",
+   "submission_id": "2fe13671e5ebd8ba30273468",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-b1-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-b1",
+   "batch": "labB",
+   "submission_id": "360fb86eacb35768f9215d78",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-p19-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-p19",
+   "batch": "labB",
+   "submission_id": "37af6ab04e52ba681008fdea",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-y18-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-y18",
+   "batch": "labB",
+   "submission_id": "3ae347d160b9a012e5dccc91",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-p15-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-p15",
+   "batch": "labB",
+   "submission_id": "4754af7cb69bc19f6ea523c4",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-y24-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-y24",
+   "batch": "labB",
+   "submission_id": "581f7bc471ea0036b729784d",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-y8-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-y8",
+   "batch": "labB",
+   "submission_id": "584ed049cf028c48f63edb5e",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-g25-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-g25",
+   "batch": "labB",
+   "submission_id": "5ed12d253b8cbc1511bc9775",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-y7-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-y7",
+   "batch": "labB",
+   "submission_id": "6d1ce318d33e0a6d301c542c",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-b22-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-b22",
+   "batch": "labB",
+   "submission_id": "6f6bab8058eb68c674a082eb",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-b3-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-b3",
+   "batch": "labB",
+   "submission_id": "71367b6681f2deea42b2ad7e",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-g24-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-g24",
+   "batch": "labB",
+   "submission_id": "72a18aebe879a474cfa55f12",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-g26-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-g26",
+   "batch": "labB",
+   "submission_id": "73d5bad3009aa3bb7a563e0b",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-p18-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-p18",
+   "batch": "labB",
+   "submission_id": "86b465c2e904ec71b9bec42d",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-b34-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-b34",
+   "batch": "labB",
+   "submission_id": "94ccb1a8e699b03071ee3342",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "bl-3-0",
+   "family": "bitline_charge",
+   "cluster": "bl-3",
+   "batch": "labB",
+   "submission_id": "9d261c67e10bb9c510f48fba",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-g23-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-g23",
+   "batch": "labB",
+   "submission_id": "a6bb6a5f9d545c7ae09b2314",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-y19-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-y19",
+   "batch": "labB",
+   "submission_id": "aba99dc804b2035062f7d10d",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-p21-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-p21",
+   "batch": "labB",
+   "submission_id": "acd74289512a25e2fdf64261",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-y22-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-y22",
+   "batch": "labB",
+   "submission_id": "b561eb92727290f411484fe8",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-p1-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-p1",
+   "batch": "labB",
+   "submission_id": "bf6227f7146d3880c0c5eeb3",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-p9-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-p9",
+   "batch": "labB",
+   "submission_id": "c8d544252bd00b1c639c30b8",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-p14-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-p14",
+   "batch": "labB",
+   "submission_id": "cf62c3f051ac27401a4ed679",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "bl-4-0",
+   "family": "bitline_charge",
+   "cluster": "bl-4",
+   "batch": "labB",
+   "submission_id": "d1080c4d1208091e649e69d6",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-g34-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-g34",
+   "batch": "labB",
+   "submission_id": "d409f05064dee86957d22e1d",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "bl-6-0",
+   "family": "bitline_charge",
+   "cluster": "bl-6",
+   "batch": "labB",
+   "submission_id": "d55bb73ef4a973e33a36116c",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-b18-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-b18",
+   "batch": "labB",
+   "submission_id": "d6b0d3fa242c3e3382e79141",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "bl-0-0",
+   "family": "bitline_charge",
+   "cluster": "bl-0",
+   "batch": "labB",
+   "submission_id": "dae97c472d35915c03baef28",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-y20-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-y20",
+   "batch": "labB",
+   "submission_id": "df46e1ea0622ffbfb1d54e15",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-b33-1",
+   "family": "sodimm_latency",
+   "cluster": "lat-b33",
+   "batch": "labB",
+   "submission_id": "e71635eb7001d15a554349ec",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "bl-5-1",
+   "family": "bitline_charge",
+   "cluster": "bl-5",
+   "batch": "labB",
+   "submission_id": "e9c1435abb0d11bbd783d52f",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "bl-2-0",
+   "family": "bitline_charge",
+   "cluster": "bl-2",
+   "batch": "labB",
+   "submission_id": "ec7409d3a650366258edfd4e",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-p3-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-p3",
+   "batch": "labB",
+   "submission_id": "f234f45d1941d2b5f7f94757",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  },
+  {
+   "id": "lat-p13-0",
+   "family": "sodimm_latency",
+   "cluster": "lat-p13",
+   "batch": "labB",
+   "submission_id": "ffe7cb207e7c96bf81980e3c",
+   "passed": true,
+   "critical": false,
+   "reason": "pass"
+  }
+ ]
+}

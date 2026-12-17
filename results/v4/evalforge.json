@@ -1,0 +1,61 @@
+{
+  "backend_revision": "1570db9868d13299b7429e655f80b6c72b94f84d",
+  "runs": 6,
+  "providers": 1,
+  "checks": [
+    {
+      "protocol": "dram-diagnostic-0.4.0",
+      "suite": "bitline_charge",
+      "metric": "pass",
+      "n": 16,
+      "scores": {
+        "GPT-6.3 Astra Max / Python": 100.0
+      }
+    },
+    {
+      "protocol": "dram-diagnostic-0.4.0",
+      "suite": "fab-genealogy",
+      "metric": "pass",
+      "n": 16,
+      "scores": {
+        "GPT-6.3 Astra Max / Python": 100.0
+      }
+    },
+    {
+      "protocol": "dram-diagnostic-0.4.0",
+      "suite": "fab-retention",
+      "metric": "pass",
+      "n": 16,
+      "scores": {
+        "GPT-6.3 Astra Max / Python": 100.0
+      }
+    },
+    {
+      "protocol": "dram-diagnostic-0.4.0",
+      "suite": "memory_bira",
+      "metric": "pass",
+      "n": 16,
+      "scores": {
+        "GPT-6.3 Astra Max / Python": 100.0
+      }
+    },
+    {
+      "protocol": "dram-diagnostic-0.4.0",
+      "suite": "memory_ecc",
+      "metric": "pass",
+      "n": 16,
+      "scores": {
+        "GPT-6.3 Astra Max / Python": 100.0
+      }
+    },
+    {
+      "protocol": "dram-diagnostic-0.4.0",
+      "suite": "sodimm_latency",
+      "metric": "pass",
+      "n": 60,
+      "scores": {
+        "GPT-6.3 Astra Max / Python": 100.0
+      }
+    }
+  ]
+}

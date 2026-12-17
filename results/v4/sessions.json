@@ -1,0 +1,45 @@
+{
+ "selection": "gpt-6.3-astra",
+ "effort": "max",
+ "date": "2026-12-17",
+ "generation": "disjoint chat contexts; Python standard library allowed; no other data, prompts only, one submission",
+ "limitations": "Self-reported tool isolation. Shared filesystem. No provider attestation, timing or token audit. Repeated templates within batches.",
+ "api_calls": 0,
+ "eligible_for_benchmark_gold": false,
+ "production_authorized": false,
+ "engineering": {
+  "sessions": 6,
+  "batches": [
+   "deviceA",
+   "deviceB",
+   "fabA",
+   "fabB",
+   "labA",
+   "labB"
+  ]
+ },
+ "transfer": {
+  "sessions": 3,
+  "groups": [
+   "A",
+   "B",
+   "C"
+  ],
+  "exploratory": true
+ },
+ "numeric": {
+  "sessions": 6,
+  "zh": [
+   60,
+   60,
+   60,
+   60,
+   60
+  ],
+  "en": [
+   20
+  ],
+  "order": "lexicographically sorted by opaque identifier in each language"
+ },
+ "retired_quant_nonce": "4ff4d4aa80a6c334c7440f7835e47d35371b422b51196e349781b4a3c0bb0f93"
+}

@@ -1,9 +1,9 @@
 """External result readers. Missing evidence and partial runs never become zeros."""
 
-import json, sys, math, tempfile, re
+import json, sys, tempfile, re
 from pathlib import Path
 import box
-from v3.sources import ROOT
+from v3.sources import ROOT, LOCK
 
 
 def index(name):
@@ -17,12 +17,51 @@ def unique(rows, key):
     return d
 
 
+def external_schema(suite):
+    """Freeze the denominator, metric and revision independently of report totals."""
+    specs = {
+        "siliconbench": ("siliconbench", 94, "v1.0", "pass"),
+        "semiconductor_agent": (
+            "semiconductor_agent",
+            197,
+            LOCK["groups"]["midata"]["revision"][:12],
+            "pass",
+        ),
+        "iclayout": (
+            "iclayout",
+            92,
+            LOCK["groups"]["icdata"]["revision"][:12],
+            "quality/100",
+        ),
+        "iclayout_core": (
+            "iclayout",
+            21,
+            LOCK["groups"]["icdata"]["revision"][:12],
+            "quality/100",
+        ),
+    }
+    if suite not in specs:
+        raise ValueError("unknown external suite")
+    source, n, revision, metric = specs[suite]
+    cases = [x for x in index(source) if suite != "iclayout_core" or x["core"]]
+    if len(cases) != n:
+        raise ValueError("external index size changed")
+    return unique(cases, "id").keys(), revision, metric
+
+
 def external(name, version, items, metric="pass", reasons=None):
+    ids, revision, measure = external_schema(name)
+    if items.keys() != ids or metric != measure or version != revision:
+        raise ValueError("external report does not match pinned registry")
     n = len(items)
     observed = sum(x is not None for x in items.values())
     if not n or any(
         x is not None
-        and (type(x) not in (int, float) or not math.isfinite(x) or not 0 <= x <= 1)
+        and (
+            type(x) not in (int, float)
+            or not 0 <= x <= 1
+            or (metric == "pass" and x not in (0, 1))
+        )
         for x in items.values()
     ):
         raise ValueError("invalid rewards")
@@ -39,38 +78,115 @@ def external(name, version, items, metric="pass", reasons=None):
     )
 
 
+def _count(value, expected):
+    return type(value) == int and value == expected
+
+
+def _check_rate(raw, field, passed, total):
+    if field in raw:
+        v = raw[field]
+        if type(v) not in (int, float) or v != round(100 * passed / max(total, 1), 2):
+            raise ValueError("inconsistent upstream rate")
+
+
+def _seed_id(result):
+    # Some native v1.0 graders encode seed only in the final text, e.g. case_0013.
+    # The wrapper attaches an explicit integer from result_seed_N.json when available.
+    ids = set()
+    if "seed" in result:
+        if type(result["seed"]) != int:
+            raise ValueError("invalid seed type")
+        ids.add(result["seed"])
+    for field in ("detail", "message", "reason"):
+        value = result.get(field)
+        if type(value) == str:
+            ids.update(int(n) for n in re.findall(r"\bseed\s*[=:]\s*([0-9]+)\b", value))
+    if len(ids) > 1:
+        raise ValueError("conflicting seed identities")
+    return next(iter(ids), None)
+
+
 def si_results(raw):
     if raw.get("mode") != "candidate":
         raise ValueError("candidate reports only")
     lookup = unique(index("siliconbench"), "id")
     rows = unique(raw["results"], "task_id")
-    if rows.keys() - lookup.keys() or len(rows) != raw["total_tasks"]:
+    if rows.keys() - lookup.keys() or not _count(raw.get("total_tasks"), len(rows)):
         raise ValueError("task mismatch")
     rewards = dict.fromkeys(lookup)
     reasons = {}
+    errors = ("ERROR", "TIMEOUT")
     for k, r in rows.items():
+        if r.get("mode", "candidate") != "candidate":
+            raise ValueError("mixed evaluation modes")
         seeds = r.get("seed_results", [])
-        if (
-            r["verdict"] in ("ERROR", "TIMEOUT")
-            or r.get("stage") == "grader_error"
-            or any(x.get("verdict") == "ERROR" for x in seeds)
+        if type(seeds) != list or any(type(x) != dict for x in seeds):
+            raise ValueError("invalid seed results")
+        if any(
+            x.get("verdict") in errors or x.get("stage") == "grader_error"
+            for x in [r, *seeds]
         ):
             reasons[k] = "requires review"
             continue
-        if (r["verdict"], r["reward"]) not in (("FAIL", 0), ("PASS", 1)):
-            raise ValueError(k)
-        if r["reward"] == 1 and (
-            len(seeds) != len(lookup[k]["seeds"])
-            or any(s["verdict"] != "PASS" for s in seeds)
+        reward = r.get("reward")
+        score = r.get("score", reward)
+        if (
+            type(reward) not in (int, float)
+            or type(score) not in (int, float)
+            or reward != score
+            or (r["verdict"], reward) not in (("FAIL", 0), ("PASS", 1))
+            or any(x.get("verdict") not in ("FAIL", "PASS") for x in seeds)
         ):
-            raise ValueError("missing seed evidence " + k)
-        rewards[k] = int(r["reward"])
+            raise ValueError("contradictory verdict " + k)
+        expected = lookup[k]["seeds"]
+        if reward:
+            if len(seeds) != len(expected) or any(
+                x["verdict"] != "PASS" for x in seeds
+            ):
+                raise ValueError("missing seed evidence " + k)
+        elif not seeds:
+            if r.get("stage") == "policy" and r.get("policy_violations"):
+                rewards[k] = 0
+            else:
+                reasons[k] = "missing grader evidence"
+            continue
+        elif seeds[-1]["verdict"] != "FAIL" or any(
+            x["verdict"] != "PASS" for x in seeds[:-1]
+        ):
+            raise ValueError("inconsistent early-stop verdict " + k)
+        ids = [_seed_id(x) for x in seeds]
+        if len(ids) > len(expected) or any(
+            actual is not None and actual != want for actual, want in zip(ids, expected)
+        ):
+            raise ValueError("unexpected, duplicate or out-of-order seed " + k)
+        if None in ids:
+            # This pinned case screens and compiles before the first seed is used.
+            # A proven static rejection is a failure even without a simulation log.
+            if (
+                k == "case_0013"
+                and reward == 0
+                and len(seeds) == 1
+                and r.get("stage") in ("compile", "structural", "anti_hack")
+                and seeds[0].get("stage") == r["stage"]
+                and seeds[0].get("detail")
+            ):
+                rewards[k] = 0
+            else:
+                reasons[k] = "verify seed identity from original log filenames"
+            continue
+        rewards[k] = int(reward)
+    count = sum(r.get("reward") == 1 for r in rows.values())
+    if "passed_tasks" in raw and not _count(raw["passed_tasks"], count):
+        raise ValueError("inconsistent upstream count")
+    _check_rate(raw, "pass_rate_pct", count, len(rows))
     return external("siliconbench", "v1.0", rewards, reasons=reasons)
 
 
 def mi_results(raw):
     lookup = unique(index("semiconductor_agent"), "id")
-    if raw.get("benchmark") != "Semiconductor Agent" or raw.get("tasks") != len(lookup):
+    if raw.get("benchmark") != "Semiconductor Agent" or not _count(
+        raw.get("tasks"), len(lookup)
+    ):
         raise ValueError("wrong benchmark or denominator")
     rows = unique(raw["results"], "case_id")
     if rows.keys() - lookup.keys():
@@ -81,6 +197,8 @@ def mi_results(raw):
         if r["task_id"] != lookup[k]["task_id"]:
             raise ValueError(k)
         if r["status"] == "verification_error":
+            if r.get("outcome") is not None:
+                raise ValueError("verification error with an outcome")
             reasons[k] = "retry verifier"
             continue
         if (r["status"], r["outcome"]) not in (
@@ -93,11 +211,12 @@ def mi_results(raw):
     for name, count in {
         "pass": sum(x == 1 for x in rewards.values()),
         "fail": sum(x == 0 for x in rewards.values()),
-        "unverified": 197 - len(rows),
+        "unverified": len(lookup) - len(rows),
         "verification_error": len(reasons),
     }.items():
-        if raw.get(name) != count:
+        if not _count(raw.get(name), count):
             raise ValueError(name)
+    _check_rate(raw, "pass_rate", raw["pass"], len(lookup))
     out = external("semiconductor_agent", "627d2d344240", rewards, reasons=reasons)
     out["verifier"] = "not attested in summary"
     return out
@@ -125,6 +244,8 @@ def ic_results(reports, core=False):
         if val is None:
             reasons[row["id"]] = "measurement missing"
             continue
+        if type(val) not in (int, float) or not 0 <= val <= 100:
+            raise ValueError("invalid IC quality")
         rewards[row["id"]] = val / 100
     return external(
         "iclayout_core" if core else "iclayout",

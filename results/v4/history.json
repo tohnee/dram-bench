@@ -1,0 +1,181 @@
+{
+  "v1": {
+    "recorded": 600,
+    "unique_suite_ids": 152,
+    "common_with_v2": 152
+  },
+  "dpb": {
+    "n": 72,
+    "cells": 72,
+    "critical": 7,
+    "counts": {
+      "D": 12,
+      "E": 12,
+      "G": 12,
+      "K": 12,
+      "Q": 12,
+      "X": 12
+    },
+    "K_first_pass": 12,
+    "K_first_control": {
+      "questions": 12,
+      "forms": 4,
+      "missing": 0,
+      "correct_by_form": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "all_positions_correct": 0
+    },
+    "G_zero_violations": 0,
+    "D_insufficient_offered": 12,
+    "D_insufficient_expected": 0,
+    "E_mapping": 12,
+    "X_gold_sizes": [
+      4
+    ]
+  },
+  "v2": {
+    "n": 699,
+    "passed": 692,
+    "per_suite": {
+      "dram72": {
+        "n": 72,
+        "passed": 71,
+        "families": 72
+      },
+      "fab16": {
+        "n": 16,
+        "passed": 16,
+        "families": 2
+      },
+      "layout158": {
+        "n": 158,
+        "passed": 158,
+        "families": 20
+      },
+      "pilot": {
+        "n": 48,
+        "passed": 48,
+        "families": 48
+      },
+      "repair14": {
+        "n": 14,
+        "passed": 11,
+        "families": 5
+      },
+      "rtllm39": {
+        "n": 39,
+        "passed": 37,
+        "families": 39
+      },
+      "sample": {
+        "n": 32,
+        "passed": 31,
+        "families": 32
+      },
+      "semi320": {
+        "n": 320,
+        "passed": 320,
+        "families": 45
+      }
+    },
+    "quantitative_sample": {
+      "n": 320,
+      "distinct_prompts": 320,
+      "families": 45,
+      "language_pairs": 20,
+      "keys": {
+        "A": 85,
+        "B": 77,
+        "C": 74,
+        "D": 84
+      },
+      "id_only_pass": 320,
+      "options_only_single": 304,
+      "options_only_single_pass": 304,
+      "options_only_first_or_A_pass": 309
+    },
+    "quantitative_bank": {
+      "n": 3899,
+      "distinct_prompts": 3899,
+      "families": 45,
+      "language_pairs": 400,
+      "keys": {
+        "A": 978,
+        "B": 949,
+        "C": 1009,
+        "D": 963
+      },
+      "id_only_pass": 3899,
+      "options_only_single": 3658,
+      "options_only_single_pass": 3658,
+      "options_only_first_or_A_pass": 3766
+    },
+    "unsampled": 3579,
+    "unsampled_seen_family": 3579,
+    "semi_and_layout_n": 478
+  },
+  "v3": {
+    "suites": {
+      "debug": {
+        "n": 3,
+        "passed": 3,
+        "clusters": 2
+      },
+      "eco": {
+        "n": 2,
+        "passed": 2,
+        "clusters": 1
+      },
+      "fab": {
+        "n": 6,
+        "passed": 6,
+        "clusters": 6
+      },
+      "petri": {
+        "n": 8,
+        "passed": 8,
+        "clusters": 1
+      },
+      "repo": {
+        "n": 4,
+        "passed": 4,
+        "clusters": 4
+      },
+      "silicon": {
+        "n": 1,
+        "passed": 1,
+        "clusters": 1
+      },
+      "swe": {
+        "n": 4,
+        "passed": 2,
+        "clusters": 2
+      }
+    },
+    "recorded_clusters": 17,
+    "full_final_suites": 6,
+    "sessions": 12,
+    "swe_reused_repo_cases": 4,
+    "swe_reused_task_ids": 0,
+    "swe_tests": {
+      "f2p": 3,
+      "p2p": 130,
+      "expected_f2p": 6,
+      "expected_p2p": 130
+    },
+    "fab_critical_lots": {
+      "A": 10,
+      "B": 10
+    },
+    "fab_critical_episodes": {
+      "A": 4,
+      "B": 5
+    },
+    "fab_critical_lots_both": 2,
+    "fab_critical_lots_union": 18
+  }
+}

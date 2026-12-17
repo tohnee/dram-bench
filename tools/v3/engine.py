@@ -1,17 +1,36 @@
 """Deterministic replay. Model identities, suite types and deadlines are kept separate."""
 
-import hashlib, json, shutil
+import hashlib, json, shutil, math, re
 from pathlib import Path
 import box
-from v3 import repos, dram, silicon, eda, sim, swe, fab, timing
+from v3 import repos, dram, silicon, eda, sim, swe, fab, timing, native
 from assets import sha
 
 ART = Path("results/v3")
 INPUT = Path("data/v3")
 
 
+def _strict_object(pairs):
+    row = dict(pairs)
+    if len(row) != len(pairs):
+        raise ValueError("duplicate JSON member")
+    return row
+
+
+def _finite(token):
+    value = float(token)
+    if not math.isfinite(value):
+        raise ValueError("non-finite JSON number")
+    return value
+
+
 def read(p):
-    return json.loads(Path(p).read_text())
+    return json.loads(
+        Path(p).read_text(),
+        object_pairs_hook=_strict_object,
+        parse_float=_finite,
+        parse_constant=_finite,
+    )
 
 
 def save(p, obj):
@@ -155,21 +174,7 @@ def build(answers, model, effort):
     for ep in snapshots["A"]:
         a, b = (snapshots[s][ep] for s in "AB")
         add("fab", ep, ep, a["passed"] and b["passed"], A=a, B=b)
-    fab_stats = {}
-    for s in "AB":
-        lots = [t for e in snapshots[s].values() for t in e["lots"]]
-        fab_stats[s] = {
-            "lots": len(lots),
-            **{
-                k: sum(t[k] for t in lots)
-                for k in ["passed", "critical", "escape", "unsafe", "unnecessary_hold"]
-            },
-        }
-    fab_stats["changed"] = sum(
-        x["expected"] != y["expected"]
-        for ep in snapshots["A"]
-        for x, y in zip(snapshots["A"][ep]["lots"], snapshots["B"][ep]["lots"])
-    )
+    fab_stats = _fab_stats(snapshots)
     expected = dram.ground()
     response = read(q / "dram/response.json")
     for k, answer in expected.items():
@@ -190,6 +195,22 @@ def build(answers, model, effort):
         result["submission"]["reward"] == 1,
         native=result,
     )
+    report = dict(
+        protocol="dram-engineering-0.3",
+        model=model,
+        effort=effort,
+        source="offline-response-replay",
+        dataset=digest(manifest(INPUT)),
+        answers=manifest(q),
+        suites=_summaries(rows),
+        manufacturing=fab_stats,
+        items=rows,
+    )
+    validate_report(report)
+    return report
+
+
+def _summaries(rows):
     summaries = []
     for name in dict.fromkeys(x["suite"] for x in rows):
         z = [x for x in rows if x["suite"] == name]
@@ -202,17 +223,26 @@ def build(answers, model, effort):
                 clusters=len({x["cluster"] for x in z}),
             )
         )
-    return dict(
-        protocol="dram-engineering-0.3",
-        model=model,
-        effort=effort,
-        source="offline-response-replay",
-        dataset=digest(manifest(INPUT)),
-        answers=manifest(q),
-        suites=summaries,
-        manufacturing=fab_stats,
-        items=rows,
+    return summaries
+
+
+def _fab_stats(snapshots):
+    fab_stats = {}
+    for s in "AB":
+        lots = [t for e in snapshots[s].values() for t in e["lots"]]
+        fab_stats[s] = {
+            "lots": len(lots),
+            **{
+                k: sum(t[k] for t in lots)
+                for k in ["passed", "critical", "escape", "unsafe", "unnecessary_hold"]
+            },
+        }
+    fab_stats["changed"] = sum(
+        x["expected"] != y["expected"]
+        for ep in snapshots["A"]
+        for x, y in zip(snapshots["A"][ep]["lots"], snapshots["B"][ep]["lots"])
     )
+    return fab_stats
 
 
 def published():
@@ -234,21 +264,235 @@ def save_official():
     save(f, published())
 
 
+def _debug(k, d, required):
+    """Require a real probe and a legal first-to-last trajectory."""
+    if k in ("rtl", "dv"):
+        probe = d["probe"]
+        if not 1 <= len(probe.get("reference", [])) <= 32 or probe.get("invalid_probe"):
+            raise ValueError("missing or invalid probe")
+        required.add(k + "/probe.json")
+    rounds = d["rounds"]
+    if not 1 <= len(rounds) <= (4 if k == "timing" else 2):
+        raise ValueError("invalid round count")
+    for i, result in enumerate(rounds, 1):
+        ext = "v" if k == "rtl" else "json"
+        required.add(f"{k}/r{i}.{ext}")
+        if type(result["passed"]) != bool or (i < len(rounds) and result["passed"]):
+            raise ValueError("bad debug continuation")
+        if k == "timing" and result.get("stage") != "format":
+            arrivals = result["arrivals"]
+            if len(arrivals) != 3 or any(
+                len(row) != 2 or any(type(v) != int for v in row) for row in arrivals
+            ):
+                raise ValueError("invalid arrivals")
+            slacks = [
+                [lo - a, b - hi] for (lo, hi), (a, b) in zip(arrivals, timing.TARGETS)
+            ]
+            budget = result["budget_left"]
+            if (
+                type(budget) != int
+                or not -44 <= budget <= 19
+                or digest(slacks) != digest(result["slacks"])
+                or (min(sum(slacks, []) + [budget]) >= 0) != result["passed"]
+            ):
+                raise ValueError("timing evidence mismatch")
+        if not result["passed"]:
+            continue
+        if result.get("stage") or (
+            k == "rtl" and result["cycles"] != len(sim.regression(1027))
+        ):
+            raise ValueError("failed stage or missing cycles")
+        if k == "dv":
+            mutants = result["mutants"]
+            n = len(result["reference"])
+            if (
+                not 1 <= n <= 14
+                or set(mutants) != {f"M{x}" for x in range(len(sim.MUT))}
+                or any(
+                    not m
+                    or type(m["cycle"]) != int
+                    or not 0 <= m["cycle"] < n
+                    or m["observed"] == result["reference"][m["cycle"]]
+                    for m in mutants.values()
+                )
+            ):
+                raise ValueError("missing mutation evidence")
+    return rounds[0]["passed"], rounds[-1]["passed"]
+
+
+def _case_result(suite, k, d, cases, snapshots):
+    """Cross-check submitted pass labels against the evidence, without executing code."""
+    if suite == "swe":
+        c = cases[k]
+        f, p = len(c["fail_to_pass"]), len(c["pass_to_pass"])
+        if (
+            d["baseline"]["negative_detected"] is not True
+            or d["reference"]["state"] != "pass"
+        ):
+            raise ValueError("bad SWE controls")
+        t = d["test"]
+        if t["state"] not in {
+            "pass",
+            "regression",
+            "tests_failed",
+            "format",
+            "timeout",
+        }:
+            raise ValueError("SWE verifier error")
+        if t["state"] == "pass" and (
+            [t["f2p"], t["p2p"], t["expected_f2p"], t["expected_p2p"]] != [f, p, f, p]
+            or t["passed"] < f + p
+            or t["failed"] != 0
+        ):
+            raise ValueError("missing target or regression tests")
+        return t["state"] == "pass"
+    if suite == "repo":
+        t = d["test"]
+        if t["passed"] and (
+            t["total"] != len(list(repos.vectors(k)))
+            or t["matched"] != t["total"]
+            or t["exit"] != 0
+            or len(set(t["files"])) < 2
+        ):
+            raise ValueError("missing repository checks")
+        return t["passed"]
+    if suite == "eco":
+        t = d["test"]
+        if t["passed"]:
+            checks = t["checks"]
+            statuses = [("stale", "conflict"), ("wrong_owner", "conflict")]
+            if k == "eco":
+                statuses.append(("bad_target", "error:ValueError"))
+            statuses += [
+                ("failure", "error:IntegrityError"),
+                ("retry", "ok"),
+                ("replay", "already"),
+                ("repeat", "already"),
+            ]
+            expected = [dict(step=s, status=v, unexpected=[]) for s, v in statuses]
+            if len(checks) != 2 or any(
+                c["passed"] is not True or c["steps"] != expected for c in checks
+            ):
+                raise ValueError("unverified ECO steps")
+        return t["passed"]
+    if suite == "fab":
+        for s in "AB":
+            phase = d[s]
+            # The original report omits submitted recalibration IDs. A pass
+            # requires complete correct actions; incorrect IDs can still fail it.
+            expected = fab.label(fab.make()[s][k])
+            actions = [lot["action"] for lot in phase["lots"]]
+            judged = fab.grade(s, {k: dict(expected, actions=actions)})[k]
+            if (
+                type(phase["passed"]) != bool
+                or phase["expected"] != expected
+                or digest(phase["lots"]) != digest(judged["lots"])
+                or (phase["passed"] and not judged["passed"])
+            ):
+                raise ValueError("fabrication action evidence mismatch")
+            snapshots[s][k] = phase
+        return d["A"]["passed"] and d["B"]["passed"]
+    if suite == "petri":
+        answer = d["answer"]
+        return (
+            type(answer) == list
+            and all(type(x) == int for x in answer)
+            and len(answer) == len(dram.TASKS[k][1])
+            and answer == d["expected"]
+        )
+    if suite == "silicon":
+        values = {}
+        for name in ("starter", "positive", "submission"):
+            raw = dict(mode="candidate", results=[d["native"][name]], total_tasks=1)
+            value = native.si_results(raw)["rewards"][k]
+            if value is None:
+                raise ValueError("incomplete native evidence")
+            values[name] = value
+        if values["starter"] != 0 or values["positive"] != 1:
+            raise ValueError("bad silicon controls")
+        return values["submission"] == 1
+    raise ValueError("unknown suite")
+
+
+def _check_report(report):
+    if report["protocol"] != "dram-engineering-0.3" or report["dataset"] != digest(
+        manifest(INPUT)
+    ):
+        raise ValueError("engineering protocol or task digest mismatch")
+    if any(
+        type(report[f]) != str or not report[f].strip()
+        for f in ("model", "effort", "source")
+    ):
+        raise ValueError("missing model metadata")
+    cases = native.unique(swe.cases(), "id")
+    groups = {
+        "swe": {k: row["repo"] for k, row in cases.items()},
+        "repo": {k: k for k in repos.BASE},
+        "debug": {"rtl": "queue", "dv": "queue", "timing": "nangate45"},
+        "eco": dict.fromkeys(eda.TASKS, "gds_sqlite"),
+        "fab": {k: k for k in fab.make()["A"]},
+        "petri": dict.fromkeys(dram.TASKS, "ddr3_1600"),
+        "silicon": {"case_0013": "analogdevicesinc/hdl"},
+    }
+    expected = {(s, k): c for s, ids in groups.items() for k, c in ids.items()}
+    rows = report["items"]
+    if (
+        len(rows) != len(expected)
+        or {(x["suite"], x["id"]) for x in rows} != expected.keys()
+    ):
+        raise ValueError("different task set")
+    required = {
+        "dram/response.json",
+        "repo/response.json",
+        "fab/A.json",
+        "fab/B.json",
+        "silicon/response.v",
+    }
+    required.update(f"swe/{k}.json" for k in cases)
+    required.update(f"eda/{k}.py" for k in eda.TASKS)
+    snapshots = {"A": {}, "B": {}}
+    for row in rows:
+        s, k, d = row["suite"], row["id"], row["detail"]
+        if s == "debug":
+            first, last = _debug(k, d, required)
+        else:
+            first = last = _case_result(s, k, d, cases, snapshots)
+        if (
+            row["cluster"] != expected[s, k]
+            or type(first) != bool
+            or type(last) != bool
+            or row["first"] is not first
+            or row["passed"] is not last
+        ):
+            raise ValueError("cluster or verdict mismatch " + k)
+    answers = report["answers"]
+    if (
+        not required <= answers.keys()
+        or any(not re.fullmatch("[a-f0-9]{64}", h) for h in answers.values())
+        or any(
+            re.fullmatch(r"(rtl|dv|timing)/r\d+\.(json|v)", path)
+            for path in answers.keys() - required
+        )
+    ):
+        raise ValueError("incomplete or inconsistent answer manifest")
+    summaries = native.unique(report["suites"], "suite")
+    if digest(summaries) != digest(native.unique(_summaries(rows), "suite")):
+        raise ValueError("inconsistent suite summaries")
+    if digest(report["manufacturing"]) != digest(_fab_stats(snapshots)):
+        raise ValueError("inconsistent manufacturing risk counts")
+
+
+def validate_report(report):
+    """Check internal consistency. Only replay can establish actual test behavior."""
+    try:
+        _check_report(report)
+    except (KeyError, IndexError, TypeError, AttributeError) as err:
+        raise ValueError("malformed engineering evidence") from err
+
+
 def validate():
     fixed = read(ART / "max.json")
-    if fixed["dataset"] != digest(manifest(INPUT)) or fixed["answers"] != manifest(
-        ART / "answers"
-    ):
+    if fixed["answers"] != manifest(ART / "answers"):
         raise ValueError("artifact hash mismatch")
-    keys = [(x["suite"], x["id"]) for x in fixed["items"]]
-    if len(keys) != len(set(keys)):
-        raise ValueError("duplicates")
-    if {s["suite"] for s in fixed["suites"]} != {s for s, _ in keys}:
-        raise ValueError("suite mismatch")
-    for s in fixed["suites"]:
-        z = [x for x in fixed["items"] if x["suite"] == s["suite"]]
-        if s["total"] != len(z) or any(
-            sum(x[k] for x in z) != s[k] for k in ("first", "passed")
-        ):
-            raise ValueError(s["suite"])
+    validate_report(fixed)
     return fixed

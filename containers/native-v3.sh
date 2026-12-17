@@ -17,7 +17,8 @@ case "$mode" in
     mkdir -p "$dest"
     docker run --rm --network none --pids-limit 512 --memory=16g --cpus=4 \
         -v "$root/si:/suite:ro" -v "$sub:/submissions:ro" -v "$(realpath "$dest"):/reports" \
-        --entrypoint python3 siliconbench-eda:1.0 /suite/scripts/run_harbor_eval.py \
+        -v "$PWD/tools/v3/seedlog.py:/collector.py:ro" \
+        --entrypoint python3 siliconbench-eda:1.0 /collector.py \
         --mode candidate --submissions-dir /submissions --workers 1 --output /reports/results.json
     python3 tools/probench.py normalize siliconbench "$dest/results.json" --out "$dest/import.json"
     ;;

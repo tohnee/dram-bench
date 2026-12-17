@@ -1,0 +1,14 @@
+{
+  "protocol": "semi-open-v4.0",
+  "source_sha256": "d4eaf76ad03b2b8f1905a8546a4a18f82e028ac2277593c6240313c5d0836d35",
+  "formula_matches": 320,
+  "families": 45,
+  "units": 28,
+  "clarified": 93,
+  "languages": {
+    "zh": 300,
+    "en": 20
+  },
+  "model_score": null,
+  "eligible_for_benchmark_gold": false
+}

@@ -1,0 +1,454 @@
+{
+  "0538e06a23f38bad7b8023a5": {
+    "RCD": {
+      "fastest_ps": 10000,
+      "positive_runs": 38,
+      "missing_10k": 0,
+      "peak_bank": 7
+    },
+    "RP": {
+      "fastest_ps": 10000,
+      "positive_runs": 20,
+      "missing_10k": 0,
+      "peak_bank": 7
+    }
+  },
+  "171a606927ada428f6df06fa": {
+    "RCD": {
+      "fastest_ps": null,
+      "positive_runs": 16,
+      "missing_10k": 4,
+      "peak_bank": 7
+    },
+    "RP": {
+      "fastest_ps": 10000,
+      "positive_runs": 26,
+      "missing_10k": 0,
+      "peak_bank": 7
+    }
+  },
+  "18b4124d1df98bb2ff42ac6a": {
+    "RCD": {
+      "fastest_ps": 10000,
+      "positive_runs": 18,
+      "missing_10k": 0,
+      "peak_bank": 7
+    },
+    "RP": {
+      "fastest_ps": 10000,
+      "positive_runs": 4,
+      "missing_10k": 0,
+      "peak_bank": 1
+    }
+  },
+  "1b27c52516fbf94ae45c323c": {
+    "earliest_ps": 1800,
+    "final_margin_mV": 1.0003768968055553
+  },
+  "2fe13671e5ebd8ba30273468": {
+    "earliest_ps": 700,
+    "final_margin_mV": 9.738834764194724
+  },
+  "360fb86eacb35768f9215d78": {
+    "RCD": {
+      "fastest_ps": 10000,
+      "positive_runs": 76,
+      "missing_10k": 0,
+      "peak_bank": 7
+    },
+    "RP": {
+      "fastest_ps": 10000,
+      "positive_runs": 16,
+      "missing_10k": 0,
+      "peak_bank": 5
+    }
+  },
+  "37af6ab04e52ba681008fdea": {
+    "RCD": {
+      "fastest_ps": 10000,
+      "positive_runs": 52,
+      "missing_10k": 0,
+      "peak_bank": 4
+    },
+    "RP": {
+      "fastest_ps": 10000,
+      "positive_runs": 28,
+      "missing_10k": 0,
+      "peak_bank": 4
+    }
+  },
+  "3ae347d160b9a012e5dccc91": {
+    "RCD": {
+      "fastest_ps": 12500,
+      "positive_runs": 15,
+      "missing_10k": 1,
+      "peak_bank": 1
+    },
+    "RP": {
+      "fastest_ps": null,
+      "positive_runs": 5,
+      "missing_10k": 1,
+      "peak_bank": 1
+    }
+  },
+  "4754af7cb69bc19f6ea523c4": {
+    "RCD": {
+      "fastest_ps": 10000,
+      "positive_runs": 40,
+      "missing_10k": 0,
+      "peak_bank": 6
+    },
+    "RP": {
+      "fastest_ps": null,
+      "positive_runs": 55,
+      "missing_10k": 1,
+      "peak_bank": 7
+    }
+  },
+  "581f7bc471ea0036b729784d": {
+    "RCD": {
+      "fastest_ps": null,
+      "positive_runs": 9,
+      "missing_10k": 4,
+      "peak_bank": 7
+    },
+    "RP": {
+      "fastest_ps": 10000,
+      "positive_runs": 16,
+      "missing_10k": 0,
+      "peak_bank": 7
+    }
+  },
+  "584ed049cf028c48f63edb5e": {
+    "RCD": {
+      "fastest_ps": 10000,
+      "positive_runs": 28,
+      "missing_10k": 0,
+      "peak_bank": 0
+    },
+    "RP": {
+      "fastest_ps": 10000,
+      "positive_runs": 16,
+      "missing_10k": 0,
+      "peak_bank": 3
+    }
+  },
+  "5ed12d253b8cbc1511bc9775": {
+    "RCD": {
+      "fastest_ps": null,
+      "positive_runs": 9,
+      "missing_10k": 4,
+      "peak_bank": 7
+    },
+    "RP": {
+      "fastest_ps": null,
+      "positive_runs": 14,
+      "missing_10k": 1,
+      "peak_bank": 1
+    }
+  },
+  "6d1ce318d33e0a6d301c542c": {
+    "RCD": {
+      "fastest_ps": 10000,
+      "positive_runs": 64,
+      "missing_10k": 0,
+      "peak_bank": 4
+    },
+    "RP": {
+      "fastest_ps": 10000,
+      "positive_runs": 16,
+      "missing_10k": 0,
+      "peak_bank": 6
+    }
+  },
+  "6f6bab8058eb68c674a082eb": {
+    "RCD": {
+      "fastest_ps": 10000,
+      "positive_runs": 24,
+      "missing_10k": 0,
+      "peak_bank": 7
+    },
+    "RP": {
+      "fastest_ps": 12500,
+      "positive_runs": 4,
+      "missing_10k": 1,
+      "peak_bank": 5
+    }
+  },
+  "71367b6681f2deea42b2ad7e": {
+    "RCD": {
+      "fastest_ps": 10000,
+      "positive_runs": 114,
+      "missing_10k": 0,
+      "peak_bank": 1
+    },
+    "RP": {
+      "fastest_ps": 10000,
+      "positive_runs": 39,
+      "missing_10k": 0,
+      "peak_bank": 6
+    }
+  },
+  "72a18aebe879a474cfa55f12": {
+    "RCD": {
+      "fastest_ps": 12500,
+      "positive_runs": 62,
+      "missing_10k": 1,
+      "peak_bank": 7
+    },
+    "RP": {
+      "fastest_ps": 10000,
+      "positive_runs": 34,
+      "missing_10k": 0,
+      "peak_bank": 7
+    }
+  },
+  "73d5bad3009aa3bb7a563e0b": {
+    "RCD": {
+      "fastest_ps": null,
+      "positive_runs": 7,
+      "missing_10k": 4,
+      "peak_bank": 7
+    },
+    "RP": {
+      "fastest_ps": 10000,
+      "positive_runs": 4,
+      "missing_10k": 0,
+      "peak_bank": 1
+    }
+  },
+  "86b465c2e904ec71b9bec42d": {
+    "RCD": {
+      "fastest_ps": 10000,
+      "positive_runs": 28,
+      "missing_10k": 0,
+      "peak_bank": 5
+    },
+    "RP": {
+      "fastest_ps": 10000,
+      "positive_runs": 38,
+      "missing_10k": 0,
+      "peak_bank": 1
+    }
+  },
+  "94ccb1a8e699b03071ee3342": {
+    "RCD": {
+      "fastest_ps": 10000,
+      "positive_runs": 14,
+      "missing_10k": 0,
+      "peak_bank": 2
+    },
+    "RP": {
+      "fastest_ps": null,
+      "positive_runs": 9,
+      "missing_10k": 1,
+      "peak_bank": 7
+    }
+  },
+  "9d261c67e10bb9c510f48fba": {
+    "earliest_ps": 1800,
+    "final_margin_mV": 0.40902859315794515
+  },
+  "a6bb6a5f9d545c7ae09b2314": {
+    "RCD": {
+      "fastest_ps": 10000,
+      "positive_runs": 31,
+      "missing_10k": 0,
+      "peak_bank": 7
+    },
+    "RP": {
+      "fastest_ps": null,
+      "positive_runs": 38,
+      "missing_10k": 1,
+      "peak_bank": 1
+    }
+  },
+  "aba99dc804b2035062f7d10d": {
+    "RCD": {
+      "fastest_ps": 12500,
+      "positive_runs": 109,
+      "missing_10k": 1,
+      "peak_bank": 7
+    },
+    "RP": {
+      "fastest_ps": 10000,
+      "positive_runs": 88,
+      "missing_10k": 0,
+      "peak_bank": 7
+    }
+  },
+  "acd74289512a25e2fdf64261": {
+    "RCD": {
+      "fastest_ps": 10000,
+      "positive_runs": 84,
+      "missing_10k": 0,
+      "peak_bank": 6
+    },
+    "RP": {
+      "fastest_ps": 10000,
+      "positive_runs": 68,
+      "missing_10k": 0,
+      "peak_bank": 5
+    }
+  },
+  "b561eb92727290f411484fe8": {
+    "RCD": {
+      "fastest_ps": 12500,
+      "positive_runs": 60,
+      "missing_10k": 1,
+      "peak_bank": 7
+    },
+    "RP": {
+      "fastest_ps": 10000,
+      "positive_runs": 82,
+      "missing_10k": 0,
+      "peak_bank": 1
+    }
+  },
+  "bf6227f7146d3880c0c5eeb3": {
+    "RCD": {
+      "fastest_ps": 10000,
+      "positive_runs": 200,
+      "missing_10k": 0,
+      "peak_bank": 7
+    },
+    "RP": {
+      "fastest_ps": 10000,
+      "positive_runs": 124,
+      "missing_10k": 0,
+      "peak_bank": 4
+    }
+  },
+  "c8d544252bd00b1c639c30b8": {
+    "RCD": {
+      "fastest_ps": 10000,
+      "positive_runs": 34,
+      "missing_10k": 0,
+      "peak_bank": 4
+    },
+    "RP": {
+      "fastest_ps": 10000,
+      "positive_runs": 29,
+      "missing_10k": 0,
+      "peak_bank": 2
+    }
+  },
+  "cf62c3f051ac27401a4ed679": {
+    "RCD": {
+      "fastest_ps": 10000,
+      "positive_runs": 40,
+      "missing_10k": 0,
+      "peak_bank": 4
+    },
+    "RP": {
+      "fastest_ps": 12500,
+      "positive_runs": 30,
+      "missing_10k": 1,
+      "peak_bank": 4
+    }
+  },
+  "d1080c4d1208091e649e69d6": {
+    "earliest_ps": 400,
+    "final_margin_mV": 17.81309284309114
+  },
+  "d409f05064dee86957d22e1d": {
+    "RCD": {
+      "fastest_ps": 10000,
+      "positive_runs": 19,
+      "missing_10k": 0,
+      "peak_bank": 7
+    },
+    "RP": {
+      "fastest_ps": null,
+      "positive_runs": 37,
+      "missing_10k": 1,
+      "peak_bank": 1
+    }
+  },
+  "d55bb73ef4a973e33a36116c": {
+    "earliest_ps": 1100,
+    "final_margin_mV": 5.293498748986217
+  },
+  "d6b0d3fa242c3e3382e79141": {
+    "RCD": {
+      "fastest_ps": 10000,
+      "positive_runs": 64,
+      "missing_10k": 0,
+      "peak_bank": 1
+    },
+    "RP": {
+      "fastest_ps": null,
+      "positive_runs": 50,
+      "missing_10k": 1,
+      "peak_bank": 3
+    }
+  },
+  "dae97c472d35915c03baef28": {
+    "earliest_ps": 400,
+    "final_margin_mV": 14.592390844393405
+  },
+  "df46e1ea0622ffbfb1d54e15": {
+    "RCD": {
+      "fastest_ps": 10000,
+      "positive_runs": 30,
+      "missing_10k": 0,
+      "peak_bank": 7
+    },
+    "RP": {
+      "fastest_ps": 10000,
+      "positive_runs": 17,
+      "missing_10k": 0,
+      "peak_bank": 7
+    }
+  },
+  "e71635eb7001d15a554349ec": {
+    "RCD": {
+      "fastest_ps": null,
+      "positive_runs": 44,
+      "missing_10k": 1,
+      "peak_bank": 4
+    },
+    "RP": {
+      "fastest_ps": 10000,
+      "positive_runs": 58,
+      "missing_10k": 0,
+      "peak_bank": 2
+    }
+  },
+  "e9c1435abb0d11bbd783d52f": {
+    "earliest_ps": 1100,
+    "final_margin_mV": 2.444631485174696
+  },
+  "ec7409d3a650366258edfd4e": {
+    "earliest_ps": 1100,
+    "final_margin_mV": 3.2666774820943303
+  },
+  "f234f45d1941d2b5f7f94757": {
+    "RCD": {
+      "fastest_ps": 10000,
+      "positive_runs": 172,
+      "missing_10k": 0,
+      "peak_bank": 2
+    },
+    "RP": {
+      "fastest_ps": 10000,
+      "positive_runs": 163,
+      "missing_10k": 0,
+      "peak_bank": 2
+    }
+  },
+  "ffe7cb207e7c96bf81980e3c": {
+    "RCD": {
+      "fastest_ps": 10000,
+      "positive_runs": 40,
+      "missing_10k": 0,
+      "peak_bank": 0
+    },
+    "RP": {
+      "fastest_ps": 10000,
+      "positive_runs": 30,
+      "missing_10k": 0,
+      "peak_bank": 5
+    }
+  }
+}

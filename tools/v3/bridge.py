@@ -2,14 +2,21 @@
 
 from pathlib import Path
 import csv, json, sys, os, re, math
-from v3.engine import ART, validate, digest, read
+from v3.engine import ART, validate, validate_report, digest, read
 from v3.sources import ROOT, LOCK
-from v3.native import unique
+from v3.native import unique, external_schema
 
 
-def card(model, protocol, suite, values, revision, source, metric="pass"):
+def _card(model, protocol, suite, values, revision, source, metric="pass"):
+    labels = (model, protocol, suite, revision, source, metric)
+    if any(type(s) != str or not s.strip() or s != s.strip() for s in labels):
+        raise ValueError("invalid score label")
+    if type(values) != dict or any(type(k) != str or not k for k in values):
+        raise ValueError("missing task labels")
     if not values or any(
-        type(v) not in (int, float) or not math.isfinite(v) or not 0 <= v <= 1
+        type(v) not in (int, float)
+        or not 0 <= v <= 1
+        or (metric == "pass" and v not in (0, 1))
         for v in values.values()
     ):
         raise ValueError("no implicit scores for missing evidence")
@@ -24,26 +31,35 @@ def card(model, protocol, suite, values, revision, source, metric="pass"):
     )
 
 
-def engineering(replay):
-    canonical = validate()
-    ids = {(t["suite"], t["id"]) for t in canonical["items"]}
+def card(model, protocol, suite, rewards, revision, source, metric="pass"):
+    """Read an external --cards file. Validate the cohort even without normalize.
+
+    This is a structural check. A score vector cannot attest model identity or
+    replace independent review of the upstream run and its per-seed artifacts.
+    """
+    row = _card(model, protocol, suite, rewards, revision, source, metric)
     if (
-        replay["protocol"] != canonical["protocol"]
-        or replay["dataset"] != canonical["dataset"]
-        or len(replay["items"]) != len(ids)
-        or {(t["suite"], t["id"]) for t in replay["items"]} != ids
+        source != "external-import"
+        or protocol.startswith("sealed/")
+        or protocol in ("upstream-high", "dram-engineering-0.3")
     ):
-        raise ValueError("non-matching engineering task set")
-    if any(type(x[f]) != bool for x in replay["items"] for f in ("passed", "first")):
-        raise ValueError("not boolean")
+        raise ValueError("reserved source or protocol")
+    ids, version, measure = external_schema(suite)
+    if rewards.keys() != ids or revision != version or metric != measure:
+        raise ValueError("external task IDs, revision or metric mismatch")
+    return row
+
+
+def engineering(replay):
+    validate_report(replay)
     model = replay["model"] + " / " + replay["effort"]
-    for s in canonical["suites"]:
+    for s in replay["suites"]:
         group = s["suite"]
         for phase in ("first", "passed") if group == "debug" else ("passed",):
             values = {
                 t["id"]: int(t[phase]) for t in replay["items"] if t["suite"] == group
             }
-            yield card(
+            yield _card(
                 model,
                 replay["protocol"],
                 group + ("_first" if phase == "first" else ""),
@@ -63,7 +79,7 @@ def origin_cards():
     )
     if unique(dpb["items"], "id").keys() != catalog.keys() or len(catalog) != 72:
         raise ValueError("wrong dev split")
-    yield card(
+    yield _card(
         "gpt-6.3-astra / max",
         dpb["meta"]["protocol"],
         "dram72",
@@ -78,7 +94,7 @@ def origin_cards():
     ).keys():
         raise ValueError("board mismatch")
     for key in list(rows[0])[4:]:
-        yield card(
+        yield _card(
             key + " / high",
             "upstream-high",
             "siliconbench",
@@ -132,12 +148,7 @@ def crosswalk():
 
 
 def imported(normalized, model, protocol):
-    if (
-        normalized["observed"] != normalized["total"]
-        or normalized["mean_fraction"] is None
-    ):
-        raise ValueError("incomplete external evidence, keep outside the board")
-    return card(
+    row = card(
         model,
         protocol,
         normalized["suite"],
@@ -146,6 +157,22 @@ def imported(normalized, model, protocol):
         normalized["evidence"],
         normalized["metric"],
     )
+    n = len(row["rewards"])
+    mean = normalized.get("mean_fraction")
+    if (
+        any(
+            type(normalized.get(k)) != int or normalized[k] != n
+            for k in ("observed", "total")
+        )
+        or normalized.get("incomplete") != {}
+        or type(mean) not in (float, int)
+        or not 0 <= mean <= 1
+        or not math.isclose(
+            mean, math.fsum(row["rewards"].values()) / n, rel_tol=0, abs_tol=1e-12
+        )
+    ):
+        raise ValueError("inconsistent or incomplete external evidence")
+    return row
 
 
 def sealed(file):
@@ -174,7 +201,7 @@ def sealed(file):
         ):
             raise ValueError("sealed evidence contract")
         values[k] = int(v["passed"])
-    return card(
+    return _card(
         obj["model"],
         "sealed/" + obj["protocol"],
         obj["suite"],
