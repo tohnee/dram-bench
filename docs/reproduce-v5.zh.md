@@ -8,14 +8,14 @@
 
 ```bash
 python3 tools/standard.py audit
-python3 -m unittest discover -s tests
+python3 -m unittest discover -s tests -p '*_v5.py'
 python3 tools/standard.py export runs/blind-v5
 python3 tools/standard.py score results/v5/pilot --model "GPT-6.3 Astra Max (session, Python allowed)" > runs/regrade-v5.json
 python3 tools/standard.py dpb runs/dpb-v5
 ```
 
 - audit 检查 [SHA-256 清单](../results/v5/checksums.json)、匿名分卷、原始回答、两个评分器的对照、全部结构化计分、两套参考实现的 DDR4 交叉轨迹及外部项目状态。会校验存档 SV 和原生输出的绑定关系，不执行 C++ 或 HDL。散列清单本身应由受信任渠道提供，例如冻结的 Git 提交。
-- 默认单测中有 1 项原生监视器重放按环境跳过。启用下文工具后运行 `DRAM_V5_NATIVE=1 python3 -m unittest discover -s tests`。不要把单测计入模型成绩。
+- 上面限定为 64 项 v0.5 单测。在有 OpenSSL 3 的 Linux 中默认通过 63 项，跳过 1 项原生监视器重放。全库还有历史 RTL 与 SPICE 用例，要求 iverilog、vvp 和 ngspice 在 PATH 中。按下文准备好工具并导出环境变量后运行 `DRAM_V5_NATIVE=1 python3 -m unittest discover -s tests`，共 167 项。不要把单测计入模型成绩。
 - dpb 生成新的 DRAM-ProBench 副本，保留原验证规则并加 4 个公开任务包，实际调用项目结构验证。额外登记 7 项外部来源的复用意见。产品授权字段关闭。旧档案中的题不重新混计。[验证结果](../results/v5/probench.json)
 - 所有脚本的目标路径均选未存在的新目录或文件。同名导出不会覆盖已有证据。
 
@@ -42,6 +42,9 @@ python3 tools/v5/monitor.py grade runs/candidate/window_monitor.sv > runs/candid
 python3 -m pip install -r containers/v3-host.txt
 python3 tools/probench.py fetch trial
 bash containers/v3-bootstrap.sh
+export BENCH_EDA="$PWD/vault/v3/tools/usr"
+export PATH="$BENCH_EDA/bin:$PATH"
+DRAM_V5_NATIVE=1 python3 -m unittest discover -s tests
 python3 tools/v5/dram_native.py --check
 python3 tools/v5/dram_native.py
 python3 tools/v5/monitor.py audit | cmp - results/v5/monitor.json

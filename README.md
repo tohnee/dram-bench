@@ -13,11 +13,11 @@
 - GPT‑6.3 Astra Max 的独立会话在[时序轨迹](docs/timing-v5.zh.md)上通过 109/109，在[制造追溯](docs/lineage-v5.zh.md)上通过 32/32，在[监视器交付](docs/monitor-v5.zh.md)上通过 1/1。公开合成合同允许编程，存在满分效应。没有跨模型领先证据。
 - [标准台账](data/v5/standards.json)、[外部来源清单](data/v5/external.json)、[DRAM-ProBench 验证](results/v5/probench.json)、[EvalForge 回读](results/v5/evalforge.json)和[评分重放](results/v5/regrade.json)均可检查。
 
-从全新检出运行以下命令。基础重判使用 Python 标准库，无需 API 或下载其他题集。
+从全新检出运行以下命令。基础重判使用 Python 标准库，无需 API 或下载其他题集。下列 v0.5 子集共 64 项，未启用原生回放时跳过 1 项。全库回归还依赖 Icarus Verilog、vvp 和 ngspice，见[环境说明](docs/reproduce-v5.zh.md)。
 
 ```bash
 python3 tools/standard.py audit
-python3 -m unittest discover -s tests
+python3 -m unittest discover -s tests -p '*_v5.py'
 python3 tools/standard.py export runs/v5
 ```
 
