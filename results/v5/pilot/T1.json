@@ -1,0 +1,205 @@
+{
+  "b879eb3145b8d6bb": {
+    "violations": [
+      [
+        2,
+        [
+          "CA_BUSY"
+        ]
+      ]
+    ]
+  },
+  "1fcbdfb54d61cdb3": {
+    "violations": []
+  },
+  "6e67f46a7d4d7274": {
+    "violations": []
+  },
+  "cf173bd37a0d9f26": {
+    "violations": [
+      [
+        2,
+        [
+          "tRCD"
+        ]
+      ]
+    ]
+  },
+  "66489063e2f3113c": {
+    "violations": []
+  },
+  "4f4898694ae6d977": {
+    "violations": []
+  },
+  "49f033d991afeed6": {
+    "violations": []
+  },
+  "acb036f5e20cfc94": {
+    "violations": []
+  },
+  "9f8d1a8eb77e5834": {
+    "violations": []
+  },
+  "75825c882d0208b5": {
+    "violations": []
+  },
+  "ee44d10f3ea912e4": {
+    "violations": []
+  },
+  "19ffffcd4d5fb5c5": {
+    "violations": []
+  },
+  "13e0f5809aab5e93": {
+    "violations": [
+      [
+        2,
+        [
+          "NEED_CLOSED"
+        ]
+      ]
+    ]
+  },
+  "4bac5cf683b58a31": {
+    "violations": []
+  },
+  "1f5f2f042ff36008": {
+    "violations": [
+      [
+        3,
+        [
+          "tRAS"
+        ]
+      ]
+    ]
+  },
+  "485df845a2b73d53": {
+    "violations": []
+  },
+  "130a063bd7cd83e1": {
+    "violations": [
+      [
+        5,
+        [
+          "tRAS",
+          "tRTP"
+        ]
+      ]
+    ]
+  },
+  "f3a9341db23ea20a": {
+    "violations": []
+  },
+  "14208c1e1d51f07d": {
+    "violations": []
+  },
+  "f08519676b700223": {
+    "violations": []
+  },
+  "8c700b8442117eb6": {
+    "violations": []
+  },
+  "a76fb86fbf03a504": {
+    "violations": [
+      [
+        2,
+        [
+          "tRFC"
+        ]
+      ]
+    ]
+  },
+  "8a39c70d17ce79cc": {
+    "violations": [
+      [
+        3,
+        [
+          "ROW_MISS",
+          "tRCD"
+        ]
+      ],
+      [
+        4,
+        [
+          "tRFC"
+        ]
+      ]
+    ]
+  },
+  "4255c6a47554c0b6": {
+    "violations": []
+  },
+  "af7d534c5a99c108": {
+    "violations": [
+      [
+        2,
+        [
+          "tRRD_S"
+        ]
+      ]
+    ]
+  },
+  "c668a8a1a8c3d14d": {
+    "violations": []
+  },
+  "211326239eed39f3": {
+    "violations": []
+  },
+  "505bd06b0e39f456": {
+    "violations": []
+  },
+  "b8113a5a65977385": {
+    "violations": [
+      [
+        5,
+        [
+          "tFAW"
+        ]
+      ]
+    ]
+  },
+  "6ecd279817b3151e": {
+    "violations": []
+  },
+  "6c86de0567fef9b9": {
+    "violations": []
+  },
+  "24839e5ef2c1ad2b": {
+    "violations": [
+      [
+        4,
+        [
+          "tCCD_S"
+        ]
+      ]
+    ]
+  },
+  "9b8bfb0dd53e0a4a": {
+    "violations": [
+      [
+        4,
+        [
+          "tWTR_S"
+        ]
+      ]
+    ]
+  },
+  "605a3a5bb017d695": {
+    "violations": []
+  },
+  "53984cf554f41fdd": {
+    "violations": []
+  },
+  "2d96ac245248353d": {
+    "violations": []
+  },
+  "4fdf236f68c57a1c": {
+    "violations": [
+      [
+        3,
+        [
+          "tRTW"
+        ]
+      ]
+    ]
+  }
+}

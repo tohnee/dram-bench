@@ -1,0 +1,142 @@
+{
+  "as_of": "2026-12-17",
+  "status": "public-diagnostics-only",
+  "standard_snapshots": "candidate identifiers, not normative inputs, not latest-version claims",
+  "reviewed_baselines": 0,
+  "applicable_clause_count": null,
+  "verified_clause_fraction": null,
+  "profiles": [
+    {
+      "family": "DDR3",
+      "candidate": "JESD79-3F",
+      "url": "https://www.intertekinform.com/en-us/standards/jedec-jesd-79-3f-2012-1128088_saig_jedec_jedec_2616272/",
+      "focus": "跨 rank、ODT、初始化"
+    },
+    {
+      "family": "DDR4",
+      "candidate": "JESD79-4D",
+      "url": "https://standards.globalspec.com/std/14485233/jesd79-4d",
+      "focus": "bank group、细粒度刷新、CRC"
+    },
+    {
+      "family": "DDR5",
+      "candidate": "JESD79-5D",
+      "url": "https://www.intertekinform.com/en-us/standards/jedec-jesd79-5d-2025-1450100_saig_jedec_jedec_3780502/",
+      "focus": "同 bank 刷新、RFM、训练、PRAC 选配条件"
+    },
+    {
+      "family": "LPDDR5",
+      "candidate": "JESD209-5C",
+      "url": "https://standards.globalspec.com/std/14618092/JESD209-5C",
+      "focus": "WCK 同步、时钟比、运行频点切换"
+    },
+    {
+      "family": "LPDDR5X",
+      "candidate": "JESD209-5C",
+      "url": "https://standards.globalspec.com/std/14618092/JESD209-5C",
+      "focus": "单列速度档与模式适用性，禁止沿用 LPDDR5 结果"
+    },
+    {
+      "family": "LPDDR6",
+      "candidate": "JESD209-6",
+      "url": "https://www.intertekinform.com/en-us/standards/jedec-jesd209-6-2025-1408791_saig_jedec_jedec_3649933/",
+      "focus": "子通道、突发长度、低功耗切换"
+    },
+    {
+      "family": "HBM3",
+      "candidate": "JESD238A",
+      "url": "https://store.accuristech.com/products/preview/2522825#page=1",
+      "focus": "伪通道共享资源、堆叠标识、维修"
+    },
+    {
+      "family": "HBM4",
+      "candidate": "JESD270-4",
+      "url": "https://www.eetasia.com/jedec-releases-jesd270-4-hbm4-standard/",
+      "focus": "堆叠与通道拓扑、训练、热管理"
+    },
+    {
+      "family": "GDDR7",
+      "candidate": "JESD239D",
+      "url": "https://store.accuristech.com/products/preview/3063278#page=1",
+      "focus": "多电平信号、训练、时钟模式"
+    }
+  ],
+  "topics": [
+    {
+      "id": "scope",
+      "name": "版本、修订、勘误、选项适用性",
+      "status": "未冻结",
+      "missing": "适用性矩阵、版本变更回归与逐项排除审批"
+    },
+    {
+      "id": "geometry",
+      "name": "容量、组织、寻址与突发",
+      "status": "模型局部",
+      "missing": "地址映射、别名、边界、模式组合"
+    },
+    {
+      "id": "init",
+      "name": "上电、复位、初始化、ZQ 校准",
+      "status": "未验",
+      "missing": "电源波形、非法顺序、等待上下界"
+    },
+    {
+      "id": "mode",
+      "name": "模式寄存器与命令编码",
+      "status": "未验",
+      "missing": "读写、副作用、保留位、非法状态"
+    },
+    {
+      "id": "timing",
+      "name": "发令状态、最短与最长时序",
+      "status": "模型局部",
+      "missing": "命令采样沿、周期与绝对时间、转向、窗口、速度与温度"
+    },
+    {
+      "id": "refresh",
+      "name": "刷新、推迟与提前、自刷新、低功耗",
+      "status": "有待仲裁",
+      "missing": "按窗口结算、温度切换、跨模式债务、进入退出"
+    },
+    {
+      "id": "training",
+      "name": "训练、终端、参考电压与校准",
+      "status": "未验",
+      "missing": "训练序列、失锁、复训、参数边界"
+    },
+    {
+      "id": "io",
+      "name": "电气、交流与直流、抖动、眼图",
+      "status": "未验",
+      "missing": "去嵌夹具、不确定度、实测、跨电压与温度"
+    },
+    {
+      "id": "ras",
+      "name": "CRC、ECC、告警、修复与可靠性特性",
+      "status": "合成代理",
+      "missing": "可见错误空间、故障注入、恢复流程、可选特性"
+    },
+    {
+      "id": "family",
+      "name": "家族专有机制与交叉场景",
+      "status": "模型局部",
+      "missing": "按产品族裁定多时钟、堆叠、热与链路特性"
+    },
+    {
+      "id": "module",
+      "name": "模组、SPD、配套芯片与平台集成",
+      "status": "独立范围",
+      "missing": "器件标准与模组标准各自建册，测试互操作"
+    },
+    {
+      "id": "qualification",
+      "name": "可靠性应力、资格与生产放行",
+      "status": "独立范围",
+      "missing": "另订样本单位、抽样计划、失效分析与工厂流程"
+    }
+  ],
+  "adjacent_catalog": [
+    "https://standards.globalspec.com/std/14604292/jesd300-5b-01"
+  ],
+  "exclusions": "Not an exhaustive list of JEDEC publications. Topics and profiles are planning units, not a clause denominator."
+}

@@ -34,10 +34,10 @@ def policy(fd, leaf):
     os.lseek(fd, 0, 0)
 
 
-def bound(cpu):
+def bound(cpu, big_rtl=False):
     for k, limit in [
-        (resource.RLIMIT_AS, 2 << 30),
-        (resource.RLIMIT_FSIZE, 16 << 20),
+        (resource.RLIMIT_AS, (5 if big_rtl else 2) << 30),
+        (resource.RLIMIT_FSIZE, (128 if big_rtl else 16) << 20),
         (resource.RLIMIT_CPU, cpu),
         (resource.RLIMIT_NOFILE, 192),
         (resource.RLIMIT_CORE, 0),
@@ -47,7 +47,8 @@ def bound(cpu):
         resource.setrlimit(k, (v, v))
 
 
-def run(args, work=None, stdin="", timeout=25, leaf=True, mounts=()):
+def run(args, work=None, stdin="", timeout=25, leaf=True, mounts=(), *, big_rtl=False):
+    """Allow larger synthesis jobs and C++ files only for explicit RTL verifier jobs."""
     deps = Path(os.environ.get("BENCH_DEPS", "vault/deps")).resolve()
     tools = Path(os.environ.get("BENCH_EDA", "/usr")).resolve()
     if not shutil.which("bwrap") or not deps.is_dir():
@@ -89,7 +90,7 @@ def run(args, work=None, stdin="", timeout=25, leaf=True, mounts=()):
             "--proc",
             "/proc",
             "--size",
-            str(96 << 20),
+            str((512 if big_rtl else 96) << 20),
             "--tmpfs",
             "/tmp",
             "--ro-bind",
@@ -126,7 +127,7 @@ def run(args, work=None, stdin="", timeout=25, leaf=True, mounts=()):
             stdin=subprocess.PIPE,
             stdout=out,
             stderr=err,
-            preexec_fn=lambda: bound(timeout),
+            preexec_fn=lambda: bound(timeout, big_rtl),
             start_new_session=True,
             env={"PATH": "/usr/bin:/bin"},
         )

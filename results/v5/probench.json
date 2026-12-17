@@ -1,0 +1,23 @@
+{
+ "previous": {
+  "previous": {
+   "benchmark_version": "0.2.2",
+   "project_valid": true,
+   "added_packs": 5,
+   "added_bundles": 4,
+   "public_dev": 72,
+   "passed": 71,
+   "official_eligible": false,
+   "full_dev_input": false
+  },
+  "added_v4_packs": 6,
+  "new_cases": 140,
+  "validated": true,
+  "official_eligible": false
+ },
+ "added_v5_packs": 4,
+ "new_cases": 142,
+ "validated": true,
+ "external_reviews": 7,
+ "official_eligible": false
+}

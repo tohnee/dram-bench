@@ -1,0 +1,21 @@
+{
+  "task": "synthetic-dv-window-v1",
+  "task_sha256": "ceef48b88f48a0ff97743b6389453abd1867c8a368bd818dc312f474a1f949c6",
+  "seed": 20261217,
+  "eligible_for_benchmark_gold": false,
+  "official_clause_coverage": null,
+  "production_authorized": false,
+  "stimulus_sha256": "1411a3c8b89279f50ecdbc8feb7aea90316f6287e37a176f0325ff92212d23f5",
+  "edges_per_clock": 7496,
+  "checks": 14992,
+  "clock_ps": [
+    750,
+    1250
+  ],
+  "submission": {
+    "sha256": "81aafb0dd8e65f7b880bddeb3f576759a3d4ab30bf55ed8b1bed2e5f694f4e4b",
+    "passed": true,
+    "mismatches": 0,
+    "first": null
+  }
+}

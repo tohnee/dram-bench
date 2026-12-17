@@ -1,0 +1,210 @@
+{
+ "profile": "DB-SYN-2R4G2B-1",
+ "public_only": true,
+ "eligible_for_benchmark_gold": false,
+ "jedec_compliance": false,
+ "official_clause_coverage": null,
+ "model_score": null,
+ "cases": 109,
+ "families": {
+  "boundary": 87,
+  "state": 10,
+  "mixed": 12
+ },
+ "legal_cases": 66,
+ "illegal_cases": 43,
+ "command_attempts": 389,
+ "rejected_lines": 54,
+ "multi_cause_lines": 10,
+ "timing_rules": 16,
+ "state_rules": 5,
+ "mutants_killed": 21,
+ "mutants_total": 21,
+ "profiles": 1,
+ "coverage": {
+  "tRCD": {
+   "witnesses": {
+    "-1": 2,
+    "0": 2,
+    "1": 2
+   },
+   "isolated_kills": 2,
+   "triggers": 4
+  },
+  "tRAS": {
+   "witnesses": {
+    "-1": 2,
+    "0": 2,
+    "1": 2
+   },
+   "isolated_kills": 2,
+   "triggers": 5
+  },
+  "tRP": {
+   "witnesses": {
+    "-1": 4,
+    "0": 4,
+    "1": 4
+   },
+   "isolated_kills": 4,
+   "triggers": 5
+  },
+  "tRC": {
+   "witnesses": {
+    "-1": 1,
+    "0": 1,
+    "1": 1
+   },
+   "isolated_kills": 1,
+   "triggers": 4
+  },
+  "tRRD_S": {
+   "witnesses": {
+    "-1": 1,
+    "0": 1,
+    "1": 1
+   },
+   "isolated_kills": 1,
+   "triggers": 3
+  },
+  "tRRD_L": {
+   "witnesses": {
+    "-1": 1,
+    "0": 1,
+    "1": 1
+   },
+   "isolated_kills": 1,
+   "triggers": 3
+  },
+  "tFAW": {
+   "witnesses": {
+    "-1": 1,
+    "0": 1,
+    "1": 1
+   },
+   "isolated_kills": 1,
+   "triggers": 4
+  },
+  "tCCD_S": {
+   "witnesses": {
+    "-1": 2,
+    "0": 2,
+    "1": 2
+   },
+   "isolated_kills": 2,
+   "triggers": 2
+  },
+  "tCCD_L": {
+   "witnesses": {
+    "-1": 2,
+    "0": 2,
+    "1": 2
+   },
+   "isolated_kills": 2,
+   "triggers": 2
+  },
+  "tWTR_S": {
+   "witnesses": {
+    "-1": 1,
+    "0": 1,
+    "1": 1
+   },
+   "isolated_kills": 1,
+   "triggers": 2
+  },
+  "tWTR_L": {
+   "witnesses": {
+    "-1": 1,
+    "0": 1,
+    "1": 1
+   },
+   "isolated_kills": 1,
+   "triggers": 2
+  },
+  "tRTW": {
+   "witnesses": {
+    "-1": 1,
+    "0": 1,
+    "1": 1
+   },
+   "isolated_kills": 1,
+   "triggers": 1
+  },
+  "tRTRS": {
+   "witnesses": {
+    "-1": 4,
+    "0": 4,
+    "1": 4
+   },
+   "isolated_kills": 4,
+   "triggers": 5
+  },
+  "tWR": {
+   "witnesses": {
+    "-1": 2,
+    "0": 2,
+    "1": 2
+   },
+   "isolated_kills": 2,
+   "triggers": 4
+  },
+  "tRTP": {
+   "witnesses": {
+    "-1": 2,
+    "0": 2,
+    "1": 2
+   },
+   "isolated_kills": 2,
+   "triggers": 3
+  },
+  "tRFC": {
+   "witnesses": {
+    "-1": 2,
+    "0": 2,
+    "1": 2
+   },
+   "isolated_kills": 2,
+   "triggers": 3
+  },
+  "CA_BUSY": {
+   "witnesses": {
+    "reject": 1,
+    "accept": 1
+   },
+   "isolated_kills": 1,
+   "triggers": 3
+  },
+  "ALREADY_OPEN": {
+   "witnesses": {
+    "reject": 1,
+    "accept": 1
+   },
+   "isolated_kills": 1,
+   "triggers": 2
+  },
+  "NEED_OPEN": {
+   "witnesses": {
+    "reject": 1,
+    "accept": 1
+   },
+   "isolated_kills": 1,
+   "triggers": 2
+  },
+  "ROW_MISS": {
+   "witnesses": {
+    "reject": 1,
+    "accept": 1
+   },
+   "isolated_kills": 1,
+   "triggers": 5
+  },
+  "NEED_CLOSED": {
+   "witnesses": {
+    "reject": 1,
+    "accept": 1
+   },
+   "isolated_kills": 1,
+   "triggers": 1
+  }
+ }
+}

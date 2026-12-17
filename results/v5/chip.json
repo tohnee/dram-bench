@@ -1,0 +1,59 @@
+{
+  "as_of": "2026-12-17",
+  "lock_sha256": "8d17ec754609fad1576d7023df7ebd9b68312dc37176030c906dc65d9f44a2ba",
+  "script_sha256": "25002a793d97d590b4642b55b555d9bf2a1b393d6fd78aba0549c0934b9a11fe",
+  "build_a_chip_bench": {
+    "aggregate_rows": 14,
+    "estimated_cost_rows": 8,
+    "zero_pass_rows": 2,
+    "task_count": 20,
+    "hours_per_task": 72,
+    "harness": "OpenCode",
+    "per_task_results_available": false,
+    "official_score": null,
+    "official_tasks_run": 0
+  },
+  "separate_open_control": {
+    "identity": "DRAM-ProBench original public engineering control",
+    "model_id": null,
+    "score": null,
+    "production_signoff": false,
+    "design": "bank_pick",
+    "vectors_per_variant": 32768,
+    "rtl_errors": 0,
+    "missing_refresh_block_errors": 11200,
+    "gate_errors": 0,
+    "klayout": "0.30.5",
+    "pre_route_max_path_ns": {
+      "2.0_budget_slack": 1.50327,
+      "0.001_budget_slack": -0.49573
+    },
+    "mapped_area_um2": 67.298,
+    "logic_cells": 62,
+    "openroad": "26Q2-1164-g08f67ee5ec",
+    "route_drc_markers": 0,
+    "fillers": 260,
+    "gds_masters_before_after": [
+      15,
+      21
+    ],
+    "independent_klayout_drc": {
+      "unfilled": {
+        "count": 1,
+        "rules": [
+          "WELL.4"
+        ]
+      },
+      "control": {
+        "count": 0,
+        "rules": []
+      },
+      "negative": {
+        "count": 1,
+        "rules": [
+          "METAL1.1"
+        ]
+      }
+    }
+  }
+}

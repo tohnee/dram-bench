@@ -1,0 +1,354 @@
+{
+  "upstream": "7bead6cb7c4b03e095c6d4769ae3181a8e0bf6da",
+  "upstream_tests_passed": {
+    "test_ddr4": 10,
+    "test_ddr4_pum": 94,
+    "test_ddr5_prac": 5,
+    "test_gddr6": 7,
+    "test_gddr7": 26,
+    "test_hbm12": 6,
+    "test_hbm3": 19,
+    "test_hbm4": 17,
+    "test_lpddr5": 1
+  },
+  "model_score": null,
+  "jedec_clause_coverage": null,
+  "families": {
+    "DDR3": 168,
+    "DDR4": 288,
+    "DDR5": 405,
+    "GDDR6": 4,
+    "GDDR7": 1,
+    "LPDDR5": 4,
+    "LPDDR6": 1,
+    "HBM1": 6,
+    "HBM2": 12,
+    "HBM3": 6,
+    "HBM4": 6
+  },
+  "configurations": 901,
+  "probe_points": 13515,
+  "observed_timing_and_ready": {
+    "read": {
+      "011/011": 901
+    },
+    "write": {
+      "011/011": 901
+    },
+    "pre_bank": {
+      "011/011": 901
+    },
+    "pre_all": {
+      "011/011": 901
+    },
+    "refresh_to_act": {
+      "011/011": 901
+    }
+  },
+  "exceptions": [
+    [
+      "GDDR6",
+      "GDDR6_16Gb_x16",
+      "GDDR6_14000_1250mV_double",
+      "ValueError",
+      [
+        "nRFCab",
+        "nRFCpb"
+      ]
+    ],
+    [
+      "GDDR6",
+      "GDDR6_16Gb_x16",
+      "GDDR6_14000_1350mV_double",
+      "ValueError",
+      [
+        "nRFCab",
+        "nRFCpb"
+      ]
+    ],
+    [
+      "GDDR6",
+      "GDDR6_16Gb_x8",
+      "GDDR6_14000_1250mV_double",
+      "ValueError",
+      [
+        "nRFCab",
+        "nRFCpb"
+      ]
+    ],
+    [
+      "GDDR6",
+      "GDDR6_16Gb_x8",
+      "GDDR6_14000_1350mV_double",
+      "ValueError",
+      [
+        "nRFCab",
+        "nRFCpb"
+      ]
+    ],
+    [
+      "GDDR6",
+      "GDDR6_32Gb_x16",
+      "GDDR6_14000_1250mV_double",
+      "ValueError",
+      [
+        "nRFCab",
+        "nRFCpb"
+      ]
+    ],
+    [
+      "GDDR6",
+      "GDDR6_32Gb_x16",
+      "GDDR6_14000_1350mV_double",
+      "ValueError",
+      [
+        "nRFCab",
+        "nRFCpb"
+      ]
+    ],
+    [
+      "GDDR6",
+      "GDDR6_32Gb_x8",
+      "GDDR6_14000_1250mV_double",
+      "ValueError",
+      [
+        "nRFCab",
+        "nRFCpb"
+      ]
+    ],
+    [
+      "GDDR6",
+      "GDDR6_32Gb_x8",
+      "GDDR6_14000_1350mV_double",
+      "ValueError",
+      [
+        "nRFCab",
+        "nRFCpb"
+      ]
+    ],
+    [
+      "GDDR7",
+      "GDDR7_32Gb_x8",
+      "GDDR7_28000_PAM3",
+      "ValueError",
+      [
+        "nRFCab",
+        "nRFCpb",
+        "nRFMab",
+        "nRFMpb"
+      ]
+    ],
+    [
+      "GDDR7",
+      "GDDR7_64Gb_x8",
+      "GDDR7_28000_PAM3",
+      "ValueError",
+      [
+        "nRFCab",
+        "nRFCpb",
+        "nRFMab",
+        "nRFMpb"
+      ]
+    ],
+    [
+      "HBM4",
+      "HBM4_32Gb_16Hi",
+      "HBM4_16000Mbps",
+      "ValueError",
+      [
+        "nCCDR",
+        "nCWL",
+        "nRTW"
+      ]
+    ],
+    [
+      "HBM4",
+      "HBM4_32Gb_4Hi",
+      "HBM4_16000Mbps",
+      "ValueError",
+      [
+        "nCWL",
+        "nRTW"
+      ]
+    ],
+    [
+      "HBM4",
+      "HBM4_32Gb_8Hi",
+      "HBM4_16000Mbps",
+      "ValueError",
+      [
+        "nCCDR",
+        "nCWL",
+        "nRTW"
+      ]
+    ]
+  ],
+  "matched_ddr4": {
+    "org": "DDR4_4Gb_x8",
+    "speed": "DDR4_1866M",
+    "limits": {
+      "nRCD": 13,
+      "nRAS": 32,
+      "nRRDS": 4,
+      "nCCDS": 4,
+      "nRFC": 243
+    },
+    "rows": {
+      "ddr4/activate-read": {
+        "prefix": [
+          [
+            0,
+            "ACT"
+          ]
+        ],
+        "query": "RD",
+        "ticks": [
+          1,
+          12,
+          13,
+          14
+        ],
+        "observed": [
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      "ddr4/activate-write": {
+        "prefix": [
+          [
+            0,
+            "ACT"
+          ]
+        ],
+        "query": "WR",
+        "ticks": [
+          1,
+          12,
+          13,
+          14
+        ],
+        "observed": [
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      "ddr4/activate-precharge": {
+        "prefix": [
+          [
+            0,
+            "ACT"
+          ]
+        ],
+        "query": "PRE",
+        "ticks": [
+          1,
+          31,
+          32,
+          33
+        ],
+        "observed": [
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      "ddr4/all-precharge": {
+        "prefix": [
+          [
+            0,
+            "ACT"
+          ]
+        ],
+        "query": "PREA",
+        "ticks": [
+          1,
+          31,
+          32,
+          33
+        ],
+        "observed": [
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      "ddr4/refresh-recovery": {
+        "prefix": [
+          [
+            0,
+            "REF"
+          ]
+        ],
+        "query": "ACT",
+        "ticks": [
+          1,
+          242,
+          243,
+          244
+        ],
+        "observed": [
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      "ddr4/other-group-activate": {
+        "prefix": [
+          [
+            0,
+            "ACT"
+          ]
+        ],
+        "query": "ACT/g1",
+        "ticks": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "observed": [
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      "ddr4/other-group-read": {
+        "prefix": [
+          [
+            0,
+            "ACT"
+          ],
+          [
+            8,
+            "ACT/g1"
+          ],
+          [
+            32,
+            "RD"
+          ]
+        ],
+        "query": "RD/g1",
+        "ticks": [
+          33,
+          35,
+          36,
+          37
+        ],
+        "observed": [
+          false,
+          false,
+          true,
+          true
+        ]
+      }
+    }
+  }
+}

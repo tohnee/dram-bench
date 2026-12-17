@@ -1,0 +1,256 @@
+{
+  "27731a5165e9b6ba": {
+    "violations": [
+      [
+        3,
+        [
+          "tWR"
+        ]
+      ],
+      [
+        4,
+        [
+          "tWR"
+        ]
+      ]
+    ]
+  },
+  "4c6b32bc76661492": {
+    "violations": []
+  },
+  "206bf1c25552959d": {
+    "violations": []
+  },
+  "6a2a2d2ca882c1c7": {
+    "violations": []
+  },
+  "2ffb2518b97e405b": {
+    "violations": [
+      [
+        3,
+        [
+          "tRC",
+          "tRP"
+        ]
+      ],
+      [
+        4,
+        [
+          "tRC"
+        ]
+      ],
+      [
+        6,
+        [
+          "ROW_MISS"
+        ]
+      ]
+    ]
+  },
+  "c7f43b31c640e82e": {
+    "violations": [
+      [
+        4,
+        [
+          "tRTP"
+        ]
+      ]
+    ]
+  },
+  "4655a1777e80b3ca": {
+    "violations": []
+  },
+  "df2cb0336bce9c41": {
+    "violations": []
+  },
+  "d8bbc33ef6cab0ca": {
+    "violations": []
+  },
+  "7a4b9f70036e8475": {
+    "violations": [
+      [
+        4,
+        [
+          "tRTRS"
+        ]
+      ]
+    ]
+  },
+  "fbce70047894b945": {
+    "violations": []
+  },
+  "61d26985567ea383": {
+    "violations": [
+      [
+        2,
+        [
+          "tRRD_L"
+        ]
+      ]
+    ]
+  },
+  "422b6d9bf896fc85": {
+    "violations": [
+      [
+        2,
+        [
+          "ALREADY_OPEN"
+        ]
+      ]
+    ]
+  },
+  "39bd2bff2e0d2e9f": {
+    "violations": []
+  },
+  "d59fbb31ae2db882": {
+    "violations": []
+  },
+  "4de880d3b3ab37cc": {
+    "violations": []
+  },
+  "33e97a581b8c35fa": {
+    "violations": []
+  },
+  "0eed4d96c96d4f7d": {
+    "violations": []
+  },
+  "44a83004c6521374": {
+    "violations": [
+      [
+        4,
+        [
+          "tRTRS"
+        ]
+      ]
+    ]
+  },
+  "c82364f6ba4ddd5a": {
+    "violations": []
+  },
+  "515df5fa5f41f07d": {
+    "violations": []
+  },
+  "b4fa484dc53c07a9": {
+    "violations": []
+  },
+  "daad38eaceb0aa19": {
+    "violations": []
+  },
+  "afef814fe6074b09": {
+    "violations": [
+      [
+        3,
+        [
+          "tWR"
+        ]
+      ]
+    ]
+  },
+  "7e921b5e1bd9aa55": {
+    "violations": [
+      [
+        4,
+        [
+          "tRTRS"
+        ]
+      ]
+    ]
+  },
+  "9831d1d5658c8192": {
+    "violations": []
+  },
+  "a5ecdafcd6754080": {
+    "violations": []
+  },
+  "9a77641e3510ffd9": {
+    "violations": [
+      [
+        2,
+        [
+          "tRFC"
+        ]
+      ]
+    ]
+  },
+  "80a0f02b487684e7": {
+    "violations": [
+      [
+        3,
+        [
+          "tRP"
+        ]
+      ]
+    ]
+  },
+  "bc20393189dad636": {
+    "violations": []
+  },
+  "0a60d5c65ceb26d9": {
+    "violations": [
+      [
+        4,
+        [
+          "tCCD_L"
+        ]
+      ]
+    ]
+  },
+  "b700d22cc5363515": {
+    "violations": [
+      [
+        2,
+        [
+          "tRAS"
+        ]
+      ],
+      [
+        3,
+        [
+          "NEED_OPEN"
+        ]
+      ],
+      [
+        5,
+        [
+          "ALREADY_OPEN",
+          "CA_BUSY",
+          "tRC"
+        ]
+      ],
+      [
+        6,
+        [
+          "ROW_MISS",
+          "tWTR_L"
+        ]
+      ]
+    ]
+  },
+  "99081c3d3c4e05e7": {
+    "violations": []
+  },
+  "4fea673a2a4279da": {
+    "violations": []
+  },
+  "821018ce9d078504": {
+    "violations": [
+      [
+        2,
+        [
+          "ROW_MISS",
+          "tRCD"
+        ]
+      ],
+      [
+        4,
+        [
+          "CA_BUSY",
+          "tRAS"
+        ]
+      ]
+    ]
+  },
+  "f050c95c8abb8ca1": {
+    "violations": []
+  }
+}

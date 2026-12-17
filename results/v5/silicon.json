@@ -1,0 +1,2908 @@
+{
+  "scope": "native_controls_only",
+  "model_score": null,
+  "source": "hkust-zhiyao/SiliconBench",
+  "revision": "00013f96c553e33902b1dfb569c1933facf8bf05",
+  "normalized_tree_sha256": "7c201f186c558e08100d90a02ccc80b3fae5daa8e07cb490ffef2b2154cf98e1",
+  "tools": {
+    "icarus": "Icarus Verilog version 13.0 (stable) (v13_0)",
+    "verilator_wheel_5.38.0": "rev UNKNOWN.REV",
+    "yosys": "Yosys 0.70+286 (git sha1 63eecf3dd, Release, Clang /usr/bin/clang++ 21.1.8)",
+    "openroad": "26Q2-1164-g08f67ee5ec",
+    "opensta": "3.1.0",
+    "g++": "14.2.0",
+    "python": "Python 3.13.5",
+    "verilator_oss_cad_suite": "Verilator 5.053 devel rev v5.052-647-gb1b0142e7 (mod)"
+  },
+  "tool_sha256": {
+    "oss-cad-suite/libexec/verilator_bin": "8af251c057fdd6aa4a06dce3666bf2d0c88d9cf34031f6f2531bed7af60e2367",
+    "verilator/include/verilated.mk": "753723087037bdad766ca7b5439c3b6bbf05893cd09ca769ab63ac4489d79deb",
+    "verilator/bin/verilator_bin": "301825f856c896c1423a056e69f3ce920cb5ed7695a122619145a03b374fe1cd",
+    "oss-cad-suite/libexec/yosys": "9f8c253d53e83c9485b1356ec341f38e7d19b9a958a6e7d469884e78d6cf2d13",
+    "oss-cad-suite/share/yosys/plugins/slang.so": "9db09219931d851901ef2d23071b7b80462472f35f11353a115b6b478b8b977b",
+    "openroad/usr/bin/openroad": "585b40bf769370c0a56770c294f7103c26eff363c5b71e6e2525f39021ea69a3",
+    "openroad/usr/bin/sta": "f29fb1d6a4f6e5aa8ae4ebe79874c38923dc71822439bc86dbabf0c3606db509"
+  },
+  "tasks": 94,
+  "repositories": 30,
+  "by_stage": {
+    "stage1_rtl_sim": {
+      "paired": 9
+    },
+    "stage2_synth_gate": {
+      "paired": 4
+    },
+    "stage3_sta_cdc": {
+      "not_run": 46,
+      "paired": 20
+    },
+    "stage4_macro_pnr": {
+      "not_run": 14,
+      "paired": 1
+    }
+  },
+  "control_states": {
+    "paired": 34,
+    "not_run": 60
+  },
+  "gold_pass_seeds": 68,
+  "controls_review_subset": [
+    "case_0009",
+    "case_0013",
+    "case_0033",
+    "case_0045",
+    "case_20001",
+    "case_20003",
+    "case_20006",
+    "case_20011",
+    "case_20020",
+    "case_21007",
+    "case_21008",
+    "case_21014",
+    "case_21015",
+    "case_21017",
+    "case_21021",
+    "case_21023",
+    "case_22005",
+    "case_22006",
+    "case_22007",
+    "case_22009",
+    "case_22011",
+    "case_22012",
+    "case_22013",
+    "case_22016",
+    "case_22017",
+    "case_23002",
+    "case_23006",
+    "case_24001",
+    "case_24009",
+    "case_24016",
+    "case_25002",
+    "case_25004",
+    "case_25005",
+    "case_25011"
+  ],
+  "source_license_at_documented_path": 76,
+  "manual_screen": {
+    "case_0033": "DRAM address-hash source file in build list",
+    "case_20020": "cached DRAM address window behind AXI4 LLC",
+    "case_21021": "external-memory AXI4 virtual FIFO commit and recovery",
+    "case_24016": "DDR calibration-done signal in a CDC timing exception"
+  },
+  "direct_jedec_tasks_identified": [],
+  "adjacent_examples": {
+    "cache_and_memory_bridge": [
+      "case_0033",
+      "case_10004",
+      "case_20009",
+      "case_20017",
+      "case_20020",
+      "case_23014"
+    ],
+    "burst_order_drain_backpressure": [
+      "case_0083",
+      "case_21008",
+      "case_21015",
+      "case_21021",
+      "case_22013"
+    ],
+    "sram_macro_and_atomic_access": [
+      "case_1004",
+      "case_23010",
+      "case_23013",
+      "case_25017"
+    ],
+    "local_memory_secded": [
+      "case_7004",
+      "case_25018"
+    ],
+    "reset_and_cdc": [
+      "case_0013",
+      "case_24001",
+      "case_24016"
+    ]
+  },
+  "rows": [
+    {
+      "id": "case_0009",
+      "repo": "pulp-platform/hwpe-ctrl",
+      "stage": "stage1_rtl_sim",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "b9f87501428ade27a3acfec23e993f2c2aef38ca7b63cb215d5041716190e8ca",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 1,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "d3d121efeec22f2576d860ccd3df7d129d229f1b366bcfec29b3e2c9272f33bb"
+          }
+        ],
+        "reward_sha256": "bd5a1d02651d0737750d4c2ea9d67f2eaaddaa94530cc0727a45d3876f789c64"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "33edd202ca4b0dd141a09ea4a12b5351eb7da827c118716e75a167ed7fc379d4"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "47e6fb4efbaecf5d61c4ae45944cd1e1cabf39bc1f6fc66f6ea000f9174dc49d"
+          }
+        ],
+        "reward_sha256": "09f039e68b46485160233eb6cecda1a3a9538331a6dc5185c5b46c13055601fe"
+      }
+    },
+    {
+      "id": "case_0011",
+      "repo": "pulp-platform/hwpe-ctrl",
+      "stage": "stage4_macro_pnr",
+      "seeds": [
+        1,
+        2
+      ],
+      "prompt_sha256": "72d42a3111e5341dbc4c292039b6501b5107a613146a7627ddfdcfe0fdb5c765",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 1,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_0013",
+      "repo": "analogdevicesinc/hdl",
+      "stage": "stage1_rtl_sim",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "7cade42ad7d59e427052fb75a333c7ccfc5d5b0ee6a56cf4af635393441a9abf",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 1,
+      "license_paths": [
+        "code/LICENSE_ADIBSD",
+        "code/LICENSE_GPL2"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "behavior",
+            "sha256": "fd7691ad517f54c2eefda4f6979f563bcee1028ad25897dbb0deeb183ce97590"
+          }
+        ],
+        "reward_sha256": "1f4362800f4323d4d34d8fa6008032df97a35c92d8fb53f47ae98e1884ad69c6"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "behavior",
+            "sha256": "1f476611f27681b0c3a28e1ad66bee24f7b1c3e823435b4083e066cc7a6c1ba8"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "behavior",
+            "sha256": "e853c59a9800799c39dd09d253844f410eac404e1b4eef42ab23a1b3c0351c1d"
+          }
+        ],
+        "reward_sha256": "e994f1141b98f6a05806da9369f97715b8d574e354859a7ef3ebbe0803fa4c37"
+      }
+    },
+    {
+      "id": "case_0033",
+      "repo": "bespoke-silicon-group/bsg_manycore",
+      "stage": "stage4_macro_pnr",
+      "seeds": [
+        1,
+        2
+      ],
+      "prompt_sha256": "eba7948250e444c6d24669df0951402ecec346186ce8f1f256bd3481eba7ff71",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [
+        "dram"
+      ],
+      "openroad_reference": true,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 1,
+            "verdict": "FAIL",
+            "stage": "behavior",
+            "sha256": "58449322789b2576b8d0576a301632a374673daeb62086c7f32571ec809e4d3f"
+          }
+        ],
+        "reward_sha256": "faf7869b489acffd35cc8095b40e76eaee6f6788a7224b6ce50da75f217d4f66"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 1,
+            "verdict": "PASS",
+            "stage": "score",
+            "sha256": "53360b33b21ac1627dc349f5a376c3b2d532178b1bcfc2cd733595b0a065a423"
+          },
+          {
+            "seed": 2,
+            "verdict": "PASS",
+            "stage": "score",
+            "sha256": "53360b33b21ac1627dc349f5a376c3b2d532178b1bcfc2cd733595b0a065a423"
+          }
+        ],
+        "reward_sha256": "4fd31c48702983e31aa7a416e9745d991aaef6dd8562651b00d54b59abdb4220"
+      }
+    },
+    {
+      "id": "case_0045",
+      "repo": "pulp-platform/cluster_interconnect",
+      "stage": "stage2_synth_gate",
+      "seeds": [
+        1,
+        2
+      ],
+      "prompt_sha256": "3882ad0a6c504046bf2e867b083055fbb7dffb4062ec3001b7715bd6f530269d",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 2,
+      "license_paths": [
+        "LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 1,
+            "verdict": "FAIL",
+            "stage": "behavior",
+            "sha256": "08e4bf845f7ad89f64f1c9ea722e5ee624fded6a17d819f8a57c9fa614debc80"
+          }
+        ],
+        "reward_sha256": "1228a5c2e9a0eb803ce5622e94dc7e09e4053ce8209ea5eb12cdcf0d85358be1"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 1,
+            "verdict": "PASS",
+            "stage": "behavior",
+            "sha256": "c3b6d06b83eddafcfaf13d2c3fd1581b09115e975515c7815de16b74f2c99fa6"
+          },
+          {
+            "seed": 2,
+            "verdict": "PASS",
+            "stage": "behavior",
+            "sha256": "baa7c2f6eb72447706035a454e08e86f818fe03545692ae6aca2138d8afcb3d0"
+          }
+        ],
+        "reward_sha256": "428b4d141bcd5dfaeab9024dbdd4b2bf17199b7d3291fc3ff51608efbae864ab"
+      }
+    },
+    {
+      "id": "case_0071",
+      "repo": "chipsalliance/cores-veer-el2",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "b6c96b7c19a30da4621fc166f6b7b804a33b237e414f7f72f895c6b7d30504b5",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_0083",
+      "repo": "pulp-platform/idma",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "613485ac9c42f1601a759cedd97cc92a6ec113deacdcc78fe5b13ca543dc353b",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_0088",
+      "repo": "pulp-platform/cluster_interconnect",
+      "stage": "stage4_macro_pnr",
+      "seeds": [
+        1,
+        2
+      ],
+      "prompt_sha256": "94a24527e508fbfe83059cbd66f515a62a332539ab189917c9c7090601ac727c",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 3,
+      "license_paths": [
+        "LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_0091",
+      "repo": "pulp-platform/neureka",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        1,
+        2
+      ],
+      "prompt_sha256": "b08ded289d90c81b99b925db66cb8674e4595394c3a450bdb9e9dea59048c179",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 2,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_0095",
+      "repo": "openhwgroup/cvfpu",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        1,
+        2
+      ],
+      "prompt_sha256": "c67c214c814f01074e02a7c07e6b91f5e910086aa41194e8b16227f386cbf93f",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 2,
+      "license_paths": [
+        "code/LICENSE.apache",
+        "code/LICENSE.solderpad",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_0103",
+      "repo": "zipcpu/wb2axip",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        1,
+        2
+      ],
+      "prompt_sha256": "2ce91265878449fe98bd9a091fabf4f8bb40449b07811e1e564290659e66fee8",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_10002",
+      "repo": "princetonuniversity/openpiton",
+      "stage": "stage4_macro_pnr",
+      "seeds": [
+        1,
+        2
+      ],
+      "prompt_sha256": "b7215f0d60576f58fd9ad290be7c356bd556b3fc95e89b4713384abe7c93e7e2",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_10004",
+      "repo": "princetonuniversity/openpiton",
+      "stage": "stage4_macro_pnr",
+      "seeds": [
+        1,
+        2
+      ],
+      "prompt_sha256": "efabfce063f40de52030b19b36399463f46aba8982106afd8095c72d0a5012ca",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_10012",
+      "repo": "princetonuniversity/openpiton",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        1,
+        2
+      ],
+      "prompt_sha256": "4fd26c542c3ee394c4fb7cab0ecf40fd44fa8a1aca7660a2d97dce5207c6cae7",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_1003",
+      "repo": "lowRISC/opentitan",
+      "stage": "stage4_macro_pnr",
+      "seeds": [
+        1,
+        2
+      ],
+      "prompt_sha256": "a632f536fa5862e4f6d446685d1da5757f8cb774cb40741851d36532c0ae5132",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_1004",
+      "repo": "lowRISC/opentitan",
+      "stage": "stage4_macro_pnr",
+      "seeds": [
+        1,
+        2
+      ],
+      "prompt_sha256": "3db565d2198f8ee48cefa8f0162b9ca626cda7ac48266976a2286e0b43fa91dc",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 2,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_1009",
+      "repo": "lowRISC/opentitan",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "e3b69da0bd602f26508c57818a7b48350e15f78c5918b31b8b46f7f057543893",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 2,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_1011",
+      "repo": "lowRISC/opentitan",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "4a02e37dec80eca798613fc4bd67b74c57af2532cb0d924204ee409f2ca7d3e3",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_1012",
+      "repo": "lowRISC/opentitan",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "fd2c8f1cb13a0a322b272103c6e5da9a99804164bbd38b439a5bda6e1c09ff9d",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_1013",
+      "repo": "lowRISC/opentitan",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "4109bfb8b34afd66be58f12514b6fb106f142bc0c901732f3ac91f2b99f8403f",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_1014",
+      "repo": "lowRISC/opentitan",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "99b276874dd723eb6f80de9299aa41e00416b806a266148b63724c0cf17e6501",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_1015",
+      "repo": "lowRISC/opentitan",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "208a3479615c811286a894977324fae9d836fd49f63e0af5b8c69e1af082e0b8",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_20001",
+      "repo": "ultraembedded/biriscv",
+      "stage": "stage1_rtl_sim",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "2a4e8b094180161bbed314658fdfcad724347336e4f694594fab63ed5dd22323",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 1,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "b162be4d68ad2ff486891d394d3e629d35e845dc73909b13cdc63f56bc69bec3"
+          }
+        ],
+        "reward_sha256": "370403abb2efffb633bc6e3158869679f9940c9076a83dc5c941dccfc04305ed"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "6779f92b9efae088e994871bf8f45f339108210fd5500c4499e438b7d73b02a4"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "ca33546ec186eb97bbb76cc19045cdf2d664e54e2e3be4593bf27dba0cb41047"
+          }
+        ],
+        "reward_sha256": "f584ba7cf3b9241a4a66c03596b5439032a2d445273a15f0d69a9654e607635f"
+      }
+    },
+    {
+      "id": "case_20003",
+      "repo": "ultraembedded/biriscv",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "b09d0b4ddc0673159d188335b7920ac8b5dfb2634cf3490b7b1404526e62dddc",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 2,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "123f0d90a3992ef54bfbece7970b539993ea1e2963c1a1cbe145fb8ab827d558"
+          }
+        ],
+        "reward_sha256": "da0b34fa4ab4bea4fc606714cd0595287c14a9a85a3240d6a65a7c7a3e0bafc4"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "all_gates",
+            "sha256": "81934960e94cda49879f14e87f62684e9fa83392aa8bfa5069a3fd3b0facd5ca"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "all_gates",
+            "sha256": "89d816bdb248259d7726c2a08877aa557d32dd2cab6e9b57645ae312fcd4eeac"
+          }
+        ],
+        "reward_sha256": "0f7028de71c260ed73a5d05d8275eec79fa9cab8eb0bfe92dd9db357d7bb57a9"
+      }
+    },
+    {
+      "id": "case_20006",
+      "repo": "pulp-platform/axi_llc",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "6a16f5094f5668e2688de234343b6a44d45ff4b96aa2192cb53a7c6db9c6ec35",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE.llc"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "synthesis",
+            "sha256": "fd91d3110449c70aa43509966b18b374bb5c77cbb8e598fe39c47dc2ca8e8014"
+          }
+        ],
+        "reward_sha256": "6c3c02db245699c1813c6d5eef6c77ca0ec8d52d18abd105df89bd2eabf1eb85"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "all_gates",
+            "sha256": "f9c9f16c8cd28f24c80d34d942b0020102fdba9f0486abe482ee9d0c32de0a9c"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "all_gates",
+            "sha256": "f6d3e4ba3153bef5d9cb3af0050084622c9e1cc7992a3ce2604fde9a54b21fa6"
+          }
+        ],
+        "reward_sha256": "1aff9e3fb6c3664d37d656bfa9945477e713a729d13318141096618c5430d1a3"
+      }
+    },
+    {
+      "id": "case_20009",
+      "repo": "pulp-platform/axi_llc",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "61db5f961a6ad1e097d692ff09d1f4631b8e4f2a7f5b1da945e36590c87182ee",
+      "pdk": "ihp_sg13g2_130nm_8sram",
+      "edit_files": 5,
+      "license_paths": [
+        "code/LICENSE.llc"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_2001",
+      "repo": "lowRISC/ibex",
+      "stage": "stage4_macro_pnr",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "cb4f664577313ffd7cf9cd900a89a6bd502a3666a9ea3e76794e117c53b768c2",
+      "pdk": "ihp_sg13g2_130nm_8sram",
+      "edit_files": 4,
+      "license_paths": [
+        "LICENSE",
+        "pdk/LICENSE.IHP"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_20011",
+      "repo": "ultraembedded/biriscv",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "9684052d3a7c2a5ccd8652e5273ec3f006099eca0c451cdeb5a60c63c98461d8",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 1,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "a9225edb28a3addebd918f189794f627a82cb5f168ec8c4299e9fc4f83d2b529"
+          }
+        ],
+        "reward_sha256": "d1d83dc3cfdfcf570474cc378153d348c78c568a615a6a72e5e2c48bb6892970"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "all_gates",
+            "sha256": "0387ab147b06a6e60b1f4e55d4d1187f56bd371ad2e564813c959da52a0cca08"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "all_gates",
+            "sha256": "d19e5c55c15540b8496843e6d46c9fc01e40ec460abf3bec7399363bfdf89aa6"
+          }
+        ],
+        "reward_sha256": "847be80c927153db516027d0e6d0380896cfe100c475f2a33a3afa71f7925a13"
+      }
+    },
+    {
+      "id": "case_20017",
+      "repo": "ultraembedded/biriscv",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "8fdcb9e893ffb1c092ad9aa16d12a93f7676d2d4ee26ca307ccf1477e205848f",
+      "pdk": "ihp_sg13g2_130nm_8sram",
+      "edit_files": 5,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_2002",
+      "repo": "lowRISC/ibex",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        1,
+        2
+      ],
+      "prompt_sha256": "d63a5e14097e9fb87a18db9f680ec85d50cc4a72d3c14f6a45f02b40ffac19fa",
+      "pdk": "nangate45_45nm_shared",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_20020",
+      "repo": "pulp-platform/axi_llc",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "d723582dd012782e0400cfee7cac82f67f2968a5686f41f4cbd1002930bbaa9e",
+      "pdk": "ihp_sg13g2_130nm_8sram",
+      "edit_files": 6,
+      "license_paths": [
+        "code/LICENSE.llc"
+      ],
+      "terms": [
+        "dram"
+      ],
+      "openroad_reference": true,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "57136789547aa8147513df41064415d665331a14b0cd0b6d813234040e908d8e"
+          }
+        ],
+        "reward_sha256": "4cd5ed1a38868c92bde7e11dc1ff84e4a5ff03ac73f5feef654bf6e880d32bcc"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "all_gates",
+            "sha256": "8f37be19e0e60f22e8e999254a272e3ed7fcfb1d97fc2a4b9e6cafd525357146"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "all_gates",
+            "sha256": "8562acaa957542a4b85b0218e5335bd649727a47853b1efeca0e679f2faf7777"
+          }
+        ],
+        "reward_sha256": "8079340d0fd0a5473071d5db5221f3d385cc2796c38c2c9d0ecfbcb0939bf85c"
+      }
+    },
+    {
+      "id": "case_2003",
+      "repo": "lowRISC/ibex",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "b18837097d8f9d2910038938d908d836fcac40ff9c2bb14d83fe4529fabfb8d9",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_2008",
+      "repo": "lowRISC/ibex",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "a07f6f3ffa6bacd96049e384c661cf0b3fe88d79df44ba4507c49506211d0660",
+      "pdk": "custom_multicorner_liberty",
+      "edit_files": 4,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_21005",
+      "repo": "corundum/corundum",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "cd8773666b01d05380a1f74683519b3ce4b49ee47ec170564e3496c26e8e8f89",
+      "pdk": "ihp_sg13g2_130nm_8sram",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_21007",
+      "repo": "alexforencich/verilog-axi",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "3c48220d4ccb80d396d8eeeb5b5ba5d9b19e3616314c87633978953888222a16",
+      "pdk": "ihp_sg13g2_130nm_8sram",
+      "edit_files": 5,
+      "license_paths": [
+        "code/COPYING"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "66133fa0b34060e5b51b61b122efe7b58f9a4655d3a50ea7249235b8fc82ec2c"
+          }
+        ],
+        "reward_sha256": "ba8b0f66b9e596143499c93c0f3946212d483f2a7ff5650229a03b6f7f967b2e"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "c8817c1b20744d2d0168f6573fa51b974835f7db72b6b3efa445612af16a2c7c"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "6f5dd190966ad0bae5337b44979dd556474a81acf16ddabc76997d656ebce7b7"
+          }
+        ],
+        "reward_sha256": "64375a984a8a6dab5e2567ea9961f38f256ba18aafcd79a82aab4d325e0308ae"
+      }
+    },
+    {
+      "id": "case_21008",
+      "repo": "alexforencich/verilog-axi",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "e71fc3f7677e27ce459e36cf0174a594f2da6fa51cbd04122e0e05466db371f6",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 3,
+      "license_paths": [
+        "code/COPYING"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "5107ebf9be0361a407cff6b3722a98c775da24b6763212a08f28045fbac4574a"
+          }
+        ],
+        "reward_sha256": "caf7a0aa0211e305fc128c02df0ff6c4e7ce9ed6a54558c5efd5f804dcea0edb"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "f167e6c99503107ba3ff73633ed8783ade0a6c375186e267e0848910ec6bada1"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "9b79cb51e57cf147a3f6cffeca0079582546bbfb65948097ad603a7957daf042"
+          }
+        ],
+        "reward_sha256": "34337c559ddcbe729cdeb14194af9b63d9bb317b3a65ef849364995a310a4df3"
+      }
+    },
+    {
+      "id": "case_21009",
+      "repo": "corundum/corundum",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "ffdea8280ccb849c418816f8538b68a6b33862a0789212dd48baa07b0789e04b",
+      "pdk": "ihp_sg13g2_130nm_8sram",
+      "edit_files": 2,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_21014",
+      "repo": "corundum/corundum",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "dd71494a0ca09d21a36dd88ce2b76412d7952902fb7bb70e03cd479e858ef33e",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "ea240b1aa16955ec9430d5d80c6418e09069a957c6c2131007efdae87e352b4f"
+          }
+        ],
+        "reward_sha256": "39df009f98cce2802580303eebe531f1fe1147e5a3ad7831fb82c0aa4238d0ab"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "2f60f2f9def78aa93811de8ccc6abf41c93f2f3d621594ab0b9d6de1fee7759e"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "ecc1f8f67371d5a8202a84b392e3af7b96dff7c318da6c0d4ea1d6daaf18726c"
+          }
+        ],
+        "reward_sha256": "f8e50b22d7f7f348b33e82ac91c5625151eedba05f1a782e5258b3267557b005"
+      }
+    },
+    {
+      "id": "case_21015",
+      "repo": "alexforencich/verilog-axi",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "5dd555125f25805478e337dd361f1632abfc8ed7dfbac8821631efe47bf42692",
+      "pdk": "ihp_sg13g2_130nm_8sram",
+      "edit_files": 3,
+      "license_paths": [
+        "code/COPYING"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "cdd02baa18baf85b309853cb775055197e2a6bf435604b6497eea07fa2618b2d"
+          }
+        ],
+        "reward_sha256": "fca2ae3308addce8824f9658e66f7ac1fd94c1871c73330de7daf9ac0d2245ba"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "e7cb37d1d4676ef6c26c26cff90d0863395183c7f09abb9d6e31bb4239098393"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "c4a280ef40b63fc5113be5a80e86cf676f0e909f73badb3d3b80c9ddb446c03c"
+          }
+        ],
+        "reward_sha256": "7255d493524f8cd5c7895d5396257ec70a6f8167e5ddf706bf616d84ceeb3c80"
+      }
+    },
+    {
+      "id": "case_21017",
+      "repo": "alexforencich/verilog-axi",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "37e3b2c7846a717a2c56aa81d076475708f9525dc78ea0a131f967551aa355fc",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 4,
+      "license_paths": [
+        "code/COPYING"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "d4e60f12e41d2c1777ec042282da2c21458f20b631bc3cd68825be9bc492f9de"
+          }
+        ],
+        "reward_sha256": "3278d48f5fb821e707f8ada9f9b1eb480601f4929c2f36a3fff637f757c62b24"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "all",
+            "sha256": "5f782106efdc7fd7102fb50b1ecddf3ee1e3f6ef6543326e7868c1cb70baaca8"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "all",
+            "sha256": "b76419c3a21320a3be2399f8b99dab390fd7042b49612108ad5f12495d44bb2a"
+          }
+        ],
+        "reward_sha256": "e04d1f55c9dd755c81a5ff459cbc84c696e8cdb8ba60a05870a277308fa05a48"
+      }
+    },
+    {
+      "id": "case_21021",
+      "repo": "alexforencich/verilog-axi",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "7b7262d05c5f9dc140d86843170f73e99291cf7446677a159032e2c9fad7899a",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 6,
+      "license_paths": [
+        "code/COPYING"
+      ],
+      "terms": [
+        "dram"
+      ],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "581330c16268167b9196d6922de0a16863021f0b6be481a3bb82ab58ff9b7d2d"
+          }
+        ],
+        "reward_sha256": "1f01818268071cc486df3c23bb144a6cf4572ce723fcc26cdcd3cb3200137817"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "all",
+            "sha256": "c930fa7842038299ae9022fa73ac5bb16cacf62023ea9699ef8c5037846894de"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "all",
+            "sha256": "a9004ade44816e07f0571b8ac97ce9fdee92505783334abe0e9d113f0854677d"
+          }
+        ],
+        "reward_sha256": "11c6881a722f8a38f91d973f07e02e4782f4663bca96b8b4747bcb6b37c39790"
+      }
+    },
+    {
+      "id": "case_21023",
+      "repo": "corundum/corundum",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "2915a6a6fba4577cdf554e955b26c40f7378d91b710f17c34757d48ed8ef534a",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 4,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "bf9c8b6ff7c96bcc1fe9e703be06d7572d968754b5eda67092ddff6eece9b90a"
+          }
+        ],
+        "reward_sha256": "6fbc0cf003d356de22a59485d08c9b3f2156fd97a01187e2f04738e9b87bb14a"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "all",
+            "sha256": "87bf908857d7e17cbde018268f6fc093703e84f820edf75f7650c684cbf46670"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "all",
+            "sha256": "8ea610f79e586b71598b8d2041fc0ebdde767b7032065b4677141ab2349c483c"
+          }
+        ],
+        "reward_sha256": "91a7069b17d19014f170209ed8f0d2062dd88d60a35f8ef845bbaa0fe789380c"
+      }
+    },
+    {
+      "id": "case_22003",
+      "repo": "pulp-platform/ara",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "f565abb8ff7db75b8417ccb3ecdb8a243cf77ed90e08831280dd78c47d79887f",
+      "pdk": "ihp_sg13g2_130nm_8sram",
+      "edit_files": 2,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_22005",
+      "repo": "pulp-platform/ara",
+      "stage": "stage1_rtl_sim",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "6afc5dde99492b80dae648eefa72fc1fcc438a59b2d300285eb06ecaed8f1612",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 2,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "87de8567791942bbac6f337f4c61577b144d9c79f4a327e8f997aa8a1bca0158"
+          }
+        ],
+        "reward_sha256": "c49606a976ea8f63b2539d4182fe905988e18144877dd8c1116e4fd02c61ab78"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "9c713d1656f0dc1f13998a5f408b7315bf70cfb46a74bdc744c47de98e4be485"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "835095af3c3a2e524a7361d41761a4d7f7bab4b6bcbcdbcdbbd5f97d22f5cbbe"
+          }
+        ],
+        "reward_sha256": "1075e2e51ac72349b62fa1e527a770d9490927d3edaa37a455855e43220d7380"
+      }
+    },
+    {
+      "id": "case_22006",
+      "repo": "pulp-platform/redmule",
+      "stage": "stage1_rtl_sim",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "4e831a73194927a4f343393e11230f51ef12120ff308c698240e99bc293bea90",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 2,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "7b1c8d6b58e07322d47112f699e650590d10dce40edbffe460833f7874e85ff9"
+          }
+        ],
+        "reward_sha256": "4b15f7506a560ffe670fb82e0c93924066ffcb64dee2672a8505b5459d757bb1"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "all_checks",
+            "sha256": "5817e9d63d38ecda29726fa072c0cef7e206b1087a4c081142da21ed8e46e507"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "all_checks",
+            "sha256": "bd47a9f453ec550a5ff3f334d8f75808979dbe46fdc7f3bb14c0f73d70b5bea5"
+          }
+        ],
+        "reward_sha256": "b889115e598888aba1558a7c59c1866ad7f30749ff45157765249c960cc7d0d6"
+      }
+    },
+    {
+      "id": "case_22007",
+      "repo": "pulp-platform/redmule",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "5f301f8ae04b94d925bb0af95780f35279220297624c3f75c1c39e6cb668e7e2",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "2aba4a7e20d8a910a3cad19af97230609f38c33a86ed34ae98da8b18e4441611"
+          }
+        ],
+        "reward_sha256": "43285c776c7f0bc2855f18cb29b4e8b8f8f41df284f410ff8cd5ad2e0cebb835"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "equivalence",
+            "sha256": "907e95aaa92c5aedc0d77ba64f878931cf0252e48515db842948f904fe26a4a4"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "equivalence",
+            "sha256": "2820bdd11e52019bc2a71b2662d6dc457aa1e0fa87a9cd541aef33ce23e536f1"
+          }
+        ],
+        "reward_sha256": "a348b0bfeea5d73d58553c9760068c7fbc58559f1d1cc5c3dc5cc067f99b53d4"
+      }
+    },
+    {
+      "id": "case_22009",
+      "repo": "pulp-platform/redmule",
+      "stage": "stage1_rtl_sim",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "502ac7f972ddcfa6854b468dae9b4b498b9560812cfbb6b7e71b9c40ff9ec0de",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "15fc05150d086324fc7abe156db88aa0f980d755ed01d4696d3b1f812921729d"
+          }
+        ],
+        "reward_sha256": "322727283140c6943cd89bf970b56e046743c04960ac665b66394dd33ed6e118"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "2a09a5a0dbe9e5ee5d1e909e61a6a59cc6dd625a597703f834a895dd29ce36f0"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "605478f595931b7d18026163f98218b7462dee601c1b7e8f17cc03af9d9f8359"
+          }
+        ],
+        "reward_sha256": "977b4afd89be5976cd94a7c51feb8d2446222a008311eb3d1c395bf99b3a3b3c"
+      }
+    },
+    {
+      "id": "case_22011",
+      "repo": "pulp-platform/ara",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "cd385a51ee3a975710ddf318ae7fb886c7d982a0ba87c1a58c0dfb3aefbee44f",
+      "pdk": "ihp_sg13g2_130nm_8sram",
+      "edit_files": 2,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "510555b2167ef8d84d6dced1b6f54481bb8acc4b839754d4e755943722b7bcce"
+          }
+        ],
+        "reward_sha256": "f9c89610834bf28261509262572d09f878396fdea472cb43930fcf39c200ddd4"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "92c8a9fe7f0dd4f9e00c0c1f8622df09032d53142bdbace6140cd3ed754a97a6"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "5375ecbbda03912ebc9782752c2535430841dc4f24c5b5daa96147aa497bcc8b"
+          }
+        ],
+        "reward_sha256": "8a45f31faa868c904225185081fc5fcdb56738ebeca9e4cd5ae1cb6e8052316d"
+      }
+    },
+    {
+      "id": "case_22012",
+      "repo": "pulp-platform/ara",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "f631ab174635c84adcd3a7a83a70adeb7b2229927cd4a8bd4658e235c5589f10",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "f6aabe30467e08a6c0e6ca16741adc59932f2d4ad08d6a7905a7a9de19518e66"
+          }
+        ],
+        "reward_sha256": "4bd4c04a76b4f1e1c0ddf8d043e7824de9563780bf9fa7c924afeb16ea6743f9"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "equivalence",
+            "sha256": "d4090337cfc01724f74cecaf67fceee6ef5145b3a1b95d0788779324d5233a85"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "equivalence",
+            "sha256": "564e9d2da20e0bb7a2cc7df36567e2ebbb8b1f4fa112943b4e9004e0c6235810"
+          }
+        ],
+        "reward_sha256": "7808ef7d48cf31d03c9b2cee2ff4b18426b3b5f9421acb351e58b3cf5ecc51e5"
+      }
+    },
+    {
+      "id": "case_22013",
+      "repo": "pulp-platform/ara",
+      "stage": "stage1_rtl_sim",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "035829e1d730d647e8c9c4b9333cd72d16d751706686c9b115c60c6c47d12a4f",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 4,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "d9d5dd0efbd05504c98e678372f0c0aee1b5b4bdfe02b3fdf867a7ea9ac04e30"
+          }
+        ],
+        "reward_sha256": "b48ee3282350071b994f3f8c70d5d0ea61aba9b5026a348691b2b08a665d75aa"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "2439cbd666a846752bd5d0c6ebd4dd175656ab8a58e3218730b0df0bc0ea6329"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "bf1d9571aa0d7eb4f815e525cbee73680152e84efb8403abd425face527a8383"
+          }
+        ],
+        "reward_sha256": "5de8f7e1565e403cfee9e0cf649c3f2006937edd326138ee0c59a3d378d88a49"
+      }
+    },
+    {
+      "id": "case_22016",
+      "repo": "pulp-platform/ara",
+      "stage": "stage1_rtl_sim",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "af22ba03197602e92c0a6417d1b564044bf3c40dd300c9203fd9da7f410e82bf",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 2,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "964257ca66de300e86a3e37cb04df6db969aaa18f884b485c278900a338493ed"
+          }
+        ],
+        "reward_sha256": "b9b85b3ac2c10b7e258894e7a4a69afbc1df28e75cf12ffca23c571bfd51276c"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "82546b1a1181f69dc7b77ac5fbaee2e1b2eaf646fe2398b16c435f3fa446d04c"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "33bc23dd7974bc43f964bc6feca563bdfe248b062324f98c04523b0972fc5959"
+          }
+        ],
+        "reward_sha256": "0a9676f29e4f41f02bf2b2930e30593fddedc83d6d73e303e34ceb50c268f973"
+      }
+    },
+    {
+      "id": "case_22017",
+      "repo": "pulp-platform/ara",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "e7262f26a05eb436313e54cb5ce138283c40f4eb7dc39aaa9c13d7fc18cff76e",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 2,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "c1eb1ce95922a5d068615501f66e1d5d0833aa4aba00f3d0c73ac377acd1b6e0"
+          }
+        ],
+        "reward_sha256": "bc3fd121161bdbf5d05bbf2460221fad3aa80202f79c2167665c9971617755c2"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "cf309d899a29931eb7c5c51d8787249e61addd8db80759749268f625484e0712"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "273be4fe69c898e2fc0b80cba177d651d8a9e0f8294920a01064497cfe0999c1"
+          }
+        ],
+        "reward_sha256": "537b502ba0be58093d6bb6d04e4766cf56f99042aa6020443e4fd294e6d497cc"
+      }
+    },
+    {
+      "id": "case_23002",
+      "repo": "vortexgpgpu/vortex",
+      "stage": "stage1_rtl_sim",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "191e2356b1ca1d0268e798b1e33cb87fed038bc050fb536666135a41fbaa61bb",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "d846f7d464cb5cf544471e0950b194fcd1588a0f8e81b8860936077d3e4ef605"
+          }
+        ],
+        "reward_sha256": "a4ceae614714fe9f61a53c6dd76a6b431715f54862fec2696b53f98d1f3f44fc"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "9c2ee500a44b2672d58e4cf8557fa585ee1f962fc57d69e635343c3f300505b9"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "7b795b9fbe49df088301da19e697b31d4e98cdd2e7126a3e701c4ce881582c88"
+          }
+        ],
+        "reward_sha256": "857f705a1bf37eb48f696a5c51ce0c2ce0b1d9fd699b8746fc870a51cb0de2bd"
+      }
+    },
+    {
+      "id": "case_23006",
+      "repo": "nvdla/hw",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "005e81912d3169ab75aaf55106267b70cc06f4bb8b79bb328487e71f7282ed33",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "6033494c3c3a30129cc49415c5e3d49e60285dccc2bfb75ce5ddad0d91a067be"
+          }
+        ],
+        "reward_sha256": "943a4d698062d134e36d5f74bdb5deea32fcd4d66da30c5e5996a6a388e2f541"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "7823370b49cd9c1d992414b4ac27b6074366b89fe222a1c6c51e2c3e22636ed8"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "3a81bc098e1bb15ae9ba42240ca9e218aaa23397e6faac2e119d2bc706f9544f"
+          }
+        ],
+        "reward_sha256": "1e6ee455fa2c00763df19b9afa0afab874fe22d3add89f3e8d5f2859093ac80a"
+      }
+    },
+    {
+      "id": "case_23010",
+      "repo": "nvdla/hw",
+      "stage": "stage4_macro_pnr",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "3d585b5f381311705c0cbe7cc4f9dd0a53c2cbae683e977dc8c17d5f9f099c6c",
+      "pdk": "ihp_sg13g2_130nm_8sram",
+      "edit_files": 5,
+      "license_paths": [
+        "code/LICENSE",
+        "pdk/LICENSE.IHP"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_23011",
+      "repo": "vortexgpgpu/vortex",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "ab223ad95b7c76c8217506c3a7b1cd6f5cf905ada6d5dab05284439f94525d4d",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_23013",
+      "repo": "vortexgpgpu/vortex",
+      "stage": "stage4_macro_pnr",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "b0f6b6636cff174c880e83db8b75be76a59ee68301cdbcff50d5cc2ee19cc126",
+      "pdk": "ihp_sg13g2_130nm_8sram",
+      "edit_files": 4,
+      "license_paths": [
+        "code/LICENSE",
+        "pdk/LICENSE.IHP"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_23014",
+      "repo": "vortexgpgpu/vortex",
+      "stage": "stage4_macro_pnr",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "20bb677d6c9c368822bb0d8a412cc539fd4c97df8d4c2c4561313a2fbec8e1b9",
+      "pdk": "ihp_sg13g2_130nm_8sram",
+      "edit_files": 5,
+      "license_paths": [
+        "code/LICENSE",
+        "pdk/LICENSE.IHP"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_23015",
+      "repo": "nvdla/hw",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "9e1783f2be86b308930a2147021b54020f5016f0d293ad2d84a42ec8aec60c71",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_23016",
+      "repo": "vortexgpgpu/vortex",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "1d3d3b18efc5933a98c32062ae291b69737d49cc6e2f1c99e892e8fdc967f54b",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 4,
+      "license_paths": [
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_24001",
+      "repo": "pulp-platform/croc",
+      "stage": "stage2_synth_gate",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "e4ea6bd5413fad438940a02424449db52473e0d6663a46a71b75e44e29ef2e6a",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 1,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "5f41cb548972acd5f9430656b9f3dc34c83df9e7d5d425c6d16be28e0abad37e"
+          }
+        ],
+        "reward_sha256": "11a649a665ec7fca56e29f08f367d0e7b0ed90bd35ae3ad740788f2782c0249c"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "efcc8884b08afef5793a118d9a2a4ca96a31a1d3aae08887b87f291e944041cb"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "175bfa690c072905235f0ef158e5ed9dbc60edfb7256ee95621844777ffad6d3"
+          }
+        ],
+        "reward_sha256": "685ce55fddb0f6f363d160819fb820307649c83af658548a003db2ee52ef8390"
+      }
+    },
+    {
+      "id": "case_24005",
+      "repo": "bespoke-silicon-group/basejump_stl",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "d09e72ab15dd1c8605746f967fb8027ad1d3fc134f50e0ad7b1a360e00940cc8",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 4,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_24009",
+      "repo": "analogdevicesinc/hdl",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "7a042e43e07789f88e5eb9843017c365f198feb658533869c08d8af599f8d174",
+      "pdk": "custom_multicorner_liberty",
+      "edit_files": 5,
+      "license_paths": [
+        "code/LICENSE_ADIBSD",
+        "code/LICENSE_GPL2",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "3f593347c0f0e523c0f96c653dc1b08471a69f345e758ebef51cc74dae20f1cf"
+          }
+        ],
+        "reward_sha256": "f355b04e4b33dbf3f131fda287799d37cade909a11db13c666a2f2b7daa6b74d"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "equivalence",
+            "sha256": "8f4c975fdcd07f0fd3fe850cc5e02042b52cfcbe38b5cfa2b0de78651c841419"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "equivalence",
+            "sha256": "4deb8782a88a0b25d46f1f4bfbe2f85578a1fc090bebad801fdee21248014245"
+          }
+        ],
+        "reward_sha256": "49f8d119fd66cc78b0e46b5442272aeb0829d9fba34dd81df8eaedd796dd8157"
+      }
+    },
+    {
+      "id": "case_24010",
+      "repo": "analogdevicesinc/hdl",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "5c20597c63e7c2609f6b1842b8ccb3d1878e786ecebae6229700cde677dab32f",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 4,
+      "license_paths": [
+        "code/LICENSE_ADIBSD",
+        "code/LICENSE_GPL2",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_24016",
+      "repo": "analogdevicesinc/hdl",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "e9ebcfd4e890deb8178110fd1088db877c27b8083f1ab03f02ade772bdae8792",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 4,
+      "license_paths": [
+        "code/LICENSE_ADIBSD",
+        "code/LICENSE_GPL2",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [
+        "ddr"
+      ],
+      "openroad_reference": true,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "351e134c221d938da831141a32057491b6c9a631b2d010289655c316285da670"
+          }
+        ],
+        "reward_sha256": "0acaa190468626c359a16659c0e2352d460ed62b685ee7b4b94d8fcf596c27a9"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "timing",
+            "sha256": "5c74c04ef1d1f172ac6264478472044d7c275a3a4dc5c248ab1c6685978a75e9"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "timing",
+            "sha256": "56e98172f3e8e59719b447736ffee03a8fca57b9eae3e5b125bfc6667f20ccf7"
+          }
+        ],
+        "reward_sha256": "474e75af65608b5d5b3910d32c0677209b65ed5b7574347f87f9e2233a16525f"
+      }
+    },
+    {
+      "id": "case_25002",
+      "repo": "chipsalliance/caliptra-rtl",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "803e552fed7f12afe56fdcebc0c1418214a8f6f79cb67749c1475f4c28fa11ff",
+      "pdk": "ihp_sg13g2_130nm_8sram",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "32864936de2c31c43dec4676152e21953435fa133cf14cbe4af01755db4c3891"
+          }
+        ],
+        "reward_sha256": "bfbc58e4aee09a46c0aa937c0eb561fa12f33e4e4518af53101da092843e92db"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "469928d4cf5a4427ebe85415f478903336ddb0ced9267c042fa30a14351a5121"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "3c447825758a82700b25b500f41fecd3e41ca4af90e2c64653f3895bef0a6ba6"
+          }
+        ],
+        "reward_sha256": "2b7450310019dc6716cd6e691f828efa3a9fc8f8b78d7eb766ab993691c907ac"
+      }
+    },
+    {
+      "id": "case_25004",
+      "repo": "chipsalliance/caliptra-rtl",
+      "stage": "stage2_synth_gate",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "c0cd8115685ebbd53c79f7b28ec323483a7a758354fcde8d108065337f8bb242",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "d063a155259b402e85563f3349b9079dc3e5e723467bca9d6d89e88cb4b8bddd"
+          }
+        ],
+        "reward_sha256": "8c756d5a71314382d2e16fa89d4a26a385c89d618c6a6855b1465223be0acd3b"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "97a0016b61192dd442d1e48b78d87560576f452387716d61a4f5a34b711bdf63"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "78f06c7757700f0643274d6a9aa361a0163c18c8ac3b4e04e07c79b6f0afb207"
+          }
+        ],
+        "reward_sha256": "02c35c527b20302ac9634cd3a183b995d3367ec6e5786c54c09e661292b106a7"
+      }
+    },
+    {
+      "id": "case_25005",
+      "repo": "chipsalliance/caliptra-rtl",
+      "stage": "stage2_synth_gate",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "cc4cbb56fd4a71185bf89fc34da3d91a7c7593b23d8e054f67d942211bf5e1b4",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "082bdf1bbcfe7bd342b5364eadc0bd1dbc425893731c0a4a9835d200e7439ccd"
+          }
+        ],
+        "reward_sha256": "c0892aea314d882fda6a568dc61f4a8efda2b8e27b8520419d831361e6291605"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "f36f171c1579f001d8e4ebd3b06cfd09da1963a80fc4fb8e24f98f212cc04df3"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "3655ca32bb824e1be3d6c5658e1030ff089e017f30860e668d3c292ba23b359e"
+          }
+        ],
+        "reward_sha256": "9ce897fea58255369edf7dd6406b515d397bf202881e058d4603d5e4bde7aa5d"
+      }
+    },
+    {
+      "id": "case_25010",
+      "repo": "pulp-platform/snitch",
+      "stage": "stage4_macro_pnr",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "eb040f72773a1ee4e107de9c801697fab9b9c387046486f699336544f70842cf",
+      "pdk": "ihp_sg13g2_130nm_8sram",
+      "edit_files": 7,
+      "license_paths": [
+        "code/LICENSE",
+        "pdk/LICENSE.IHP"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_25011",
+      "repo": "chipsalliance/caliptra-rtl",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "99de7b812ad6b3af1301fa3c2af7a4b125953cb853527d9d93594cd1cfbb8af4",
+      "pdk": "rtl_dual_sim_standard",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": false,
+      "state": "paired",
+      "starter": {
+        "verdict": "FAIL",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "FAIL",
+            "stage": "functional",
+            "sha256": "88632438b8dc2c45eb267ae155daf3f61409dd6532971def11647b8427e5fe2a"
+          }
+        ],
+        "reward_sha256": "ad0e006ff0ad333dc3122f4ebdc5bb4e42d271932d420709580ee95ef3495250"
+      },
+      "gold": {
+        "verdict": "PASS",
+        "seeds": [
+          {
+            "seed": 101,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "ac3f16cf1a75bbf33cebaf47acf5e0e6ab3c89ed1811c3a6264964daa4eca865"
+          },
+          {
+            "seed": 202,
+            "verdict": "PASS",
+            "stage": "functional",
+            "sha256": "57c38b03df52bd298e0a409791cac4d7465ca26a1b24ce3927cf12349f924b52"
+          }
+        ],
+        "reward_sha256": "e8e020c69cda90e1bc9351215329fb81d2f11bc5e3a4fd13f6fcb18a9b513147"
+      }
+    },
+    {
+      "id": "case_25015",
+      "repo": "pulp-platform/snitch",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "c2cbf3ea583c8b9cb844b4f5e55eead70042641eee7773328b9fb980be8dc3a9",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 6,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_25017",
+      "repo": "pulp-platform/snitch",
+      "stage": "stage4_macro_pnr",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "a16d06ebd2921b80fe096f71486872cdf6aab6b5d9f739b511c10c4d2a61b6c6",
+      "pdk": "ihp_sg13g2_130nm_8sram",
+      "edit_files": 6,
+      "license_paths": [
+        "code/LICENSE",
+        "pdk/LICENSE.IHP"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_25018",
+      "repo": "chipsalliance/caliptra-rtl",
+      "stage": "stage4_macro_pnr",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "f5b48caa082917b39ec9c2b5ddae9b0871b8a001c1dbcc5811dea816e899cd26",
+      "pdk": "ihp_sg13g2_130nm_8sram",
+      "edit_files": 6,
+      "license_paths": [
+        "code/LICENSE",
+        "pdk/LICENSE.IHP"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_3003",
+      "repo": "openhwfoundation/cv32e40p",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        1,
+        2
+      ],
+      "prompt_sha256": "0970c3104d5c157df90c2dc77a349be2b23c4708a2c439b74f2cb50b4419fcbd",
+      "pdk": "nangate45_45nm_shared",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_3004",
+      "repo": "openhwfoundation/cv32e40p",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "4a185c86191b5e9ce2e78b4b8436dd257e60af4324cc82070fe7e20c4e7d691e",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 4,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_3005",
+      "repo": "openhwfoundation/cv32e40p",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        1,
+        2
+      ],
+      "prompt_sha256": "bf767d11eb7b84e9c77c8e2e238aeeb7417c6ed0bc305e7ae204e0fa58f896a7",
+      "pdk": "custom_multicorner_liberty",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_3006",
+      "repo": "openhwfoundation/cv32e40p",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        1,
+        2
+      ],
+      "prompt_sha256": "c67b3f9a8a82318cc0d817c59ad85022b80a6452292e33139dd30415efd5044e",
+      "pdk": "nangate45_45nm_shared",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_3011",
+      "repo": "openhwfoundation/cv32e40p",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        1,
+        2
+      ],
+      "prompt_sha256": "f53d95c5a591e0a8c7f820bd865fbeed13042b79aa7e6713b77d35bd9307059f",
+      "pdk": "nangate45_45nm_shared",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_4010",
+      "repo": "openhwfoundation/cv32e41p",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        1,
+        2
+      ],
+      "prompt_sha256": "8f0137b0fd156db6056b121f20976210380ba3d22c64b7d227e64a28402b139e",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 4,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_5003",
+      "repo": "openhwfoundation/cva6",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "68084d64b15e05ebeffbc02962d1626a3469dc3f18e3106af8cfce2de26bdea1",
+      "pdk": "nangate45_45nm_shared",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "include/common_cells/LICENSE.Apache-2.0"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_5007",
+      "repo": "openhwfoundation/cva6",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "2e818022ffeef80d9a812cf2d6f9ab16657ba022c4aec63ac48ede2f1a606a44",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "include/common_cells/LICENSE.Apache-2.0",
+        "lib/LICENSE_NANGATE"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_5010",
+      "repo": "openhwfoundation/cva6",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "836cba627a010032fedc69ba3931174ef3730298dfed0689b533970563895c50",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "include/common_cells/LICENSE.Apache-2.0",
+        "lib/LICENSE_NANGATE"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_5011",
+      "repo": "openhwfoundation/cva6",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "7da40d081e0e0fb7b7284192ae25618bf790be1558273c09d12179923283d0ea",
+      "pdk": "custom_multicorner_liberty",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "include/common_cells/LICENSE.Apache-2.0",
+        "lib/LICENSE_NANGATE"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_5013",
+      "repo": "openhwfoundation/cva6",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "1cdefcfa24878c6fb9330ca9b77482eb47faf0d8cbbbf0d1f70df4d98a02757e",
+      "pdk": "custom_multicorner_liberty",
+      "edit_files": 4,
+      "license_paths": [
+        "code/LICENSE",
+        "include/common_cells/LICENSE.Apache-2.0",
+        "lib/LICENSE_NANGATE"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_5014",
+      "repo": "openhwfoundation/cva6",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "e17c3c0b6830710abae78468b7718b0bb332cccdd2838b25b23475326320f71a",
+      "pdk": "custom_multicorner_liberty",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "include/common_cells/LICENSE.Apache-2.0",
+        "lib/LICENSE_NANGATE"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_6003",
+      "repo": "chipsalliance/cores-veer-eh1",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "656ab77cb152b5a3e54325a3ac575e5a7cd512c60cf2d275cdaae009ef7198de",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 4,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_6006",
+      "repo": "chipsalliance/cores-veer-eh1",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "85c6f710bea79ba87224fbe44dcbcb2c0a3770666378d854a4cb704102b63b44",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_6012",
+      "repo": "chipsalliance/cores-veer-eh1",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "067ca864afee81840c3bb858aac1ab290326d2e0f44629058bebca39b327d518",
+      "pdk": "custom_multicorner_liberty",
+      "edit_files": 5,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_7001",
+      "repo": "chipsalliance/cores-veer-eh2",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "1565eeeb162314bf52a4417293f94a302bf28ec8ea775e64e764d6ccb04fecc6",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_7003",
+      "repo": "chipsalliance/cores-veer-eh2",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        1,
+        2
+      ],
+      "prompt_sha256": "b527f21bc1af1610c67a27967f93c670dfb2b87d189cfb25296b57e141159763",
+      "pdk": "nangate45_45nm_shared",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_7004",
+      "repo": "chipsalliance/cores-veer-eh2",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "04b813e1b936d04b2de49ba4b9476cdecd7dd53ded03549f521f689ce2918772",
+      "pdk": "nangate45_plus_multicorner_lib",
+      "edit_files": 4,
+      "license_paths": [
+        "LICENSE",
+        "code/LICENSE",
+        "lib/LICENSE.Nangate45"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_8015",
+      "repo": "chipsalliance/cores-veer-el2",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        1,
+        2
+      ],
+      "prompt_sha256": "dc0d0f8f8384ae8b5dec0b6fc0ffe0acd7084d60c56a5627c50da6e48d0b3dd8",
+      "pdk": "nangate45_45nm_shared",
+      "edit_files": 3,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_8017",
+      "repo": "chipsalliance/cores-veer-el2",
+      "stage": "stage3_sta_cdc",
+      "seeds": [
+        1,
+        2
+      ],
+      "prompt_sha256": "dd85a86e931b125f04824d0feb0ca5123ed612bbe68fea850fdedc5944f08a60",
+      "pdk": "nangate45_45nm_shared",
+      "edit_files": 4,
+      "license_paths": [
+        "code/LICENSE"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    },
+    {
+      "id": "case_9014",
+      "repo": "black-parrot/black-parrot",
+      "stage": "stage4_macro_pnr",
+      "seeds": [
+        101,
+        202
+      ],
+      "prompt_sha256": "c02631382ff75eb40d4b08b01d0df67e4ca7562a370425cbfbdf8cfb30e3ce84",
+      "pdk": "ihp_sg13g2_130nm_8sram",
+      "edit_files": 2,
+      "license_paths": [
+        "LICENSE",
+        "pdk/LICENSE.IHP"
+      ],
+      "terms": [],
+      "openroad_reference": true,
+      "state": "not_run"
+    }
+  ]
+}

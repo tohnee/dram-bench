@@ -1,0 +1,199 @@
+{
+  "task": "synthetic-dv-window-v1",
+  "task_sha256": "ceef48b88f48a0ff97743b6389453abd1867c8a368bd818dc312f474a1f949c6",
+  "seed": 20261217,
+  "eligible_for_benchmark_gold": false,
+  "official_clause_coverage": null,
+  "production_authorized": false,
+  "stimulus_sha256": "1411a3c8b89279f50ecdbc8feb7aea90316f6287e37a176f0325ff92212d23f5",
+  "edges_per_clock": 7496,
+  "checks": 14992,
+  "clock_ps": [
+    750,
+    1250
+  ],
+  "model_score": null,
+  "hand_witnesses": 82,
+  "coverage": {
+    "750": {
+      "multi_bit": 2456,
+      "bit_hits": [
+        2261,
+        175,
+        39,
+        142,
+        62,
+        44,
+        139,
+        41,
+        5217
+      ]
+    },
+    "1250": {
+      "multi_bit": 2377,
+      "bit_hits": [
+        2242,
+        100,
+        12,
+        97,
+        31,
+        22,
+        141,
+        22,
+        5595
+      ]
+    }
+  },
+  "reference": {
+    "sha256": "177216c420474a9f834bafa37806be0c460de53381ba9d5d7f96b8dafa1f743d",
+    "passed": true,
+    "mismatches": 0,
+    "first": null
+  },
+  "mutants": {
+    "round_min_down": {
+      "sha256": "fb064099e5ed2059b078ebf9727b9146adcceb48e10f9189bccc21cf9904f0a2",
+      "passed": false,
+      "mismatches": 518,
+      "first": {
+        "ck_ps": 750,
+        "edge": 13,
+        "expected": 2,
+        "observed": 0
+      }
+    },
+    "round_max_up": {
+      "sha256": "81f29b3ab86216ea290bad26826006d6b862667e3c63a96cfe9da972d163366d",
+      "passed": false,
+      "mismatches": 81,
+      "first": {
+        "ck_ps": 750,
+        "edge": 112,
+        "expected": 0,
+        "observed": 128
+      }
+    },
+    "miss_state": {
+      "sha256": "7f9b426d82608e98bcad5823f5c5c0f2392ea99a3274127daa88483fa76e68f9",
+      "passed": false,
+      "mismatches": 1087,
+      "first": {
+        "ck_ps": 750,
+        "edge": 673,
+        "expected": 1,
+        "observed": 0
+      }
+    },
+    "rp_only_selected": {
+      "sha256": "4eea7b3d9e3b41709f8302af2bf8de732af20982d2bbcb9e4b453b9d7a978828",
+      "passed": false,
+      "mismatches": 287,
+      "first": {
+        "ck_ps": 750,
+        "edge": 50,
+        "expected": 2,
+        "observed": 0
+      }
+    },
+    "late_rcd": {
+      "sha256": "d9fa8e6de8874b901e2b9130a3d75a9c5f0f7255c4beb3b199589c589e5aaf9f",
+      "passed": false,
+      "mismatches": 33,
+      "first": {
+        "ck_ps": 750,
+        "edge": 272,
+        "expected": 0,
+        "observed": 4
+      }
+    },
+    "early_pre": {
+      "sha256": "eed13e7a1524a96f439e908b1cb1a11f45671aac11bfd44d843d1b3d70274bfc",
+      "passed": false,
+      "mismatches": 153,
+      "first": {
+        "ck_ps": 750,
+        "edge": 64,
+        "expected": 8,
+        "observed": 0
+      }
+    },
+    "miss_bank_gap": {
+      "sha256": "5430fbd5ad55812699d7885835cb5208893246434e35b81d16f4b66720fb0333",
+      "passed": false,
+      "mismatches": 371,
+      "first": {
+        "ck_ps": 750,
+        "edge": 68,
+        "expected": 16,
+        "observed": 0
+      }
+    },
+    "off_by_one_window": {
+      "sha256": "df7e3e772b9ec978a1f475fb2ec6f063ccd5beeef86e40383a0f8a44e5616b1f",
+      "passed": false,
+      "mismatches": 61,
+      "first": {
+        "ck_ps": 750,
+        "edge": 299,
+        "expected": 0,
+        "observed": 32
+      }
+    },
+    "short_cooldown": {
+      "sha256": "531434d2604f5ac4d39f6cfb32df778a96fd8af7a279425237ec4c13174f3185",
+      "passed": false,
+      "mismatches": 156,
+      "first": {
+        "ck_ps": 750,
+        "edge": 117,
+        "expected": 64,
+        "observed": 0
+      }
+    },
+    "pay_in_advance": {
+      "sha256": "015c97254067a2346f4a58bb178c6e981f4504d88f5a57b10ec6aeee9a20c223",
+      "passed": false,
+      "mismatches": 267,
+      "first": {
+        "ck_ps": 750,
+        "edge": 149,
+        "expected": 128,
+        "observed": 0
+      }
+    },
+    "alarm_before_payment": {
+      "sha256": "a56a28cf21765cece564ee4eb54c2286b0fd0639aece0fe4997f005db1787854",
+      "passed": false,
+      "mismatches": 6,
+      "first": {
+        "ck_ps": 750,
+        "edge": 826,
+        "expected": 0,
+        "observed": 256
+      }
+    },
+    "commit_rejected": {
+      "sha256": "b59d2bd15ef2e098a848bb3242ee081ba30897fa98e5571e927a786e62257cd6",
+      "passed": false,
+      "mismatches": 10545,
+      "first": {
+        "ck_ps": 750,
+        "edge": 696,
+        "expected": 0,
+        "observed": 1
+      }
+    },
+    "alarm_rejects_act": {
+      "sha256": "b5e180c37ae88b253d108edbf94725e26342ff0ae7f7e5abc30f055eeb084f11",
+      "passed": false,
+      "mismatches": 5674,
+      "first": {
+        "ck_ps": 750,
+        "edge": 1095,
+        "expected": 256,
+        "observed": 257
+      }
+    }
+  },
+  "mutants_killed": 13
+}

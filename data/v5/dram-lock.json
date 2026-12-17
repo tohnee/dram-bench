@@ -1,0 +1,170 @@
+{
+  "schema": "drampyml-local-audit-1",
+  "date_checked": "2026-12-17",
+  "head_url": "https://api.github.com/repos/normal-computing-oss/DRAMBench/commits/HEAD",
+  "head_commit": "4ab21b554022d7965ddd722cdcf8976499a81017",
+  "git_tree": "76ccb6955841ad50a78928c4702902d664057953",
+  "committed_at": "2026-03-10T12:39:00Z",
+  "release": "DRAMpyML 1.0.0",
+  "license": "Apache-2.0",
+  "archive": {
+    "path": "vendor/DRAMBench.tar.gz",
+    "sha256": "7518b2ed44fa49001bd8747272102f1d7d72735fb22a284d3516c5e5e17807be",
+    "size": 103850,
+    "origin": "https://github.com/normal-computing-oss/DRAMBench",
+    "revision": "4ab21b554022d7965ddd722cdcf8976499a81017",
+    "url": "https://codeload.github.com/normal-computing-oss/DRAMBench/tar.gz/4ab21b554022d7965ddd722cdcf8976499a81017",
+    "tree": "18f22374a9d588bea1de76b8b46b0f9a80697c54662327b3c7e1cc01986d6863"
+  },
+  "deps": "containers/v3-worker.txt",
+  "unit": "integer model tick",
+  "source_of_expectations": "Manual reading of pinned public model parameters and relations plus local consistency hypotheses. No JEDEC text.",
+  "profiles": {
+    "ddr2": {
+      "spec": "DDR2",
+      "pre": "PRE",
+      "pre_all": "PREA",
+      "refresh": "REF",
+      "act_rd": 10,
+      "act_wr": 10,
+      "act_pre": 28,
+      "refresh_act": 88,
+      "self_refresh": null
+    },
+    "ddr3": {
+      "spec": "DDR3_1600",
+      "pre": "PRE",
+      "pre_all": "PREA",
+      "refresh": "REF",
+      "act_rd": 10,
+      "act_wr": 10,
+      "act_pre": 28,
+      "refresh_act": 88,
+      "self_refresh": [
+        "SRE",
+        "SRX",
+        4
+      ]
+    },
+    "ddr4": {
+      "spec": "DDR4_1866",
+      "pre": "PRE",
+      "pre_all": "PREA",
+      "refresh": "REF",
+      "act_rd": 13,
+      "act_wr": 13,
+      "act_pre": 32,
+      "refresh_act": 243,
+      "self_refresh": [
+        "SRE",
+        "SRX",
+        7
+      ]
+    },
+    "gddr5": {
+      "spec": "GDDR5_4Gbps_x32",
+      "pre": "PRE",
+      "pre_all": "PREA",
+      "refresh": "REFA",
+      "act_rd": 12,
+      "act_wr": 7,
+      "act_pre": 36,
+      "refresh_act": 600,
+      "self_refresh": [
+        "SREFEN",
+        "SREFEX",
+        3
+      ]
+    },
+    "gddr6": {
+      "spec": "GDDR6_12Gbps_x16",
+      "pre": "PREPB",
+      "pre_all": "PREAB",
+      "refresh": "REFAB",
+      "act_rd": 20,
+      "act_wr": 7,
+      "act_pre": 48,
+      "refresh_act": 525,
+      "self_refresh": [
+        "SREFEN",
+        "SREFEX",
+        20
+      ]
+    },
+    "hbm2": {
+      "spec": "HBM2",
+      "pre": "PRE",
+      "pre_all": "PREA",
+      "refresh": "REF",
+      "act_rd": 15,
+      "act_wr": 11,
+      "act_pre": 29,
+      "refresh_act": 259,
+      "self_refresh": [
+        "SRE",
+        "SRX",
+        9
+      ]
+    },
+    "lpddr2_s2": {
+      "spec": "LPDDR2",
+      "pre": "PR",
+      "pre_all": "PRA",
+      "refresh": "REFAB",
+      "act_rd": 10,
+      "act_wr": 10,
+      "act_pre": 28,
+      "refresh_act": 170,
+      "self_refresh": [
+        "SREF",
+        "SREFX",
+        4
+      ]
+    },
+    "lpddr2_s4": {
+      "spec": "LPDDR2",
+      "pre": "PR",
+      "pre_all": "PRA",
+      "refresh": "REFAB",
+      "act_rd": 10,
+      "act_wr": 10,
+      "act_pre": 28,
+      "refresh_act": 170,
+      "self_refresh": [
+        "SREF",
+        "SREFX",
+        4
+      ]
+    },
+    "lpddr3": {
+      "spec": "LPDDR3",
+      "pre": "PR",
+      "pre_all": "PRA",
+      "refresh": "REFAB",
+      "act_rd": 12,
+      "act_wr": 12,
+      "act_pre": 34,
+      "refresh_act": 170,
+      "self_refresh": [
+        "SREF",
+        "SREFX",
+        12
+      ]
+    },
+    "lpddr4": {
+      "spec": "LPDDR4",
+      "pre": "PRE",
+      "pre_all": "PREA",
+      "refresh": "REFAB",
+      "act_rd": 29,
+      "act_wr": 29,
+      "act_pre": 70,
+      "refresh_act": 286,
+      "self_refresh": [
+        "SRE",
+        "SRX",
+        24
+      ]
+    }
+  }
+}

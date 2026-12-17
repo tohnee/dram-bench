@@ -1,0 +1,442 @@
+{
+  "audit": {
+    "chipagents_verified": {
+      "chipbench": 134,
+      "chipbench_unique_file_sha256_counts": {
+        "_prompt.txt": 134,
+        "_ref.sv": 59,
+        "_test.sv": 63
+      },
+      "comparison": {
+        "agentic_code_generation_no_commercial": {
+          "changed_context": 17,
+          "changed_harness": 73,
+          "changed_prompt": 30,
+          "changed_record": 84,
+          "matched_ids": 92
+        },
+        "agentic_heavy_code_generation_no_commercial": {
+          "changed_context": 0,
+          "changed_harness": 42,
+          "changed_prompt": 38,
+          "changed_record": 59,
+          "matched_ids": 75
+        },
+        "nonagentic_code_generation_no_commercial": {
+          "changed_context": 0,
+          "changed_harness": 232,
+          "changed_prompt": 108,
+          "changed_record": 267,
+          "matched_ids": 302
+        }
+      },
+      "cvdp": 469,
+      "rtllm": 50,
+      "shared_cvdp_ids_with_mercor_candidate": 394,
+      "total": 653
+    },
+    "heavy_context": {
+      "matched_context_refs": 100,
+      "repositories": 40
+    },
+    "id_token_screen_only": {
+      "agentic_code_generation_commercial": [
+        "cvdp_agentic_dram_controller_0001",
+        "cvdp_agentic_dram_controller_0004"
+      ],
+      "agentic_code_generation_no_commercial": [],
+      "agentic_heavy_code_generation_commercial": [
+        "cvdp_agentic_heavy_ddr4_controller_0021"
+      ],
+      "agentic_heavy_code_generation_no_commercial": [
+        "cvdp_agentic_heavy_ddr4_controller_0005",
+        "cvdp_agentic_heavy_ddr4_controller_0009"
+      ],
+      "nonagentic_code_comprehension": [],
+      "nonagentic_code_generation_commercial": [
+        "cvdp_copilot_AHB_DDR_0019"
+      ],
+      "nonagentic_code_generation_no_commercial": [
+        "cvdp_copilot_sdram_controller_0001"
+      ]
+    },
+    "mercor_candidate_only": {
+      "code": 394,
+      "commercial_excluded": 280,
+      "comprehension": 123,
+      "open_heavy_excluded": 75,
+      "total": 517
+    },
+    "nvidia_unique_ids": 872,
+    "splits": {
+      "agentic_code_generation_commercial": {
+        "category": {
+          "cid003": 3,
+          "cid005": 3,
+          "cid012": 16,
+          "cid013": 18,
+          "cid014": 28
+        },
+        "nonempty_output_context_or_patch_rows": 0,
+        "nonempty_response_rows": 0,
+        "rows": 68
+      },
+      "agentic_code_generation_no_commercial": {
+        "category": {
+          "cid003": 34,
+          "cid004": 25,
+          "cid005": 22,
+          "cid016": 11
+        },
+        "nonempty_output_context_or_patch_rows": 0,
+        "nonempty_response_rows": 0,
+        "rows": 92
+      },
+      "agentic_heavy_code_generation_commercial": {
+        "category": {
+          "cid003": 1,
+          "cid004": 1,
+          "cid012": 8,
+          "cid013": 7,
+          "cid014": 7,
+          "cid016": 1
+        },
+        "nonempty_output_context_or_patch_rows": 0,
+        "nonempty_response_rows": 0,
+        "rows": 25
+      },
+      "agentic_heavy_code_generation_no_commercial": {
+        "category": {
+          "cid003": 6,
+          "cid004": 6,
+          "cid005": 7,
+          "cid016": 56
+        },
+        "nonempty_output_context_or_patch_rows": 0,
+        "nonempty_response_rows": 0,
+        "rows": 75
+      },
+      "nonagentic_code_comprehension": {
+        "category": {
+          "cid006": 34,
+          "cid008": 29,
+          "cid009": 34,
+          "cid010": 26
+        },
+        "nonempty_output_context_or_patch_rows": 0,
+        "nonempty_response_rows": 123,
+        "rows": 123
+      },
+      "nonagentic_code_generation_commercial": {
+        "category": {
+          "cid012": 67,
+          "cid013": 53,
+          "cid014": 67
+        },
+        "nonempty_output_context_or_patch_rows": 0,
+        "nonempty_response_rows": 0,
+        "rows": 187
+      },
+      "nonagentic_code_generation_no_commercial": {
+        "category": {
+          "cid002": 94,
+          "cid003": 78,
+          "cid004": 55,
+          "cid007": 40,
+          "cid016": 35
+        },
+        "nonempty_output_context_or_patch_rows": 0,
+        "nonempty_response_rows": 0,
+        "rows": 302
+      }
+    },
+    "upstream_card_totals": {
+      "added_checks": 182,
+      "agree": 101,
+      "both": 178,
+      "tasks": 653,
+      "unfair_only": 160,
+      "unstrengthened": 210,
+      "weak_only": 214
+    },
+    "upstream_classification_not_independently_reproduced": {
+      "ChipBench-verified": {
+        "added_checks": 18,
+        "agree": 68,
+        "both": 9,
+        "tasks": 134,
+        "unfair_only": 43,
+        "unstrengthened": 5,
+        "weak_only": 14
+      },
+      "RTLLM-verified": {
+        "added_checks": 26,
+        "agree": 12,
+        "both": 5,
+        "tasks": 50,
+        "unfair_only": 9,
+        "unstrengthened": 3,
+        "weak_only": 24
+      },
+      "cvdp-agentic-heavy-no-commercial-verified": {
+        "added_checks": 4,
+        "agree": 5,
+        "both": 23,
+        "tasks": 75,
+        "unfair_only": 22,
+        "unstrengthened": 44,
+        "weak_only": 25
+      },
+      "cvdp-agentic-no-commercial-verified": {
+        "added_checks": 33,
+        "agree": 3,
+        "both": 39,
+        "tasks": 92,
+        "unfair_only": 20,
+        "unstrengthened": 36,
+        "weak_only": 30
+      },
+      "cvdp-nonagentic-no-commercial-verified": {
+        "added_checks": 101,
+        "agree": 13,
+        "both": 102,
+        "tasks": 302,
+        "unfair_only": 66,
+        "unstrengthened": 122,
+        "weak_only": 121
+      }
+    }
+  },
+  "lock": {
+    "bytes": 1405802428,
+    "files": 687,
+    "lock_sha256": "e077d1bb81d33ade050f175cde784d9593e3a35e572fa9f4de63879dbb7000d6"
+  },
+  "model_run": false,
+  "official_score": false,
+  "scope": "external_corpus_and_test_quality_only",
+  "simulation": {
+    "additional_verified_controls": {
+      "chipbench_ram": {
+        "adapter": "remove forward tb_mismatch reference from waveform dump only",
+        "read_zero": {
+          "mismatches": 749,
+          "passed": false,
+          "samples": 871
+        },
+        "reference": {
+          "mismatches": 0,
+          "passed": true,
+          "samples": 871
+        }
+      },
+      "rtllm_async_fifo": {
+        "adapter": "rename verified_asyn_fifo to asyn_fifo in reference",
+        "inverted_empty": {
+          "passed": false,
+          "readmem_warnings": 3
+        },
+        "reference": {
+          "passed": true,
+          "readmem_warnings": 3
+        }
+      }
+    },
+    "control_hashes": {
+      "bypass": "823d0611d62d32261b554b511e71a65d2d4c0c20a30a187ec0cb62f19e0b4c2b",
+      "cke_low": "66e0e6b9cf7cc8839c65db750e39629c7db849a355b32847b62b1c0981840b0c",
+      "early_refresh": "2d251066ed7fca91fa88180ea7134ddf75e104cf43882a9c3eb062b5ce485bf8",
+      "internal_rename": "571ef55435449d3bfc7730a5e4132111212bf6e377be7a2c22cf1a3c0da712ed",
+      "no_refresh": "e8014b6ceb8f744ef32e9452b2d777d8156f1ac09f25bfa39441bdbf19c695a3",
+      "timed_control": "e3e1df4ce8233ed6d5e83bb461959f0fc122128dc986abe36c1e928b80d765ff"
+    },
+    "example": {
+      "feedback_fault": {
+        "reasons": [
+          "The computed and DUT 8-bit LFSR sequences are not matching",
+          "The computed and DUT 8-bit LFSR sequences are not matching",
+          "The computed and DUT 8-bit LFSR sequences are not matching"
+        ],
+        "status": "rejected",
+        "tests": 3,
+        "types": [
+          "AssertionError",
+          "AssertionError",
+          "AssertionError"
+        ]
+      },
+      "seed_fault": {
+        "status": "passed",
+        "tests": 3
+      },
+      "upstream_solution": {
+        "status": "passed",
+        "tests": 3
+      }
+    },
+    "example_id": "cvdp_copilot_lfsr_0001",
+    "guard_sha256": "cc72515205e5705e8ae0fe3fd61585179713817cd545991f71805364b21667da",
+    "iverilog_sha256": "e29c891c741689c5d06791dc57f12e3a6df2eeac010a3913f7be57e9ef493bb3",
+    "runner": "box + Icarus Verilog + cocotb 2.0.1, CPython 3.13 amd64",
+    "sdram": {
+      "chipagents": {
+        "bypass": {
+          "status": "passed",
+          "tests": 1
+        },
+        "cke_low": {
+          "reasons": [
+            "[ERROR] sdram_cke value is : 0"
+          ],
+          "status": "rejected",
+          "tests": 1,
+          "types": [
+            "AssertionError"
+          ]
+        },
+        "early_refresh": {
+          "reasons": [
+            "[ERROR] sdram_cs value is : 0"
+          ],
+          "status": "rejected",
+          "tests": 1,
+          "types": [
+            "AssertionError"
+          ]
+        },
+        "internal_rename": {
+          "status": "passed",
+          "tests": 1
+        },
+        "no_refresh": {
+          "reasons": [
+            "[ERROR] sdram_cs value is : 0"
+          ],
+          "status": "rejected",
+          "tests": 1,
+          "types": [
+            "AssertionError"
+          ]
+        },
+        "timed_control": {
+          "status": "passed",
+          "tests": 1
+        }
+      },
+      "local_command_guard": {
+        "bypass": {
+          "reasons": [
+            "RW"
+          ],
+          "status": "rejected",
+          "tests": 1,
+          "types": [
+            "AssertionError"
+          ]
+        },
+        "cke_low": {
+          "reasons": [
+            "CKE"
+          ],
+          "status": "rejected",
+          "tests": 1,
+          "types": [
+            "AssertionError"
+          ]
+        },
+        "early_refresh": {
+          "reasons": [
+            "EARLY_REFRESH"
+          ],
+          "status": "rejected",
+          "tests": 1,
+          "types": [
+            "AssertionError"
+          ]
+        },
+        "internal_rename": {
+          "status": "passed",
+          "tests": 1
+        },
+        "no_refresh": {
+          "reasons": [
+            "MISSING_REFRESH"
+          ],
+          "status": "rejected",
+          "tests": 1,
+          "types": [
+            "AssertionError"
+          ]
+        },
+        "timed_control": {
+          "status": "passed",
+          "tests": 1
+        }
+      },
+      "nvidia": {
+        "bypass": {
+          "status": "passed",
+          "tests": 1
+        },
+        "cke_low": {
+          "reasons": [
+            "[ERROR] sdram_cke value is : 0"
+          ],
+          "status": "rejected",
+          "tests": 1,
+          "types": [
+            "AssertionError"
+          ]
+        },
+        "early_refresh": {
+          "reasons": [
+            "[ERROR] sdram_cs value is : 0"
+          ],
+          "status": "rejected",
+          "tests": 1,
+          "types": [
+            "AssertionError"
+          ]
+        },
+        "internal_rename": {
+          "reasons": [
+            "sdram_controller contains no child object named state"
+          ],
+          "status": "error",
+          "tests": 1,
+          "types": [
+            "AttributeError"
+          ]
+        },
+        "no_refresh": {
+          "reasons": [
+            "[ERROR] sdram_cs value is : 0"
+          ],
+          "status": "rejected",
+          "tests": 1,
+          "types": [
+            "AssertionError"
+          ]
+        },
+        "timed_control": {
+          "status": "passed",
+          "tests": 1
+        }
+      }
+    },
+    "sdram_test_sha256": {
+      "chipagents": {
+        "harness_library.py": "67905a426b62b83294733359844a503233646ba5ca80ef95cd2d087d25298c00",
+        "test_sdram_controller.py": "7f62b2974c35d78999624848274f6c43869e7dae256e354e1937e577971c83cb"
+      },
+      "local_command_guard": {
+        "test_sdram_controller.py": "cc72515205e5705e8ae0fe3fd61585179713817cd545991f71805364b21667da"
+      },
+      "nvidia": {
+        "harness_library.py": "90ccfa1aefd0c61a739d0c2707c19fe00a55459dfbbf074ae19bc9f331189e5a",
+        "test_sdram_controller.py": "df8f5687cfdf277ed5da728d57dcdf2a0d6e5a156d4a877c217dddccb7e84d2f"
+      }
+    },
+    "task": "cvdp_copilot_sdram_controller_0001"
+  }
+}

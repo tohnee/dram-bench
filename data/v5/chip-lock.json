@@ -1,0 +1,96 @@
+{
+  "as_of": "2026-12-17",
+  "website_license": "No public redistribution grant found. No task bundle, hidden VIP or official scoring scripts identified.",
+  "files": {
+    "build-a-chip-bench.html": {
+      "url": "https://chipagents.ai/research/build-a-chip-bench",
+      "sha256": "121613c4be5e3eba63a62e1d6621f90f98f927b7513f35ba3962ab041776b226",
+      "bytes": 213574,
+      "group": "evidence"
+    },
+    "build-a-chip-bench-leaderboard.html": {
+      "url": "https://chipagents.ai/research/build-a-chip-bench-leaderboard",
+      "sha256": "6e481dd41fd052077c033fd53362c3fed9e65b32e9b05313a92c3bc60bf81b22",
+      "bytes": 71188,
+      "group": "evidence"
+    },
+    "board.js": {
+      "url": "https://chipagents.ai/redesign/bacb-leaderboard-data.js",
+      "sha256": "1cd7cefce33d0d06d6e9148757598bf121acbdfd482892bedcceadbdb0fefe55",
+      "bytes": 827,
+      "group": "evidence"
+    },
+    "abc.deb": {
+      "url": "https://deb.debian.org/debian/pool/main/b/berkeley-abc/berkeley-abc_1.01+20221019git70cb339+dfsg-4_amd64.deb",
+      "sha256": "647287c7cfe518af90dbfea71316484aa0ca7cdac130450a1a17b9030a118e58",
+      "bytes": 5687656,
+      "group": "control"
+    },
+    "openroad.deb": {
+      "url": "https://vaultlink.precisioninno.com/api/releases/26Q2-1164-g08f67ee5ec/openroad_26Q2-1164-g08f67ee5ec_amd64-ubuntu-22.04.deb/download",
+      "sha256": "1fe0e084dfc67a807f31a67a8f941e8d6dc4c3242cae0bdb0a67e1dae6f1c4a6",
+      "bytes": 64047394,
+      "group": "control"
+    },
+    "yaml.deb": {
+      "url": "https://deb.debian.org/debian/pool/main/y/yaml-cpp/libyaml-cpp0.7_0.7.0+dfsg-8+b1_amd64.deb",
+      "sha256": "d80c71f81907e51cb004b8f1bd3855f18d5e0c50a2724e2cef0d4142e3c3f663",
+      "bytes": 110080,
+      "group": "control"
+    },
+    "tcl.deb": {
+      "url": "https://deb.debian.org/debian/pool/main/t/tclreadline/tcl-tclreadline_2.3.8-1_amd64.deb",
+      "sha256": "977a25cebd0beadedadfc58527c7edbba3975e9a5ca25b5923b75cc9abb10ce3",
+      "bytes": 53596,
+      "group": "control"
+    },
+    "python.deb": {
+      "url": "https://mirrors.edge.kernel.org/ubuntu/pool/main/p/python3.10/libpython3.10_3.10.4-3_amd64.deb",
+      "sha256": "220139c612b3bd29645d4d7e93e0169344187e1229828d5802bca3b29abfe19a",
+      "bytes": 1950774,
+      "group": "control"
+    },
+    "FreePDK45.lyt": {
+      "url": "https://raw.githubusercontent.com/The-OpenROAD-Project/OpenROAD-flow-scripts/eeab674a2d536987651b9409ca5a5002d3c259bf/flow/platforms/nangate45/FreePDK45.lyt",
+      "sha256": "45382e7c1ad2c3727fec79fc0249dceff8ce8fab8ef815017ad5de3350a87a12",
+      "bytes": 6221,
+      "group": "control"
+    },
+    "NangateOpenCellLibrary.gds": {
+      "url": "https://raw.githubusercontent.com/The-OpenROAD-Project/OpenROAD-flow-scripts/eeab674a2d536987651b9409ca5a5002d3c259bf/flow/platforms/nangate45/gds/NangateOpenCellLibrary.gds",
+      "sha256": "7fdbd7f4e46283fdd9b9a369e1cae1a7f6f742c8e75cfe943c17f451626fe8e8",
+      "bytes": 727870,
+      "group": "control"
+    },
+    "drc.py": {
+      "url": "https://raw.githubusercontent.com/The-OpenROAD-Project/OpenROAD-flow-scripts/eeab674a2d536987651b9409ca5a5002d3c259bf/flow/platforms/nangate45/drc/FreePDK45_drc.py",
+      "sha256": "5726891d685002a24c3dbb01f7be73abc4553238b30fe100648c3dd31a874b51",
+      "bytes": 30934,
+      "group": "control"
+    },
+    "klayout_drc.py": {
+      "url": "https://raw.githubusercontent.com/The-OpenROAD-Project/OpenROAD-flow-scripts/eeab674a2d536987651b9409ca5a5002d3c259bf/flow/util/klayout_drc.py",
+      "sha256": "8a63ccb4b9890e46bc6762862901477a487f01e1593a37b2289afe9042f0cee4",
+      "bytes": 30503,
+      "group": "control"
+    },
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/The-OpenROAD-Project/OpenROAD-flow-scripts/eeab674a2d536987651b9409ca5a5002d3c259bf/flow/platforms/nangate45/LICENSE",
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "bytes": 10174,
+      "group": "control"
+    }
+  },
+  "v3_siliconbench": {
+    "lef/NangateOpenCellLibrary.macro.mod.lef": "a43aea339f12a57a63497783e508ba16f3da2dc056d3247dec7d99707c2dedef",
+    "lef/NangateOpenCellLibrary.tech.lef": "834a79295054cd4209178d1bade67c353863c47bb4b3c22ee38b862b7cec37f2",
+    "lib/NangateOpenCellLibrary_typical.lib": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
+  },
+  "v3_tools": {
+    "iverilog": "e29c891c741689c5d06791dc57f12e3a6df2eeac010a3913f7be57e9ef493bb3",
+    "vvp": "a97a941d8d32415537b36397e4dab991bf8087896840c0ac53dd0e4b14fd04f8",
+    "yosys": "0e2b5c8f3ba616fa9ac5b05830e86181577ebf60d99401c10993885ff656e3ab",
+    "sta": "49f2cc47e6ca3d218e4637d8cd79272315f1c980167723aec837fd059293e48f"
+  },
+  "klayout": "0.30.5"
+}

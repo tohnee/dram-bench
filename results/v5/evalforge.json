@@ -1,0 +1,52 @@
+{
+ "backend_revision": "1570db9868d13299b7429e655f80b6c72b94f84d",
+ "runs": 5,
+ "providers": 1,
+ "checks": [
+  {
+   "protocol": "dram-bench-public-0.5",
+   "suite": "boundary",
+   "metric": "pass",
+   "n": 87,
+   "scores": {
+    "GPT-6.3 Astra Max (session, Python allowed)": 100.0
+   }
+  },
+  {
+   "protocol": "dram-bench-public-0.5",
+   "suite": "mixed",
+   "metric": "pass",
+   "n": 12,
+   "scores": {
+    "GPT-6.3 Astra Max (session, Python allowed)": 100.0
+   }
+  },
+  {
+   "protocol": "dram-bench-public-0.5",
+   "suite": "state",
+   "metric": "pass",
+   "n": 10,
+   "scores": {
+    "GPT-6.3 Astra Max (session, Python allowed)": 100.0
+   }
+  },
+  {
+   "protocol": "dram-bench-public-0.5",
+   "suite": "chain-yield",
+   "metric": "pass",
+   "n": 16,
+   "scores": {
+    "GPT-6.3 Astra Max (session, Python allowed)": 100.0
+   }
+  },
+  {
+   "protocol": "dram-bench-public-0.5",
+   "suite": "mix-shift",
+   "metric": "pass",
+   "n": 16,
+   "scores": {
+    "GPT-6.3 Astra Max (session, Python allowed)": 100.0
+   }
+  }
+ ]
+}

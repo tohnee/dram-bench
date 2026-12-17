@@ -1,0 +1,79 @@
+[
+  {
+    "name": "SiliconBench",
+    "action": "选择性接入",
+    "measures": "真实仓库多文件 RTL、综合、时序、物理工程",
+    "excludes": "整片验收、流片、量产及 DRAM 协议符合性",
+    "adapt": "按仓库留出，复用隔离验证器、种子和文件白名单",
+    "doc": "docs/silicon-v5.zh.md",
+    "url": "https://github.com/hkust-zhiyao/SiliconBench/tree/00013f96c553e33902b1dfb569c1933facf8bf05",
+    "pooled": false,
+    "official_model_score": null
+  },
+  {
+    "name": "Mercor CVDP",
+    "action": "复用公开底题",
+    "measures": "RTL 生成、修改、调试、测试平台、理解题",
+    "excludes": "Mercor 同榜成绩、GDS、制造能力",
+    "adapt": "分片固定，逐题加故障对照，理解题单列",
+    "doc": "docs/cvdp-v5.zh.md",
+    "url": "https://www.mercor.com/apex/methodology/",
+    "pooled": false,
+    "official_model_score": null
+  },
+  {
+    "name": "ChipAgents 653",
+    "action": "质量审计",
+    "measures": "规格、参考实现与测试的一致性，弱测与过约束",
+    "excludes": "等于 653 道新题、训练污染已排除、可与 517 换算",
+    "adapt": "同源去重，保留原始与修订测试并行矩阵",
+    "doc": "docs/cvdp-v5.zh.md",
+    "url": "https://chipagents.ai/research/open-rtl-benchmarks",
+    "pooled": false,
+    "official_model_score": null
+  },
+  {
+    "name": "Build-A-Chip-Bench",
+    "action": "借鉴方法",
+    "measures": "需求、架构、RTL、验证、布局布线与 PPA",
+    "excludes": "官方任务已复现、DRAM 工艺与量产良率",
+    "adapt": "功能和独立物理检查先过，再按同 PDK 同条件比较 PPA",
+    "doc": "docs/chip-v5.zh.md",
+    "url": "https://chipagents.ai/research/build-a-chip-bench",
+    "pooled": false,
+    "official_model_score": null
+  },
+  {
+    "name": "DRAMBench",
+    "action": "协议诊断",
+    "measures": "规范形式化、时序 Petri 网与验证资产生成",
+    "excludes": "公开实现是完整规范、器件与制造能力",
+    "adapt": "公开参考网、测试生成器与独立一致性反例分列",
+    "doc": "docs/dram-native-v5.zh.md",
+    "url": "https://github.com/normal-computing-oss/DRAMBench/tree/4ab21b554022d7965ddd722cdcf8976499a81017",
+    "pooled": false,
+    "official_model_score": null
+  },
+  {
+    "name": "KernelGen 1P",
+    "action": "内部评测",
+    "measures": "专用硬件内核正确性和性能",
+    "excludes": "可直接下载、RTL、EDA 或 DRAM 规范能力",
+    "adapt": "另设真实硬件带宽与延迟实测，对照优化基线",
+    "doc": "docs/review-v5.zh.md",
+    "url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/external-evaluations-for-alignment-uk-aisi",
+    "pooled": false,
+    "official_model_score": null
+  },
+  {
+    "name": "Flux / Codex PCB",
+    "action": "案例研究",
+    "measures": "同模型同提示下，工具链交付 PCB 文件的差异",
+    "excludes": "焊接实测、信号或电源完整性、量产可靠性",
+    "adapt": "同模型换工具与同工具换模型分开，独立工程师盲审",
+    "doc": "docs/review-v5.zh.md",
+    "url": "https://www.flux.ai/p/blog/flux-vs-codex-pcb-design-benchmark",
+    "pooled": false,
+    "official_model_score": null
+  }
+]

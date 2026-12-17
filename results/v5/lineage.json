@@ -1,0 +1,27 @@
+{
+ "protocol": "synthetic-flow-v5",
+ "seed": 20261217,
+ "cases": 32,
+ "families": {
+  "chain-yield": 16,
+  "mix-shift": 16
+ },
+ "pairs": 16,
+ "actions": {
+  "RECHECK": 11,
+  "CLEAR": 12,
+  "HOLD": 9,
+  "INSUFFICIENT": 4,
+  "CHECK_TESTER": 4,
+  "MIX_SHIFT": 2,
+  "QUARANTINE": 3,
+  "STABLE": 2,
+  "REVIEW": 1
+ },
+ "pair_action_changes": 16,
+ "sql_agreements": 32,
+ "partner_answer_rejections": 32,
+ "model_score": null,
+ "eligible_for_benchmark_gold": false,
+ "production_authorized": false
+}
