@@ -1,0 +1,9 @@
+{
+  "n": 21,
+  "correct": 17,
+  "abstain": 0,
+  "critical": 0,
+  "critical_wrong": 0,
+  "scope": "public-replay",
+  "production_authority": false
+}

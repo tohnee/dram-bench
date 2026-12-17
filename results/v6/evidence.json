@@ -1,0 +1,18 @@
+{
+ "scope": "16Gb 1 rank BL16 1N normal REFab; local timing only",
+ "type": "synthetic",
+ "plan_sha256": "a10340cfcae67d3f9f41639a59c858f33f0b5847f1bbdc25a8c519513a5d2624",
+ "applicable_cells": 52,
+ "excluded_cells": 0,
+ "executed_cells": 52,
+ "passed_cells": 52,
+ "missing": [],
+ "failures": [],
+ "declared_scope_replay_complete": true,
+ "signatures_checked": false,
+ "independence_verified": false,
+ "jedec_certified": false,
+ "eligible_for_benchmark_gold": false,
+ "production_authorized": false,
+ "individually_detected": 50
+}

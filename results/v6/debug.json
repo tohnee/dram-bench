@@ -1,0 +1,54 @@
+[
+  {
+    "previous": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "sha": "fc6fbb2253c011480bbaace9eb3663e2ce9b327f3eb97aac70f5a4bb0fd830ab",
+    "result": {
+      "passed": false,
+      "first": "4800B-x8-tRCD_RD",
+      "got": [
+        false,
+        false,
+        true
+      ],
+      "expected": [
+        false,
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "previous": "b8eb1f3a284906d11ecb0c192034689790274adec04a2889f18c78035990273d",
+    "sha": "c38d3ed1122fc50f85cd07470ce826714c3b4742c0c03bc19f604391d0a2f64b",
+    "result": {
+      "passed": false,
+      "first": "4800B-x8-tCCD_L",
+      "got": [
+        true,
+        true,
+        true
+      ],
+      "expected": [
+        false,
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "previous": "cd9aeeb7eb3b9c35ecedcf3833232f205db4620c625988c7e37ca9e10fb16b4f",
+    "sha": "2a8704b02963a77437b484e9b89f53b96e7df4db63a4795d7875b1401a931626",
+    "result": {
+      "passed": false,
+      "phase": "metamorphic"
+    }
+  },
+  {
+    "previous": "551ee901f8a0a3b450947dff78fdfebd8d098b5faa0c68d2efecc74a0ecda809",
+    "sha": "c0c1035ae1cb5e2f15b4b53d8d2347d745299fe4d52810e5bd89f925810f304d",
+    "result": {
+      "passed": true,
+      "phase": "metamorphic"
+    }
+  }
+]

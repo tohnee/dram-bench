@@ -1,0 +1,40 @@
+{
+ "backend_revision": "1570db9868d13299b7429e655f80b6c72b94f84d",
+ "runs": 3,
+ "providers": 3,
+ "checks": [
+  {
+   "protocol": "v6-order-robust",
+   "suite": "ddr",
+   "metric": "pass",
+   "n": 104,
+   "scores": {
+    "qwen2.5-0.5b-instruct-q4_k_m.gguf": 39.42,
+    "qwen2.5-coder-0.5b-instruct-q4_k_m.gguf": 9.62,
+    "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf": 4.81
+   }
+  },
+  {
+   "protocol": "v6-order-robust",
+   "suite": "secom",
+   "metric": "pass",
+   "n": 22,
+   "scores": {
+    "qwen2.5-coder-0.5b-instruct-q4_k_m.gguf": 18.18,
+    "qwen2.5-0.5b-instruct-q4_k_m.gguf": 0.0,
+    "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf": 0.0
+   }
+  },
+  {
+   "protocol": "v6-order-robust",
+   "suite": "smartmem",
+   "metric": "pass",
+   "n": 21,
+   "scores": {
+    "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf": 28.57,
+    "qwen2.5-0.5b-instruct-q4_k_m.gguf": 0.0,
+    "qwen2.5-coder-0.5b-instruct-q4_k_m.gguf": 0.0
+   }
+  }
+ ]
+}

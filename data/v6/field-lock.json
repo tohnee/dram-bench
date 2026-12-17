@@ -1,0 +1,57 @@
+{
+  "doi": "10.5281/zenodo.15516113",
+  "license": "CC BY-NC 4.0",
+  "scope": "academic-methods-only, type B plus failure_ticket, no redistribution",
+  "ranges": [
+    [
+      0,
+      6751,
+      "6165169ff68a8b2544f3c219cc0e3b5609f4702e0b8fb947a3fd37487fcf801c"
+    ],
+    [
+      5495016119,
+      5511793334,
+      "11fcd27592de35bc63d26c8373b61f954bbb7f0d8b8d01aad0703861e223ddd9"
+    ],
+    [
+      5511793335,
+      5528570550,
+      "f2deaf074c5608c1893f2db7da8779d29fb12bce0fe8e129d352523d67aff1f9"
+    ],
+    [
+      5528570551,
+      5545347766,
+      "ef0e8023c2b151b0aaf462dcf5bc070981ecaf705f0270bb577bc2fe385d6e70"
+    ],
+    [
+      5545347767,
+      5562124982,
+      "de086c74a7c6f372eed95c5bfa36f344aef5acc09ad2b956e59ec610dc259f3a"
+    ],
+    [
+      5562124983,
+      5578902198,
+      "900ef1eea98fac4053e5170ed425f3a5f8c086653b9ad5ae215a20039c23e1d8"
+    ],
+    [
+      5578902199,
+      5595679414,
+      "06b9623cca63cb2227117a671f9ffbe4a425c0ecbd2cf4bb5c47d853221e94cb"
+    ],
+    [
+      5595679415,
+      5612456630,
+      "80e20dd5b338d583f497daaeeecc431dda29984a9f7742a57538784e92a60ec1"
+    ],
+    [
+      5612456631,
+      5613571761,
+      "3efe0d8175a4de62e9c718f8d8a7b4b8ab24e9d015fc07ba2770c666a375e6bc"
+    ],
+    [
+      5613571762,
+      5621070728,
+      "2853f8cce327ec3c806089b7a0d278de743f6dea67663212842fad03cb6e50bb"
+    ]
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "481": {
+    "merged": "2026-11-09T20:25:35Z",
+    "base": "eb6c39eff2f7a538503e9494c3b99be8b7c0a753",
+    "final": "4232944a8ce4b6049ae71745aa8d21e7f317d8f2",
+    "base_sha256": "cc943475b6e5e1ef3f3ebec46b7e3ecb270c9a880d53ef50e74251b8a23fc790",
+    "final_sha256": "115963e23db4c1f0e8b45fcee9f3659beb44fcd405750afcafb2e066434ca203",
+    "changed": [
+      "common.py",
+      "init.py",
+      "modules.py"
+    ]
+  },
+  "475": {
+    "merged": "2026-11-06T18:48:11Z",
+    "base": "f4ffa4e75c5ce9cea179f810995e45a3566446ae",
+    "final": "2f7ba63598fce6f12711558425b50539f7c21f70",
+    "base_sha256": "18298dfd3be51178329a619d8d161810205a50330c770abfa1bc32ec54165e49",
+    "final_sha256": "e0193c9d5c9066e39f0848fb8da29237edc54251c7970714ecd20a70d661a3d6",
+    "changed": [
+      "frontend/axi.py"
+    ]
+  },
+  "491": {
+    "merged": "2026-11-10T22:10:21Z",
+    "base": "7c3aba89f42623609111a9ea865f92f777fe6131",
+    "final": "5b601b0b1254889f6af36fd36fd303ba0e0cc4e1",
+    "base_sha256": "38f4095c0d9d22bb922d5707653f83bc0b67276a9e5b3343104be118b3734b86",
+    "final_sha256": "001dfe6e8e579a167384d84e6cb8833ae772dc97bbf64972b47a2a8ffaf7408e",
+    "changed": [
+      "core/multiplexer.py",
+      "init.py",
+      "modules.py",
+      "phy/nxddrphy.py",
+      "phy/s7ddrphy.py"
+    ]
+  },
+  "455": {
+    "merged": "2026-11-02T13:37:20Z",
+    "base": "ce76d55fda413d098d24b1457042e2c01360cef6",
+    "final": "272b3e82498d15522378941eb59bbdd402c1f328",
+    "base_sha256": "8beeb2c8194473fb0d17c3922b992bf3fb48baacd7b01be9e912b3db55acbfea",
+    "final_sha256": "e21816813b9f14a3e78cb64f2cf617e7eeac36e11503f243921a2171624505f8",
+    "changed": [
+      "common.py",
+      "core/multiplexer.py",
+      "phy/gensdrphy.py"
+    ]
+  },
+  "460": {
+    "merged": "2026-11-03T17:40:27Z",
+    "base": "9839ae392185568dfca82a74166a7fa81810ea0c",
+    "final": "f2d22975d67229676e10308ae6e71b819b6afe42",
+    "base_sha256": "9c29861a2b684e69375f0d836d02acb86887277d8c00efa85700669a48e5fbe5",
+    "final_sha256": "2ed33f1a7a85c895954305644d5a65bad7020bd8ddbec09d190d59cc620a5ef0",
+    "changed": [
+      "phy/gensdrphy.py"
+    ]
+  },
+  "446": {
+    "merged": "2026-10-27T09:33:24Z",
+    "base": "0688e7092a2e22f80b4e680eaf9064093777b0ad",
+    "final": "4bdcc024a08a5fb86f69225502836500181aaef5",
+    "base_sha256": "49611cab4ecab749789c69bad5e14282736a98cbdf454ed7a71ab9bfe4603fcd",
+    "final_sha256": "97003c65d8c11f1600632e94e30697c942bbce35587c86e2766090759476ed4b",
+    "changed": [
+      "common.py",
+      "core/bankmachine.py",
+      "core/controller.py",
+      "core/crossbar.py",
+      "core/multiplexer.py",
+      "core/refresher.py",
+      "frontend/adapter.py",
+      "frontend/avalon.py",
+      "frontend/axi.py",
+      "frontend/ecc.py",
+      "frontend/wishbone.py",
+      "gen.py",
+      "init.py",
+      "modules.py",
+      "phy/model.py",
+      "phy/s7ddrphy.py"
+    ]
+  }
+}

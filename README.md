@@ -1,5 +1,13 @@
 # DRAM Bench
 
+**v0.6.0　｜　2026-12-17　｜　DDR5 边界、真实工单回溯与配对试验**
+
+[验收报告](docs/review-v6.zh.md) · [复现与内网封存](docs/reproduce-v6.zh.md) · [离线网页](web/v6.html) · [实测记录](results/v6)
+
+运行 `python3 tools/verify6.py` 复核公开证据。DDR5 局部边界 156 个，双向注错检出 102/104。六条历史修复先失败后通过。三款本地权重完成 882 次受限选择，校正后未发现显著优势。JEDEC 分母未建立，内部封存事件 0 条，6 组分歧待专家裁决。
+
+## 历史版本 v0.5
+
 **v0.5.0　｜　2026-12-17　｜　研发回归、判分器审查与标准追溯**
 
 [**JEDEC 完整性与七项外部基准评审**](docs/review-v5.zh.md) · [**复现实验与本地证据审查**](docs/reproduce-v5.zh.md) · [**离线网页**](web/index.html) · [原始提交](results/v5/pilot) · [项目治理](GOVERNANCE.md)

@@ -1,0 +1,1 @@
+{"crash_before_commit": "rollback", "crash_before_ack": "recovered", "cache_corruption": "repaired", "conflicts_rejected": 3, "concurrent_commits": 1, "verified_versions": 3, "replay": "idempotent"}

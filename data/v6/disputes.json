@@ -1,0 +1,176 @@
+[
+  {
+    "id": "ddr2/all-precharge",
+    "prefix": [
+      [
+        0,
+        "ACT"
+      ]
+    ],
+    "query": "PREA",
+    "ticks": [
+      1,
+      27,
+      28,
+      29
+    ],
+    "A": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "B": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "revision": "4ab21b554022d7965ddd722cdcf8976499a81017"
+  },
+  {
+    "id": "ddr3/self-refresh-dwell",
+    "prefix": [
+      [
+        0,
+        "SRE"
+      ]
+    ],
+    "query": "SRX",
+    "ticks": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "A": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "B": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "revision": "4ab21b554022d7965ddd722cdcf8976499a81017"
+  },
+  {
+    "id": "ddr4/all-precharge",
+    "prefix": [
+      [
+        0,
+        "ACT"
+      ]
+    ],
+    "query": "PREA",
+    "ticks": [
+      1,
+      31,
+      32,
+      33
+    ],
+    "A": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "B": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "revision": "4ab21b554022d7965ddd722cdcf8976499a81017"
+  },
+  {
+    "id": "ddr4/self-refresh-dwell",
+    "prefix": [
+      [
+        0,
+        "SRE"
+      ]
+    ],
+    "query": "SRX",
+    "ticks": [
+      1,
+      6,
+      7,
+      8
+    ],
+    "A": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "B": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "revision": "4ab21b554022d7965ddd722cdcf8976499a81017"
+  },
+  {
+    "id": "hbm2/self-refresh-dwell",
+    "prefix": [
+      [
+        0,
+        "SRE"
+      ]
+    ],
+    "query": "SRX",
+    "ticks": [
+      1,
+      8,
+      9,
+      10
+    ],
+    "A": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "B": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "revision": "4ab21b554022d7965ddd722cdcf8976499a81017"
+  },
+  {
+    "id": "ddr4/other-group-activate",
+    "prefix": [
+      [
+        0,
+        "ACT"
+      ]
+    ],
+    "query": "ACT/g1",
+    "ticks": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "A": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "B": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "revision": "4ab21b554022d7965ddd722cdcf8976499a81017"
+  }
+]
