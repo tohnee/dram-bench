@@ -1,8 +1,31 @@
 # DRAM Bench
 
-## 当前版本 v0.17.0　·　2026-12-20
+## 当前版本 v0.18.0　·　2026-12-20
 
-[92 页操作手册](docs/DRAM-Bench-Handbook-v0.17.zh.pdf) · [研究结果与复算](docs/review-v17.zh.md) · [191 条来源与处置](docs/handbook-sources.csv) · [离线检索](web/handbook.html) · [受控队列](docs/cohort-v17.zh.md) · [试验协议](data/v17/plan.json) · [结果](results/v17/summary.json) · [代码](tools/v17)
+[100 页评测手册](docs/DRAM-Bench-Handbook-v0.18.zh.pdf) · [完整复验报告](docs/review-v18.zh.md) · [预警与成本离线对照表](web/review-v18.html) · [191 条来源](docs/handbook-sources.csv) · [手册检索](web/handbook.html) · [四组受控试验](docs/arms-v18.zh.md) · [代码](tools/v18) · [成绩与空缺](results/v18/summary.json)
+
+**按天配平复核名额后，两种模型配置未显示稳定差距。** 本轮使用 [SmartMem](https://zenodo.org/records/15516113) 的 12,043 条公开 DDR4 序列记录，决策后 60 天内有 91 条登记告警。各策略都复核 602 条、模拟放行 11,441 条。主指标是提前至少 7 天命中的告警占全部告警的比例。
+
+| 策略 | 提前一周命中 / 91 | 全部漏失 / 91 | 误放 / 放行 | 漏失记零的平均提前天数 |
+|---|---:|---:|---:|---:|
+| 首日日志量 | 8 | 78 | 0.682% | 3.03 |
+| 末六小时日志量 | 11 | 74 | 0.647% | 3.78 |
+| 不同地址数 | 10 | 73 | 0.638% | 3.88 |
+| GPT-6.3 Astra 三轮 | 10、12、7 | 77、74、80 | 0.647%–0.699% | 3.17–5.13 |
+| GPT-6.2 Astra 三轮 | 10、10、10 | 76、78、76 | 0.664%–0.682% | 4.18–4.55 |
+
+每种配置三次独立首答，每次限 240 秒、64,000 tokens，禁工具、不补考。仅使用已确认的 OpenAI 订阅，未转额外付费。其余五家留空。见[冻结方案](data/v18/plan.json)、[逐轮分项](results/v18/field.json)与[配对检验](results/v18/sensitivity.json)。按料号或决策日分组均不能支持稳定领先。新序列与前版无交集，但历史特征缓存未见料号只有 6 条、没有阳性，无法验证跨产品能力。
+
+- **公开与企业**　公开回放假设每次复核消耗相同。[四组规程](docs/arms-v18.zh.md)与[离线答卷工具](tools/v18/arms_form.py)按产品匹配预定复核秒数，分列现行规则、独立资深工程师、模型与另一名工程师使用模型建议。真实四组及 DDR5、HBM3、HBM4 九项受控留出均待核。
+- **器件与工单**　[4 张已关闭公开工单](docs/device-v18.zh.md)中，2 张存在影响复测可见性的 1 秒时间差。未取得独立封存的跨批次逐裸片结案。
+- **四项 P1**　[B006、B060、B061](docs/eda-v18.zh.md)推进原始仿真、故障检出和约束精度复核。[B111](docs/wafer-v18.zh.md)新增上游图局部双次评分与受控导入。全部保留部分接入，官方全协议 0/4。
+
+Python 3.12 在仓库根执行 `make verify18 handbook-check PYTHON="python3 -S"`。安装[依赖](requirements-v18.txt)后可运行 `make test18 PYTHON=python3`。按[复验说明](docs/review-v18.zh.md)准备原件后运行 `make replay18 PYTHON=python3`。这些命令均不派发模型请求。本机全库 666 项，665 项通过，1 项因缺 v3 工具与 bubblewrap 跳过。新增 77 项全通过。
+
+
+## 上一版 v0.17.0　·　2026-12-20
+
+[92 页操作手册](docs/DRAM-Bench-Handbook-v0.17.zh.pdf) · [研究结果与复算](docs/review-v17.zh.md) · [191 条来源与处置](https://github.com/tohnee/dram-bench/blob/0c53b5a9d0e7f5d5503fb4f9ab79f91e66ddc7e0/docs/handbook-sources.csv) · [离线检索](https://github.com/tohnee/dram-bench/blob/0c53b5a9d0e7f5d5503fb4f9ab79f91e66ddc7e0/web/handbook.html) · [受控队列](docs/cohort-v17.zh.md) · [试验协议](data/v17/plan.json) · [结果](results/v17/summary.json) · [代码](tools/v17)
 
 **六份提交在 5% 批量复核指标上同分。改成按到达顺序决策，六份在第二批均未检出告警。** 本轮从 SmartMem 公开 DDR4 错误日志中入组两批共 5,424 条序列记录，观察首日后预测未来 60 天的登记告警。两批序列号无交集，但共享 32 个料号。33 条告警无法确认为 33 个独立失效根因。
 
@@ -20,7 +43,7 @@
 
 Python 3.12 从仓库根执行 `make verify17 handbook-check PYTHON="python3 -S"`。安装 [依赖](requirements-v17.txt)后运行 `make test17 PYTHON=python3`。按[复算说明](docs/review-v17.zh.md)准备原件和工具后，`make replay17 PYTHON=python3` 使用本地缓存，`make device17 PYTHON=python3` 访问公开来源。以上均不调用模型。本机全库 589 项，588 通过、1 项因缺 v3 工具和 bubblewrap 跳过。新增 56 项全部通过。
 
-## 上一版 v0.16.0　·　2026-12-20
+## 历史版本 v0.16.0　·　2026-12-20
 
 [84 页操作手册](docs/DRAM-Bench-Handbook-v0.16.zh.pdf) · [重验报告与操作命令](docs/review-v16.zh.md) · [191 条来源与处置](https://github.com/tohnee/dram-bench/blob/3a8eba68e697edcb0531412e893d3522c9be4558/docs/handbook-sources.csv) · [离线检索](https://github.com/tohnee/dram-bench/blob/3a8eba68e697edcb0531412e893d3522c9be4558/web/handbook.html) · [预先冻结的试验](data/v16/blind.json) · [结果](results/v16/summary.json) · [代码](tools/v16)
 

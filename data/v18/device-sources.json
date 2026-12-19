@@ -1,0 +1,30 @@
+{
+  "crash": {
+    "sha256": "cb043cc5dbb890eaba936ce8fa23334ed5d6978fdb966886c09b113369759455",
+    "url": "https://github.com/user-attachments/files/18748950/hs_err_pid1.log"
+  },
+  "runtime": {
+    "sha256": "eeda7ee9bb26f3a93559d8f0fbb832fd306d9404ebe4c4edfd3f1bdc85746bdd",
+    "url": "https://api.github.com/repos/knaw-huc/loghi/issues/43"
+  },
+  "sc": {
+    "sha256": "4640c93e677740581997a54509504862f4cb735d211d88b4ca4dbf6d4836d483",
+    "url": "https://saurabhjha.one/pubs/SC2025/paper.pdf"
+  },
+  "slot": {
+    "sha256": "6046258ff884662cba56bca9d1e5ea18791c9c80eabae820c1371feb9876b7d8",
+    "url": "https://api.github.com/repos/openzfs/zfs/issues/15745"
+  },
+  "star": {
+    "sha256": "0f41509a7d5971178e2e9712bfd97f04426b23133be21712f96de87dc174fc9e",
+    "url": "https://api.github.com/repos/StarHPC/Issues/issues/7"
+  },
+  "swap": {
+    "sha256": "10426269f933e87d7c08d50449145cf42bd1eefcd142b9fbc8791fb675b99205",
+    "url": "https://api.github.com/repos/memtest86plus/memtest86plus/issues/603"
+  },
+  "vehicle": {
+    "sha256": "724c6d5c98019fcc8f971d309eb4baad834acd210c8273b2eba70925d76140f0",
+    "url": "https://semiconductor.samsung.com/news-events/tech-blog/samsung-hbm4-36gb-mtv/"
+  }
+}

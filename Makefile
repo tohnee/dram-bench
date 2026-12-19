@@ -174,3 +174,35 @@ replay17: verify17
 	@mkdir -p runs/v17
 	PYTHONPATH=tools $(PYTHON) -m v17.eda native > runs/v17/eda.json
 	diff -q runs/v17/eda.json results/v17/eda.json
+
+.PHONY: verify18 test18 assets18 device18 replay18 sources18 controls18 circuits18
+verify18:
+	PYTHONPATH=tools $(PYTHON) -m v18.evidence
+
+test18:
+	PYTHONPATH=tools $(PYTHON) -m unittest discover -s tests -p 'test_v18*.py' -v
+
+# Optional network. Requires the previous SmartMem index, research permissions and native assets.
+assets18:
+	PYTHONPATH=tools $(PYTHON) -m v18.source fetch
+	PYTHONPATH=tools $(PYTHON) -m v18.source extract
+	PYTHONPATH=tools $(PYTHON) -m v18.wafer fetch
+
+device18:
+	PYTHONPATH=tools $(PYTHON) -m v18.device --native
+
+# Rebuild both inputs and public controls, then exercise the original design files.
+replay18: verify18 sources18 controls18 circuits18
+
+sources18:
+	PYTHONPATH=tools $(PYTHON) -m v18.source verify
+
+controls18:
+	PYTHONPATH=tools $(PYTHON) -m v18.field public
+
+circuits18:
+	@mkdir -p runs/v18
+	PYTHONPATH=tools $(PYTHON) -m v18.wafer native > runs/v18/wafer.json
+	diff -q runs/v18/wafer.json results/v18/wafer.json
+	PYTHONPATH=tools $(PYTHON) -m v18.eda native > runs/v18/eda.json
+	diff -q runs/v18/eda.json results/v18/eda.json

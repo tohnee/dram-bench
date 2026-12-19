@@ -1,0 +1,124 @@
+{
+  "contrasts": {
+    "part": {
+      "gpt-6.2-astra minus count": {
+        "discordant_groups": 6,
+        "drop_one_net_range": [
+          3,
+          12
+        ],
+        "holm": 1,
+        "minimum_possible_p": 0.03125,
+        "net_votes": 6,
+        "p": 0.625
+      },
+      "gpt-6.2-astra minus gpt-6.3-astra": {
+        "discordant_groups": 4,
+        "drop_one_net_range": [
+          -3,
+          3
+        ],
+        "holm": 1,
+        "minimum_possible_p": 0.125,
+        "net_votes": 1,
+        "p": 1.0
+      },
+      "gpt-6.3-astra minus count": {
+        "discordant_groups": 7,
+        "drop_one_net_range": [
+          2,
+          11
+        ],
+        "holm": 1,
+        "minimum_possible_p": 0.015625,
+        "net_votes": 5,
+        "p": 0.6875
+      }
+    },
+    "t": {
+      "gpt-6.2-astra minus count": {
+        "discordant_groups": 4,
+        "drop_one_net_range": [
+          1,
+          9
+        ],
+        "holm": 1,
+        "minimum_possible_p": 0.125,
+        "net_votes": 6,
+        "p": 0.5
+      },
+      "gpt-6.2-astra minus gpt-6.3-astra": {
+        "discordant_groups": 3,
+        "drop_one_net_range": [
+          -4,
+          3
+        ],
+        "holm": 1,
+        "minimum_possible_p": 0.25,
+        "net_votes": 1,
+        "p": 1.0
+      },
+      "gpt-6.3-astra minus count": {
+        "discordant_groups": 4,
+        "drop_one_net_range": [
+          2,
+          8
+        ],
+        "holm": 1,
+        "minimum_possible_p": 0.125,
+        "net_votes": 5,
+        "p": 0.625
+      }
+    }
+  },
+  "custody": "fffbe69040d91be475425c4994e199efae30965d6b78b0b66fec216734499a8a",
+  "eligible_early": 68,
+  "rankable": false,
+  "stamp": "f050dc5bd351056f1404e62e296c171ad0dced350e0f7bb0eeafabb8d4f19f32",
+  "week_hits_tie_range": {
+    "0-gpt-6.2-astra": [
+      10,
+      10
+    ],
+    "0-gpt-6.3-astra": [
+      10,
+      10
+    ],
+    "1-gpt-6.2-astra": [
+      10,
+      10
+    ],
+    "1-gpt-6.3-astra": [
+      12,
+      12
+    ],
+    "2-gpt-6.2-astra": [
+      10,
+      10
+    ],
+    "2-gpt-6.3-astra": [
+      5,
+      11
+    ],
+    "count": [
+      8,
+      8
+    ],
+    "locations": [
+      10,
+      11
+    ],
+    "null": [
+      0,
+      6
+    ],
+    "persistence": [
+      3,
+      10
+    ],
+    "recent": [
+      11,
+      12
+    ]
+  }
+}

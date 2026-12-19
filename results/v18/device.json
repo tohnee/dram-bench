@@ -1,0 +1,106 @@
+{
+  "DDR5": {
+    "runtime": {
+      "comments": 10,
+      "crash_artifacts_matched": 1,
+      "different_reporter_and_patch_author": true,
+      "event_minus_close_s": 1,
+      "not_strictly_prior": 1,
+      "open_to_close_s": 1816239,
+      "release_to_report_s": 1131543,
+      "reported_runtime_lower_h": 13,
+      "reporter_closed": true,
+      "runtime_before_close_h": null,
+      "state_reason": "completed"
+    },
+    "slot": {
+      "comments": 4,
+      "event_minus_close_s": 1,
+      "later_snapshot": "fail_to_pass",
+      "not_strictly_prior": 1,
+      "open_to_close_s": 32201,
+      "reporter_closed": true,
+      "state_reason": "completed",
+      "test_report_minus_close_s": 1,
+      "test_result_reporter": true,
+      "test_transition_at_close": null,
+      "training_root_confirmed": null
+    },
+    "swap": {
+      "approx_lockup_min": 45,
+      "comments": 1,
+      "distinct_week_codes": 2,
+      "event_minus_close_s": 0,
+      "follows_module_reported": true,
+      "not_strictly_prior": 0,
+      "open_to_close_s": 4484173,
+      "production_lots": null,
+      "reported_test_hours": 48,
+      "reporter_closed": false,
+      "state_reason": "not_planned"
+    }
+  },
+  "HBM3": {
+    "sc": {
+      "finish_before_job_failure": {
+        "0": 2,
+        "10": 1,
+        "11": 0,
+        "60": 0,
+        "7": 1
+      },
+      "incidents": [
+        {
+          "error_to_job_failure_s": 11,
+          "framebuffer_explicit": true,
+          "job_failure_to_observation_s": 70246,
+          "job_start_to_error_s": 81745,
+          "pre_error_warning_s": null,
+          "recovery_observation": "new_job",
+          "xid": 48
+        },
+        {
+          "error_to_job_failure_s": 7,
+          "framebuffer_explicit": false,
+          "job_failure_to_observation_s": 125,
+          "job_start_to_error_s": 45709,
+          "pre_error_warning_s": null,
+          "recovery_observation": "reboot",
+          "xid": 94
+        }
+      ],
+      "node_count": 1,
+      "separation_s": 497719
+    },
+    "star": {
+      "comments": 1,
+      "driver_only": false,
+      "event_minus_close_s": 0,
+      "not_strictly_prior": 0,
+      "open_to_close_s": 6224671,
+      "reporter_closed": false,
+      "reporter_retested": false,
+      "retest_report_minus_close_s": -276,
+      "retest_strictly_prior": true,
+      "runtime_delta_mb": -125,
+      "runtime_tracebacks": 2,
+      "same_gpu_confirmed": null,
+      "state_reason": "completed"
+    }
+  },
+  "HBM4": {
+    "capacity_gb": 36,
+    "closed_die_count": null,
+    "high": 12,
+    "io": 2048,
+    "scope": "package_prototype"
+  },
+  "adjudicated_die_failures": {
+    "DDR5": null,
+    "HBM3": null,
+    "HBM4": null
+  },
+  "enterprise": "pending",
+  "model_calls": 0,
+  "rankable": false
+}

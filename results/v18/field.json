@@ -1,0 +1,4548 @@
+{
+  "enterprise": "pending",
+  "excluded": {
+    "late": 9794
+  },
+  "input_patterns": 9760,
+  "members": 21885,
+  "memory": {
+    "DDR4": 12043
+  },
+  "panels": {
+    "all": {
+      "available": {
+        "1": 85,
+        "30": 36,
+        "7": 68
+      },
+      "days": 92,
+      "methods": {
+        "0-gpt-6.2-astra": {
+          "AP": 0.0319625069646133,
+          "brier": 0.008444213844391008,
+          "costs": {
+            "1": {
+              "escape_rate": 0.0072129497609661995,
+              "false_hold": 115,
+              "hit": 5,
+              "lead_days_per_alarm": 2.017636217948718,
+              "median_days_detected": 41.91064814814815,
+              "miss": 86,
+              "miss_rate": 0.945054945054945,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.041666666666666664,
+              "released": 11923,
+              "review": 120,
+              "stress_escape": 0.1203556151975174,
+              "unobserved_released": 1349,
+              "warning_counts": {
+                "1": 4,
+                "30": 4,
+                "7": 4
+              }
+            },
+            "10": {
+              "escape_rate": 0.00599686317926008,
+              "false_hold": 1178,
+              "hit": 26,
+              "lead_days_per_alarm": 7.506752136752136,
+              "median_days_detected": 25.002899305555555,
+              "miss": 65,
+              "miss_rate": 0.7142857142857143,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.02159468438538206,
+              "released": 10839,
+              "review": 1204,
+              "stress_escape": 0.11744625887997048,
+              "unobserved_released": 1208,
+              "warning_counts": {
+                "1": 24,
+                "30": 11,
+                "7": 20
+              }
+            },
+            "5": {
+              "escape_rate": 0.006642775981120531,
+              "false_hold": 587,
+              "hit": 15,
+              "lead_days_per_alarm": 4.175911426536427,
+              "median_days_detected": 20.165081018518517,
+              "miss": 76,
+              "miss_rate": 0.8351648351648352,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.024916943521594685,
+              "released": 11441,
+              "review": 602,
+              "stress_escape": 0.11904553797744952,
+              "unobserved_released": 1286,
+              "warning_counts": {
+                "1": 14,
+                "30": 7,
+                "7": 10
+              }
+            }
+          },
+          "review_digest": "1bbe83199a8b926fdf8ac605f942d6bdcde8bbc42b6999aafab1b45b034c1c0d",
+          "vs_count": {
+            "alarms": {
+              "both": 10,
+              "neither": 73,
+              "only_candidate": 5,
+              "only_control": 3
+            },
+            "changed_reviews": 201,
+            "ge7": {
+              "both": 5,
+              "neither": 55,
+              "only_candidate": 5,
+              "only_control": 3
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 10,
+              "neither": 69,
+              "only_candidate": 5,
+              "only_control": 7
+            },
+            "changed_reviews": 299,
+            "ge7": {
+              "both": 6,
+              "neither": 53,
+              "only_candidate": 4,
+              "only_control": 5
+            }
+          }
+        },
+        "0-gpt-6.3-astra": {
+          "AP": 0.04348799969632438,
+          "brier": 0.02336925844415996,
+          "costs": {
+            "1": {
+              "escape_rate": 0.007380692778663088,
+              "false_hold": 117,
+              "hit": 3,
+              "lead_days_per_alarm": 1.0920713776963777,
+              "median_days_detected": 40.064988425925925,
+              "miss": 88,
+              "miss_rate": 0.967032967032967,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.025,
+              "released": 11923,
+              "review": 120,
+              "stress_escape": 0.12027174368866896,
+              "unobserved_released": 1346,
+              "warning_counts": {
+                "1": 2,
+                "30": 2,
+                "7": 2
+              }
+            },
+            "10": {
+              "escape_rate": 0.006089122612787158,
+              "false_hold": 1179,
+              "hit": 25,
+              "lead_days_per_alarm": 6.983058862433863,
+              "median_days_detected": 21.07633101851852,
+              "miss": 66,
+              "miss_rate": 0.7252747252747253,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.020764119601328904,
+              "released": 10839,
+              "review": 1204,
+              "stress_escape": 0.11615462681059138,
+              "unobserved_released": 1193,
+              "warning_counts": {
+                "1": 23,
+                "30": 11,
+                "7": 18
+              }
+            },
+            "5": {
+              "escape_rate": 0.006730180928240539,
+              "false_hold": 588,
+              "hit": 14,
+              "lead_days_per_alarm": 4.334012896825397,
+              "median_days_detected": 31.60688078703704,
+              "miss": 77,
+              "miss_rate": 0.8461538461538461,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.023255813953488372,
+              "released": 11441,
+              "review": 602,
+              "stress_escape": 0.11808408355912944,
+              "unobserved_released": 1274,
+              "warning_counts": {
+                "1": 13,
+                "30": 8,
+                "7": 10
+              }
+            }
+          },
+          "review_digest": "b1d3ac1568ff1d1f6fdb6b7f5b43cb8650af91ac97d7aabe112e163f92cd370a",
+          "vs_count": {
+            "alarms": {
+              "both": 9,
+              "neither": 73,
+              "only_candidate": 5,
+              "only_control": 4
+            },
+            "changed_reviews": 186,
+            "ge7": {
+              "both": 5,
+              "neither": 55,
+              "only_candidate": 5,
+              "only_control": 3
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 11,
+              "neither": 71,
+              "only_candidate": 3,
+              "only_control": 6
+            },
+            "changed_reviews": 261,
+            "ge7": {
+              "both": 7,
+              "neither": 54,
+              "only_candidate": 3,
+              "only_control": 4
+            }
+          }
+        },
+        "1-gpt-6.2-astra": {
+          "AP": 0.048832408265425974,
+          "brier": 0.014029251353876095,
+          "costs": {
+            "1": {
+              "escape_rate": 0.007129078252117756,
+              "false_hold": 114,
+              "hit": 6,
+              "lead_days_per_alarm": 2.373663766788767,
+              "median_days_detected": 37.154577546296295,
+              "miss": 85,
+              "miss_rate": 0.9340659340659341,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.05,
+              "released": 11923,
+              "review": 120,
+              "stress_escape": 0.12069110123291119,
+              "unobserved_released": 1354,
+              "warning_counts": {
+                "1": 5,
+                "30": 5,
+                "7": 5
+              }
+            },
+            "10": {
+              "escape_rate": 0.006273641479841314,
+              "false_hold": 1181,
+              "hit": 23,
+              "lead_days_per_alarm": 6.583511141636142,
+              "median_days_detected": 23.258738425925927,
+              "miss": 68,
+              "miss_rate": 0.7472527472527473,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.01910299003322259,
+              "released": 10839,
+              "review": 1204,
+              "stress_escape": 0.11873789094934957,
+              "unobserved_released": 1219,
+              "warning_counts": {
+                "1": 21,
+                "30": 10,
+                "7": 17
+              }
+            },
+            "5": {
+              "escape_rate": 0.0068175858753605455,
+              "false_hold": 589,
+              "hit": 13,
+              "lead_days_per_alarm": 4.519645019332519,
+              "median_days_detected": 32.39850694444444,
+              "miss": 78,
+              "miss_rate": 0.8571428571428571,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.02159468438538206,
+              "released": 11441,
+              "review": 602,
+              "stress_escape": 0.12018180229000962,
+              "unobserved_released": 1297,
+              "warning_counts": {
+                "1": 12,
+                "30": 8,
+                "7": 10
+              }
+            }
+          },
+          "review_digest": "6b37e2689dda851158dbf87bafb842237d1ea19b00789016292eff42f4b1eafa",
+          "vs_count": {
+            "alarms": {
+              "both": 8,
+              "neither": 73,
+              "only_candidate": 5,
+              "only_control": 5
+            },
+            "changed_reviews": 248,
+            "ge7": {
+              "both": 5,
+              "neither": 55,
+              "only_candidate": 5,
+              "only_control": 3
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 8,
+              "neither": 69,
+              "only_candidate": 5,
+              "only_control": 9
+            },
+            "changed_reviews": 304,
+            "ge7": {
+              "both": 5,
+              "neither": 52,
+              "only_candidate": 5,
+              "only_control": 6
+            }
+          }
+        },
+        "1-gpt-6.3-astra": {
+          "AP": 0.0413881718636234,
+          "brier": 0.06839328537981881,
+          "costs": {
+            "1": {
+              "escape_rate": 0.007296821269814644,
+              "false_hold": 116,
+              "hit": 4,
+              "lead_days_per_alarm": 1.6587250712250712,
+              "median_days_detected": 45.815237268518516,
+              "miss": 87,
+              "miss_rate": 0.9560439560439561,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.03333333333333333,
+              "released": 11923,
+              "review": 120,
+              "stress_escape": 0.12027174368866896,
+              "unobserved_released": 1347,
+              "warning_counts": {
+                "1": 3,
+                "30": 3,
+                "7": 3
+              }
+            },
+            "10": {
+              "escape_rate": 0.00599686317926008,
+              "false_hold": 1178,
+              "hit": 26,
+              "lead_days_per_alarm": 6.93945233007733,
+              "median_days_detected": 20.62070601851852,
+              "miss": 65,
+              "miss_rate": 0.7142857142857143,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.02159468438538206,
+              "released": 10839,
+              "review": 1204,
+              "stress_escape": 0.1165236645446997,
+              "unobserved_released": 1198,
+              "warning_counts": {
+                "1": 24,
+                "30": 10,
+                "7": 18
+              }
+            },
+            "5": {
+              "escape_rate": 0.006467966086880517,
+              "false_hold": 585,
+              "hit": 17,
+              "lead_days_per_alarm": 5.132487026862027,
+              "median_days_detected": 30.815254629629628,
+              "miss": 74,
+              "miss_rate": 0.8131868131868132,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.02823920265780731,
+              "released": 11441,
+              "review": 602,
+              "stress_escape": 0.11790927366488943,
+              "unobserved_released": 1275,
+              "warning_counts": {
+                "1": 15,
+                "30": 9,
+                "7": 12
+              }
+            }
+          },
+          "review_digest": "779a10d8c656b3432616bb4efc44fc7f113a6bc2e10838d98ca8e12128ab7f7e",
+          "vs_count": {
+            "alarms": {
+              "both": 9,
+              "neither": 70,
+              "only_candidate": 8,
+              "only_control": 4
+            },
+            "changed_reviews": 203,
+            "ge7": {
+              "both": 5,
+              "neither": 53,
+              "only_candidate": 7,
+              "only_control": 3
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 12,
+              "neither": 69,
+              "only_candidate": 5,
+              "only_control": 5
+            },
+            "changed_reviews": 297,
+            "ge7": {
+              "both": 7,
+              "neither": 52,
+              "only_candidate": 5,
+              "only_control": 4
+            }
+          }
+        },
+        "2-gpt-6.2-astra": {
+          "AP": 0.03814598737691456,
+          "brier": 0.012136236778083271,
+          "costs": {
+            "1": {
+              "escape_rate": 0.007296821269814644,
+              "false_hold": 116,
+              "hit": 4,
+              "lead_days_per_alarm": 1.557079644892145,
+              "median_days_detected": 41.19037037037037,
+              "miss": 87,
+              "miss_rate": 0.9560439560439561,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.03333333333333333,
+              "released": 11923,
+              "review": 120,
+              "stress_escape": 0.12052335821521429,
+              "unobserved_released": 1350,
+              "warning_counts": {
+                "1": 3,
+                "30": 3,
+                "7": 3
+              }
+            },
+            "10": {
+              "escape_rate": 0.006089122612787158,
+              "false_hold": 1179,
+              "hit": 25,
+              "lead_days_per_alarm": 7.253201058201058,
+              "median_days_detected": 26.747060185185184,
+              "miss": 66,
+              "miss_rate": 0.7252747252747253,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.020764119601328904,
+              "released": 10839,
+              "review": 1204,
+              "stress_escape": 0.11726174001291632,
+              "unobserved_released": 1205,
+              "warning_counts": {
+                "1": 23,
+                "30": 11,
+                "7": 19
+              }
+            },
+            "5": {
+              "escape_rate": 0.006642775981120531,
+              "false_hold": 587,
+              "hit": 15,
+              "lead_days_per_alarm": 4.545587988400489,
+              "median_days_detected": 30.815254629629628,
+              "miss": 76,
+              "miss_rate": 0.8351648351648352,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.024916943521594685,
+              "released": 11441,
+              "review": 602,
+              "stress_escape": 0.11895813303032951,
+              "unobserved_released": 1285,
+              "warning_counts": {
+                "1": 14,
+                "30": 8,
+                "7": 10
+              }
+            }
+          },
+          "review_digest": "6882501dd959b598e374e51857f0838982fe5e6c89443f0a58854e29489cdf13",
+          "vs_count": {
+            "alarms": {
+              "both": 10,
+              "neither": 73,
+              "only_candidate": 5,
+              "only_control": 3
+            },
+            "changed_reviews": 182,
+            "ge7": {
+              "both": 5,
+              "neither": 55,
+              "only_candidate": 5,
+              "only_control": 3
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 9,
+              "neither": 68,
+              "only_candidate": 6,
+              "only_control": 8
+            },
+            "changed_reviews": 289,
+            "ge7": {
+              "both": 5,
+              "neither": 52,
+              "only_candidate": 5,
+              "only_control": 6
+            }
+          }
+        },
+        "2-gpt-6.3-astra": {
+          "AP": 0.019496127944515447,
+          "brier": 0.05134848122328635,
+          "costs": {
+            "1": {
+              "escape_rate": 0.007296821269814644,
+              "false_hold": 116,
+              "hit": 4,
+              "lead_days_per_alarm": 1.5526279507529508,
+              "median_days_detected": 40.98781828703704,
+              "miss": 87,
+              "miss_rate": 0.9560439560439561,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.03333333333333333,
+              "released": 11923,
+              "review": 120,
+              "stress_escape": 0.1203556151975174,
+              "unobserved_released": 1348,
+              "warning_counts": {
+                "1": 3,
+                "30": 3,
+                "7": 3
+              }
+            },
+            "10": {
+              "escape_rate": 0.005904603745733001,
+              "false_hold": 1177,
+              "hit": 27,
+              "lead_days_per_alarm": 7.3374591727716725,
+              "median_days_detected": 21.07633101851852,
+              "miss": 64,
+              "miss_rate": 0.7032967032967034,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.022425249169435217,
+              "released": 10839,
+              "review": 1204,
+              "stress_escape": 0.11670818341175385,
+              "unobserved_released": 1201,
+              "warning_counts": {
+                "1": 25,
+                "30": 11,
+                "7": 19
+              }
+            },
+            "5": {
+              "escape_rate": 0.00699239576960056,
+              "false_hold": 591,
+              "hit": 11,
+              "lead_days_per_alarm": 3.171630926943427,
+              "median_days_detected": 30.815254629629628,
+              "miss": 80,
+              "miss_rate": 0.8791208791208791,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.018272425249169437,
+              "released": 11441,
+              "review": 602,
+              "stress_escape": 0.11869591818896949,
+              "unobserved_released": 1278,
+              "warning_counts": {
+                "1": 10,
+                "30": 6,
+                "7": 7
+              }
+            }
+          },
+          "review_digest": "2b5a5dcd1f635d4c5fd2a6f3f52b99193773b70ccf50c5dbb90e4cc11e6c9f06",
+          "vs_count": {
+            "alarms": {
+              "both": 7,
+              "neither": 74,
+              "only_candidate": 4,
+              "only_control": 6
+            },
+            "changed_reviews": 191,
+            "ge7": {
+              "both": 3,
+              "neither": 56,
+              "only_candidate": 4,
+              "only_control": 5
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 9,
+              "neither": 72,
+              "only_candidate": 2,
+              "only_control": 8
+            },
+            "changed_reviews": 300,
+            "ge7": {
+              "both": 5,
+              "neither": 55,
+              "only_candidate": 2,
+              "only_control": 6
+            }
+          }
+        },
+        "count": {
+          "AP": 0.028769251396906576,
+          "brier": null,
+          "costs": {
+            "1": {
+              "escape_rate": 0.007296821269814644,
+              "false_hold": 116,
+              "hit": 4,
+              "lead_days_per_alarm": 0.9761382020757021,
+              "median_days_detected": 14.757534722222223,
+              "miss": 87,
+              "miss_rate": 0.9560439560439561,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.03333333333333333,
+              "released": 11923,
+              "review": 120,
+              "stress_escape": 0.12077497274175962,
+              "unobserved_released": 1353,
+              "warning_counts": {
+                "1": 3,
+                "30": 1,
+                "7": 3
+              }
+            },
+            "10": {
+              "escape_rate": 0.006365900913368392,
+              "false_hold": 1182,
+              "hit": 22,
+              "lead_days_per_alarm": 5.692172873422874,
+              "median_days_detected": 19.19054976851852,
+              "miss": 69,
+              "miss_rate": 0.7582417582417582,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.018272425249169437,
+              "released": 10839,
+              "review": 1204,
+              "stress_escape": 0.11477073530768521,
+              "unobserved_released": 1175,
+              "warning_counts": {
+                "1": 21,
+                "30": 9,
+                "7": 16
+              }
+            },
+            "5": {
+              "escape_rate": 0.0068175858753605455,
+              "false_hold": 589,
+              "hit": 13,
+              "lead_days_per_alarm": 3.031134132071632,
+              "median_days_detected": 14.279525462962964,
+              "miss": 78,
+              "miss_rate": 0.8571428571428571,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.02159468438538206,
+              "released": 11441,
+              "review": 602,
+              "stress_escape": 0.11825889345336946,
+              "unobserved_released": 1275,
+              "warning_counts": {
+                "1": 12,
+                "30": 4,
+                "7": 8
+              }
+            }
+          },
+          "review_digest": "6eeff2b95cddbd540c9708a7b61da1e93c25a64ed4e925cb845c0d375502b4fc",
+          "vs_count": {
+            "alarms": {
+              "both": 13,
+              "neither": 78,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 8,
+              "neither": 60,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 10,
+              "neither": 71,
+              "only_candidate": 3,
+              "only_control": 7
+            },
+            "changed_reviews": 270,
+            "ge7": {
+              "both": 6,
+              "neither": 55,
+              "only_candidate": 2,
+              "only_control": 5
+            }
+          }
+        },
+        "locations": {
+          "AP": 0.03201693460414692,
+          "brier": null,
+          "costs": {
+            "1": {
+              "escape_rate": 0.007464564287511533,
+              "false_hold": 118,
+              "hit": 2,
+              "lead_days_per_alarm": 1.2119870522995524,
+              "median_days_detected": 55.14541087962963,
+              "miss": 89,
+              "miss_rate": 0.978021978021978,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.016666666666666666,
+              "released": 11923,
+              "review": 120,
+              "stress_escape": 0.11884592803824541,
+              "unobserved_released": 1328,
+              "warning_counts": {
+                "1": 2,
+                "30": 2,
+                "7": 2
+              }
+            },
+            "10": {
+              "escape_rate": 0.0050742688439892976,
+              "false_hold": 1168,
+              "hit": 36,
+              "lead_days_per_alarm": 9.165944113756614,
+              "median_days_detected": 20.62070601851852,
+              "miss": 55,
+              "miss_rate": 0.6043956043956044,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.029900332225913623,
+              "released": 10839,
+              "review": 1204,
+              "stress_escape": 0.10868161269489805,
+              "unobserved_released": 1123,
+              "warning_counts": {
+                "1": 32,
+                "30": 14,
+                "7": 25
+              }
+            },
+            "5": {
+              "escape_rate": 0.00638056113976051,
+              "false_hold": 584,
+              "hit": 18,
+              "lead_days_per_alarm": 3.8847935744810744,
+              "median_days_detected": 16.37679976851852,
+              "miss": 73,
+              "miss_rate": 0.8021978021978022,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.029900332225913623,
+              "released": 11441,
+              "review": 602,
+              "stress_escape": 0.11292719167904904,
+              "unobserved_released": 1219,
+              "warning_counts": {
+                "1": 16,
+                "30": 5,
+                "7": 10
+              }
+            }
+          },
+          "review_digest": "2114fee5050f7e161c6221ecb394d08cff9e6aa2149eee335be8ef25104ef2e7",
+          "vs_count": {
+            "alarms": {
+              "both": 6,
+              "neither": 66,
+              "only_candidate": 12,
+              "only_control": 7
+            },
+            "changed_reviews": 338,
+            "ge7": {
+              "both": 3,
+              "neither": 53,
+              "only_candidate": 7,
+              "only_control": 5
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 9,
+              "neither": 65,
+              "only_candidate": 9,
+              "only_control": 8
+            },
+            "changed_reviews": 424,
+            "ge7": {
+              "both": 5,
+              "neither": 52,
+              "only_candidate": 5,
+              "only_control": 6
+            }
+          }
+        },
+        "null": {
+          "AP": 0.007556256746657809,
+          "brier": null,
+          "costs": {
+            "1": {
+              "escape_rate": 0.007548435796359976,
+              "false_hold": 119,
+              "hit": 1,
+              "lead_days_per_alarm": 0.2555905321530322,
+              "median_days_detected": 23.258738425925927,
+              "miss": 90,
+              "miss_rate": 0.989010989010989,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.008333333333333333,
+              "released": 11923,
+              "review": 120,
+              "stress_escape": 0.12085884425060807,
+              "unobserved_released": 1351,
+              "warning_counts": {
+                "1": 1,
+                "30": 0,
+                "7": 1
+              }
+            },
+            "10": {
+              "escape_rate": 0.0077497924162745644,
+              "false_hold": 1197,
+              "hit": 7,
+              "lead_days_per_alarm": 1.733970288970289,
+              "median_days_detected": 15.23554398148148,
+              "miss": 84,
+              "miss_rate": 0.9230769230769231,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.005813953488372093,
+              "released": 10839,
+              "review": 1204,
+              "stress_escape": 0.12085985792047237,
+              "unobserved_released": 1226,
+              "warning_counts": {
+                "1": 7,
+                "30": 2,
+                "7": 6
+              }
+            },
+            "5": {
+              "escape_rate": 0.007691635346560616,
+              "false_hold": 599,
+              "hit": 3,
+              "lead_days_per_alarm": 0.9002125305250305,
+              "median_days_detected": 23.258738425925927,
+              "miss": 88,
+              "miss_rate": 0.967032967032967,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.0049833887043189366,
+              "released": 11441,
+              "review": 602,
+              "stress_escape": 0.12088104186696967,
+              "unobserved_released": 1295,
+              "warning_counts": {
+                "1": 3,
+                "30": 1,
+                "7": 3
+              }
+            }
+          },
+          "review_digest": "998a69264a28ef57e3a02bd60e0e5263f6560b99dfb3ac5f9ed5f622f9046fdd",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 75,
+              "only_candidate": 3,
+              "only_control": 13
+            },
+            "changed_reviews": 571,
+            "ge7": {
+              "both": 0,
+              "neither": 57,
+              "only_candidate": 3,
+              "only_control": 8
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 71,
+              "only_candidate": 3,
+              "only_control": 17
+            },
+            "changed_reviews": 562,
+            "ge7": {
+              "both": 0,
+              "neither": 54,
+              "only_candidate": 3,
+              "only_control": 11
+            }
+          }
+        },
+        "persistence": {
+          "AP": 0.014372380089071072,
+          "brier": null,
+          "costs": {
+            "1": {
+              "escape_rate": 0.007464564287511533,
+              "false_hold": 118,
+              "hit": 2,
+              "lead_days_per_alarm": 0.6517967796092796,
+              "median_days_detected": 29.65675347222222,
+              "miss": 89,
+              "miss_rate": 0.978021978021978,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.016666666666666666,
+              "released": 11923,
+              "review": 120,
+              "stress_escape": 0.12043948670636585,
+              "unobserved_released": 1347,
+              "warning_counts": {
+                "1": 1,
+                "30": 1,
+                "7": 1
+              }
+            },
+            "10": {
+              "escape_rate": 0.0066426792139496265,
+              "false_hold": 1185,
+              "hit": 19,
+              "lead_days_per_alarm": 4.942392526455026,
+              "median_days_detected": 23.258738425925927,
+              "miss": 72,
+              "miss_rate": 0.7912087912087912,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.015780730897009966,
+              "released": 10839,
+              "review": 1204,
+              "stress_escape": 0.11883015038287664,
+              "unobserved_released": 1216,
+              "warning_counts": {
+                "1": 17,
+                "30": 8,
+                "7": 13
+              }
+            },
+            "5": {
+              "escape_rate": 0.007079800716720566,
+              "false_hold": 592,
+              "hit": 10,
+              "lead_days_per_alarm": 3.278442969067969,
+              "median_days_detected": 32.73586226851852,
+              "miss": 81,
+              "miss_rate": 0.8901098901098901,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.016611295681063124,
+              "released": 11441,
+              "review": 602,
+              "stress_escape": 0.12018180229000962,
+              "unobserved_released": 1294,
+              "warning_counts": {
+                "1": 9,
+                "30": 6,
+                "7": 7
+              }
+            }
+          },
+          "review_digest": "e4ad38ad0d28ac398fad3767a766f2136e3d7158a9a5f430fec86e475fe37184",
+          "vs_count": {
+            "alarms": {
+              "both": 6,
+              "neither": 74,
+              "only_candidate": 4,
+              "only_control": 7
+            },
+            "changed_reviews": 270,
+            "ge7": {
+              "both": 3,
+              "neither": 56,
+              "only_candidate": 4,
+              "only_control": 5
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 7,
+              "neither": 71,
+              "only_candidate": 3,
+              "only_control": 10
+            },
+            "changed_reviews": 309,
+            "ge7": {
+              "both": 4,
+              "neither": 54,
+              "only_candidate": 3,
+              "only_control": 7
+            }
+          }
+        },
+        "recent": {
+          "AP": 0.028840435749894585,
+          "brier": null,
+          "costs": {
+            "1": {
+              "escape_rate": 0.0072129497609661995,
+              "false_hold": 115,
+              "hit": 5,
+              "lead_days_per_alarm": 1.4164128001628002,
+              "median_days_detected": 15.23554398148148,
+              "miss": 86,
+              "miss_rate": 0.945054945054945,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.041666666666666664,
+              "released": 11923,
+              "review": 120,
+              "stress_escape": 0.12069110123291119,
+              "unobserved_released": 1353,
+              "warning_counts": {
+                "1": 4,
+                "30": 2,
+                "7": 4
+              }
+            },
+            "10": {
+              "escape_rate": 0.005812344312205923,
+              "false_hold": 1176,
+              "hit": 28,
+              "lead_days_per_alarm": 6.915496413308913,
+              "median_days_detected": 20.62070601851852,
+              "miss": 63,
+              "miss_rate": 0.6923076923076923,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.023255813953488372,
+              "released": 10839,
+              "review": 1204,
+              "stress_escape": 0.12205923055632438,
+              "unobserved_released": 1260,
+              "warning_counts": {
+                "1": 26,
+                "30": 11,
+                "7": 19
+              }
+            },
+            "5": {
+              "escape_rate": 0.006467966086880517,
+              "false_hold": 585,
+              "hit": 17,
+              "lead_days_per_alarm": 3.780128713878714,
+              "median_days_detected": 19.843900462962964,
+              "miss": 74,
+              "miss_rate": 0.8131868131868132,
+              "n": 12043,
+              "positive": 91,
+              "precision": 0.02823920265780731,
+              "released": 11441,
+              "review": 602,
+              "stress_escape": 0.12035661218424963,
+              "unobserved_released": 1303,
+              "warning_counts": {
+                "1": 15,
+                "30": 6,
+                "7": 11
+              }
+            }
+          },
+          "review_digest": "3307d7eb44a0e9c43e2512ee3cacdc82d082d6807ee0eec229d3739d10b146a1",
+          "vs_count": {
+            "alarms": {
+              "both": 10,
+              "neither": 71,
+              "only_candidate": 7,
+              "only_control": 3
+            },
+            "changed_reviews": 270,
+            "ge7": {
+              "both": 6,
+              "neither": 55,
+              "only_candidate": 5,
+              "only_control": 2
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 17,
+              "neither": 74,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 11,
+              "neither": 57,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        }
+      },
+      "n": 12043,
+      "no_tail_negative": 1365,
+      "opportunity": {
+        "alarms_no_slots": 0,
+        "max_hit": 91,
+        "max_week": 68,
+        "random_hit": 4.58387948671781,
+        "random_week": 3.4172098613172475
+      },
+      "parts": {
+        "groups": 45,
+        "largest": 2243,
+        "max_alarms": 28,
+        "with_alarm": 18
+      },
+      "positive": 91,
+      "proxy": {
+        "groups": 1955,
+        "largest": 550,
+        "max_alarms": 8,
+        "with_alarm": 62
+      }
+    },
+    "late": {
+      "available": {
+        "1": 5,
+        "30": 2,
+        "7": 3
+      },
+      "days": 33,
+      "methods": {
+        "0-gpt-6.2-astra": {
+          "AP": 0.010642371631568103,
+          "brier": 0.004868969779313083,
+          "costs": {
+            "1": {
+              "escape_rate": 0.00398406374501992,
+              "false_hold": 17,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 7,
+              "miss_rate": 1.0,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.0,
+              "released": 1757,
+              "review": 17,
+              "stress_escape": 0.27148548662492883,
+              "unobserved_released": 470,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.003757044458359424,
+              "false_hold": 176,
+              "hit": 1,
+              "lead_days_per_alarm": 4.838989748677249,
+              "median_days_detected": 33.87292824074074,
+              "miss": 6,
+              "miss_rate": 0.8571428571428571,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.005649717514124294,
+              "released": 1597,
+              "review": 177,
+              "stress_escape": 0.26925485284909206,
+              "unobserved_released": 424,
+              "warning_counts": {
+                "1": 1,
+                "30": 1,
+                "7": 1
+              }
+            },
+            "5": {
+              "escape_rate": 0.004151838671411625,
+              "false_hold": 88,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 7,
+              "miss_rate": 1.0,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.0,
+              "released": 1686,
+              "review": 88,
+              "stress_escape": 0.27164887307236063,
+              "unobserved_released": 451,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            }
+          },
+          "review_digest": "6b1a4e2d479d6f6b05fb2e4b67fc555455cdb950d4e166f51c38e0c5a0c694f6",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 6,
+              "only_candidate": 0,
+              "only_control": 1
+            },
+            "changed_reviews": 32,
+            "ge7": {
+              "both": 0,
+              "neither": 2,
+              "only_candidate": 0,
+              "only_control": 1
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 6,
+              "only_candidate": 0,
+              "only_control": 1
+            },
+            "changed_reviews": 34,
+            "ge7": {
+              "both": 0,
+              "neither": 3,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        },
+        "0-gpt-6.3-astra": {
+          "AP": 0.011602708909217208,
+          "brier": 0.01441377083155797,
+          "costs": {
+            "1": {
+              "escape_rate": 0.00398406374501992,
+              "false_hold": 17,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 7,
+              "miss_rate": 1.0,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.0,
+              "released": 1757,
+              "review": 17,
+              "stress_escape": 0.27091633466135456,
+              "unobserved_released": 469,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.003757044458359424,
+              "false_hold": 176,
+              "hit": 1,
+              "lead_days_per_alarm": 4.838989748677249,
+              "median_days_detected": 33.87292824074074,
+              "miss": 6,
+              "miss_rate": 0.8571428571428571,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.005649717514124294,
+              "released": 1597,
+              "review": 177,
+              "stress_escape": 0.2680025046963056,
+              "unobserved_released": 422,
+              "warning_counts": {
+                "1": 1,
+                "30": 1,
+                "7": 1
+              }
+            },
+            "5": {
+              "escape_rate": 0.004151838671411625,
+              "false_hold": 88,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 7,
+              "miss_rate": 1.0,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.0,
+              "released": 1686,
+              "review": 88,
+              "stress_escape": 0.26986951364175565,
+              "unobserved_released": 448,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            }
+          },
+          "review_digest": "b91486b79c181054b663dd17b7fd9333c792e821d0bc34cef9324ff05136e69a",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 6,
+              "only_candidate": 0,
+              "only_control": 1
+            },
+            "changed_reviews": 25,
+            "ge7": {
+              "both": 0,
+              "neither": 2,
+              "only_candidate": 0,
+              "only_control": 1
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 6,
+              "only_candidate": 0,
+              "only_control": 1
+            },
+            "changed_reviews": 34,
+            "ge7": {
+              "both": 0,
+              "neither": 3,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        },
+        "1-gpt-6.2-astra": {
+          "AP": 0.009850862586632175,
+          "brier": 0.008032113333236432,
+          "costs": {
+            "1": {
+              "escape_rate": 0.00398406374501992,
+              "false_hold": 17,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 7,
+              "miss_rate": 1.0,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.0,
+              "released": 1757,
+              "review": 17,
+              "stress_escape": 0.27205463858850315,
+              "unobserved_released": 471,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.003757044458359424,
+              "false_hold": 176,
+              "hit": 1,
+              "lead_days_per_alarm": 4.838989748677249,
+              "median_days_detected": 33.87292824074074,
+              "miss": 6,
+              "miss_rate": 0.8571428571428571,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.005649717514124294,
+              "released": 1597,
+              "review": 177,
+              "stress_escape": 0.27301189730745146,
+              "unobserved_released": 430,
+              "warning_counts": {
+                "1": 1,
+                "30": 1,
+                "7": 1
+              }
+            },
+            "5": {
+              "escape_rate": 0.004151838671411625,
+              "false_hold": 88,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 7,
+              "miss_rate": 1.0,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.0,
+              "released": 1686,
+              "review": 88,
+              "stress_escape": 0.27283511269276395,
+              "unobserved_released": 453,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            }
+          },
+          "review_digest": "7c1295e689953ee9d633f5c8e4e74eab764ba75e8dba3d6ba1caf4c417e124f8",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 6,
+              "only_candidate": 0,
+              "only_control": 1
+            },
+            "changed_reviews": 35,
+            "ge7": {
+              "both": 0,
+              "neither": 2,
+              "only_candidate": 0,
+              "only_control": 1
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 6,
+              "only_candidate": 0,
+              "only_control": 1
+            },
+            "changed_reviews": 38,
+            "ge7": {
+              "both": 0,
+              "neither": 3,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        },
+        "1-gpt-6.3-astra": {
+          "AP": 0.012233092326857637,
+          "brier": 0.05390572793171322,
+          "costs": {
+            "1": {
+              "escape_rate": 0.00398406374501992,
+              "false_hold": 17,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 7,
+              "miss_rate": 1.0,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.0,
+              "released": 1757,
+              "review": 17,
+              "stress_escape": 0.27148548662492883,
+              "unobserved_released": 470,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.003757044458359424,
+              "false_hold": 176,
+              "hit": 1,
+              "lead_days_per_alarm": 4.838989748677249,
+              "median_days_detected": 33.87292824074074,
+              "miss": 6,
+              "miss_rate": 0.8571428571428571,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.005649717514124294,
+              "released": 1597,
+              "review": 177,
+              "stress_escape": 0.26988102692548527,
+              "unobserved_released": 425,
+              "warning_counts": {
+                "1": 1,
+                "30": 1,
+                "7": 1
+              }
+            },
+            "5": {
+              "escape_rate": 0.004151838671411625,
+              "false_hold": 88,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 7,
+              "miss_rate": 1.0,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.0,
+              "released": 1686,
+              "review": 88,
+              "stress_escape": 0.26868327402135234,
+              "unobserved_released": 446,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            }
+          },
+          "review_digest": "2c8dab4346bff9ffef3c9c5280d57f0004084082f466e01945beb20a5dd23051",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 6,
+              "only_candidate": 0,
+              "only_control": 1
+            },
+            "changed_reviews": 26,
+            "ge7": {
+              "both": 0,
+              "neither": 2,
+              "only_candidate": 0,
+              "only_control": 1
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 6,
+              "only_candidate": 0,
+              "only_control": 1
+            },
+            "changed_reviews": 36,
+            "ge7": {
+              "both": 0,
+              "neither": 3,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        },
+        "2-gpt-6.2-astra": {
+          "AP": 0.01118558756680105,
+          "brier": 0.007350171343900644,
+          "costs": {
+            "1": {
+              "escape_rate": 0.00398406374501992,
+              "false_hold": 17,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 7,
+              "miss_rate": 1.0,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.0,
+              "released": 1757,
+              "review": 17,
+              "stress_escape": 0.27148548662492883,
+              "unobserved_released": 470,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.003757044458359424,
+              "false_hold": 176,
+              "hit": 1,
+              "lead_days_per_alarm": 4.838989748677249,
+              "median_days_detected": 33.87292824074074,
+              "miss": 6,
+              "miss_rate": 0.8571428571428571,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.005649717514124294,
+              "released": 1597,
+              "review": 177,
+              "stress_escape": 0.26988102692548527,
+              "unobserved_released": 425,
+              "warning_counts": {
+                "1": 1,
+                "30": 1,
+                "7": 1
+              }
+            },
+            "5": {
+              "escape_rate": 0.004151838671411625,
+              "false_hold": 88,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 7,
+              "miss_rate": 1.0,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.0,
+              "released": 1686,
+              "review": 88,
+              "stress_escape": 0.2722419928825623,
+              "unobserved_released": 452,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            }
+          },
+          "review_digest": "ae34fefab171fe9eb3481622821fe4842e45dae4d2f92023f60bbaecd52c7962",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 6,
+              "only_candidate": 0,
+              "only_control": 1
+            },
+            "changed_reviews": 27,
+            "ge7": {
+              "both": 0,
+              "neither": 2,
+              "only_candidate": 0,
+              "only_control": 1
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 6,
+              "only_candidate": 0,
+              "only_control": 1
+            },
+            "changed_reviews": 31,
+            "ge7": {
+              "both": 0,
+              "neither": 3,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        },
+        "2-gpt-6.3-astra": {
+          "AP": 0.011743602096734144,
+          "brier": 0.03500033834207213,
+          "costs": {
+            "1": {
+              "escape_rate": 0.00398406374501992,
+              "false_hold": 17,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 7,
+              "miss_rate": 1.0,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.0,
+              "released": 1757,
+              "review": 17,
+              "stress_escape": 0.27148548662492883,
+              "unobserved_released": 470,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.003757044458359424,
+              "false_hold": 176,
+              "hit": 1,
+              "lead_days_per_alarm": 4.838989748677249,
+              "median_days_detected": 33.87292824074074,
+              "miss": 6,
+              "miss_rate": 0.8571428571428571,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.005649717514124294,
+              "released": 1597,
+              "review": 177,
+              "stress_escape": 0.2686286787726988,
+              "unobserved_released": 423,
+              "warning_counts": {
+                "1": 1,
+                "30": 1,
+                "7": 1
+              }
+            },
+            "5": {
+              "escape_rate": 0.004151838671411625,
+              "false_hold": 88,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 7,
+              "miss_rate": 1.0,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.0,
+              "released": 1686,
+              "review": 88,
+              "stress_escape": 0.27105575326215897,
+              "unobserved_released": 450,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            }
+          },
+          "review_digest": "4cacbe7d82a483bb10c39069d06d91e6422da48386bc10a9c7ba6f6f9ffb5f25",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 6,
+              "only_candidate": 0,
+              "only_control": 1
+            },
+            "changed_reviews": 26,
+            "ge7": {
+              "both": 0,
+              "neither": 2,
+              "only_candidate": 0,
+              "only_control": 1
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 6,
+              "only_candidate": 0,
+              "only_control": 1
+            },
+            "changed_reviews": 37,
+            "ge7": {
+              "both": 0,
+              "neither": 3,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        },
+        "count": {
+          "AP": 0.01275370585861288,
+          "brier": null,
+          "costs": {
+            "1": {
+              "escape_rate": 0.00398406374501992,
+              "false_hold": 17,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 7,
+              "miss_rate": 1.0,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.0,
+              "released": 1757,
+              "review": 17,
+              "stress_escape": 0.2726237905520774,
+              "unobserved_released": 472,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.003757044458359424,
+              "false_hold": 176,
+              "hit": 1,
+              "lead_days_per_alarm": 2.023460648148148,
+              "median_days_detected": 14.164224537037038,
+              "miss": 6,
+              "miss_rate": 0.8571428571428571,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.005649717514124294,
+              "released": 1597,
+              "review": 177,
+              "stress_escape": 0.2686286787726988,
+              "unobserved_released": 423,
+              "warning_counts": {
+                "1": 1,
+                "30": 0,
+                "7": 1
+              }
+            },
+            "5": {
+              "escape_rate": 0.0035587188612099642,
+              "false_hold": 87,
+              "hit": 1,
+              "lead_days_per_alarm": 2.023460648148148,
+              "median_days_detected": 14.164224537037038,
+              "miss": 6,
+              "miss_rate": 0.8571428571428571,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.011363636363636364,
+              "released": 1686,
+              "review": 88,
+              "stress_escape": 0.27105575326215897,
+              "unobserved_released": 451,
+              "warning_counts": {
+                "1": 1,
+                "30": 0,
+                "7": 1
+              }
+            }
+          },
+          "review_digest": "f038b1d94bf1f9e1c738a4bf17302f4e11b2de310879bd30c2ade33ee77362fd",
+          "vs_count": {
+            "alarms": {
+              "both": 1,
+              "neither": 6,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 1,
+              "neither": 2,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 5,
+              "only_candidate": 1,
+              "only_control": 1
+            },
+            "changed_reviews": 43,
+            "ge7": {
+              "both": 0,
+              "neither": 2,
+              "only_candidate": 1,
+              "only_control": 0
+            }
+          }
+        },
+        "locations": {
+          "AP": 0.012044112524980773,
+          "brier": null,
+          "costs": {
+            "1": {
+              "escape_rate": 0.00398406374501992,
+              "false_hold": 17,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 7,
+              "miss_rate": 1.0,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.0,
+              "released": 1757,
+              "review": 17,
+              "stress_escape": 0.26920887877063177,
+              "unobserved_released": 466,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.002504696305572949,
+              "false_hold": 174,
+              "hit": 3,
+              "lead_days_per_alarm": 5.190023148148148,
+              "median_days_detected": 2.353738425925926,
+              "miss": 4,
+              "miss_rate": 0.5714285714285714,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.01694915254237288,
+              "released": 1597,
+              "review": 177,
+              "stress_escape": 0.25234815278647466,
+              "unobserved_released": 399,
+              "warning_counts": {
+                "1": 2,
+                "30": 1,
+                "7": 1
+              }
+            },
+            "5": {
+              "escape_rate": 0.0035587188612099642,
+              "false_hold": 87,
+              "hit": 1,
+              "lead_days_per_alarm": 0.33624834656084657,
+              "median_days_detected": 2.353738425925926,
+              "miss": 6,
+              "miss_rate": 0.8571428571428571,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.011363636363636364,
+              "released": 1686,
+              "review": 88,
+              "stress_escape": 0.2615658362989324,
+              "unobserved_released": 435,
+              "warning_counts": {
+                "1": 1,
+                "30": 0,
+                "7": 0
+              }
+            }
+          },
+          "review_digest": "630d9edfc52aa37eb1670dcb1e5cd18c8c18c922c0463d45ea21d9e1de489e09",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 5,
+              "only_candidate": 1,
+              "only_control": 1
+            },
+            "changed_reviews": 45,
+            "ge7": {
+              "both": 0,
+              "neither": 2,
+              "only_candidate": 0,
+              "only_control": 1
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 1,
+              "neither": 6,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 65,
+            "ge7": {
+              "both": 0,
+              "neither": 3,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        },
+        "null": {
+          "AP": 0.003945885005636978,
+          "brier": null,
+          "costs": {
+            "1": {
+              "escape_rate": 0.00398406374501992,
+              "false_hold": 17,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 7,
+              "miss_rate": 1.0,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.0,
+              "released": 1757,
+              "review": 17,
+              "stress_escape": 0.27205463858850315,
+              "unobserved_released": 471,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.004383218534752661,
+              "false_hold": 177,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 7,
+              "miss_rate": 1.0,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.0,
+              "released": 1597,
+              "review": 177,
+              "stress_escape": 0.26737633061991234,
+              "unobserved_released": 420,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "5": {
+              "escape_rate": 0.004151838671411625,
+              "false_hold": 88,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 7,
+              "miss_rate": 1.0,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.0,
+              "released": 1686,
+              "review": 88,
+              "stress_escape": 0.2669039145907473,
+              "unobserved_released": 443,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            }
+          },
+          "review_digest": "dd0fb970a7911e02e17d0f000f98b92b1214fc356ccb1bfb0639d10984d7b481",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 6,
+              "only_candidate": 0,
+              "only_control": 1
+            },
+            "changed_reviews": 87,
+            "ge7": {
+              "both": 0,
+              "neither": 2,
+              "only_candidate": 0,
+              "only_control": 1
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 6,
+              "only_candidate": 0,
+              "only_control": 1
+            },
+            "changed_reviews": 87,
+            "ge7": {
+              "both": 0,
+              "neither": 3,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        },
+        "persistence": {
+          "AP": 0.007163122351722302,
+          "brier": null,
+          "costs": {
+            "1": {
+              "escape_rate": 0.00398406374501992,
+              "false_hold": 17,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 7,
+              "miss_rate": 1.0,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.0,
+              "released": 1757,
+              "review": 17,
+              "stress_escape": 0.27091633466135456,
+              "unobserved_released": 469,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.003757044458359424,
+              "false_hold": 176,
+              "hit": 1,
+              "lead_days_per_alarm": 2.023460648148148,
+              "median_days_detected": 14.164224537037038,
+              "miss": 6,
+              "miss_rate": 0.8571428571428571,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.005649717514124294,
+              "released": 1597,
+              "review": 177,
+              "stress_escape": 0.27050720100187853,
+              "unobserved_released": 426,
+              "warning_counts": {
+                "1": 1,
+                "30": 0,
+                "7": 1
+              }
+            },
+            "5": {
+              "escape_rate": 0.004151838671411625,
+              "false_hold": 88,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 7,
+              "miss_rate": 1.0,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.0,
+              "released": 1686,
+              "review": 88,
+              "stress_escape": 0.2704626334519573,
+              "unobserved_released": 449,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            }
+          },
+          "review_digest": "b224f1bbe4d42748dd21a26ba5faad23f6a56cf3e0c7c8ee2e75b5ba5b98e5b7",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 6,
+              "only_candidate": 0,
+              "only_control": 1
+            },
+            "changed_reviews": 37,
+            "ge7": {
+              "both": 0,
+              "neither": 2,
+              "only_candidate": 0,
+              "only_control": 1
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 6,
+              "only_candidate": 0,
+              "only_control": 1
+            },
+            "changed_reviews": 35,
+            "ge7": {
+              "both": 0,
+              "neither": 3,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        },
+        "recent": {
+          "AP": 0.00646474779314206,
+          "brier": null,
+          "costs": {
+            "1": {
+              "escape_rate": 0.00398406374501992,
+              "false_hold": 17,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 7,
+              "miss_rate": 1.0,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.0,
+              "released": 1757,
+              "review": 17,
+              "stress_escape": 0.2726237905520774,
+              "unobserved_released": 472,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.0031308703819661866,
+              "false_hold": 175,
+              "hit": 2,
+              "lead_days_per_alarm": 5.175238095238095,
+              "median_days_detected": 18.113333333333333,
+              "miss": 5,
+              "miss_rate": 0.7142857142857143,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.011299435028248588,
+              "released": 1597,
+              "review": 177,
+              "stress_escape": 0.2805259862241703,
+              "unobserved_released": 443,
+              "warning_counts": {
+                "1": 2,
+                "30": 1,
+                "7": 1
+              }
+            },
+            "5": {
+              "escape_rate": 0.0035587188612099642,
+              "false_hold": 87,
+              "hit": 1,
+              "lead_days_per_alarm": 0.33624834656084657,
+              "median_days_detected": 2.353738425925926,
+              "miss": 6,
+              "miss_rate": 0.8571428571428571,
+              "n": 1774,
+              "positive": 7,
+              "precision": 0.011363636363636364,
+              "released": 1686,
+              "review": 88,
+              "stress_escape": 0.27402135231316727,
+              "unobserved_released": 456,
+              "warning_counts": {
+                "1": 1,
+                "30": 0,
+                "7": 0
+              }
+            }
+          },
+          "review_digest": "eedf36afe630a2f758f9ff6bc160c3d33c940950c724cf928ad6da2b24223c55",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 5,
+              "only_candidate": 1,
+              "only_control": 1
+            },
+            "changed_reviews": 43,
+            "ge7": {
+              "both": 0,
+              "neither": 2,
+              "only_candidate": 0,
+              "only_control": 1
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 1,
+              "neither": 6,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 3,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        }
+      },
+      "n": 1774,
+      "no_tail_negative": 474,
+      "opportunity": {
+        "alarms_no_slots": 0,
+        "max_hit": 7,
+        "max_week": 3,
+        "random_hit": 0.33497688172581686,
+        "random_week": 0.12985896112831097
+      },
+      "parts": {
+        "groups": 37,
+        "largest": 311,
+        "max_alarms": 3,
+        "with_alarm": 4
+      },
+      "positive": 7,
+      "proxy": {
+        "groups": 559,
+        "largest": 93,
+        "max_alarms": 2,
+        "with_alarm": 6
+      }
+    },
+    "new_part": {
+      "available": {
+        "1": 0,
+        "30": 0,
+        "7": 0
+      },
+      "days": 5,
+      "methods": {
+        "0-gpt-6.2-astra": {
+          "AP": null,
+          "brier": 0.004726919963601892,
+          "costs": {
+            "1": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "5": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            }
+          },
+          "review_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        },
+        "0-gpt-6.3-astra": {
+          "AP": null,
+          "brier": 0.07530585762013842,
+          "costs": {
+            "1": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "5": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            }
+          },
+          "review_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        },
+        "1-gpt-6.2-astra": {
+          "AP": null,
+          "brier": 0.012720604587391408,
+          "costs": {
+            "1": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "5": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            }
+          },
+          "review_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        },
+        "1-gpt-6.3-astra": {
+          "AP": null,
+          "brier": 0.15546794861235524,
+          "costs": {
+            "1": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "5": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            }
+          },
+          "review_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        },
+        "2-gpt-6.2-astra": {
+          "AP": null,
+          "brier": 0.015283761274010635,
+          "costs": {
+            "1": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "5": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            }
+          },
+          "review_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        },
+        "2-gpt-6.3-astra": {
+          "AP": null,
+          "brier": 0.12953670977694556,
+          "costs": {
+            "1": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "5": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            }
+          },
+          "review_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        },
+        "count": {
+          "AP": null,
+          "brier": null,
+          "costs": {
+            "1": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "5": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            }
+          },
+          "review_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        },
+        "locations": {
+          "AP": null,
+          "brier": null,
+          "costs": {
+            "1": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "5": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            }
+          },
+          "review_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        },
+        "null": {
+          "AP": null,
+          "brier": null,
+          "costs": {
+            "1": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "5": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            }
+          },
+          "review_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        },
+        "persistence": {
+          "AP": null,
+          "brier": null,
+          "costs": {
+            "1": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "5": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            }
+          },
+          "review_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        },
+        "recent": {
+          "AP": null,
+          "brier": null,
+          "costs": {
+            "1": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "5": {
+              "escape_rate": 0.0,
+              "false_hold": 0,
+              "hit": 0,
+              "lead_days_per_alarm": null,
+              "median_days_detected": null,
+              "miss": 0,
+              "miss_rate": null,
+              "n": 6,
+              "positive": 0,
+              "precision": null,
+              "released": 6,
+              "review": 0,
+              "stress_escape": 0.16666666666666666,
+              "unobserved_released": 1,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            }
+          },
+          "review_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 0,
+              "neither": 0,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        }
+      },
+      "n": 6,
+      "no_tail_negative": 1,
+      "opportunity": {
+        "alarms_no_slots": 0,
+        "max_hit": 0,
+        "max_week": 0,
+        "random_hit": 0.0,
+        "random_week": 0.0
+      },
+      "parts": {
+        "groups": 4,
+        "largest": 2,
+        "max_alarms": 0,
+        "with_alarm": 0
+      },
+      "positive": 0,
+      "proxy": {
+        "groups": 6,
+        "largest": 1,
+        "max_alarms": 0,
+        "with_alarm": 0
+      }
+    },
+    "single_position": {
+      "available": {
+        "1": 71,
+        "30": 29,
+        "7": 56
+      },
+      "days": 92,
+      "methods": {
+        "0-gpt-6.2-astra": {
+          "AP": 0.026447902725603403,
+          "brier": 0.008396031858885043,
+          "costs": {
+            "1": {
+              "escape_rate": 0.007325282122352009,
+              "false_hold": 100,
+              "hit": 2,
+              "lead_days_per_alarm": 1.0839571150097467,
+              "median_days_detected": 41.19037037037037,
+              "miss": 74,
+              "miss_rate": 0.9736842105263158,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.0196078431372549,
+              "released": 10102,
+              "review": 102,
+              "stress_escape": 0.11453177588596318,
+              "unobserved_released": 1083,
+              "warning_counts": {
+                "1": 2,
+                "30": 2,
+                "7": 2
+              }
+            },
+            "10": {
+              "escape_rate": 0.005879790940766551,
+              "false_hold": 998,
+              "hit": 22,
+              "lead_days_per_alarm": 6.544151133040936,
+              "median_days_detected": 21.61911458333333,
+              "miss": 54,
+              "miss_rate": 0.7105263157894737,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.021568627450980392,
+              "released": 9184,
+              "review": 1020,
+              "stress_escape": 0.11334930313588851,
+              "unobserved_released": 987,
+              "warning_counts": {
+                "1": 21,
+                "30": 7,
+                "7": 16
+              }
+            },
+            "5": {
+              "escape_rate": 0.006498865277491232,
+              "false_hold": 497,
+              "hit": 13,
+              "lead_days_per_alarm": 3.4575866532651074,
+              "median_days_detected": 14.279525462962964,
+              "miss": 63,
+              "miss_rate": 0.8289473684210527,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.025490196078431372,
+              "released": 9694,
+              "review": 510,
+              "stress_escape": 0.11440066020218692,
+              "unobserved_released": 1046,
+              "warning_counts": {
+                "1": 12,
+                "30": 4,
+                "7": 8
+              }
+            }
+          },
+          "review_digest": "8f62376cc07afe31a309037694ead989724c47efed065c051d33face47db5e26",
+          "vs_count": {
+            "alarms": {
+              "both": 8,
+              "neither": 61,
+              "only_candidate": 5,
+              "only_control": 2
+            },
+            "changed_reviews": 170,
+            "ge7": {
+              "both": 4,
+              "neither": 46,
+              "only_candidate": 4,
+              "only_control": 2
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 7,
+              "neither": 57,
+              "only_candidate": 6,
+              "only_control": 6
+            },
+            "changed_reviews": 264,
+            "ge7": {
+              "both": 3,
+              "neither": 43,
+              "only_candidate": 5,
+              "only_control": 5
+            }
+          }
+        },
+        "0-gpt-6.3-astra": {
+          "AP": 0.022589170498578937,
+          "brier": 0.02117455321076993,
+          "costs": {
+            "1": {
+              "escape_rate": 0.007523262720253415,
+              "false_hold": 102,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 76,
+              "miss_rate": 1.0,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.0,
+              "released": 10102,
+              "review": 102,
+              "stress_escape": 0.11492773708176598,
+              "unobserved_released": 1085,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.005662020905923345,
+              "false_hold": 996,
+              "hit": 24,
+              "lead_days_per_alarm": 6.8359242507309945,
+              "median_days_detected": 20.004490740740742,
+              "miss": 52,
+              "miss_rate": 0.6842105263157895,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.023529411764705882,
+              "released": 9184,
+              "review": 1020,
+              "stress_escape": 0.11226045296167247,
+              "unobserved_released": 979,
+              "warning_counts": {
+                "1": 23,
+                "30": 8,
+                "7": 17
+              }
+            },
+            "5": {
+              "escape_rate": 0.006498865277491232,
+              "false_hold": 497,
+              "hit": 13,
+              "lead_days_per_alarm": 3.63901011208577,
+              "median_days_detected": 18.474074074074075,
+              "miss": 63,
+              "miss_rate": 0.8289473684210527,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.025490196078431372,
+              "released": 9694,
+              "review": 510,
+              "stress_escape": 0.11347225087683104,
+              "unobserved_released": 1037,
+              "warning_counts": {
+                "1": 12,
+                "30": 4,
+                "7": 8
+              }
+            }
+          },
+          "review_digest": "3213a475825e1a4d2f661201cf18f9668d3bd68c86c01cf67efa6f183b6d718a",
+          "vs_count": {
+            "alarms": {
+              "both": 7,
+              "neither": 60,
+              "only_candidate": 6,
+              "only_control": 3
+            },
+            "changed_reviews": 156,
+            "ge7": {
+              "both": 3,
+              "neither": 45,
+              "only_candidate": 5,
+              "only_control": 3
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 8,
+              "neither": 58,
+              "only_candidate": 5,
+              "only_control": 5
+            },
+            "changed_reviews": 216,
+            "ge7": {
+              "both": 4,
+              "neither": 44,
+              "only_candidate": 4,
+              "only_control": 4
+            }
+          }
+        },
+        "1-gpt-6.2-astra": {
+          "AP": 0.036792043908186536,
+          "brier": 0.01325142944285902,
+          "costs": {
+            "1": {
+              "escape_rate": 0.0072262918234013065,
+              "false_hold": 99,
+              "hit": 3,
+              "lead_days_per_alarm": 1.6354130116959065,
+              "median_days_detected": 41.91064814814815,
+              "miss": 73,
+              "miss_rate": 0.9605263157894737,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.029411764705882353,
+              "released": 10102,
+              "review": 102,
+              "stress_escape": 0.11463076618491388,
+              "unobserved_released": 1085,
+              "warning_counts": {
+                "1": 3,
+                "30": 3,
+                "7": 3
+              }
+            },
+            "10": {
+              "escape_rate": 0.005879790940766551,
+              "false_hold": 998,
+              "hit": 22,
+              "lead_days_per_alarm": 6.544151133040936,
+              "median_days_detected": 21.61911458333333,
+              "miss": 54,
+              "miss_rate": 0.7105263157894737,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.021568627450980392,
+              "released": 9184,
+              "review": 1020,
+              "stress_escape": 0.11487369337979095,
+              "unobserved_released": 1001,
+              "warning_counts": {
+                "1": 21,
+                "30": 7,
+                "7": 16
+              }
+            },
+            "5": {
+              "escape_rate": 0.006602021869197442,
+              "false_hold": 498,
+              "hit": 12,
+              "lead_days_per_alarm": 3.5594566276803117,
+              "median_days_detected": 16.37679976851852,
+              "miss": 64,
+              "miss_rate": 0.8421052631578947,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.023529411764705882,
+              "released": 9694,
+              "review": 510,
+              "stress_escape": 0.11512275634413038,
+              "unobserved_released": 1052,
+              "warning_counts": {
+                "1": 12,
+                "30": 4,
+                "7": 9
+              }
+            }
+          },
+          "review_digest": "119568bb4a960630ae1a921a1f93980d74ecf04b2748403992aea0ddc12b2661",
+          "vs_count": {
+            "alarms": {
+              "both": 7,
+              "neither": 61,
+              "only_candidate": 5,
+              "only_control": 3
+            },
+            "changed_reviews": 203,
+            "ge7": {
+              "both": 4,
+              "neither": 45,
+              "only_candidate": 5,
+              "only_control": 2
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 5,
+              "neither": 56,
+              "only_candidate": 7,
+              "only_control": 8
+            },
+            "changed_reviews": 263,
+            "ge7": {
+              "both": 3,
+              "neither": 42,
+              "only_candidate": 6,
+              "only_control": 5
+            }
+          }
+        },
+        "1-gpt-6.3-astra": {
+          "AP": 0.023477015143539885,
+          "brier": 0.058071174847656774,
+          "costs": {
+            "1": {
+              "escape_rate": 0.007325282122352009,
+              "false_hold": 100,
+              "hit": 2,
+              "lead_days_per_alarm": 1.0839571150097467,
+              "median_days_detected": 41.19037037037037,
+              "miss": 74,
+              "miss_rate": 0.9736842105263158,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.0196078431372549,
+              "released": 10102,
+              "review": 102,
+              "stress_escape": 0.11453177588596318,
+              "unobserved_released": 1083,
+              "warning_counts": {
+                "1": 2,
+                "30": 2,
+                "7": 2
+              }
+            },
+            "10": {
+              "escape_rate": 0.005879790940766551,
+              "false_hold": 998,
+              "hit": 22,
+              "lead_days_per_alarm": 6.472945144980507,
+              "median_days_detected": 20.004490740740742,
+              "miss": 54,
+              "miss_rate": 0.7105263157894737,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.021568627450980392,
+              "released": 9184,
+              "review": 1020,
+              "stress_escape": 0.1132404181184669,
+              "unobserved_released": 986,
+              "warning_counts": {
+                "1": 21,
+                "30": 7,
+                "7": 16
+              }
+            },
+            "5": {
+              "escape_rate": 0.0062925520940788114,
+              "false_hold": 495,
+              "hit": 15,
+              "lead_days_per_alarm": 4.258841526559454,
+              "median_days_detected": 18.474074074074075,
+              "miss": 61,
+              "miss_rate": 0.8026315789473685,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.029411764705882353,
+              "released": 9694,
+              "review": 510,
+              "stress_escape": 0.11357540746853724,
+              "unobserved_released": 1040,
+              "warning_counts": {
+                "1": 14,
+                "30": 5,
+                "7": 9
+              }
+            }
+          },
+          "review_digest": "f59a0139c68aebede6b067d692adf0050a148f937c7ba4e51607b78be01c41f2",
+          "vs_count": {
+            "alarms": {
+              "both": 7,
+              "neither": 58,
+              "only_candidate": 8,
+              "only_control": 3
+            },
+            "changed_reviews": 167,
+            "ge7": {
+              "both": 3,
+              "neither": 44,
+              "only_candidate": 6,
+              "only_control": 3
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 8,
+              "neither": 56,
+              "only_candidate": 7,
+              "only_control": 5
+            },
+            "changed_reviews": 248,
+            "ge7": {
+              "both": 4,
+              "neither": 43,
+              "only_candidate": 5,
+              "only_control": 4
+            }
+          }
+        },
+        "2-gpt-6.2-astra": {
+          "AP": 0.024266782388608195,
+          "brier": 0.011752573773240215,
+          "costs": {
+            "1": {
+              "escape_rate": 0.007325282122352009,
+              "false_hold": 100,
+              "hit": 2,
+              "lead_days_per_alarm": 1.0839571150097467,
+              "median_days_detected": 41.19037037037037,
+              "miss": 74,
+              "miss_rate": 0.9736842105263158,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.0196078431372549,
+              "released": 10102,
+              "review": 102,
+              "stress_escape": 0.11472975648386458,
+              "unobserved_released": 1085,
+              "warning_counts": {
+                "1": 2,
+                "30": 2,
+                "7": 2
+              }
+            },
+            "10": {
+              "escape_rate": 0.0059886759581881535,
+              "false_hold": 999,
+              "hit": 21,
+              "lead_days_per_alarm": 6.429248294346978,
+              "median_days_detected": 20.165081018518517,
+              "miss": 55,
+              "miss_rate": 0.7236842105263158,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.020588235294117647,
+              "released": 9184,
+              "review": 1020,
+              "stress_escape": 0.11356707317073171,
+              "unobserved_released": 988,
+              "warning_counts": {
+                "1": 20,
+                "30": 7,
+                "7": 16
+              }
+            },
+            "5": {
+              "escape_rate": 0.006602021869197442,
+              "false_hold": 498,
+              "hit": 12,
+              "lead_days_per_alarm": 3.452567921539961,
+              "median_days_detected": 16.37679976851852,
+              "miss": 64,
+              "miss_rate": 0.8421052631578947,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.023529411764705882,
+              "released": 9694,
+              "review": 510,
+              "stress_escape": 0.11450381679389313,
+              "unobserved_released": 1046,
+              "warning_counts": {
+                "1": 12,
+                "30": 4,
+                "7": 8
+              }
+            }
+          },
+          "review_digest": "df4821f3fd5fec32b9378e737c2fe15afdbd12893dfe190993fd599651f3425a",
+          "vs_count": {
+            "alarms": {
+              "both": 8,
+              "neither": 62,
+              "only_candidate": 4,
+              "only_control": 2
+            },
+            "changed_reviews": 149,
+            "ge7": {
+              "both": 4,
+              "neither": 46,
+              "only_candidate": 4,
+              "only_control": 2
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 6,
+              "neither": 57,
+              "only_candidate": 6,
+              "only_control": 7
+            },
+            "changed_reviews": 257,
+            "ge7": {
+              "both": 3,
+              "neither": 43,
+              "only_candidate": 5,
+              "only_control": 5
+            }
+          }
+        },
+        "2-gpt-6.3-astra": {
+          "AP": 0.01963935754578878,
+          "brier": 0.045872042852910744,
+          "costs": {
+            "1": {
+              "escape_rate": 0.007424272421302712,
+              "false_hold": 101,
+              "hit": 1,
+              "lead_days_per_alarm": 0.5514558966861598,
+              "median_days_detected": 41.91064814814815,
+              "miss": 75,
+              "miss_rate": 0.9868421052631579,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.00980392156862745,
+              "released": 10102,
+              "review": 102,
+              "stress_escape": 0.11472975648386458,
+              "unobserved_released": 1084,
+              "warning_counts": {
+                "1": 1,
+                "30": 1,
+                "7": 1
+              }
+            },
+            "10": {
+              "escape_rate": 0.005770905923344948,
+              "false_hold": 997,
+              "hit": 23,
+              "lead_days_per_alarm": 6.754786336500975,
+              "median_days_detected": 20.165081018518517,
+              "miss": 53,
+              "miss_rate": 0.6973684210526315,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.022549019607843137,
+              "released": 9184,
+              "review": 1020,
+              "stress_escape": 0.1136759581881533,
+              "unobserved_released": 991,
+              "warning_counts": {
+                "1": 22,
+                "30": 7,
+                "7": 17
+              }
+            },
+            "5": {
+              "escape_rate": 0.006705178460903652,
+              "false_hold": 499,
+              "hit": 11,
+              "lead_days_per_alarm": 2.906297057748538,
+              "median_days_detected": 14.164224537037038,
+              "miss": 65,
+              "miss_rate": 0.8552631578947368,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.021568627450980392,
+              "released": 9694,
+              "review": 510,
+              "stress_escape": 0.11398803383536207,
+              "unobserved_released": 1040,
+              "warning_counts": {
+                "1": 10,
+                "30": 4,
+                "7": 6
+              }
+            }
+          },
+          "review_digest": "158fbe9eff45e54b49de41a30377e2d6d507fcf23defd4c8367275828d0ce926",
+          "vs_count": {
+            "alarms": {
+              "both": 6,
+              "neither": 61,
+              "only_candidate": 5,
+              "only_control": 4
+            },
+            "changed_reviews": 156,
+            "ge7": {
+              "both": 2,
+              "neither": 46,
+              "only_candidate": 4,
+              "only_control": 4
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 6,
+              "neither": 58,
+              "only_candidate": 5,
+              "only_control": 7
+            },
+            "changed_reviews": 251,
+            "ge7": {
+              "both": 2,
+              "neither": 44,
+              "only_candidate": 4,
+              "only_control": 6
+            }
+          }
+        },
+        "count": {
+          "AP": 0.025006125375291465,
+          "brier": null,
+          "costs": {
+            "1": {
+              "escape_rate": 0.007424272421302712,
+              "false_hold": 101,
+              "hit": 1,
+              "lead_days_per_alarm": 0.2004676839668616,
+              "median_days_detected": 15.23554398148148,
+              "miss": 75,
+              "miss_rate": 0.9868421052631579,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.00980392156862745,
+              "released": 10102,
+              "review": 102,
+              "stress_escape": 0.11492773708176598,
+              "unobserved_released": 1086,
+              "warning_counts": {
+                "1": 1,
+                "30": 0,
+                "7": 1
+              }
+            },
+            "10": {
+              "escape_rate": 0.006097560975609756,
+              "false_hold": 1000,
+              "hit": 20,
+              "lead_days_per_alarm": 5.156162280701754,
+              "median_days_detected": 16.854809027777776,
+              "miss": 56,
+              "miss_rate": 0.7368421052631579,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.0196078431372549,
+              "released": 9184,
+              "review": 1020,
+              "stress_escape": 0.11095383275261324,
+              "unobserved_released": 963,
+              "warning_counts": {
+                "1": 19,
+                "30": 6,
+                "7": 13
+              }
+            },
+            "5": {
+              "escape_rate": 0.006808335052609861,
+              "false_hold": 500,
+              "hit": 10,
+              "lead_days_per_alarm": 2.321772508528265,
+              "median_days_detected": 14.221875,
+              "miss": 66,
+              "miss_rate": 0.868421052631579,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.0196078431372549,
+              "released": 9694,
+              "review": 510,
+              "stress_escape": 0.11336909428512482,
+              "unobserved_released": 1033,
+              "warning_counts": {
+                "1": 10,
+                "30": 2,
+                "7": 6
+              }
+            }
+          },
+          "review_digest": "27d24fd9f0ac956be800d9f250d0af643884316ebdc4cf19fd2c49c4a38f8853",
+          "vs_count": {
+            "alarms": {
+              "both": 10,
+              "neither": 66,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 6,
+              "neither": 50,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 7,
+              "neither": 60,
+              "only_candidate": 3,
+              "only_control": 6
+            },
+            "changed_reviews": 237,
+            "ge7": {
+              "both": 4,
+              "neither": 46,
+              "only_candidate": 2,
+              "only_control": 4
+            }
+          }
+        },
+        "locations": {
+          "AP": 0.02422782084993492,
+          "brier": null,
+          "costs": {
+            "1": {
+              "escape_rate": 0.007325282122352009,
+              "false_hold": 100,
+              "hit": 2,
+              "lead_days_per_alarm": 0.7627957480506823,
+              "median_days_detected": 28.986238425925926,
+              "miss": 74,
+              "miss_rate": 0.9736842105263158,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.0196078431372549,
+              "released": 10102,
+              "review": 102,
+              "stress_escape": 0.11334389229855474,
+              "unobserved_released": 1071,
+              "warning_counts": {
+                "1": 2,
+                "30": 1,
+                "7": 1
+              }
+            },
+            "10": {
+              "escape_rate": 0.005008710801393728,
+              "false_hold": 990,
+              "hit": 30,
+              "lead_days_per_alarm": 8.906432443957115,
+              "median_days_detected": 20.62070601851852,
+              "miss": 46,
+              "miss_rate": 0.6052631578947368,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.029411764705882353,
+              "released": 9184,
+              "review": 1020,
+              "stress_escape": 0.10474738675958188,
+              "unobserved_released": 916,
+              "warning_counts": {
+                "1": 28,
+                "30": 11,
+                "7": 22
+              }
+            },
+            "5": {
+              "escape_rate": 0.0062925520940788114,
+              "false_hold": 495,
+              "hit": 15,
+              "lead_days_per_alarm": 3.2059003411306044,
+              "median_days_detected": 6.406990740740741,
+              "miss": 61,
+              "miss_rate": 0.8026315789473685,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.029411764705882353,
+              "released": 9694,
+              "review": 510,
+              "stress_escape": 0.10821126469981432,
+              "unobserved_released": 988,
+              "warning_counts": {
+                "1": 13,
+                "30": 3,
+                "7": 7
+              }
+            }
+          },
+          "review_digest": "b251c949d6bed107a189f0f6b40f684bc2c1023857d5b05c45e3b8c86c2ab53b",
+          "vs_count": {
+            "alarms": {
+              "both": 4,
+              "neither": 55,
+              "only_candidate": 11,
+              "only_control": 6
+            },
+            "changed_reviews": 283,
+            "ge7": {
+              "both": 2,
+              "neither": 45,
+              "only_candidate": 5,
+              "only_control": 4
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 8,
+              "neither": 56,
+              "only_candidate": 7,
+              "only_control": 5
+            },
+            "changed_reviews": 347,
+            "ge7": {
+              "both": 4,
+              "neither": 45,
+              "only_candidate": 3,
+              "only_control": 4
+            }
+          }
+        },
+        "null": {
+          "AP": 0.007448059584476675,
+          "brier": null,
+          "costs": {
+            "1": {
+              "escape_rate": 0.007424272421302712,
+              "false_hold": 101,
+              "hit": 1,
+              "lead_days_per_alarm": 0.306036031920078,
+              "median_days_detected": 23.258738425925927,
+              "miss": 75,
+              "miss_rate": 0.9868421052631579,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.00980392156862745,
+              "released": 10102,
+              "review": 102,
+              "stress_escape": 0.11482874678281528,
+              "unobserved_released": 1085,
+              "warning_counts": {
+                "1": 1,
+                "30": 0,
+                "7": 1
+              }
+            },
+            "10": {
+              "escape_rate": 0.007513066202090592,
+              "false_hold": 1013,
+              "hit": 7,
+              "lead_days_per_alarm": 2.0762012670565304,
+              "median_days_detected": 15.23554398148148,
+              "miss": 69,
+              "miss_rate": 0.9078947368421053,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.006862745098039216,
+              "released": 9184,
+              "review": 1020,
+              "stress_escape": 0.11509146341463415,
+              "unobserved_released": 988,
+              "warning_counts": {
+                "1": 7,
+                "30": 2,
+                "7": 6
+              }
+            },
+            "5": {
+              "escape_rate": 0.0075304311945533315,
+              "false_hold": 507,
+              "hit": 3,
+              "lead_days_per_alarm": 1.0778860562865498,
+              "median_days_detected": 23.258738425925927,
+              "miss": 73,
+              "miss_rate": 0.9605263157894737,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.0058823529411764705,
+              "released": 9694,
+              "review": 510,
+              "stress_escape": 0.11501959975242418,
+              "unobserved_released": 1042,
+              "warning_counts": {
+                "1": 3,
+                "30": 1,
+                "7": 3
+              }
+            }
+          },
+          "review_digest": "74b699efed6f6f4a90f345027a2af1687e6ab416cfa193169511e16a1688de84",
+          "vs_count": {
+            "alarms": {
+              "both": 0,
+              "neither": 63,
+              "only_candidate": 3,
+              "only_control": 10
+            },
+            "changed_reviews": 486,
+            "ge7": {
+              "both": 0,
+              "neither": 47,
+              "only_candidate": 3,
+              "only_control": 6
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 0,
+              "neither": 60,
+              "only_candidate": 3,
+              "only_control": 13
+            },
+            "changed_reviews": 477,
+            "ge7": {
+              "both": 0,
+              "neither": 45,
+              "only_candidate": 3,
+              "only_control": 8
+            }
+          }
+        },
+        "persistence": {
+          "AP": 0.014155612901594538,
+          "brier": null,
+          "costs": {
+            "1": {
+              "escape_rate": 0.007523262720253415,
+              "false_hold": 102,
+              "hit": 0,
+              "lead_days_per_alarm": 0.0,
+              "median_days_detected": null,
+              "miss": 76,
+              "miss_rate": 1.0,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.0,
+              "released": 10102,
+              "review": 102,
+              "stress_escape": 0.11502672738071669,
+              "unobserved_released": 1086,
+              "warning_counts": {
+                "1": 0,
+                "30": 0,
+                "7": 0
+              }
+            },
+            "10": {
+              "escape_rate": 0.006533101045296167,
+              "false_hold": 1004,
+              "hit": 16,
+              "lead_days_per_alarm": 4.379211135477583,
+              "median_days_detected": 17.7003125,
+              "miss": 60,
+              "miss_rate": 0.7894736842105263,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.01568627450980392,
+              "released": 9184,
+              "review": 1020,
+              "stress_escape": 0.11520034843205575,
+              "unobserved_released": 998,
+              "warning_counts": {
+                "1": 15,
+                "30": 5,
+                "7": 11
+              }
+            },
+            "5": {
+              "escape_rate": 0.007117804827728492,
+              "false_hold": 503,
+              "hit": 7,
+              "lead_days_per_alarm": 2.197169377436647,
+              "median_days_detected": 15.23554398148148,
+              "miss": 69,
+              "miss_rate": 0.9078947368421053,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.013725490196078431,
+              "released": 9694,
+              "review": 510,
+              "stress_escape": 0.11543222611924903,
+              "unobserved_released": 1050,
+              "warning_counts": {
+                "1": 7,
+                "30": 3,
+                "7": 5
+              }
+            }
+          },
+          "review_digest": "fd3babb48aecea721989f9485e06067147ab091e7f34a2f0a59301555dbd1e77",
+          "vs_count": {
+            "alarms": {
+              "both": 5,
+              "neither": 64,
+              "only_candidate": 2,
+              "only_control": 5
+            },
+            "changed_reviews": 224,
+            "ge7": {
+              "both": 3,
+              "neither": 48,
+              "only_candidate": 2,
+              "only_control": 3
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 4,
+              "neither": 60,
+              "only_candidate": 3,
+              "only_control": 9
+            },
+            "changed_reviews": 274,
+            "ge7": {
+              "both": 2,
+              "neither": 45,
+              "only_candidate": 3,
+              "only_control": 6
+            }
+          }
+        },
+        "recent": {
+          "AP": 0.02373196258739905,
+          "brier": null,
+          "costs": {
+            "1": {
+              "escape_rate": 0.007424272421302712,
+              "false_hold": 101,
+              "hit": 1,
+              "lead_days_per_alarm": 0.2004676839668616,
+              "median_days_detected": 15.23554398148148,
+              "miss": 75,
+              "miss_rate": 0.9868421052631579,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.00980392156862745,
+              "released": 10102,
+              "review": 102,
+              "stress_escape": 0.11502672738071669,
+              "unobserved_released": 1087,
+              "warning_counts": {
+                "1": 1,
+                "30": 0,
+                "7": 1
+              }
+            },
+            "10": {
+              "escape_rate": 0.0055531358885017425,
+              "false_hold": 995,
+              "hit": 25,
+              "lead_days_per_alarm": 6.6711302997076025,
+              "median_days_detected": 19.843900462962964,
+              "miss": 51,
+              "miss_rate": 0.6710526315789473,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.024509803921568627,
+              "released": 9184,
+              "review": 1020,
+              "stress_escape": 0.1171602787456446,
+              "unobserved_released": 1025,
+              "warning_counts": {
+                "1": 24,
+                "30": 8,
+                "7": 17
+              }
+            },
+            "5": {
+              "escape_rate": 0.006498865277491232,
+              "false_hold": 497,
+              "hit": 13,
+              "lead_days_per_alarm": 2.7124124329922026,
+              "median_days_detected": 15.23554398148148,
+              "miss": 63,
+              "miss_rate": 0.8289473684210527,
+              "n": 10204,
+              "positive": 76,
+              "precision": 0.025490196078431372,
+              "released": 9694,
+              "review": 510,
+              "stress_escape": 0.1152259129358366,
+              "unobserved_released": 1054,
+              "warning_counts": {
+                "1": 12,
+                "30": 2,
+                "7": 8
+              }
+            }
+          },
+          "review_digest": "dc6186acf8770a3a6e3211803145250101b6cfaf572dd3fe59c4f9dca3c7ee9a",
+          "vs_count": {
+            "alarms": {
+              "both": 7,
+              "neither": 60,
+              "only_candidate": 6,
+              "only_control": 3
+            },
+            "changed_reviews": 237,
+            "ge7": {
+              "both": 4,
+              "neither": 46,
+              "only_candidate": 4,
+              "only_control": 2
+            }
+          },
+          "vs_recent": {
+            "alarms": {
+              "both": 13,
+              "neither": 63,
+              "only_candidate": 0,
+              "only_control": 0
+            },
+            "changed_reviews": 0,
+            "ge7": {
+              "both": 8,
+              "neither": 48,
+              "only_candidate": 0,
+              "only_control": 0
+            }
+          }
+        }
+      },
+      "n": 10204,
+      "no_tail_negative": 1094,
+      "opportunity": {
+        "alarms_no_slots": 0,
+        "max_hit": 76,
+        "max_week": 56,
+        "random_hit": 3.774277257322461,
+        "random_week": 2.772343865326792
+      },
+      "parts": {
+        "groups": 43,
+        "largest": 2042,
+        "max_alarms": 28,
+        "with_alarm": 16
+      },
+      "positive": 76,
+      "proxy": {
+        "groups": 1735,
+        "largest": 462,
+        "max_alarms": 8,
+        "with_alarm": 50
+      }
+    }
+  },
+  "prior": 48,
+  "prior_parts_overlap": 41,
+  "public": true,
+  "rankable": false,
+  "row_pin": "15a6e9e2f543e22d8fecca76ed164e97f5dabe7cdb2e8642c47158fcd063b579",
+  "serial_overlap": 0,
+  "stamp": "f050dc5bd351056f1404e62e296c171ad0dced350e0f7bb0eeafabb8d4f19f32"
+}

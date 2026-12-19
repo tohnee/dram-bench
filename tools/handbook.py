@@ -22,7 +22,7 @@ GUIDE = Path("docs/handbook.zh.md")
 CSV = Path("docs/handbook-sources.csv")
 STATS = Path("docs/handbook-evidence.json")
 WEB = Path("web/handbook.html")
-PDF = Path("docs/DRAM-Bench-Handbook-v0.17.zh.pdf")
+PDF = Path("docs/DRAM-Bench-Handbook-v0.18.zh.pdf")
 REFS = Path("data/v7/catalog.csv")
 BASE = "68a19b6adae06ac79bc9004c8e12af32bad665f6"
 EXAMPLES = {
@@ -212,12 +212,18 @@ def inventory():
         raise ValueError("duplicate v17 source")
     for update in updates:
         tab[update["id"]].update(update)
+    with Path("data/v18/review.csv").open(encoding="utf-8-sig") as fh:
+        updates = list(csv.DictReader(fh))
+    if len({r["id"] for r in updates}) != len(updates):
+        raise ValueError("duplicate v18 source")
+    for update in updates:
+        tab[update["id"]].update(update)
     return rows
 
 
 def ledger():
     out = io.StringIO()
-    fields = "id name type mode unit version execution boundary evidence page v06 v07 result url priority area mode09 value limit_or_next evidence09 mode10 value10 limit10 evidence10 mode11 value11 limit11 evidence11 mode12 value12 limit12 evidence12 mode13 value13 limit13 evidence13 mode14 value14 limit14 evidence14 mode15 value15 limit15 evidence15 role16 group16 note16 evidence16 update17 evidence17"
+    fields = "id name type mode unit version execution boundary evidence page v06 v07 result url priority area mode09 value limit_or_next evidence09 mode10 value10 limit10 evidence10 mode11 value11 limit11 evidence11 mode12 value12 limit12 evidence12 mode13 value13 limit13 evidence13 mode14 value14 limit14 evidence14 mode15 value15 limit15 evidence15 role16 group16 note16 evidence16 update17 evidence17 update18 evidence18"
     w = csv.DictWriter(out, fields.split(), lineterminator="\n")
     w.writeheader()
     w.writerows(inventory())
@@ -319,6 +325,7 @@ def snapshot():
     r = load("v8/resample")["replay"].values()
     return {
         "baseline": BASE,
+        "v18": load("v18/summary"),
         "v17": load("v17/summary"),
         "v16": load("v16/summary"),
         "v15": {
@@ -431,7 +438,7 @@ def check():
         if path.read_text(encoding="utf-8") != expected:
             raise ValueError(f"stale {path}")
     for r in inventory():
-        for field in ("evidence", "result", "evidence09", "evidence10", "evidence11", "evidence12", "evidence13", "evidence14", "evidence15", "evidence16", "evidence17"):
+        for field in ("evidence", "result", "evidence09", "evidence10", "evidence11", "evidence12", "evidence13", "evidence14", "evidence15", "evidence16", "evidence17", "evidence18"):
             value = r.get(field)
             if value and not Path(value).exists():
                 raise ValueError(value)
@@ -439,7 +446,7 @@ def check():
     for label, count in current["by_use"].items():
         if f"| {label} | {count} |" not in text:
             raise ValueError("review counts in source table: " + label)
-    if len(text.split("<!-- page -->")) != 92:
+    if len(text.split("<!-- page -->")) != 100:
         raise ValueError("review pagination and contents")
 
     anchors = re.findall(r'<a id="(s\d+)"></a>', text)
@@ -481,6 +488,7 @@ def fingerprint():
         Path("results/v15/manifest.json"),
         Path("results/v16/manifest.json"),
         Path("results/v17/manifest.json"),
+        Path("results/v18/manifest.json"),
     ]:
         h.update(path.read_bytes())
     return h.hexdigest()

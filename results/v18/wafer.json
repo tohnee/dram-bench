@@ -1,0 +1,46 @@
+{
+  "answer_pin": "df846b543488ba19cc36be002e55f3703a0ab91e3edcb93339cb65bb9f62bf6e",
+  "control_1_in_5": 1578,
+  "dev": 6312,
+  "gated": "manual",
+  "local": {
+    "copy_positions": {
+      "adds_component": 25490,
+      "binary_pair_correct": 30578,
+      "both_answered": 30578,
+      "consistent": 2668,
+      "defect": 30369,
+      "escape": 0,
+      "exact_all": 0.011675060501013801,
+      "macro_pair": 0.0423830704337952,
+      "miss_rate": 0.0,
+      "n": 30578,
+      "omits_component": 30208,
+      "paired_exact": 357,
+      "release": 209,
+      "risk_released": 0.0
+    },
+    "semantic": {
+      "adds_component": 8653,
+      "binary_pair_correct": 30578,
+      "both_answered": 30578,
+      "consistent": 30578,
+      "defect": 30369,
+      "escape": 0,
+      "exact_all": 0.08064621623389365,
+      "macro_pair": 0.20532710517197472,
+      "miss_rate": 0.0,
+      "n": 30578,
+      "omits_component": 28075,
+      "paired_exact": 2466,
+      "release": 209,
+      "risk_released": 0.0
+    }
+  },
+  "official_questions_run": 0,
+  "official_score": null,
+  "proxy": "public MixedWM38 source maps, local permutation diagnostic, mixed real/synthetic",
+  "rankable": false,
+  "revision": "b7c426a548caa976c89b9c7627473235c278a1e6",
+  "test": 30578
+}
