@@ -1,0 +1,2736 @@
+{
+  "excluded": {
+    "HBM4_32Gb_16Hi/HBM4_16000Mbps": [
+      "nCCDR",
+      "nCWL",
+      "nRTW"
+    ],
+    "HBM4_32Gb_4Hi/HBM4_16000Mbps": [
+      "nCWL",
+      "nRTW"
+    ],
+    "HBM4_32Gb_8Hi/HBM4_16000Mbps": [
+      "nCCDR",
+      "nCWL",
+      "nRTW"
+    ]
+  },
+  "reference": {
+    "page_anchor_counts": {
+      "23": 2,
+      "396": 3,
+      "398": 3,
+      "426": 2,
+      "427": 10,
+      "428": 11
+    },
+    "ramulator2_archive_sha256": "13085ead38025b0045572d9dca05ea4168f1edfb175d2438f294691f82fc33b1",
+    "sha256": "e0d4974c15bfdc4f3b6be3e7fdbe6f1309576d2d954e205e7e550030dca14bcb",
+    "source": "v11/X08"
+  },
+  "rows": [
+    {
+      "case": "WR_RDA_same_bank",
+      "edge": 356,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "WR_RDA_same_group",
+      "edge": 326,
+      "field": "nWTRM",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "WR_RDA_other_group",
+      "edge": 308,
+      "field": "nWTRS",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "WR_RD_same_bank",
+      "edge": 326,
+      "field": "nWTRL",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "fifth_ACT",
+      "edge": 32,
+      "field": "nFAW",
+      "mutations": [
+        "011",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "fifth_ACT_other_rank",
+      "edge": 26,
+      "field": null,
+      "mutations": [],
+      "profile": "DDR5_16Gb_x8/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RDA_ACT",
+      "edge": 313,
+      "field": "nRTP",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "RDA_REFab",
+      "edge": 314,
+      "field": "nRTP",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "WRA_ACT",
+      "edge": 413,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "WRA_REFab",
+      "edge": 414,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "early_RDA_ACT",
+      "edge": 116,
+      "field": "nRTP",
+      "mutations": [
+        "011",
+        "011"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "RD_RD_other_rank",
+      "edge": 266,
+      "field": "nCS",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "WR_RD_other_rank",
+      "edge": 264,
+      "field": "nCS",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "at_40ns": "011",
+      "case": "PREab_1_open",
+      "edge": 342,
+      "field": "nRPab",
+      "mutations": [],
+      "profile": "DDR5_16Gb_x8/DDR5_4800B/on",
+      "ready": "000",
+      "scope": "conditional_prac_candidate"
+    },
+    {
+      "at_40ns": "011",
+      "case": "PREab_8_open",
+      "edge": 2134,
+      "field": "nRPab",
+      "mutations": [],
+      "profile": "DDR5_16Gb_x8/DDR5_4800B/on",
+      "ready": "000",
+      "scope": "conditional_prac_candidate"
+    },
+    {
+      "at_40ns": "011",
+      "case": "PREab_9_open",
+      "edge": 2399,
+      "field": "nRPab",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_4800B/on",
+      "ready": "011",
+      "scope": "conditional_prac_candidate"
+    },
+    {
+      "at_40ns": "011",
+      "case": "PREab_16_open",
+      "edge": 4191,
+      "field": "nRPab",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_4800B/on",
+      "ready": "011",
+      "scope": "conditional_prac_candidate"
+    },
+    {
+      "case": "PREpb_1_open",
+      "edge": 342,
+      "field": "nRP",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_4800B/on",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMab_to_ACT",
+      "edge": 838,
+      "field": "nRFM",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_4800B/on",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMsb_to_ACT",
+      "edge": 718,
+      "field": "nRFMsb",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_4800B/on",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "WR_RDA_same_bank",
+      "edge": 371,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "WR_RDA_same_group",
+      "edge": 336,
+      "field": "nWTRM",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "WR_RDA_other_group",
+      "edge": 315,
+      "field": "nWTRS",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "WR_RD_same_bank",
+      "edge": 336,
+      "field": "nWTRL",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "fifth_ACT",
+      "edge": 32,
+      "field": "nFAW",
+      "mutations": [
+        "011",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "fifth_ACT_other_rank",
+      "edge": 26,
+      "field": null,
+      "mutations": [],
+      "profile": "DDR5_16Gb_x8/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RDA_ACT",
+      "edge": 322,
+      "field": "nRTP",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "RDA_REFab",
+      "edge": 323,
+      "field": "nRTP",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "WRA_ACT",
+      "edge": 437,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "WRA_REFab",
+      "edge": 438,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "early_RDA_ACT",
+      "edge": 135,
+      "field": "nRTP",
+      "mutations": [
+        "011",
+        "011"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "RD_RD_other_rank",
+      "edge": 266,
+      "field": "nCS",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "WR_RD_other_rank",
+      "edge": 264,
+      "field": "nCS",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "at_40ns": "011",
+      "case": "PREab_1_open",
+      "edge": 356,
+      "field": "nRPab",
+      "mutations": [],
+      "profile": "DDR5_16Gb_x8/DDR5_5600B/on",
+      "ready": "000",
+      "scope": "conditional_prac_candidate"
+    },
+    {
+      "at_40ns": "011",
+      "case": "PREab_8_open",
+      "edge": 2148,
+      "field": "nRPab",
+      "mutations": [],
+      "profile": "DDR5_16Gb_x8/DDR5_5600B/on",
+      "ready": "000",
+      "scope": "conditional_prac_candidate"
+    },
+    {
+      "at_40ns": "011",
+      "case": "PREab_9_open",
+      "edge": 2415,
+      "field": "nRPab",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_5600B/on",
+      "ready": "011",
+      "scope": "conditional_prac_candidate"
+    },
+    {
+      "at_40ns": "011",
+      "case": "PREab_16_open",
+      "edge": 4207,
+      "field": "nRPab",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_5600B/on",
+      "ready": "011",
+      "scope": "conditional_prac_candidate"
+    },
+    {
+      "case": "PREpb_1_open",
+      "edge": 356,
+      "field": "nRP",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_5600B/on",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMab_to_ACT",
+      "edge": 977,
+      "field": "nRFM",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_5600B/on",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMsb_to_ACT",
+      "edge": 837,
+      "field": "nRFMsb",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x8/DDR5_5600B/on",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "WR_RDA_same_bank",
+      "edge": 356,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "WR_RDA_same_group",
+      "edge": 326,
+      "field": "nWTRM",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "WR_RDA_other_group",
+      "edge": 308,
+      "field": "nWTRS",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "WR_RD_same_bank",
+      "edge": 326,
+      "field": "nWTRL",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "fifth_ACT",
+      "edge": 40,
+      "field": "nFAW",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "fifth_ACT_other_rank",
+      "edge": 26,
+      "field": null,
+      "mutations": [],
+      "profile": "DDR5_16Gb_x16/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RDA_ACT",
+      "edge": 313,
+      "field": "nRTP",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "RDA_REFab",
+      "edge": 314,
+      "field": "nRTP",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "WRA_ACT",
+      "edge": 413,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "WRA_REFab",
+      "edge": 414,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "early_RDA_ACT",
+      "edge": 116,
+      "field": "nRTP",
+      "mutations": [
+        "011",
+        "011"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "RD_RD_other_rank",
+      "edge": 266,
+      "field": "nCS",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "WR_RD_other_rank",
+      "edge": 264,
+      "field": "nCS",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_4800B/off",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "at_40ns": "011",
+      "case": "PREab_1_open",
+      "edge": 342,
+      "field": "nRPab",
+      "mutations": [],
+      "profile": "DDR5_16Gb_x16/DDR5_4800B/on",
+      "ready": "000",
+      "scope": "conditional_prac_candidate"
+    },
+    {
+      "at_40ns": "011",
+      "case": "PREab_8_open",
+      "edge": 2134,
+      "field": "nRPab",
+      "mutations": [],
+      "profile": "DDR5_16Gb_x16/DDR5_4800B/on",
+      "ready": "000",
+      "scope": "conditional_prac_candidate"
+    },
+    {
+      "at_40ns": "011",
+      "case": "PREab_9_open",
+      "edge": 2399,
+      "field": "nRPab",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_4800B/on",
+      "ready": "011",
+      "scope": "conditional_prac_candidate"
+    },
+    {
+      "at_40ns": "011",
+      "case": "PREab_16_open",
+      "edge": 4191,
+      "field": "nRPab",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_4800B/on",
+      "ready": "011",
+      "scope": "conditional_prac_candidate"
+    },
+    {
+      "case": "PREpb_1_open",
+      "edge": 342,
+      "field": "nRP",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_4800B/on",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMab_to_ACT",
+      "edge": 838,
+      "field": "nRFM",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_4800B/on",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMsb_to_ACT",
+      "edge": 718,
+      "field": "nRFMsb",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_4800B/on",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "WR_RDA_same_bank",
+      "edge": 371,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "WR_RDA_same_group",
+      "edge": 336,
+      "field": "nWTRM",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "WR_RDA_other_group",
+      "edge": 315,
+      "field": "nWTRS",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "WR_RD_same_bank",
+      "edge": 336,
+      "field": "nWTRL",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "fifth_ACT",
+      "edge": 40,
+      "field": "nFAW",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "fifth_ACT_other_rank",
+      "edge": 26,
+      "field": null,
+      "mutations": [],
+      "profile": "DDR5_16Gb_x16/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RDA_ACT",
+      "edge": 322,
+      "field": "nRTP",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "RDA_REFab",
+      "edge": 323,
+      "field": "nRTP",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "WRA_ACT",
+      "edge": 437,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "WRA_REFab",
+      "edge": 438,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "early_RDA_ACT",
+      "edge": 135,
+      "field": "nRTP",
+      "mutations": [
+        "011",
+        "011"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "vendor_minima_and_interface"
+    },
+    {
+      "case": "RD_RD_other_rank",
+      "edge": 266,
+      "field": "nCS",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "WR_RD_other_rank",
+      "edge": 264,
+      "field": "nCS",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_5600B/off",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "at_40ns": "011",
+      "case": "PREab_1_open",
+      "edge": 356,
+      "field": "nRPab",
+      "mutations": [],
+      "profile": "DDR5_16Gb_x16/DDR5_5600B/on",
+      "ready": "000",
+      "scope": "conditional_prac_candidate"
+    },
+    {
+      "at_40ns": "011",
+      "case": "PREab_8_open",
+      "edge": 2148,
+      "field": "nRPab",
+      "mutations": [],
+      "profile": "DDR5_16Gb_x16/DDR5_5600B/on",
+      "ready": "000",
+      "scope": "conditional_prac_candidate"
+    },
+    {
+      "at_40ns": "011",
+      "case": "PREab_9_open",
+      "edge": 2415,
+      "field": "nRPab",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_5600B/on",
+      "ready": "011",
+      "scope": "conditional_prac_candidate"
+    },
+    {
+      "at_40ns": "011",
+      "case": "PREab_16_open",
+      "edge": 4207,
+      "field": "nRPab",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_5600B/on",
+      "ready": "011",
+      "scope": "conditional_prac_candidate"
+    },
+    {
+      "case": "PREpb_1_open",
+      "edge": 356,
+      "field": "nRP",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_5600B/on",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMab_to_ACT",
+      "edge": 977,
+      "field": "nRFM",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_5600B/on",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMsb_to_ACT",
+      "edge": 837,
+      "field": "nRFMsb",
+      "mutations": [
+        "111",
+        "001"
+      ],
+      "profile": "DDR5_16Gb_x16/DDR5_5600B/on",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFab_ACT",
+      "edge": 830,
+      "field": "nRFC",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFab_other_PC",
+      "edge": 1,
+      "field": null,
+      "mutations": [],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "111",
+      "scope": "same_tick_row_bus_candidate"
+    },
+    {
+      "case": "REFpb_ACT_same",
+      "edge": 638,
+      "field": "nRFCpb",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_RFMpb_same",
+      "edge": 640,
+      "field": "nRFCpb",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_ACT_group",
+      "edge": 24,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_RFMpb_group",
+      "edge": 26,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_ACT_index",
+      "edge": 24,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_RFMpb_index",
+      "edge": 26,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMab_ACT",
+      "edge": 830,
+      "field": "nRFMab",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMab_other_PC",
+      "edge": 1,
+      "field": null,
+      "mutations": [],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "111",
+      "scope": "same_tick_row_bus_candidate"
+    },
+    {
+      "case": "RFMpb_ACT_same",
+      "edge": 638,
+      "field": "nRFMpb",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_RFMpb_same",
+      "edge": 640,
+      "field": "nRFMpb",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_ACT_group",
+      "edge": 24,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_RFMpb_group",
+      "edge": 26,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_ACT_index",
+      "edge": 24,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_RFMpb_index",
+      "edge": 26,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "ACT_RD",
+      "edge": 63,
+      "field": "nRCDRD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_PREpb",
+      "edge": 275,
+      "field": "nRTP",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RDA_REFpb",
+      "edge": 327,
+      "field": "nRTP",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "ACT_WR",
+      "edge": 31,
+      "field": "nRCDWR",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "WR_PREpb",
+      "edge": 347,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "WRA_REFpb",
+      "edge": 399,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_RD_group",
+      "edge": 264,
+      "field": "nCCDL",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_RD_different_group",
+      "edge": 260,
+      "field": "nCCDS",
+      "mutations": [
+        "011",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_RD_PC",
+      "edge": 258,
+      "field": null,
+      "mutations": [],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "four_ACT_REFpb",
+      "edge": 50,
+      "field": "nFAW",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFab_ACT",
+      "edge": 1118,
+      "field": "nRFC",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFab_other_PC",
+      "edge": 1,
+      "field": null,
+      "mutations": [],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "111",
+      "scope": "same_tick_row_bus_candidate"
+    },
+    {
+      "case": "REFpb_ACT_same",
+      "edge": 638,
+      "field": "nRFCpb",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_RFMpb_same",
+      "edge": 640,
+      "field": "nRFCpb",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_ACT_group",
+      "edge": 24,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_RFMpb_group",
+      "edge": 26,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_ACT_index",
+      "edge": 24,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_RFMpb_index",
+      "edge": 26,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_ACT_SID",
+      "edge": 24,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_RFMpb_SID",
+      "edge": 26,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMab_ACT",
+      "edge": 1118,
+      "field": "nRFMab",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMab_other_PC",
+      "edge": 1,
+      "field": null,
+      "mutations": [],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "111",
+      "scope": "same_tick_row_bus_candidate"
+    },
+    {
+      "case": "RFMpb_ACT_same",
+      "edge": 638,
+      "field": "nRFMpb",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_RFMpb_same",
+      "edge": 640,
+      "field": "nRFMpb",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_ACT_group",
+      "edge": 24,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_RFMpb_group",
+      "edge": 26,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_ACT_index",
+      "edge": 24,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_RFMpb_index",
+      "edge": 26,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_ACT_SID",
+      "edge": 24,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_RFMpb_SID",
+      "edge": 26,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "ACT_RD",
+      "edge": 63,
+      "field": "nRCDRD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_PREpb",
+      "edge": 275,
+      "field": "nRTP",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RDA_REFpb",
+      "edge": 327,
+      "field": "nRTP",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "ACT_WR",
+      "edge": 31,
+      "field": "nRCDWR",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "WR_PREpb",
+      "edge": 347,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "WRA_REFpb",
+      "edge": 399,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_RD_group",
+      "edge": 264,
+      "field": "nCCDL",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_RD_different_group",
+      "edge": 260,
+      "field": "nCCDS",
+      "mutations": [
+        "011",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_RD_SID",
+      "edge": 262,
+      "field": "nCCDR",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_RD_PC",
+      "edge": 258,
+      "field": null,
+      "mutations": [],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "four_ACT_REFpb",
+      "edge": 50,
+      "field": "nFAW",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFab_ACT",
+      "edge": 1598,
+      "field": "nRFC",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFab_other_PC",
+      "edge": 1,
+      "field": null,
+      "mutations": [],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "111",
+      "scope": "same_tick_row_bus_candidate"
+    },
+    {
+      "case": "REFpb_ACT_same",
+      "edge": 1118,
+      "field": "nRFCpb",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_RFMpb_same",
+      "edge": 1120,
+      "field": "nRFCpb",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_ACT_group",
+      "edge": 30,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_RFMpb_group",
+      "edge": 32,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_ACT_index",
+      "edge": 30,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_RFMpb_index",
+      "edge": 32,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMab_ACT",
+      "edge": 1598,
+      "field": "nRFMab",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMab_other_PC",
+      "edge": 1,
+      "field": null,
+      "mutations": [],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "111",
+      "scope": "same_tick_row_bus_candidate"
+    },
+    {
+      "case": "RFMpb_ACT_same",
+      "edge": 1118,
+      "field": "nRFMpb",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_RFMpb_same",
+      "edge": 1120,
+      "field": "nRFMpb",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_ACT_group",
+      "edge": 30,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_RFMpb_group",
+      "edge": 32,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_ACT_index",
+      "edge": 30,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_RFMpb_index",
+      "edge": 32,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "ACT_RD",
+      "edge": 79,
+      "field": "nRCDRD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_PREpb",
+      "edge": 281,
+      "field": "nRTP",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RDA_REFpb",
+      "edge": 347,
+      "field": "nRTP",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "ACT_WR",
+      "edge": 39,
+      "field": "nRCDWR",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "WR_PREpb",
+      "edge": 365,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "WRA_REFpb",
+      "edge": 431,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_RD_group",
+      "edge": 266,
+      "field": "nCCDL",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_RD_different_group",
+      "edge": 260,
+      "field": "nCCDS",
+      "mutations": [
+        "011",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_RD_PC",
+      "edge": 258,
+      "field": null,
+      "mutations": [],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "four_ACT_REFpb",
+      "edge": 62,
+      "field": "nFAW",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFab_ACT",
+      "edge": 1798,
+      "field": "nRFC",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFab_other_PC",
+      "edge": 1,
+      "field": null,
+      "mutations": [],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "111",
+      "scope": "same_tick_row_bus_candidate"
+    },
+    {
+      "case": "REFpb_ACT_same",
+      "edge": 1118,
+      "field": "nRFCpb",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_RFMpb_same",
+      "edge": 1120,
+      "field": "nRFCpb",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_ACT_group",
+      "edge": 30,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_RFMpb_group",
+      "edge": 32,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_ACT_index",
+      "edge": 30,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_RFMpb_index",
+      "edge": 32,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_ACT_SID",
+      "edge": 30,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_RFMpb_SID",
+      "edge": 32,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMab_ACT",
+      "edge": 1798,
+      "field": "nRFMab",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMab_other_PC",
+      "edge": 1,
+      "field": null,
+      "mutations": [],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "111",
+      "scope": "same_tick_row_bus_candidate"
+    },
+    {
+      "case": "RFMpb_ACT_same",
+      "edge": 1118,
+      "field": "nRFMpb",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_RFMpb_same",
+      "edge": 1120,
+      "field": "nRFMpb",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_ACT_group",
+      "edge": 30,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_RFMpb_group",
+      "edge": 32,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_ACT_index",
+      "edge": 30,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_RFMpb_index",
+      "edge": 32,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_ACT_SID",
+      "edge": 30,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_RFMpb_SID",
+      "edge": 32,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "ACT_RD",
+      "edge": 79,
+      "field": "nRCDRD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_PREpb",
+      "edge": 281,
+      "field": "nRTP",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RDA_REFpb",
+      "edge": 347,
+      "field": "nRTP",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "ACT_WR",
+      "edge": 39,
+      "field": "nRCDWR",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "WR_PREpb",
+      "edge": 365,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "WRA_REFpb",
+      "edge": 431,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_RD_group",
+      "edge": 266,
+      "field": "nCCDL",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_RD_different_group",
+      "edge": 260,
+      "field": "nCCDS",
+      "mutations": [
+        "011",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_RD_SID",
+      "edge": 264,
+      "field": "nCCDR",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_RD_PC",
+      "edge": 258,
+      "field": null,
+      "mutations": [],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "four_ACT_REFpb",
+      "edge": 62,
+      "field": "nFAW",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFab_ACT",
+      "edge": 2118,
+      "field": "nRFC",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFab_other_PC",
+      "edge": 1,
+      "field": null,
+      "mutations": [],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "111",
+      "scope": "same_tick_row_bus_candidate"
+    },
+    {
+      "case": "REFpb_ACT_same",
+      "edge": 1118,
+      "field": "nRFCpb",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_RFMpb_same",
+      "edge": 1120,
+      "field": "nRFCpb",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_ACT_group",
+      "edge": 30,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_RFMpb_group",
+      "edge": 32,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_ACT_index",
+      "edge": 30,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_RFMpb_index",
+      "edge": 32,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_ACT_SID",
+      "edge": 30,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "REFpb_RFMpb_SID",
+      "edge": 32,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMab_ACT",
+      "edge": 2118,
+      "field": "nRFMab",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMab_other_PC",
+      "edge": 1,
+      "field": null,
+      "mutations": [],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "111",
+      "scope": "same_tick_row_bus_candidate"
+    },
+    {
+      "case": "RFMpb_ACT_same",
+      "edge": 1118,
+      "field": "nRFMpb",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_RFMpb_same",
+      "edge": 1120,
+      "field": "nRFMpb",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_ACT_group",
+      "edge": 30,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_RFMpb_group",
+      "edge": 32,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_ACT_index",
+      "edge": 30,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_RFMpb_index",
+      "edge": 32,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_ACT_SID",
+      "edge": 30,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RFMpb_RFMpb_SID",
+      "edge": 32,
+      "field": "nRREFD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "ACT_RD",
+      "edge": 79,
+      "field": "nRCDRD",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_PREpb",
+      "edge": 281,
+      "field": "nRTP",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RDA_REFpb",
+      "edge": 347,
+      "field": "nRTP",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "ACT_WR",
+      "edge": 39,
+      "field": "nRCDWR",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "WR_PREpb",
+      "edge": 365,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "WRA_REFpb",
+      "edge": 431,
+      "field": "nWR",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_RD_group",
+      "edge": 266,
+      "field": "nCCDL",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_RD_different_group",
+      "edge": 260,
+      "field": "nCCDS",
+      "mutations": [
+        "011",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_RD_SID",
+      "edge": 264,
+      "field": "nCCDR",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "RD_RD_PC",
+      "edge": 258,
+      "field": null,
+      "mutations": [],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    },
+    {
+      "case": "four_ACT_REFpb",
+      "edge": 62,
+      "field": "nFAW",
+      "mutations": [
+        "111",
+        "000"
+      ],
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "ready": "011",
+      "scope": "open_model"
+    }
+  ],
+  "summary": {
+    "counts": {
+      "early_accept": 10,
+      "histories": 225,
+      "late_block": 16,
+      "mutation_changed": 381,
+      "mutation_unchanged": 15,
+      "probes": 675
+    },
+    "detected": 207,
+    "distinct_mutations": 214,
+    "scopes": {
+      "conditional_prac_candidate": {
+        "conflicts": 8,
+        "histories": 16,
+        "matched": 8
+      },
+      "open_model": {
+        "histories": 159,
+        "matched": 159
+      },
+      "same_tick_row_bus_candidate": {
+        "conflicts": 10,
+        "histories": 10
+      },
+      "vendor_minima_and_interface": {
+        "histories": 40,
+        "matched": 40
+      }
+    },
+    "undetected": [
+      [
+        "DDR5_16Gb_x8/DDR5_4800B/off",
+        "nFAW",
+        -1
+      ],
+      [
+        "DDR5_16Gb_x8/DDR5_5600B/off",
+        "nFAW",
+        -1
+      ],
+      [
+        "HBM3_16Gb_4hi/HBM3_6400Mbps",
+        "nCCDS",
+        -1
+      ],
+      [
+        "HBM3_16Gb_8hi/HBM3_6400Mbps",
+        "nCCDS",
+        -1
+      ],
+      [
+        "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+        "nCCDS",
+        -1
+      ],
+      [
+        "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+        "nCCDS",
+        -1
+      ],
+      [
+        "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+        "nCCDS",
+        -1
+      ]
+    ]
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "arms": {
+    "confounded": {
+      "all_wrong": 80,
+      "constant_or_aliased": 192,
+      "correct": {
+        "gpt-6.2-astra": 112,
+        "gpt-6.2-sol": 112,
+        "gpt-6.3-astra": 112
+      },
+      "disagree": 0,
+      "highest_rate": 22,
+      "invalid": {
+        "gpt-6.2-astra": 0,
+        "gpt-6.2-sol": 0,
+        "gpt-6.3-astra": 0
+      },
+      "n": 192
+    },
+    "crossed": {
+      "all_wrong": 18,
+      "constant_or_aliased": 0,
+      "correct": {
+        "gpt-6.2-astra": 171,
+        "gpt-6.2-sol": 171,
+        "gpt-6.3-astra": 173
+      },
+      "disagree": 4,
+      "highest_rate": 65,
+      "invalid": {
+        "gpt-6.2-astra": 0,
+        "gpt-6.2-sol": 0,
+        "gpt-6.3-astra": 0
+      },
+      "n": 192
+    },
+    "missing": {
+      "all_wrong": 66,
+      "constant_or_aliased": 62,
+      "correct": {
+        "gpt-6.2-astra": 122,
+        "gpt-6.2-sol": 122,
+        "gpt-6.3-astra": 122
+      },
+      "disagree": 8,
+      "highest_rate": 39,
+      "invalid": {
+        "gpt-6.2-astra": 0,
+        "gpt-6.2-sol": 0,
+        "gpt-6.3-astra": 0
+      },
+      "n": 192
+    },
+    "renamed": {
+      "all_wrong": 66,
+      "constant_or_aliased": 62,
+      "correct": {
+        "gpt-6.2-astra": 122,
+        "gpt-6.2-sol": 122,
+        "gpt-6.3-astra": 122
+      },
+      "disagree": 8,
+      "highest_rate": 39,
+      "invalid": {
+        "gpt-6.2-astra": 0,
+        "gpt-6.2-sol": 0,
+        "gpt-6.3-astra": 0
+      },
+      "n": 192
+    }
+  },
+  "fault_counts": [
+    59,
+    67,
+    66
+  ],
+  "pairs": [
+    {
+      "a": "gpt-6.3-astra",
+      "arm": "crossed",
+      "b": "gpt-6.2-astra",
+      "holm": 1,
+      "l": 1,
+      "p": 0.625,
+      "w": 3
+    },
+    {
+      "a": "gpt-6.3-astra",
+      "arm": "crossed",
+      "b": "gpt-6.2-sol",
+      "holm": 1,
+      "l": 1,
+      "p": 0.625,
+      "w": 3
+    },
+    {
+      "a": "gpt-6.2-astra",
+      "arm": "crossed",
+      "b": "gpt-6.2-sol",
+      "holm": 1,
+      "l": 0,
+      "p": 1,
+      "w": 0
+    },
+    {
+      "a": "gpt-6.3-astra",
+      "arm": "missing",
+      "b": "gpt-6.2-astra",
+      "holm": 1,
+      "l": 4,
+      "p": 1,
+      "w": 4
+    },
+    {
+      "a": "gpt-6.3-astra",
+      "arm": "missing",
+      "b": "gpt-6.2-sol",
+      "holm": 1,
+      "l": 4,
+      "p": 1,
+      "w": 4
+    },
+    {
+      "a": "gpt-6.2-astra",
+      "arm": "missing",
+      "b": "gpt-6.2-sol",
+      "holm": 1,
+      "l": 0,
+      "p": 1,
+      "w": 0
+    },
+    {
+      "a": "gpt-6.3-astra",
+      "arm": "confounded",
+      "b": "gpt-6.2-astra",
+      "holm": 1,
+      "l": 0,
+      "p": 1,
+      "w": 0
+    },
+    {
+      "a": "gpt-6.3-astra",
+      "arm": "confounded",
+      "b": "gpt-6.2-sol",
+      "holm": 1,
+      "l": 0,
+      "p": 1,
+      "w": 0
+    },
+    {
+      "a": "gpt-6.2-astra",
+      "arm": "confounded",
+      "b": "gpt-6.2-sol",
+      "holm": 1,
+      "l": 0,
+      "p": 1,
+      "w": 0
+    }
+  ],
+  "plan": "9b0996419a504addfe4f04d287fba09464e829e0cbcc6f2dc99b21910f94f73a",
+  "post_hoc": true,
+  "rankable": false,
+  "renaming": [
+    {
+      "correct_to_wrong": 0,
+      "model": "gpt-6.3-astra",
+      "wrong_to_correct": 0
+    },
+    {
+      "correct_to_wrong": 0,
+      "model": "gpt-6.2-astra",
+      "wrong_to_correct": 0
+    },
+    {
+      "correct_to_wrong": 0,
+      "model": "gpt-6.2-sol",
+      "wrong_to_correct": 0
+    }
+  ],
+  "worlds": 192
+}

@@ -1,0 +1,249 @@
+{
+  "bank": {
+    "control": "Two largest observed 70 C, 1536 ms mean counts, ties by index",
+    "control_mean": 0.961065771724138,
+    "direction": "model minus control, or left minus right, in percentage points",
+    "vendor_sizes": {
+      "A": 9,
+      "B": 11,
+      "C": 9
+    },
+    "versus_control": {
+      "gpt-6.2-astra": {
+        "by_vendor_pp": {
+          "A": 0.85358756,
+          "B": -1.58674845,
+          "C": -1.08205422
+        },
+        "equal": 17,
+        "equal_vendor_pp": -0.60507171,
+        "higher": 3,
+        "lower": 9,
+        "module_weighted_pp": -0.67277355,
+        "omit_one_module_pp": {
+          "max": -0.21196743,
+          "min": -0.9869205,
+          "reversals": 0
+        },
+        "omit_vendor_pp": {
+          "A": -1.35963605,
+          "B": -0.11423333,
+          "C": -0.48859725
+        }
+      },
+      "gpt-6.2-sol": {
+        "by_vendor_pp": {
+          "A": 0.41176456,
+          "B": 0.05707618,
+          "C": -1.06567133
+        },
+        "equal": 21,
+        "equal_vendor_pp": -0.19894353,
+        "higher": 4,
+        "lower": 4,
+        "module_weighted_pp": -0.181287,
+        "omit_one_module_pp": {
+          "max": 0.15579871,
+          "min": -0.316315,
+          "reversals": 1
+        },
+        "omit_vendor_pp": {
+          "A": -0.4481602,
+          "B": -0.32695339,
+          "C": 0.21668595
+        }
+      },
+      "gpt-6.3-astra": {
+        "by_vendor_pp": {
+          "A": 0.462585,
+          "B": 0.02134464,
+          "C": -0.16626067
+        },
+        "equal": 23,
+        "equal_vendor_pp": 0.10588966,
+        "higher": 3,
+        "lower": 3,
+        "module_weighted_pp": 0.10005897,
+        "omit_one_module_pp": {
+          "max": 0.44719275,
+          "min": -0.18648682,
+          "reversals": 2
+        },
+        "omit_vendor_pp": {
+          "A": -0.06307775,
+          "B": 0.14816217,
+          "C": 0.2199028
+        }
+      }
+    }
+  },
+  "dispersion": {
+    "bank": {
+      "all_perfect": 5,
+      "all_zero": 0,
+      "exact_score_ties": 14,
+      "max_spread_pp": 13.575345,
+      "n": 29,
+      "spread_at_least_1pp": 11,
+      "spread_at_least_5pp": 3,
+      "spread_positive": 15
+    },
+    "refresh": {
+      "all_perfect": 48,
+      "all_zero": 0,
+      "exact_score_ties": 48,
+      "max_spread_pp": 0.0,
+      "n": 48,
+      "spread_at_least_1pp": 0,
+      "spread_at_least_5pp": 0,
+      "spread_positive": 0
+    },
+    "repair": {
+      "all_perfect": 48,
+      "all_zero": 0,
+      "exact_score_ties": 48,
+      "max_spread_pp": 0.0,
+      "n": 48,
+      "spread_at_least_1pp": 0,
+      "spread_at_least_5pp": 0,
+      "spread_positive": 0
+    },
+    "swap": {
+      "all_perfect": 41,
+      "all_zero": 7,
+      "exact_score_ties": 48,
+      "max_spread_pp": 0.0,
+      "n": 48,
+      "spread_at_least_1pp": 0,
+      "spread_at_least_5pp": 0,
+      "spread_positive": 0
+    }
+  },
+  "enterprise": "pending",
+  "inference": {
+    "alpha": 0.05,
+    "first_holm_adjusted_p_floor": 0.375,
+    "min_nonzero_tasks_for_first_holm_rejection": 7,
+    "min_nonzero_tasks_for_unadjusted_rejection": 6,
+    "pair_family": 3,
+    "task_units": 4,
+    "two_sided_p_floor_all_tasks_nonzero": 0.125
+  },
+  "limitations": [
+    "Four shared prompts, one program per model per task. Cases are dependent probes. Three OpenAI models do not estimate cross-provider differences.",
+    "Equal scores need not imply identical predictions. Exact-match tasks can saturate. Stochastic swap labels need not be identifiable from finite observations.",
+    "Bank score is relative to the best two banks, not total error coverage. Results condition on positive target counts and matched settings.",
+    "Overlapping training sets across three vendor folds. Omissions reaverage existing scores without refitting or removing training examples. Ranges are not confidence intervals.",
+    "Thresholds of 1 and 5 percentage points are descriptive, not prespecified practical margins. No new hypothesis tests. A p-value of one does not establish equivalence.",
+    "Theoretical granularity assumes exchangeable task signs under the null. Reaching a rejection threshold does not guarantee power or representativeness."
+  ],
+  "pairs": [
+    {
+      "bank": {
+        "by_vendor_pp": {
+          "A": -0.39100256,
+          "B": 1.60809309,
+          "C": 0.91579356
+        },
+        "equal": 22,
+        "equal_vendor_pp": 0.71096136,
+        "higher": 6,
+        "lower": 1,
+        "module_weighted_pp": 0.77283252,
+        "omit_one_module_pp": {
+          "max": 0.92611307,
+          "min": 0.31559993,
+          "reversals": 0
+        },
+        "omit_vendor_pp": {
+          "A": 1.2965583,
+          "B": 0.2623955,
+          "C": 0.70850005
+        }
+      },
+      "bank_choice_disagreements": 7,
+      "left": "gpt-6.3-astra",
+      "nonzero_tasks": [
+        "bank"
+      ],
+      "observed_holm": 1,
+      "observed_p": 1.0,
+      "p_floor_given_nonzero_count": 1.0,
+      "right": "gpt-6.2-astra"
+    },
+    {
+      "bank": {
+        "by_vendor_pp": {
+          "A": 0.05082044,
+          "B": -0.03573155,
+          "C": 0.89941067
+        },
+        "equal": 19,
+        "equal_vendor_pp": 0.30483319,
+        "higher": 5,
+        "lower": 5,
+        "module_weighted_pp": 0.28134597,
+        "omit_one_module_pp": {
+          "max": 0.4199475,
+          "min": 0.00127471,
+          "reversals": 0
+        },
+        "omit_vendor_pp": {
+          "A": 0.38508245,
+          "B": 0.47511556,
+          "C": 0.00321685
+        }
+      },
+      "bank_choice_disagreements": 10,
+      "left": "gpt-6.3-astra",
+      "nonzero_tasks": [
+        "bank"
+      ],
+      "observed_holm": 1,
+      "observed_p": 1.0,
+      "p_floor_given_nonzero_count": 1.0,
+      "right": "gpt-6.2-sol"
+    },
+    {
+      "bank": {
+        "by_vendor_pp": {
+          "A": 0.441823,
+          "B": -1.64382464,
+          "C": -0.01638289
+        },
+        "equal": 16,
+        "equal_vendor_pp": -0.40612818,
+        "higher": 4,
+        "lower": 9,
+        "module_weighted_pp": -0.49148655,
+        "omit_one_module_pp": {
+          "max": -0.02420589,
+          "min": -0.79915896,
+          "reversals": 0
+        },
+        "omit_vendor_pp": {
+          "A": -0.91147585,
+          "B": 0.21272006,
+          "C": -0.7052832
+        }
+      },
+      "bank_choice_disagreements": 13,
+      "left": "gpt-6.2-astra",
+      "nonzero_tasks": [
+        "bank"
+      ],
+      "observed_holm": 1,
+      "observed_p": 1.0,
+      "p_floor_given_nonzero_count": 1.0,
+      "right": "gpt-6.2-sol"
+    }
+  ],
+  "post_hoc": true,
+  "rankable": false,
+  "scope": "Complete trial only. Published points and bank choices. No labels, held-out reserve, calls or new scoring.",
+  "sources_sha256": {
+    "data/v12/panel.json": "853b6ccb0f6447ff7f5df1ed243ae418f50d7821df2361157caa61d11af5009e",
+    "results/v12/bank.json": "48f4cac47522d732249b0e1a5943011e01891b322cfb64d4532b301364307c9e",
+    "results/v12/panel.json": "66e58a7cc0d3611834f44f10861c2d47e3ecbc263248ef4aaa44ab801fbb5bd4"
+  }
+}

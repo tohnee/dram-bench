@@ -1,0 +1,9 @@
+{
+  "module":"hbm4_ctrl_bank_fsm",
+  "name":"Netie-AI/OpenHBM",
+  "license":"Apache-2.0",
+  "revision":"edd3e975bd81dfe272f72851273e46d3671dbf31",
+  "sha256":"4a910efacd5802e10f0a912ee332c20c91340bf448e1b4107245e0d31feb22e4",
+  "size":180794,
+  "url":"https://codeload.github.com/Netie-AI/OpenHBM/tar.gz/edd3e975bd81dfe272f72851273e46d3671dbf31"
+}

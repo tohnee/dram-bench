@@ -67,3 +67,20 @@ replay11: verify11
 		PYTHONPATH=tools $(PYTHON) -m v11.$$module | diff - results/v11/$$module.json; \
 	done
 	PYTHONPATH=tools $(PYTHON) -m v11.pilot replay
+
+.PHONY: verify12 test12 assets12 replay12
+verify12:
+	PYTHONPATH=tools $(PYTHON) -m v12.evidence
+test12:
+	$(PYTHON) -m unittest discover -s tests -p 'test_*v12.py' -v
+assets12:
+	PYTHONPATH=tools $(PYTHON) -m v12.evidence --timing-assets
+	PYTHONPATH=tools $(PYTHON) -m v12.upstream --fetch
+	PYTHONPATH=tools $(PYTHON) -m v12.bank_replay --fetch
+	PYTHONPATH=tools $(PYTHON) -m v12.device --fetch | diff - results/v12/device.json
+replay12: verify12
+	@set -e; for module in upstream device timing timing_rtl bank_replay statistics12 sensitivity transfer; do \
+		case $$module in timing_rtl) name=timing-rtl;; bank_replay) name=bank;; statistics12) name=statistics;; *) name=$$module;; esac; \
+		echo "Replaying $$module"; \
+		PYTHONPATH=tools $(PYTHON) -m v12.$$module | diff - results/v12/$$name.json; \
+	done

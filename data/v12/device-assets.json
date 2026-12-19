@@ -1,0 +1,44 @@
+[
+  {
+    "file": "dsn.pdf",
+    "url": "https://drive.google.com/uc?export=download&id=1HsGBW-3sYdNsRrqRk4We7KN-cwt9VngS",
+    "sha256": "04f8367853aa942a283e8f34004ec1fd0e7d0ec2289216a066ef96eb368a1139",
+    "size": 367044
+  },
+  {
+    "file": "sc.pdf",
+    "url": "https://saurabhjha.one/pubs/SC2025/paper.pdf",
+    "sha256": "4640c93e677740581997a54509504862f4cb735d211d88b4ca4dbf6d4836d483",
+    "size": 1464197
+  },
+  {
+    "file": "h100_memcheck_v011.jsonl",
+    "url": "https://raw.githubusercontent.com/tech4biz-yasha/ai-chip-integrity/454c3570a6e7eb94ec779c6dacecf98072e22336/results/h100_memcheck_v011.jsonl",
+    "sha256": "51c9ec573b646c6edfa67de353d5ef9ff1eaaef1b17dec71d3d8964cfd3f4b89",
+    "size": 9894
+  },
+  {
+    "file": "h100_memcheck_v011_inject.jsonl",
+    "url": "https://raw.githubusercontent.com/tech4biz-yasha/ai-chip-integrity/454c3570a6e7eb94ec779c6dacecf98072e22336/results/h100_memcheck_v011_inject.jsonl",
+    "sha256": "7bdf1da191ecf24d5e278698cbbced2c00d66ecbce29c843d7fb8fb87ce467b1",
+    "size": 14796
+  },
+  {
+    "file": "mi300x_memcheck.jsonl",
+    "url": "https://raw.githubusercontent.com/tech4biz-yasha/ai-chip-integrity/454c3570a6e7eb94ec779c6dacecf98072e22336/results/mi300x_memcheck.jsonl",
+    "sha256": "688941e25aada22be1758d2354aad1daa41e69a1d00b8574bb7777154d14639c",
+    "size": 5240
+  },
+  {
+    "file": "mi300x_memcheck_inject.jsonl",
+    "url": "https://raw.githubusercontent.com/tech4biz-yasha/ai-chip-integrity/454c3570a6e7eb94ec779c6dacecf98072e22336/results/mi300x_memcheck_inject.jsonl",
+    "sha256": "a907e465b3370dbe740b0b3beb291a85b43280034f1ee39273b4d820e88c96e4",
+    "size": 10277
+  },
+  {
+    "file": "whea.zip",
+    "url": "https://github.com/user-attachments/files/31888085/MS02-WHEA-evidence-20260907.zip",
+    "sha256": "0ae3c5f4f5e9f93826b4dbf06c36e8e9ac0a0676714077ca735755f2278edaad",
+    "size": 331350
+  }
+]

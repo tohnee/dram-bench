@@ -1,8 +1,29 @@
 # DRAM Bench
 
-## 当前版本 v0.11.0　·　2026-12-19
+## 当前版本 v0.12.0　·　2026-12-19
 
-[44 页手册](docs/DRAM-Bench-Handbook-v0.11.zh.pdf) · [技术评审与复跑步骤](docs/review-v11.zh.md) · [18 项 P1 逐条复审](data/v11/review.csv) · [159 条来源](docs/handbook-sources.csv) · [判分代码](tools/v11) · [结果与校验清单](results/v11)
+[52 页操作手册](docs/DRAM-Bench-Handbook-v0.12.zh.pdf) · [技术评审与复现](docs/review-v12.zh.md) · [11 项 P1 逐条复审](data/v12/upstream.csv) · [167 条来源](docs/handbook-sources.csv) · [代码](tools/v12) · [结果](results/v12)
+
+**三款同厂商模型的 12 次订阅首答均完成，尚不足以判断谁在 DRAM 研发上领先。** 144 个隐藏合成输入逐例同分，公开实测中最高平均捕获比只比简单规则高 0.10 个百分点。四个任务的三对配对检验经 Holm 校正后均为 1。未取得可确认不额外计费的其他五家入口，席位留空。
+
+| 请求配置 | 两布局修复 | 刷新调度 | 换件定位 | 29 条 DDR3L 模组的 bank 捕获比 |
+|---|---:|---:|---:|---:|
+| GPT-6.3 Astra | 48/48 | 48/48 | 41/48 | 96.21% |
+| GPT-6.2 Astra | 48/48 | 48/48 | 41/48 | 95.43% |
+| GPT-6.2 Sol | 48/48 | 48/48 | 41/48 | 95.93% |
+| 简单规则 | 12/48 | 12/48 | 15/48 | 96.11% |
+
+- [首次提交](results/v12/statistics.json)按[冻结方案](data/v12/panel.json)判分。另有 96 个合成输入未参评。[事后换件实验](results/v12/transfer.json)复用原答，192 组中完整交叉仅 4 组有分差，固定绑定使三者都降至 112/192。两项满分任务应作为门槛。
+- [器件证据](docs/devices-v12.zh.md)含三家厂商 754 亿器件小时的 DDR5 现场汇总、可复核的纠错工单及 GH200 平台 HBM3 事件。HBM4 失效数未知。三代均缺独立结案的逐裸片自然故障记录。
+- [时序](docs/timing-v12.zh.md)核对 13 配置、225 条历史。214 个去重变异检出 207 个。另做 18 条 HBM4 单 bank RTL 回放，模型含估值。JEDEC 条款覆盖率未知，企业验收待核。
+- [原件复跑](docs/upstream-v12.zh.md)接入 Testyard 门级网表、WaveformQA 原始波形和 DeepPCB 板图。仅限局部判分。剩余 P1 为 8 项，全部优先级合计 75 项待接入。
+
+用 Python 3.12 执行 `make verify12 test12 handbook-check PYTHON=python3` 离线核查。原生复跑、候选接口和私有导入见[第 52 章](docs/handbook.zh.md#s52)与[复现步骤](docs/review-v12.zh.md)。密封题面、密钥、完整会话及上游原件不随 Git 发布。
+
+
+## 上一版 v0.11.0　·　2026-12-19
+
+[44 页手册](docs/DRAM-Bench-Handbook-v0.11.zh.pdf) · [技术评审与复跑步骤](docs/review-v11.zh.md) · [18 项 P1 逐条复审](data/v11/review.csv) · [当时的 159 条来源](https://github.com/tohnee/dram-bench/blob/66add9f23dd3e2fcec388e22de5882988e7a9dcc/docs/handbook-sources.csv) · [判分代码](tools/v11) · [结果与校验清单](results/v11)
 
 **已复审上版剩余 18 项 P1，其中 7 项已用上游材料执行局部验证。** B029、B033、B057、B062 运行了 RTL、布局与时序检查，B082、B086、B114 复判了历史输出或输入文件。另有 B109 按论文重建制造机制，原始数据仍待接入。P1 保留 11 项待接入，全目录各优先级合计 78 项待接入。
 
@@ -15,7 +36,7 @@
 
 本轮只对 GPT-6.3 Astra medium 做了两次首答。[冻结协议](data/v11/protocol.json)、[数值预测](results/v11/pilot.json)与[事后敏感性分析](results/v11/diagnostics.json)分别保存。其他五家留空，**不能据此排名，企业验收待核**。先用 `make verify11 test11 PYTHON=python3` 离线核查，再按[第 44 章](docs/handbook.zh.md#s44)复跑或接入新候选。
 
-## 上一版 v0.10.0　·　2026-12-19
+## 历史版本 v0.10.0　·　2026-12-19
 
 [36 页手册](docs/DRAM-Bench-Handbook-v0.10.zh.pdf) · [本轮评审与复现](docs/review-v10.zh.md) · [当时的 156 条来源](https://github.com/tohnee/dram-bench/blob/8ec42a55382a97cef4c10f3747aaddab38bd627d/docs/handbook-sources.csv) · [代码](tools/v10) · [结果与校验清单](results/v10)
 
@@ -46,9 +67,9 @@
 
 ## 先读评测手册
 
-[**评测操作与判读手册**](docs/handbook.zh.md) · [44 页打印版](docs/DRAM-Bench-Handbook-v0.11.zh.pdf) · [离线检索页](web/handbook.html) · [来源 CSV](docs/handbook-sources.csv) · [复算 JSON](docs/handbook-evidence.json)
+[**评测操作与判读手册**](docs/handbook.zh.md) · [52 页打印版](docs/DRAM-Bench-Handbook-v0.12.zh.pdf) · [离线检索页](web/handbook.html) · [来源 CSV](docs/handbook-sources.csv) · [复算 JSON](docs/handbook-evidence.json)
 
-- [来源与构成](docs/handbook.zh.md#s03)按主要用途区分 129 个报告条目，另附 30 条历史、自建与受控流程索引。来源条目数、题量与独立工单数分别统计。
+- [来源与构成](docs/handbook.zh.md#s03)按主要用途区分 129 个报告条目，另附 38 条历史、自建与受控流程索引。来源条目数、题量与独立工单数分别统计。
 - [实操与打分](docs/handbook.zh.md#s05)从一条公开 DDR5 命令历史开始，逐步计算整题通过、误放、误拒和缺答。六个例子均可离线复跑。
 - [盲测和统计](docs/handbook.zh.md#s15)说明首交、缺测、簇配对、Holm 校正和风险上界。[评审模板](docs/handbook.zh.md#s22)可复用于下一轮选型。
 

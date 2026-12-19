@@ -1,0 +1,355 @@
+{
+  "absent": [
+    "Anthropic",
+    "Google",
+    "DeepSeek",
+    "GLM",
+    "Kimi"
+  ],
+  "cross_vendor_pairs": 0,
+  "enterprise": "pending",
+  "pairs": [
+    {
+      "case_directions": {
+        "bank": {
+          "equal": 22,
+          "higher": 6,
+          "lower": 1
+        },
+        "refresh": {
+          "equal": 48,
+          "higher": 0,
+          "lower": 0
+        },
+        "repair": {
+          "equal": 48,
+          "higher": 0,
+          "lower": 0
+        },
+        "swap": {
+          "equal": 48,
+          "higher": 0,
+          "lower": 0
+        }
+      },
+      "holm": 1,
+      "left": "gpt-6.3-astra",
+      "matched": 4,
+      "p": 1.0,
+      "right": "gpt-6.2-astra",
+      "task_deltas": {
+        "bank": 0.007728325172413793,
+        "refresh": 0.0,
+        "repair": 0.0,
+        "swap": 0.0
+      }
+    },
+    {
+      "case_directions": {
+        "bank": {
+          "equal": 19,
+          "higher": 5,
+          "lower": 5
+        },
+        "refresh": {
+          "equal": 48,
+          "higher": 0,
+          "lower": 0
+        },
+        "repair": {
+          "equal": 48,
+          "higher": 0,
+          "lower": 0
+        },
+        "swap": {
+          "equal": 48,
+          "higher": 0,
+          "lower": 0
+        }
+      },
+      "holm": 1,
+      "left": "gpt-6.3-astra",
+      "matched": 4,
+      "p": 1.0,
+      "right": "gpt-6.2-sol",
+      "task_deltas": {
+        "bank": 0.0028134596551724136,
+        "refresh": 0.0,
+        "repair": 0.0,
+        "swap": 0.0
+      }
+    },
+    {
+      "case_directions": {
+        "bank": {
+          "equal": 16,
+          "higher": 4,
+          "lower": 9
+        },
+        "refresh": {
+          "equal": 48,
+          "higher": 0,
+          "lower": 0
+        },
+        "repair": {
+          "equal": 48,
+          "higher": 0,
+          "lower": 0
+        },
+        "swap": {
+          "equal": 48,
+          "higher": 0,
+          "lower": 0
+        }
+      },
+      "holm": 1,
+      "left": "gpt-6.2-astra",
+      "matched": 4,
+      "p": 1.0,
+      "right": "gpt-6.2-sol",
+      "task_deltas": {
+        "bank": -0.004914865517241379,
+        "refresh": 0.0,
+        "repair": 0.0,
+        "swap": 0.0
+      }
+    }
+  ],
+  "rankable": false,
+  "requests": 12,
+  "tasks": {
+    "bank": {
+      "all_perfect": 5,
+      "all_zero": 0,
+      "complete_panel": true,
+      "control": {
+        "groups": {
+          "A": 0.9663355066666667,
+          "B": 0.9454168072727273,
+          "C": 0.9749225488888889
+        },
+        "n": 29,
+        "perfect": 6,
+        "rate": 0.961065771724138
+      },
+      "different": 15,
+      "models": {
+        "gpt-6.2-astra": {
+          "groups": {
+            "A": 0.9748713822222222,
+            "B": 0.9295493227272728,
+            "C": 0.9641020066666667
+          },
+          "invalid": 0,
+          "n": 29,
+          "perfect": 6,
+          "rate": 0.9543380362068965,
+          "status": "ok",
+          "unstable": 0
+        },
+        "gpt-6.2-sol": {
+          "groups": {
+            "A": 0.9704531522222222,
+            "B": 0.9459875690909091,
+            "C": 0.9642658355555556
+          },
+          "invalid": 0,
+          "n": 29,
+          "perfect": 6,
+          "rate": 0.9592529017241379,
+          "status": "ok",
+          "unstable": 0
+        },
+        "gpt-6.3-astra": {
+          "groups": {
+            "A": 0.9709613566666667,
+            "B": 0.9456302536363637,
+            "C": 0.9732599422222222
+          },
+          "invalid": 0,
+          "n": 29,
+          "perfect": 6,
+          "rate": 0.9620663613793103,
+          "status": "ok",
+          "unstable": 0
+        }
+      },
+      "observed_models": 3
+    },
+    "refresh": {
+      "all_perfect": 48,
+      "all_zero": 0,
+      "complete_panel": true,
+      "control": {
+        "groups": {
+          "0": 0.25,
+          "1": 0.25,
+          "2": 0.25
+        },
+        "n": 48,
+        "perfect": 12,
+        "rate": 0.25
+      },
+      "different": 0,
+      "models": {
+        "gpt-6.2-astra": {
+          "groups": {
+            "0": 1,
+            "1": 1,
+            "2": 1
+          },
+          "invalid": 0,
+          "n": 48,
+          "perfect": 48,
+          "rate": 1,
+          "status": "ok",
+          "unstable": 0
+        },
+        "gpt-6.2-sol": {
+          "groups": {
+            "0": 1,
+            "1": 1,
+            "2": 1
+          },
+          "invalid": 0,
+          "n": 48,
+          "perfect": 48,
+          "rate": 1,
+          "status": "ok",
+          "unstable": 0
+        },
+        "gpt-6.3-astra": {
+          "groups": {
+            "0": 1,
+            "1": 1,
+            "2": 1
+          },
+          "invalid": 0,
+          "n": 48,
+          "perfect": 48,
+          "rate": 1,
+          "status": "ok",
+          "unstable": 0
+        }
+      },
+      "observed_models": 3
+    },
+    "repair": {
+      "all_perfect": 48,
+      "all_zero": 0,
+      "complete_panel": true,
+      "control": {
+        "groups": {
+          "0": 0.25,
+          "1": 0.25,
+          "2": 0.25
+        },
+        "n": 48,
+        "perfect": 12,
+        "rate": 0.25
+      },
+      "different": 0,
+      "models": {
+        "gpt-6.2-astra": {
+          "groups": {
+            "0": 1,
+            "1": 1,
+            "2": 1
+          },
+          "invalid": 0,
+          "n": 48,
+          "perfect": 48,
+          "rate": 1,
+          "status": "ok",
+          "unstable": 0
+        },
+        "gpt-6.2-sol": {
+          "groups": {
+            "0": 1,
+            "1": 1,
+            "2": 1
+          },
+          "invalid": 0,
+          "n": 48,
+          "perfect": 48,
+          "rate": 1,
+          "status": "ok",
+          "unstable": 0
+        },
+        "gpt-6.3-astra": {
+          "groups": {
+            "0": 1,
+            "1": 1,
+            "2": 1
+          },
+          "invalid": 0,
+          "n": 48,
+          "perfect": 48,
+          "rate": 1,
+          "status": "ok",
+          "unstable": 0
+        }
+      },
+      "observed_models": 3
+    },
+    "swap": {
+      "all_perfect": 41,
+      "all_zero": 7,
+      "complete_panel": true,
+      "control": {
+        "groups": {
+          "0": 0.375,
+          "1": 0.3125,
+          "2": 0.25
+        },
+        "n": 48,
+        "perfect": 15,
+        "rate": 0.3125
+      },
+      "different": 0,
+      "models": {
+        "gpt-6.2-astra": {
+          "groups": {
+            "0": 0.875,
+            "1": 0.875,
+            "2": 0.8125
+          },
+          "invalid": 0,
+          "n": 48,
+          "perfect": 41,
+          "rate": 0.8541666666666666,
+          "status": "ok",
+          "unstable": 0
+        },
+        "gpt-6.2-sol": {
+          "groups": {
+            "0": 0.875,
+            "1": 0.875,
+            "2": 0.8125
+          },
+          "invalid": 0,
+          "n": 48,
+          "perfect": 41,
+          "rate": 0.8541666666666666,
+          "status": "ok",
+          "unstable": 0
+        },
+        "gpt-6.3-astra": {
+          "groups": {
+            "0": 0.875,
+            "1": 0.875,
+            "2": 0.8125
+          },
+          "invalid": 0,
+          "n": 48,
+          "perfect": 41,
+          "rate": 0.8541666666666666,
+          "status": "ok",
+          "unstable": 0
+        }
+      },
+      "observed_models": 3
+    }
+  },
+  "trials_scored": 12
+}

@@ -1,0 +1,278 @@
+{
+  "assumptions": "single bank, remapped model timings, no scheduling layer",
+  "compatibility": "Icarus enum ternary to if/else in unused row-hit branch",
+  "profile": "HBM4_32Gb_8Hi/8000",
+  "revision": "edd3e975bd81dfe272f72851273e46d3671dbf31",
+  "rows": [
+    {
+      "accept_cas_from_ck": 0,
+      "early_ticks": 0,
+      "edge": 118,
+      "edge_probes": "011",
+      "issue_ticks": [
+        2,
+        82,
+        120
+      ],
+      "mode": "free",
+      "op": "RD",
+      "ready": "1"
+    },
+    {
+      "accept_cas_from_ck": 0,
+      "early_ticks": 0,
+      "edge": 118,
+      "edge_probes": "011",
+      "issue_ticks": [
+        2,
+        82,
+        120
+      ],
+      "mode": "guard_minus_one",
+      "op": "RD",
+      "ready": "1"
+    },
+    {
+      "accept_cas_from_ck": 0,
+      "early_ticks": 0,
+      "edge": 118,
+      "edge_probes": "011",
+      "issue_ticks": [
+        2,
+        82,
+        120
+      ],
+      "mode": "guard",
+      "op": "RD",
+      "ready": "1"
+    },
+    {
+      "accept_cas_from_ck": 60,
+      "early_ticks": 21,
+      "edge": 145,
+      "edge_probes": "011",
+      "issue_ticks": [
+        2,
+        120,
+        124
+      ],
+      "mode": "free",
+      "op": "RD",
+      "ready": "0"
+    },
+    {
+      "accept_cas_from_ck": 60,
+      "early_ticks": 1,
+      "edge": 145,
+      "edge_probes": "011",
+      "issue_ticks": [
+        2,
+        120,
+        144
+      ],
+      "mode": "guard_minus_one",
+      "op": "RD",
+      "ready": "0"
+    },
+    {
+      "accept_cas_from_ck": 60,
+      "early_ticks": 0,
+      "edge": 145,
+      "edge_probes": "011",
+      "issue_ticks": [
+        2,
+        120,
+        146
+      ],
+      "mode": "guard",
+      "op": "RD",
+      "ready": "1"
+    },
+    {
+      "accept_cas_from_ck": 75,
+      "early_ticks": 21,
+      "edge": 175,
+      "edge_probes": "011",
+      "issue_ticks": [
+        2,
+        150,
+        154
+      ],
+      "mode": "free",
+      "op": "RD",
+      "ready": "0"
+    },
+    {
+      "accept_cas_from_ck": 75,
+      "early_ticks": 1,
+      "edge": 175,
+      "edge_probes": "011",
+      "issue_ticks": [
+        2,
+        150,
+        174
+      ],
+      "mode": "guard_minus_one",
+      "op": "RD",
+      "ready": "0"
+    },
+    {
+      "accept_cas_from_ck": 75,
+      "early_ticks": 0,
+      "edge": 175,
+      "edge_probes": "011",
+      "issue_ticks": [
+        2,
+        150,
+        176
+      ],
+      "mode": "guard",
+      "op": "RD",
+      "ready": "1"
+    },
+    {
+      "accept_cas_from_ck": 0,
+      "early_ticks": 31,
+      "edge": 151,
+      "edge_probes": "011",
+      "issue_ticks": [
+        2,
+        42,
+        120
+      ],
+      "mode": "free",
+      "op": "WR",
+      "ready": "0"
+    },
+    {
+      "accept_cas_from_ck": 0,
+      "early_ticks": 1,
+      "edge": 151,
+      "edge_probes": "011",
+      "issue_ticks": [
+        2,
+        42,
+        150
+      ],
+      "mode": "guard_minus_one",
+      "op": "WR",
+      "ready": "0"
+    },
+    {
+      "accept_cas_from_ck": 0,
+      "early_ticks": 0,
+      "edge": 151,
+      "edge_probes": "011",
+      "issue_ticks": [
+        2,
+        42,
+        152
+      ],
+      "mode": "guard",
+      "op": "WR",
+      "ready": "1"
+    },
+    {
+      "accept_cas_from_ck": 60,
+      "early_ticks": 105,
+      "edge": 229,
+      "edge_probes": "011",
+      "issue_ticks": [
+        2,
+        120,
+        124
+      ],
+      "mode": "free",
+      "op": "WR",
+      "ready": "0"
+    },
+    {
+      "accept_cas_from_ck": 60,
+      "early_ticks": 1,
+      "edge": 229,
+      "edge_probes": "011",
+      "issue_ticks": [
+        2,
+        120,
+        228
+      ],
+      "mode": "guard_minus_one",
+      "op": "WR",
+      "ready": "0"
+    },
+    {
+      "accept_cas_from_ck": 60,
+      "early_ticks": 0,
+      "edge": 229,
+      "edge_probes": "011",
+      "issue_ticks": [
+        2,
+        120,
+        230
+      ],
+      "mode": "guard",
+      "op": "WR",
+      "ready": "1"
+    },
+    {
+      "accept_cas_from_ck": 75,
+      "early_ticks": 105,
+      "edge": 259,
+      "edge_probes": "011",
+      "issue_ticks": [
+        2,
+        150,
+        154
+      ],
+      "mode": "free",
+      "op": "WR",
+      "ready": "0"
+    },
+    {
+      "accept_cas_from_ck": 75,
+      "early_ticks": 1,
+      "edge": 259,
+      "edge_probes": "011",
+      "issue_ticks": [
+        2,
+        150,
+        258
+      ],
+      "mode": "guard_minus_one",
+      "op": "WR",
+      "ready": "0"
+    },
+    {
+      "accept_cas_from_ck": 75,
+      "early_ticks": 0,
+      "edge": 259,
+      "edge_probes": "011",
+      "issue_ticks": [
+        2,
+        150,
+        260
+      ],
+      "mode": "guard",
+      "op": "WR",
+      "ready": "1"
+    }
+  ],
+  "summary": {
+    "free": {
+      "analytic_matches_native": 6,
+      "n": 6,
+      "native_ready": 1
+    },
+    "guard": {
+      "analytic_matches_native": 6,
+      "n": 6,
+      "native_ready": 6
+    },
+    "guard_minus_one": {
+      "analytic_matches_native": 6,
+      "n": 6,
+      "native_ready": 1
+    }
+  },
+  "unit": "half_CK"
+}

@@ -1,0 +1,12 @@
+﻿id,mode12,value12,limit12,evidence12,source
+B006,待接入,长程任务中断恢复和成本核算,原文为先导研究，缺对版工程状态快照与重启日志,docs/upstream-v12.zh.md,https://arxiv.org/abs/2607.16632
+B035,原版门级网表,Rocket 28 个双字 RAM 的功能和串行测试，联合检出 112/112 次局部故障,零延迟局部仿真，不能代表整片 ATPG 或 DRAM 阵列,results/v12/upstream.json,https://github.com/cad-polito-it/testyard/releases/tag/benchmarks_v1.0.0
+B049,待接入,复算论文图 7 中两种映射的存储访问次数与容量,单个公开算例，缺原始批量任务与对应 Timeloop 标签,results/v12/upstream.json,https://mast.stanford.edu/pubs/perfreasoning/
+B051,原始波形子集,两条 PicoRV32 波形的 64 窗口双采样，另做合成背压对照,原问答仓 API 返回 404，仅借用原始 VCD，自建计分,results/v12/upstream.json,https://huggingface.co/datasets/dcummingsTT/waveformqa/tree/b2537151d4e7df089c2118665f7e54ed4976fa13
+B060,待接入,LLM4SDC 的 22 个设计可测 RTL 时钟关系,原目录指向 SDCoder 引文，未取得 22 组原题，排除同名云计算项目,docs/upstream-v12.zh.md,https://arxiv.org/abs/2611.39330
+B061,待接入,SDCBench-X 含常规 100 和低频约束 40 项,缺 140 组规格与参考状态，其他 SDC 文件不抵扣,docs/upstream-v12.zh.md,https://arxiv.org/abs/2611.39330
+B097,原题与历史复核,LPDDR4 字节通道 48 份板图，独立复算 3 项共 144 个门槛,仅一块板，另四项沿用上游记录，未验证电气或制造,results/v12/upstream.json,https://github.com/arx-lab/deeppcb/tree/4489bbd3ae925bda374c02a5e19599a1fd5b5e87
+B109,待接入,工艺异常定位、证据更新和拒答,缺同版观测与根因标签，v11 重建情形单列,docs/upstream-v12.zh.md,https://arxiv.org/pdf/2612.19555
+B111,待接入,晶圆混合缺陷辨认与问答,数据卡要求人工授权，尚无获准样本,docs/upstream-v12.zh.md,https://huggingface.co/datasets/wafervqaanon/MixedWM38-VQA
+B115,待接入,TCAD 网格及偏置迁移,缺配套模板、许可仿真环境与原始参考曲线,docs/upstream-v12.zh.md,https://arxiv.org/pdf/2612.25247
+B116,待接入,仪器操作闭环和异常恢复,作者列明仓库 API 返回 404，缺对版校准记录与仪器回放,docs/upstream-v12.zh.md,https://arxiv.org/pdf/2612.26161

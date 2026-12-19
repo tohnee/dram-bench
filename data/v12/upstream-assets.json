@@ -1,0 +1,282 @@
+{
+  "Rocket.zip": {
+    "sha256": "802e4c107ce2452e678a4fcdc2efe72531f4d4af59a6b552834376f912a3adca",
+    "size": 29529901,
+    "url": "https://github.com/cad-polito-it/testyard/releases/download/benchmarks_v1.0.0/nangate45_Rocket.zip"
+  },
+  "pcb/rollouts/ddr-length-match/claude-fable-5-2-1/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "7d00de8f658f7e0f4e9751e36604cdc82feca88be16d60944f5cfda37c16662f",
+    "size": 1262267,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/claude-fable-5-2-1/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/claude-fable-5-2-2/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "fbea206f3914716f9b06c1e30231e4e929eb16912814ff0c5ab90fd6857a26e0",
+    "size": 1260993,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/claude-fable-5-2-2/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/claude-fable-5-2-3/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "67a27b15c9311d351f4bd4e70e3e70330705ee742d521e0e1257ce0466a2ecd6",
+    "size": 1296447,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/claude-fable-5-2-3/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/claude-fable-5-2-4/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "6036351125f4973cb409b263b7ea487e89cfdc5a9d9633a74f9c203569fa89e6",
+    "size": 1260993,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/claude-fable-5-2-4/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/claude-fable-5-2-5/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "4d826aef9b70264221a47870c9ebad29b6fa9d361f2dd5a3ece34ca05fb734d1",
+    "size": 1289231,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/claude-fable-5-2-5/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/claude-fable-5-2-6/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "8ac707224fff15a0d6adab3ed4e3ebf2d4768adaeed016b228ef087bcd83fc7a",
+    "size": 1262307,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/claude-fable-5-2-6/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/claude-fable-5-2-7/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "b1fad32546b618f6eacc296e0a1327e91793bf2c2c73be43472e3593a619b817",
+    "size": 1262293,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/claude-fable-5-2-7/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/claude-fable-5-2-8/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "4680372a25664a310f5c13d5e5b41ba694fd5b703e32af0c93d4db52bd77e247",
+    "size": 1298508,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/claude-fable-5-2-8/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/claude-opus-5-5-1/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "efbd88a6d360b83fc8b3efbbff13b430ce27ba8e3f5e15e70fe7c6176b97838d",
+    "size": 1302835,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/claude-opus-5-5-1/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/claude-opus-5-5-2/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "13a7022c8c807b3988339119062260b93b15f23c899686e539afe50423d17c22",
+    "size": 1292342,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/claude-opus-5-5-2/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/claude-opus-5-5-3/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "770ec1d2cc22949445d39d4d569b62ea76cca25bdb13cd3b1c030f8450970668",
+    "size": 1260993,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/claude-opus-5-5-3/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/claude-opus-5-5-4/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "c979c8d7e0171fbb03cf606db64f62730758df307f01463236cdb9d1e73d86db",
+    "size": 1262929,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/claude-opus-5-5-4/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/claude-opus-5-5-5/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "b39075cfdbc13acf2a264cc5741e4c3cf986924315df7c7bb36bf763ce4591e9",
+    "size": 1298323,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/claude-opus-5-5-5/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/claude-opus-5-5-6/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "cbc30187e5737c38bb7934101a6861455ad2e80a37d1c445d567a4e8fd6c84d9",
+    "size": 1305421,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/claude-opus-5-5-6/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/claude-opus-5-5-7/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "bc8c2483dec47360e9318bac73f92fa4341d5f4d4383faa42e89335bccabbbde",
+    "size": 1260963,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/claude-opus-5-5-7/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/claude-opus-5-5-8/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "949516176b534b14d601ad27768a5a54f08c02a944fa87103b8bddf9479ce156",
+    "size": 1260985,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/claude-opus-5-5-8/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.2-astra-1/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "101624c81fd5e55749d45075632a200cdaeed4bcdcd4f9334a0bca9d8b3aa0a3",
+    "size": 1270614,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.2-astra-1/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.2-astra-2/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "fda2c42cb7270ff614907585a45b20e8b377ac8c66396c4ec5a6772032342384",
+    "size": 1269592,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.2-astra-2/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.2-astra-3/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "3bc99b79dd83ce8978481451fa642ff37f83fd78c26a6eff758428455df85ecb",
+    "size": 1274332,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.2-astra-3/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.2-astra-4/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "1d579f1fb437d50da2954485327648b62d66ea1e9226c8483be8a1bffad1f2bd",
+    "size": 1269317,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.2-astra-4/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.2-astra-5/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "80b30fb1a44faa6d236899656c8ff3cb999213309d7fd8576de7df734dedce1d",
+    "size": 1270228,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.2-astra-5/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.2-astra-6/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "1a85dd14a4fd5b86eb43034a1a92667fa70be2533777255197ba7bad6be05429",
+    "size": 1269930,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.2-astra-6/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.2-astra-7/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "23c56a15d47c81c95c635c723fcaabe82b89d5ef9b0354bf9a9a90fdfa1c52cf",
+    "size": 1272221,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.2-astra-7/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.2-astra-8/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "b4a10f38d8e84fabfd579d65a6d438731fe51bd2d18059195aa7961cbff11639",
+    "size": 1272150,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.2-astra-8/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.2-sol-1/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "9b1e08c05c8d0a72b0a4780ae05b63db622429b9231f02be88fb12f7fa337fe0",
+    "size": 1266717,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.2-sol-1/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.2-sol-2/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "95f2e419900dbe44d36a553fe669f1ebc168abb2d538a5098278848e18b007c2",
+    "size": 1353309,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.2-sol-2/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.2-sol-3/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "3f8b2587544cd6c493564741662ee2bde996ad1f4dbaea4af5f10d7fde773902",
+    "size": 1264720,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.2-sol-3/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.2-sol-4/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "6e2cc2b3f1fcf192ba3d3a5d2336c68e9d8c1034310928bcdc3bdbc5e1deb075",
+    "size": 1266310,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.2-sol-4/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.2-sol-5/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "5d571324b2a2af0ecb708d93e74287d475abc700af2c57707c803c7485dba578",
+    "size": 1268730,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.2-sol-5/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.2-sol-6/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "5921d3476e9e633fe1dd504cb1e891cb4edc61d8a7d68c1e5c5357fe9d678ae3",
+    "size": 1264925,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.2-sol-6/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.2-sol-7/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "9602baa0f72c87ace02804161123cb0e05df267bc5156846038f78b74dca5629",
+    "size": 1265545,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.2-sol-7/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.2-sol-8/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "52ec337a0c79eb45faf44dd633c261f9be7e0e9dc80291c803f0261561e1b1c3",
+    "size": 1263852,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.2-sol-8/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.3-astra-1/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "a6c3e58df68a2742e47c6f2cb7998dc32b51f80d4b35f07cf47bc5015e537f63",
+    "size": 1264042,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.3-astra-1/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.3-astra-2/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "1990a080efc5e7f4060ce9e9a3c5d8ae3a99a3bff144b71917c427d06e1d038c",
+    "size": 1263577,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.3-astra-2/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.3-astra-3/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "d4bfd6c9cc03b4a18ddb13d5fbffc6ad8309177957321c131bef5d2846cdad25",
+    "size": 1263275,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.3-astra-3/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.3-astra-4/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "92291a449bc1b5bc78e954c6fa71cabf3b5b43ce653aef94527f4e74839e4fbd",
+    "size": 1281449,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.3-astra-4/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.3-astra-5/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "0cf1a07625b33c5a88bafe86009e034971ef7d0ba02b3ad5a3797e7b22a143ad",
+    "size": 1278054,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.3-astra-5/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.3-astra-6/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "1bcb305282b7faf0f397b60a1d9caab4c17d902b1c448046f578061db01694e2",
+    "size": 1262983,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.3-astra-6/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.3-astra-7/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "79043d2277a80103b27fd10d974f606ba710d10a878207cf0ee07849e7404272",
+    "size": 1263279,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.3-astra-7/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/gpt-6.3-astra-8/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "0b441ccaa6d7f0df4757b95915b283ce58430d4e2dcb575a148b9bdb75cbfac1",
+    "size": 1262960,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/gpt-6.3-astra-8/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/grok-4.7-1/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "ac875d69c2378d14906e2e19d447dc4e672b0d0224ba3ef0e147dfd5ebb6d936",
+    "size": 1472086,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/grok-4.7-1/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/grok-4.7-2/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "c5d4e30aa79b96817016bcabf9fd988d58d7e9a39f3a1524a43b622e31878713",
+    "size": 1264538,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/grok-4.7-2/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/grok-4.7-3/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "b581a65a0a34c9873493969b41837b49cc93148ec0961629a128ec642dfcc1f8",
+    "size": 1352842,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/grok-4.7-3/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/grok-4.7-4/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "f5c31aaa79cacfb87e895a8952c84f3d5fa89470e3dffc5dc921c1eb9bec41cf",
+    "size": 1261013,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/grok-4.7-4/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/grok-4.7-5/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "94d35dd2e91d0747ab15fbc13081e8104c3ef7101fdc3c6f97e419a5b216ea13",
+    "size": 1265018,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/grok-4.7-5/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/grok-4.7-6/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "b97487bb750d3ec2502e5708cffec1b331ad3937671f8930e084b520c9912ec0",
+    "size": 1372278,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/grok-4.7-6/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/grok-4.7-7/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "b0aa47d1748787209a4ce6c8815fa14c47cc567ea90907b61ca32863d8222ea7",
+    "size": 1265168,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/grok-4.7-7/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/ddr-length-match/grok-4.7-8/project/lpddr4-test-board.kicad_pcb": {
+    "sha256": "9f7382c16e35c7034fa6a8986c6b2946ee3c954f0b7d448be9ebdc4f756d039d",
+    "size": 1261173,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/ddr-length-match/grok-4.7-8/project/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/rollouts/results.csv": {
+    "sha256": "36e3a456760bd53b63ff334de35a38809dbdfd644a8eec17ecc61569abdd6170",
+    "size": 112614,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/rollouts/results.csv"
+  },
+  "pcb/tasks/ddr-length-match/answer-key/lpddr4-test-board.kicad_pcb": {
+    "sha256": "c309cc22ca874a948d2fd0606f469b0f7f1622c994b6640ce2ef74dacd7e5700",
+    "size": 1296541,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/tasks/ddr-length-match/answer-key/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/tasks/ddr-length-match/prompt.md": {
+    "sha256": "f6337a3fae1a6ebe14f190f9ec428b47604d7e6e2e990967443802473061d3d8",
+    "size": 649,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/tasks/ddr-length-match/prompt.md"
+  },
+  "pcb/tasks/ddr-length-match/starting-board/lpddr4-test-board.kicad_pcb": {
+    "sha256": "e9b07dbeb19df2984c8bef6b06061c8bdbe8b6ed3f65a8f997938e4dd6c3cdd8",
+    "size": 1256314,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/tasks/ddr-length-match/starting-board/lpddr4-test-board.kicad_pcb"
+  },
+  "pcb/tasks/ddr-length-match/this-board.md": {
+    "sha256": "2da3e15214b73e2546f4cc86c42fff0a395d2f3873556dd904014d772d9a8bb2",
+    "size": 4777,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/tasks/ddr-length-match/this-board.md"
+  },
+  "pcb/verifier/ddr-length-match/instructions.md": {
+    "sha256": "589fb1c575dcd798558076dd1623739fc8d460a53166e92a6f07a9166bd9cc88",
+    "size": 5266,
+    "url": "https://raw.githubusercontent.com/arx-lab/deeppcb/4489bbd3ae925bda374c02a5e19599a1fd5b5e87/verifier/ddr-length-match/instructions.md"
+  },
+  "waveformqa_vcds.zip": {
+    "sha256": "742f3ae79f69c202ef0326f8726a087528c9125751d207f35321be6d0eca787b",
+    "size": 364260387,
+    "url": "https://huggingface.co/datasets/dcummingsTT/waveformqa/resolve/b2537151d4e7df089c2118665f7e54ed4976fa13/waveformqa_vcds.zip"
+  }
+}

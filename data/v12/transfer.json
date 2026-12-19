@@ -1,0 +1,21 @@
+{
+  "arms": [
+    "crossed",
+    "missing",
+    "confounded",
+    "renamed"
+  ],
+  "cases": "2dc80744c6aa8ff17b4687aceef74b235bab6e6a7398d6e0e97c91320561d434",
+  "endpoint": "Exact set, per arm. Renamed is a paired robustness check. McNemar exact, Holm 3x3.",
+  "extra_calls": 0,
+  "post_hoc": true,
+  "rankable": false,
+  "scorer": "76f8e36bd42d87e49511856dea63ca8d1c9e4747ee2ed2c84fb28125d103639d",
+  "seed": "aecc66b33b1a64b6023fcd856c2eaf61bfbceb3b7f788860d253dd0066405371",
+  "sources": {
+    "gpt-6.2-astra": "0a4c7c01311d828505c80f047cb7febf3f7abe629fbae9e82e067aad8e08cebc",
+    "gpt-6.2-sol": "23b445a2deb7a4ae0ef410192ad95b46e748003334ac21afe64790a3ef7495b0",
+    "gpt-6.3-astra": "4398fc7b1e14f1bb2d3aa3622d3e7f82976c294c73fd88fd1fb54d26158d6a1b"
+  },
+  "worlds": 192
+}
