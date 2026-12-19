@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="handbook-input" content="4603104781da9159358e62865ffb33f5efbb915ad83d76a4d42dbe94d41262ac"><title>DRAM Bench v0.9.0 · 评测操作与判读手册</title>
+<meta name="handbook-input" content="6ced067d3d088018af80d2a2dd3a4b5ac2f9d8d9cb5dd7d378f661f7cdb72c9b"><title>DRAM Bench v0.10.0 · 评测操作与判读手册</title>
 <style>
 :root{--ink:#162e42;--mid:#476379;--green:#006a62;--warm:#ad521a;--rule:#d5e1e4;--paper:#fff;--bg:#eef3f5;--side:279px}
 *{box-sizing:border-box}
@@ -100,19 +100,19 @@ article td:first-child{min-width:5.5em}article table td:nth-child(2){min-width:5
   pre code{font-size:.85em}
   a{text-decoration:none}li{margin-bottom:.28em}
 }
-</style><meta name="companion-pdf-sha256" content="1870d002ed67de8273f798531b81634ea711ea409ad763da254acd03077c4fcf"></head><body>
+</style><meta name="companion-pdf-sha256" content="2c1459d22ae24f9b0ecd50322b114b84452bb640f05691a74c2756171d4f95a7"></head><body>
 <aside><div class="logo"><svg viewBox="0 0 40 40" fill="none" stroke="#72d3c3" stroke-width="2" aria-hidden="true">
 <rect x="6" y="6" width="28" height="28" rx="3"/><path d="M1 12h5M1 20h5M1 28h5M34 12h5M34 20h5M34 28h5M12 1v5M20 1v5M28 1v5M12 34v5M20 34v5M28 34v5M12 14h16M12 20h16M12 26h10"/></svg>
 <div><b>DRAM Bench</b><small>评测操作与判读手册</small></div></div>
 <input type="search" id="find" placeholder="搜索章节全文" aria-label="搜索章节全文">
-<nav><h4>阅读指南</h4><a href="#s01"><b>01</b>如何使用本手册</a><h4>范围与来源</h4><a href="#s02"><b>02</b>先分清版本、任务和证据</a><a href="#s03"><b>03</b>哪些直接复用，哪些由本项目构建</a><a href="#s04"><b>04</b>历史评测与应停用的分数</a><h4>运行与提交</h4><a href="#s05"><b>05</b>在新机器上完成一次离线复核</a><a href="#s06"><b>06</b>从一条 DDR5 历史算到总体结果</a><a href="#s07"><b>07</b>公开结构化题的输入与评分</a><a href="#s08"><b>08</b>工程交付的执行顺序</a><h4>专业评测</h4><a href="#s09"><b>09</b>协议轨要分清三种标准</a><a href="#s10"><b>10</b>控制器、RTL 与真实仓库修复</a><a href="#s11"><b>11</b>器件、仿真与 EDA 工程交付</a><a href="#s12"><b>12</b>HBM 功耗、访存与设计约束</a><a href="#s13"><b>13</b>制造与可靠性需要什么真值</a><h4>实验与统计</h4><a href="#s14"><b>14</b>知识题与镜像选择如何排除捷径</a><a href="#s15"><b>15</b>v0.8 封存试点如何判卷</a><a href="#s16"><b>16</b>主持新一轮同预算盲测</a><a href="#s17"><b>17</b>从逐题结果算到统计检验</a><a href="#s18"><b>18</b>同预算比较、缺测与风险</a><h4>验收与维护</h4><a href="#s19"><b>19</b>企业验收的六个检查点</a><a href="#s20"><b>20</b>它是否客观，是否代表真实研发</a><a href="#s21"><b>21</b>环境准备、重放与排障</a><a href="#s22"><b>22</b>每轮评测都应交付的记录</a><h4>v0.9 新增评测</h4><a href="#s23"><b>23</b>从 102 项复审中选工程任务</a><a href="#s24"><b>24</b>怎样发现裁判漏检和题面冲突</a><a href="#s25"><b>25</b>控制器要分开发令与完成时间</a><a href="#s26"><b>26</b>制造任务先隔离批次，再评价模型</a><a href="#s27"><b>27</b>满分之后，怎样检验修复决策</a><a href="#s28"><b>28</b>怎样复验并准备下一轮横评</a></nav><p id="nohits" hidden>没有匹配的章节</p></aside>
+<nav><h4>阅读指南</h4><a href="#s01"><b>01</b>如何使用本手册</a><h4>范围与来源</h4><a href="#s02"><b>02</b>先分清版本、任务和证据</a><a href="#s03"><b>03</b>哪些直接复用，哪些由本项目构建</a><a href="#s04"><b>04</b>历史评测与应停用的分数</a><h4>运行与提交</h4><a href="#s05"><b>05</b>在新机器上完成一次离线复核</a><a href="#s06"><b>06</b>从一条 DDR5 历史算到总体结果</a><a href="#s07"><b>07</b>公开结构化题的输入与评分</a><a href="#s08"><b>08</b>工程交付的执行顺序</a><h4>专业评测</h4><a href="#s09"><b>09</b>协议轨要分清三种标准</a><a href="#s10"><b>10</b>控制器、RTL 与真实仓库修复</a><a href="#s11"><b>11</b>器件、仿真与 EDA 工程交付</a><a href="#s12"><b>12</b>HBM 功耗、访存与设计约束</a><a href="#s13"><b>13</b>制造与可靠性需要什么真值</a><h4>实验与统计</h4><a href="#s14"><b>14</b>知识题与镜像选择如何排除捷径</a><a href="#s15"><b>15</b>v0.8 封存试点如何判卷</a><a href="#s16"><b>16</b>主持新一轮同预算盲测</a><a href="#s17"><b>17</b>从逐题结果算到统计检验</a><a href="#s18"><b>18</b>同预算比较、缺测与风险</a><h4>验收与维护</h4><a href="#s19"><b>19</b>企业验收的六个检查点</a><a href="#s20"><b>20</b>它是否客观，是否代表真实研发</a><a href="#s21"><b>21</b>环境准备、重放与排障</a><a href="#s22"><b>22</b>每轮评测都应交付的记录</a><h4>v0.9 新增评测</h4><a href="#s23"><b>23</b>v0.9 从 102 项复审中选工程任务</a><a href="#s24"><b>24</b>怎样发现裁判漏检和题面冲突</a><a href="#s25"><b>25</b>控制器要分开发令与完成时间</a><a href="#s26"><b>26</b>制造任务先隔离批次，再评价模型</a><a href="#s27"><b>27</b>满分之后，怎样检验修复决策</a><a href="#s28"><b>28</b>怎样复验并准备下一轮横评</a><h4>v0.10 失效与迁移</h4><a href="#s29"><b>29</b>v0.10 新接入的七个 P1 来源</a><a href="#s30"><b>30</b>复合故障和未知机制怎么测</a><a href="#s31"><b>31</b>跨产品留出要隐藏哪些信息</a><a href="#s32"><b>32</b>真实退件与制造事件如何判读</a><a href="#s33"><b>33</b>刻蚀预警怎样避免偷看未来</a><a href="#s34"><b>34</b>上游原判分、局部改判和故障注入</a><a href="#s35"><b>35</b>怎样识别真区分度与执行瓶颈</a><a href="#s36"><b>36</b>从公开校验到完整复跑</a></nav><p id="nohits" hidden>没有匹配的章节</p></aside>
 <header><button id="toggle">目录</button><button id="toBook" class="current">手册</button>
 <button id="toIndex">来源检索</button><span class="space"></span>
-<button id="print">打印</button><a class="tool" href="../docs/DRAM-Bench-Handbook-v0.9.zh.pdf">PDF</a><a class="tool" href="https://github.com/tohnee/dram-bench">GitHub</a></header>
+<button id="print">打印</button><a class="tool" href="../docs/DRAM-Bench-Handbook-v0.10.zh.pdf">PDF</a><a class="tool" href="https://github.com/tohnee/dram-bench">GitHub</a></header>
 <main><section id="book"><article id="s01">
-        <div class="top"><span>DRAM BENCH　/　阅读指南</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　阅读指南</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h1><span>DRAM Bench</span> 评测操作与判读手册</h1>
-<p><strong>v0.9.0　｜　2026-12-19　｜　供测试主持人、工程评审和模型选型团队使用</strong></p>
+<p><strong>v0.10.0　｜　2026-12-19　｜　供测试主持人、工程评审和模型选型团队使用</strong></p>
 <blockquote>
 <p><strong>推荐用途</strong>　定位协议推理、控制器修复、器件分析、EDA、制造和 HBM 任务中的具体失败。当前能做公开校准、受控复验和候选初筛。跨厂商排名、JEDEC 全面符合性和生产授权均缺少必要证据。</p>
 </blockquote>
@@ -176,13 +176,17 @@ article td:first-child{min-width:5.5em}article table td:nth-child(2){min-width:5
 <td>核对 102 项复审和新实测</td>
 <td><a href="#s23">23 筛选</a> · <a href="#s24">24 判分</a> · <a href="#s25">25 控制器</a> · <a href="#s26">26 制造</a> · <a href="#s27">27 修复</a> · <a href="#s28">28 复验</a></td>
 </tr>
+<tr>
+<td>看本次失效诊断、工单和产品迁移</td>
+<td><a href="#s29">29 新接入</a> · <a href="#s30">30 机制</a> · <a href="#s31">31 产品</a> · <a href="#s32">32 工单</a> · <a href="#s33">33 告警</a> · <a href="#s34">34 上游</a> · <a href="#s35">35 统计</a> · <a href="#s36">36 复跑</a></td>
+</tr>
 </tbody>
 </table></div>
-<p>历史基线为 <a href="https://github.com/tohnee/dram-bench/commit/68a19b6adae06ac79bc9004c8e12af32bad665f6">68a19b6</a>。新增<a href="../docs/review-v9.zh.md">复审与实测</a>。配套提供<a href="../docs/handbook-sources.csv">来源表 CSV</a>、<a href="../docs/handbook-evidence.json">复算 JSON</a>、<a href="../web/handbook.html">离线检索页</a>和<a href="../docs/DRAM-Bench-Handbook-v0.9.zh.pdf">打印版 PDF</a>。</p>
+<p>历史基线为 <a href="https://github.com/tohnee/dram-bench/commit/68a19b6adae06ac79bc9004c8e12af32bad665f6">68a19b6</a>。本版详见<a href="../docs/review-v10.zh.md">失效与迁移</a>。配套提供<a href="../docs/handbook-sources.csv">来源表 CSV</a>、<a href="../docs/handbook-evidence.json">复算 JSON</a>、<a href="../web/handbook.html">离线检索页</a>和<a href="../docs/DRAM-Bench-Handbook-v0.10.zh.pdf">打印版 PDF</a>。</p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>01 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>01 / 36</b></div>
         </article><article id="s02">
-        <div class="top"><span>DRAM BENCH　/　范围与来源</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　范围与来源</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">02</span>先分清版本、任务和证据</h2>
 <p>本仓库保存了九个阶段。新版本会沿用旧任务、扩展边界或重判同一批答案。<strong>没有一个有意义的全库题量或统一正确率。</strong> 每份结果至少要附版本、对象、独立单位、评分器、可见材料和执行环境。</p>
 <div class="table-wrap"><table>
@@ -239,6 +243,11 @@ article td:first-child{min-width:5.5em}article table td:nth-child(2){min-width:5
 <td>102 项复审、跨批次留出、资源优化与换序对照</td>
 <td>决策、独立来源与函数提交分列</td>
 </tr>
+<tr>
+<td><a href="../docs/review-v10.zh.md">v0.10</a></td>
+<td>7 个 P1 接入、失效诊断、工单证据和跨产品迁移</td>
+<td>校准、保留、公开事件分列</td>
+</tr>
 </tbody>
 </table></div>
 <h3>看一行结果前先问是谁在答</h3>
@@ -250,11 +259,11 @@ article td:first-child{min-width:5.5em}article table td:nth-child(2){min-width:5
 </ol>
 <p>例子见 <a href="#s10">SiliconBench 分母</a> 和 <a href="#s15">v0.8 试验记录</a>。遇到同一个事件的改写、重跑、追加输入或不同随机种子，保留共同来源 ID。</p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>02 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>02 / 36</b></div>
         </article><article id="s03">
-        <div class="top"><span>DRAM BENCH　/　范围与来源</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　范围与来源</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">03</span>哪些直接复用，哪些由本项目构建</h2>
-<p>以<a href="../data/v7/catalog.csv">原报告对照表</a>的 129 项为分母，含 104 项评测、18 项资源、7 项研究。下表保留 v0.8 分类。新增证据见<a href="#s23">第 23 章</a>。<strong>公开可见、开源代码、数据可再分发、允许商用是四个不同问题。</strong> 先读<a href="../NOTICE.md">材料说明</a>及目标版本的上游条款。</p>
+<p>以<a href="../data/v7/catalog.csv">原报告对照表</a>的 129 项为分母，含 104 项评测、18 项资源、7 项研究。下表保留 v0.8 分类。新增证据见<a href="#s23">第 23 章</a>及<a href="#s29">第 29 章</a>。<strong>公开可见、开源代码、数据可再分发、允许商用是四个不同问题。</strong> 先读<a href="../NOTICE.md">材料说明</a>及目标版本的上游条款。</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -307,18 +316,18 @@ article td:first-child{min-width:5.5em}article table td:nth-child(2){min-width:5
 <tr>
 <td>未见接入</td>
 <td style="text-align:right">102</td>
-<td>v0.8 基线。v0.9 已<a href="../data/v9/review.csv">逐项复审</a>，含 6 项优先接入</td>
+<td>v0.8 基线。v0.9 已<a href="../data/v9/review.csv">逐项复审</a>，v0.10 更新后待接入 85 项</td>
 </tr>
 </tbody>
 </table></div>
 <h3>如何查一条记录</h3>
-<p><a href="../docs/handbook-sources.csv">扩展来源表</a>的 B 编号保留原名、页码、URL、历次状态和边界。<code>mode</code> 保留 v0.8 分类，<code>mode09</code> 和 <code>evidence09</code> 给出复审状态和证据。<code>result</code> 保留 v0.7 结果指针。X01–X22 是另列的历史来源、本地任务与企业流程，和 B 条目存在交叉。它们不进入 129 项分母。</p>
+<p><a href="../docs/handbook-sources.csv">扩展来源表</a>的 B 编号保留原名、页码、URL、历次状态和边界。<code>mode</code> 保留 v0.8 分类，<code>mode09</code> 和 <code>evidence09</code> 给出复审状态和证据。最新进展看 <code>mode10</code> 和 <code>evidence10</code>。<code>result</code> 保留 v0.7 结果指针。X01–X27 是另列的历史来源、本地任务与企业流程，和 B 条目存在交叉。它们不进入 129 项分母。</p>
 <p><strong>许可与交付</strong>　VerilogEval、RTLLM、HumanEval 的锁定代码包保留上游 MIT 许可。SECOM 和 SmartMem 使用限制不同。SmartMem 研究材料标注 CC BY-NC 4.0。CVDP 分片、PDK 和各仓库代码逐项核对，不能沿用本项目的 MIT 许可推断可用范围。</p>
 <p>v0.7 更新 13 条、其余 116 条沿用原状态。<a href="../results/v7/repeat.json">14 个原生复跑入口</a>含同一项目的多个脚本。将这两个数用于统计已完整复现的外榜，会重复计数。</p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>03 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>03 / 36</b></div>
         </article><article id="s04">
-        <div class="top"><span>DRAM BENCH　/　范围与来源</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　范围与来源</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">04</span>历史评测与应停用的分数</h2>
 <h3>可重复利用的公开输入</h3>
 <div class="table-wrap"><table>
@@ -368,9 +377,9 @@ article td:first-child{min-width:5.5em}article table td:nth-child(2){min-width:5
 <p><a href="../docs/protocol.zh.md">首版记录</a>另有三款本地模型，每款 152 个不同题面加 48 次受限解码复测，合计 600 条生成。单个刷新控制器的两轮反馈实验另计。开放数值版主面板 300 项与英译 20 项也分开复核，英译沿用相同参数。</p>
 <p><strong>替代做法</strong>　按故障机制、设计血缘和来源切分，先验证恒定答案、选项置换、无故障和证据不足对照。工程交付还应运行提交物并检查副作用。</p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>04 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>04 / 36</b></div>
         </article><article id="s05">
-        <div class="top"><span>DRAM BENCH　/　运行与提交</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　运行与提交</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">05</span>在新机器上完成一次离线复核</h2>
 <h3>第一步　取得代码并记录版本</h3>
 <p>以下命令在 macOS 或 Linux 的终端中运行，示例使用 Python 3.12。已有仓库可直接进入根目录。记录 <code>git rev-parse HEAD</code> 的完整输出，保留本次手册所在提交。手册所述试验基线先于手册提交。</p>
@@ -393,9 +402,9 @@ python3 tools/handbook.py summary
 <p>主持人可用 <code>python3 tools/bench7.py export ddr &gt; runs/lesson-01/tasks.json</code> 重新导题。<strong>只发题面文件</strong>，不给含成绩的练习目录、结果库或参考实现。候选交回独立 UTF-8 JSON，主持人保存首答、环境、开始结束时间和失败日志，再运行 <code>grade</code>。公开练习即使隔离了文件，仍须披露公开语料暴露风险。</p>
 <p>没有 make 时可直接用 <code>python3 tools/bench7.py verify</code> 和 <code>PYTHONPATH=tools python3 -m v8.evidence</code>。全工具重放见<a href="#s21">第 21 节</a>。</p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>05 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>05 / 36</b></div>
         </article><article id="s06">
-        <div class="top"><span>DRAM BENCH　/　运行与提交</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　运行与提交</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">06</span>从一条 DDR5 历史算到总体结果</h2>
 <p>取 <code>ddr.questions.json</code> 中 ID 为 <code>00120a8e73904b8bc23d066f</code> 的题。5600B、x16，前缀是两次 ACT 和一次 RD，最后一次 RD 在 12519 拍，目标为跨组 RD，三个待判时刻依次为 12528、12526、12527。它们从同一前缀各自开始，不能按排序后的先后连续发令。</p>
 <p>此题对应的最短跨组间隔是 8 拍。逐项相减得到 9、7、8 拍，另外的前置条件也满足。合法写 <code>true</code>，非法写 <code>false</code>。只交这一题的合法文件内容如下。</p>
@@ -447,9 +456,9 @@ python3 tools/bench7.py grade ddr runs/lesson-01/one.json
 <p><strong>整题通过率</strong>取 <code>passed / histories</code>。在全答时，点正确率为 <code>1 − (unsafe + false_reject) / 384</code>。全允许点正确率 62.5%，整题通过率 12.5%，非法点误放率 100%。缺答时另列已答点数，若计算条件误放率须从逐题真值重建已答非法点数。空分母记缺测。</p>
 <p><a href="../tools/v7/external.py">判分函数 command_grade</a> · <a href="../results/v7/controls.json">完整对照</a> · <a href="../tools/handbook.py">可运行练习</a></p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>06 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>06 / 36</b></div>
         </article><article id="s07">
-        <div class="top"><span>DRAM BENCH　/　运行与提交</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　运行与提交</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">07</span>公开结构化题的输入与评分</h2>
 <p>统一入口为 <code>python3 tools/bench7.py export 套件名</code> 和 <code>python3 tools/bench7.py grade 套件名 答卷路径</code>。将中文占位词替换为实际值。题号作为字符串保留前导零。下表列出 13 个通用入口中的 11 个，另两个及专用修复命令见下一节。</p>
 <div class="table-wrap"><table>
@@ -521,9 +530,9 @@ python3 tools/bench7.py grade ddr runs/lesson-01/one.json
 <p>前八项可从公开库导出并进行结构化判分。末三项还需按锁取回对应上游文件。<code>latency</code>、<code>power</code>、<code>etch</code> 和 <code>drampy</code> 要求键集完整。其余按各自协议处理，禁止把缺交自动补成默认猜测。非有限数、非法类型、结构错误须保留拒收记录。</p>
 <p><a href="../tools/bench7.py">CLI 派发</a> · <a href="../docs/tasks-v7.zh.md">候选题面约定</a> · <a href="../tools/v7/external.py">数据及设计判分</a> · <a href="../tools/v7/priority.py">电路和协议判分</a></p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>07 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>07 / 36</b></div>
         </article><article id="s08">
-        <div class="top"><span>DRAM BENCH　/　运行与提交</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　运行与提交</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">08</span>工程交付的执行顺序</h2>
 <h3>结构约束、代码与交接</h3>
 <div class="table-wrap"><table>
@@ -571,9 +580,9 @@ python tools/bench7.py eco-session
 <p>参考实现无法运行、编译器缺失、测试台自身出错或环境不符时，先标记基础设施或裁判问题，冻结原日志。复核同一批候选后统一重判或排除该题。不得只给个别候选追加一次机会。真实代码提交只在合格的隔离环境执行，CVDP、HWE、LiteDRAM 依赖 <a href="../tools/box.py">Linux 执行器</a>及相应只读包。</p>
 <p><a href="../tools/v7/engineering.py">工程判分</a> · <a href="../tools/v7/export-kit.sh">全套题面导出脚本</a> · <a href="../docs/reproduce-v7.zh.md">环境与回执细则</a></p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>08 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>08 / 36</b></div>
         </article><article id="s09">
-        <div class="top"><span>DRAM BENCH　/　专业评测</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　专业评测</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">09</span>协议轨要分清三种标准</h2>
 <p><strong>器件手册</strong>约束特定器件与速度档。<strong>模拟器</strong>定义特定版本可执行的行为。<strong>JEDEC 合规</strong>还须有获授权且经审查的适用义务全集。报告前两者的测试结果时，注明版本、前提和适用范围，不能把测试点通过率填到条款覆盖率。</p>
 <h3>回放到底覆盖了什么</h3>
@@ -618,9 +627,9 @@ python tools/bench7.py eco-session
 <p>x8 下在第 0、8、16、24 拍发 ACT。若错误地将 tFAW 从 32 拍放宽到 31 拍，第五次 ACT 在 31 拍仍距上次仅 7 拍，tRRD_S 需要 8 拍，最终仍拒绝。两档速度都发生这种遮蔽。96 个最小间隔条件分别放宽、收紧一拍后，最终发令检出 <strong>190/192</strong>，内部规则标志检出 <strong>192/192</strong>。</p>
 <p><a href="https://github.com/CMU-SAFARI/ramulator2">Ramulator 设备实现</a>与<a href="../tools/v7/protocol.py">本地探针</a>共享部分参数。应另测训练、电气、温度、刷新延期、PRAC、低功耗和跨状态行为。六组争议的专家裁决仍待核。</p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>09 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>09 / 36</b></div>
         </article><article id="s10">
-        <div class="top"><span>DRAM BENCH　/　专业评测</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　专业评测</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">10</span>控制器、RTL 与真实仓库修复</h2>
 <h3>同一名字常对应多个分母</h3>
 <div class="table-wrap"><table>
@@ -670,9 +679,9 @@ python tools/bench7.py eco-session
 <p><a href="../docs/review-v5.zh.md">v0.5 自建试验</a>还有 109 条时序轨迹、32 道制造追溯和 1 个 SystemVerilog 监视器，历史 Astra Max 分别全部通过。监视器的 14,992 次逐沿检查属于同一项交付。</p>
 <p>KernelGen 1P、Flux 及 PCB 案例仅作方法参照。它们不增加 DRAM 控制器、PPA 或生产分母。</p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>10 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>10 / 36</b></div>
         </article><article id="s11">
-        <div class="top"><span>DRAM BENCH　/　专业评测</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　专业评测</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">11</span>器件、仿真与 EDA 工程交付</h2>
 <h3>自建条件对与开源电路输入</h3>
 <p><a href="../docs/review-v4.zh.md">v0.4 的 140 道题</a>由五种自建任务各 16 道，加 60 道来自 SAFARI 历史 SO-DIMM 测量的派生题组成。分别报告单例正确数与条件变化前后都正确的对数。70 对共享相同的设计规则或观测来源，不能当成 140 个独立事故。</p>
@@ -712,9 +721,9 @@ python tools/bench7.py eco-session
 <p><a href="../results/v7/sweep.json">离散扫描</a>含三条路径，每条 64 种驱动组合、两个负载，共 384 次测量。独立路径的最小驱动和是 11、8、12，总计 31。预算 28 的答案是 <code>{&quot;minimum&quot;:31,&quot;feasible&quot;:false}</code>。最小值和可行性必须同时正确。</p>
 <p><a href="../results/v7/eda.json">预算 32 的 ECO</a>还要求通过时序、过孔几何、保存和重启。过孔左边界 200–9000 nm，网格 100 nm，边界差至少 400 nm。四轮内通过才算最终交付。该预算依据扫描选择，仅用于练习。<a href="../docs/chip-v5.zh.md">本地 RTL 到 GDS 对照</a>不计入官方 Build-A-Chip-Bench 的 20 题。</p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>11 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>11 / 36</b></div>
         </article><article id="s12">
-        <div class="top"><span>DRAM BENCH　/　专业评测</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　专业评测</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">12</span>HBM 功耗、访存与设计约束</h2>
 <p><strong>先问单位和参考值从哪里来。</strong> 同一个 HBM2 名称可能对应实测功耗、时钟周期或事务时长。下面四类工具各自产生一个口径，均未在本轮对新购芯片做物理量测。</p>
 <div class="table-wrap"><table>
@@ -755,9 +764,9 @@ python tools/bench7.py eco-session
 <h3>设计空间中的无解</h3>
 <p>16 个场景有 9 个在给定候选集中无解。练习中始终填 <code>infeasible</code> 也能对 9/16，始终选最快的方案会违反 16/16 个场景。另列约束违规次数和错拒的可行任务数。无解只对该候选集成立。</p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>12 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>12 / 36</b></div>
         </article><article id="s13">
-        <div class="top"><span>DRAM BENCH　/　专业评测</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　专业评测</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">13</span>制造与可靠性需要什么真值</h2>
 <div class="table-wrap"><table>
 <thead>
@@ -800,9 +809,9 @@ python tools/bench7.py eco-session
 <p><a href="../results/v6/cohort.json">SmartMem 队列</a>中，2024 年 2 月 1 日前无既往工单且一月有日志的 1,451 条内存，至 6 月 1 日前有 21 条新工单。按记录数比较两两设备能到 17/21。回到完整队列，取前 5% 并保留并列，规则发出 73 个告警、命中 6 个。精确率 6/73 = 8.22%，召回率 6/21 = 28.57%。<strong>模型的配对答题分数无法替代现场告警精确率。</strong></p>
 <p>Micius 的 c 轴插值约为 5.88144 Å，须标注未实际计算该点。上游带曲率修正的答案约为 5.8812 Å。两套判据不得互换。</p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>13 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>13 / 36</b></div>
         </article><article id="s14">
-        <div class="top"><span>DRAM BENCH　/　实验与统计</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　实验与统计</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">14</span>知识题与镜像选择如何排除捷径</h2>
 <h3>SemiBench 的两种流程</h3>
 <p><a href="../results/v7/semi.json">历史附件答卷</a>包含 Micius SemiBench 的 167 个 ID，各答两次。首次顺序 156/167，反向显示 156/167，两次同时正确 155/167，两次回答相同 165/167。<strong>回答相同可以同时答错。</strong> 共 334 个作答，最多只有 167 个题目 ID。</p>
@@ -856,9 +865,9 @@ python tools/bench7.py eco-session
 python3 tools/bench7.py grade pilot runs/lesson-01/pilot_fixed_A.json
 </code></pre>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>14 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>14 / 36</b></div>
         </article><article id="s15">
-        <div class="top"><span>DRAM BENCH　/　实验与统计</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　实验与统计</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">15</span>v0.8 封存试点如何判卷</h2>
 <p><a href="../results/v8/pilot-plan.json">首批 R1</a>与<a href="../results/v8/stress-plan.json">压力批 R2</a>均由本项目编写明确的函数契约。候选实现 JavaScript <code>solve</code>，仅能看到题面与两个示例。每题独立会话，一次提交，不用工具。R2 在 R1 收卷后设计，保留独立分母。</p>
 <div class="table-wrap"><table>
@@ -934,9 +943,9 @@ python3 tools/bench7.py grade pilot runs/lesson-01/pilot_fixed_A.json
 </table></div>
 <p><a href="../docs/review-v8.zh.md">故障与常数对照</a>共拒绝 48/48 个。原答卷追加抽样 <a href="../results/v8/resample.json">6,144/6,144</a>，没有新推理。另有 <a href="../results/v8/reserve.json">12 个机制</a>共 576 个检查仅作者验证，未发题。两套参考实现共享需求解释，存在共同偏差。</p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>15 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>15 / 36</b></div>
         </article><article id="s16">
-        <div class="top"><span>DRAM BENCH　/　实验与统计</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　实验与统计</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">16</span>主持新一轮同预算盲测</h2>
 <p><strong>目前只有 OpenAI 一家完成上轮。</strong> Anthropic、Google、DeepSeek、GLM、Kimi 都缺少符合当轮身份与零额外支出条件的可用记录。缺测保留 null。以后新加入的候选须参加同一新窗口，不能倒填到已结束的 R1 或 R2。</p>
 <h3>发题前</h3>
@@ -958,9 +967,9 @@ python -m v8.pair review &quot;$BANK&quot; &quot;$BANK_KEY&quot; &quot;$BANK_SHA
 <p><strong>导出即曝光。</strong> <code>release</code> 仅写出候选题面。主持人另外调用获准客户端，保留原始回执、身份、用量、时间和工具记录。配置或题面变化须另开计划。缺答不造回执，异常按 timeout、refusal、transport、invalid 单列。</p>
 <p><a href="../tools/v8/pair.py">配对器</a>只让具有全套回执的候选进入配对，失败回执可完整但不得分。提交规范见<a href="../tests/test_pair_v8.py">可执行例</a>。摘要能验证内容一致，模型权重身份、账单和时间戳仍需外部证据。</p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>16 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>16 / 36</b></div>
         </article><article id="s17">
-        <div class="top"><span>DRAM BENCH　/　实验与统计</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　实验与统计</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">17</span>从逐题结果算到统计检验</h2>
 <h3>先固定要估计的量</h3>
 <p><strong>首交率</strong>为首轮完整交付任务数除以预先分配的任务数。<strong>稳定交付率</strong>在三重复方案中要求同一任务三次都成功。<strong>最终交付率</strong>在允许迭代的轨道中按限定轮数内最终交付计。三种指标分开，不能事后选最好的一次代替首答。</p>
@@ -1022,9 +1031,9 @@ python -m v8.pair review &quot;$BANK&quot; &quot;$BANK_KEY&quot; &quot;$BANK_SHA
 </tbody>
 </table></div>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>17 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>17 / 36</b></div>
         </article><article id="s18">
-        <div class="top"><span>DRAM BENCH　/　实验与统计</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　实验与统计</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">18</span>同预算比较、缺测与风险</h2>
 <h3>固定代理与原生代理应分别报告</h3>
 <p><a href="../data/v7/plan.example.json">v0.7 示例计划</a>含 60 个事件、6 家、固定和原生两轨、3 次重复，合计 2,160 个计划任务。若六家齐备，逐领域、逐轨做 15 对比较，合计 180 项。调度器中每次 1,800 秒、64,000 token、32 次调用、20 美元是示例预算字段。<strong>本次无额外支出授权。</strong> 该计划仅作离线演练，不能据此发起付费请求。</p>
@@ -1067,9 +1076,9 @@ python3 tools/bench7.py wires
 <p>若 n 个独立、同风险、有完整随访的事件观察到零次错误，二项模型的单侧 95% 上界为 <code>1 − 0.05^(1/n)</code>。即使 n = 30 也约为 9.50%。要将其压到 1% 以下至少需 299 个这样的事件。这里是设计示例，不能将同一任务的隐藏输入代入。</p>
 <p>正式选型应先按试点的分歧比例和簇结构模拟功效，预设最小有用差异及可接受风险，再决定留出量。未达到显著性不代表模型等效。</p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>18 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>18 / 36</b></div>
         </article><article id="s19">
-        <div class="top"><span>DRAM BENCH　/　验收与维护</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　验收与维护</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">19</span>企业验收的六个检查点</h2>
 <p>截至本版，企业验收为 <strong>pending</strong>。以下是程序能检查的内容和仍需取得的外部事实。示例签名、测试夹具和模拟回执均不得填入真实验收栏。</p>
 <div class="table-wrap"><table>
@@ -1118,9 +1127,9 @@ python3 tools/bench7.py wires
 <p><code>A</code> 表示建议放行，<code>B</code> 表示隔离，<code>abstain</code> 表示转人工。剔除已冻结撤题后，报告总数、正确、误放、误扣、严重事件、已自主处理、严重误放、缺答和转人工。严重误放率可分别用全部严重事件和已自主处理的严重事件作分母，两者需并列并报告处理覆盖率。零分母留空。</p>
 <p><a href="../tests/test_panel_v7.py">现场验证</a>比较现行规则、工程师、模型、工程师加模型。保留失访，给出全部成功和全部失败两种边界。离线预测须先冻结，随后连续纳入新工单。生产写入和实际放行始终由企业授权流程决定。</p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>19 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>19 / 36</b></div>
         </article><article id="s20">
-        <div class="top"><span>DRAM BENCH　/　验收与维护</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　验收与维护</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">20</span>它是否客观，是否代表真实研发</h2>
 <p><strong>评审判断</strong>　适合用来淘汰在明确约束下仍出现明显错误的方案，或给下一轮工程试验选择难题。真实数据、真实工具和真实责任链可以分别存在。当前数据尚不足以断言某模型能在大多数 DRAM 岗位上稳定领先。</p>
 <div class="table-wrap"><table>
@@ -1155,7 +1164,7 @@ python3 tools/bench7.py wires
 <tr>
 <td>比较公平性</td>
 <td>能冻结输入和预算，保留单次提交、失败状态和缺席</td>
-<td>v0.8 和 v0.9 订阅实验仅一家入组，实际服务端算力和权重快照无法独立核实</td>
+<td>v0.8 至 v0.10 订阅实验仅一家入组，实际服务端算力和权重快照无法独立核实</td>
 </tr>
 <tr>
 <td>预测效度</td>
@@ -1173,9 +1182,9 @@ python3 tools/bench7.py wires
 <p><a href="../docs/decision-v4.zh.md">候选准入审查</a>另按来源家族等权，事前固定方向与样本量。同时检验绝对能力下界、相对现行方案的收益下界和关键家族风险上界。它采用 Bonferroni 分配单侧界的误差预算，通过后只进入人工复核。</p>
 <p>上述三项属于建设建议。优先顺序应由企业真实工单量、损失和现有基线决定。现阶段不建议给不同领域随意赋权后发布总榜。</p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>20 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>20 / 36</b></div>
         </article><article id="s21">
-        <div class="top"><span>DRAM BENCH　/　验收与维护</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　验收与维护</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">21</span>环境准备、重放与排障</h2>
 <h3>选对复现深度</h3>
 <div class="table-wrap"><table>
@@ -1220,9 +1229,9 @@ make test PYTHON=python
 <li><strong>历史版本</strong>　按 <a href="../docs/reproduce-v2.zh.md">v0.2</a>、<a href="../docs/reproduce-v3.zh.md">v0.3</a>、<a href="../docs/reproduce-v4.zh.md">v0.4</a>、<a href="../docs/reproduce-v5.zh.md">v0.5</a>、<a href="../docs/reproduce-v6.zh.md">v0.6</a> 的冻结步骤复算。</li>
 </ul>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>21 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>21 / 36</b></div>
         </article><article id="s22">
-        <div class="top"><span>DRAM BENCH　/　验收与维护</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　验收与维护</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">22</span>每轮评测都应交付的记录</h2>
 <p>本页可复制到评审单。先填写方案，冻结后记录执行偏差，最后揭盲。未测填“缺测”并说明原因，不适用项写明依据。只对交付物齐全、评分规则一致的同一轮给出配对结论。</p>
 <div class="table-wrap"><table>
@@ -1275,10 +1284,10 @@ make test PYTHON=python
 <p>编辑 <a href="../docs/handbook.zh.md">Markdown 源稿</a> 和<a href="../tools/handbook.py">来源映射</a>后，按 <a href="../README.md">构建说明</a>运行 <code>make handbook</code> 和 <code>make handbook-check</code>。改动统计口径须另写差异说明，不覆盖旧回执。受控题、原答卷、凭据、标准正文和原始产线材料均留在授权域内。公开仓库只收纳允许公开的工具、文档和证据。</p>
 <p><a href="../GOVERNANCE.md">项目治理</a> · <a href="../NOTICE.md">第三方材料</a> · <a href="../docs/handbook-sources.csv">来源对照</a> · <a href="../docs/handbook-evidence.json">可复算数据</a></p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>22 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>22 / 36</b></div>
         </article><article id="s23">
-        <div class="top"><span>DRAM BENCH　/　v0.9 新增评测</span><span>评测手册　·　v0.9.0</span></div>
-        <div class="body"><h2><span class="num">23</span>从 102 项复审中选工程任务</h2>
+        <div class="top"><span>DRAM BENCH　/　v0.9 新增评测</span><span>评测手册　·　v0.10.0</span></div>
+        <div class="body"><h2><span class="num">23</span>v0.9 从 102 项复审中选工程任务</h2>
 <p><strong>【已证实事实】</strong>　以 <a href="https://github.com/tohnee/dram-bench/commit/a6952cb2303276d51b4cc73251c77feb1a57c702">v0.8 主分支快照</a>的 102 条“未见接入”为分母。核查了 101 个不同链接。B060 与 B061 指向同一篇论文，分别保留条目，共用来源证据。部分来源只有论文摘要或产品页。</p>
 <h3>本轮实际接入到哪一步</h3>
 <div class="table-wrap"><table>
@@ -1323,7 +1332,7 @@ make test PYTHON=python
 <tr>
 <td>待接入</td>
 <td style="text-align:right">92</td>
-<td>有逐项判断，未为这些来源产生本地成绩</td>
+<td>v0.9 的待接入数。本次另接入 7 项，见第 29 章</td>
 </tr>
 </tbody>
 </table></div>
@@ -1332,9 +1341,9 @@ make test PYTHON=python
 <p><a href="../data/v9/review.csv">逐项表</a>的 <code>value</code> 说明适合的工程判断，<code>limit_or_next</code> 说明验收缺口。<code>source</code> 为原链接，<code>checked</code> 为核对入口，<code>utc</code> 和 <code>source_sha256</code> 固定采集记录。内容变化后应重新核对身份。网页可访问不能代替执行日志或授权。</p>
 <p><strong>建议</strong>　验证团队从<a href="#s24">断言与故障</a>开始，架构团队看<a href="#s25">控制器</a>，工艺和良率团队看<a href="#s26">制造</a>，冗余设计人员看<a href="#s27">资源约束</a>。横评负责人可直接看<a href="#s28">复验</a>。</p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>23 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>23 / 36</b></div>
         </article><article id="s24">
-        <div class="top"><span>DRAM BENCH　/　v0.9 新增评测</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　v0.9 新增评测</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">24</span>怎样发现裁判漏检和题面冲突</h2>
 <h3>先让参考实现和故障实现接受同样的测试</h3>
 <p><a href="https://github.com/hkust-zhiyao/RTL-BenchLS">RTL-BenchLS</a> 的 1.2-00044 工程使用四个原始测试台。表中“过”表示该实现通过测试。对故障版而言，“过”意味着这一项未能识别已注入的错误。</p>
@@ -1382,9 +1391,9 @@ make test PYTHON=python
 <h3>器件参数换算</h3>
 <p><a href="https://github.com/tukl-msd/DRAMSpec">DRAMSpec</a> 通过 33 项单测。对 6 组参数的 tRCD、tRAS、tRP、tRC、tRFC，最小周期数取 <code>ceil(ns × MHz / 1000)</code>。如 44.7275 ns、533 MHz 得 24 拍。30 个打印值复算均匹配。提前一拍构造的故障全被拒绝。这里只核单位与量化，<a href="../results/v9/spec.json">结果</a>不代表硅片实测。</p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>24 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>24 / 36</b></div>
         </article><article id="s25">
-        <div class="top"><span>DRAM BENCH　/　v0.9 新增评测</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　v0.9 新增评测</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">25</span>控制器要分开发令与完成时间</h2>
 <h3>从 24 条记录得到 21 份独立内容</h3>
 <p>从 <a href="https://gitlab.com/FanosLab/mcxplore">MCXplore</a> 回归包选 6 种行模式，每种配 4 组 rank、bank、通道与读写行为。每条 10 万次请求。核对 64 字节对齐和 64 GiB 配置范围，将 R/W 转成 LD/ST。按内容散列检查，保留评估集并从开发候选中移除 3 个重复副本。最终开发 9 条、评估 12 条，评估只有 3 个行模式家族。</p>
@@ -1425,9 +1434,9 @@ make test PYTHON=python
 <h3>单独测读请求完成</h3>
 <p>另建前端，截取 21 条去重轨迹各 4,096 请求，改为只读并运行到全部回调完成，按接收至回调计时。12 条评估轨迹上，恒定 64 拍与最近已完成请求预测的平均绝对误差，在 base 下分别为 230.36 与 112.53 拍，在 open_xor 下为 90.85 与 65.53 拍。这是<a href="../results/v9/latency.json">本地延迟对照</a>，不代表 B067 原论文成绩。</p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>25 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>25 / 36</b></div>
         </article><article id="s26">
-        <div class="top"><span>DRAM BENCH　/　v0.9 新增评测</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　v0.9 新增评测</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">26</span>制造任务先隔离批次，再评价模型</h2>
 <h3>刻蚀设备异常分流</h3>
 <p><a href="https://www.cs.cmu.edu/~bobski/data/data.html">CMU Wafer</a> 包含 104 批、1,194 片晶圆，异常 127 片。取六个传感器的均值、总体标准差、极值、平均绝对一阶差和首尾差。按 run 编号排序，前 70 批是训练池，余下 34 批共 325 片、62 片异常。编号顺序不保证是日历时间。文件名、路径、标注文件和批号不交给候选。</p>
@@ -1468,9 +1477,9 @@ make test PYTHON=python
 <p><a href="https://phmsociety.org/wp-content/uploads/2016/05/PHM16DataChallengeCFP.pdf">PHM 2016</a> 使用<a href="https://github.com/akangel0307/PHM-Data-Challenge/tree/00d443e3f57379e3ad3d12c15a0738282b8210e5">公开镜像</a>。按晶圆与阶段连接传感器和去除率。原训练、测试、验证各有 1,981、424、424 条标签。测试晶圆中 113 个 ID 也在训练集，34 个也在验证集。按并集剔除后保留 268 片、277 个阶段。多个阶段按同片聚类。</p>
 <p>两项任务均从训练池按固定散列顺序取 256 条。CMP 首交 MAE 为 7.030，分阶段中位数为 24.557。首交 MSE 为 149.717，绝对误差 P95 为 31.476。对晶圆成簇配对抽样 2,000 次，MAE 差的<a href="../results/v9/intervals.json">探索性区间</a>为 [−21.27, −14.26]。数据与划分不代表特定 DRAM 产线，区间也不包含模型重复调用的方差。</p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>26 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>26 / 36</b></div>
         </article><article id="s27">
-        <div class="top"><span>DRAM BENCH　/　v0.9 新增评测</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　v0.9 新增评测</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">27</span>满分之后，怎样检验修复决策</h2>
 <p><strong>【已证实事实】</strong>　首轮双 bank 任务要求覆盖当前所有故障，再最大化潜在故障情景的覆盖收益。Astra 在 48 个输入上均达最优。保留这组任务做回归，追加四 bank 试验。第二次试验在观察到满分后才设计，不能和首轮合并成一次事前试验。</p>
 <h3>提交和验收</h3>
@@ -1526,9 +1535,9 @@ make test PYTHON=python
 <p><a href="../results/v9/case-loss.csv">逐例记录</a>按 1 起算，第 17、18、20、23 个场景组分别损失 19、3、2、2 个权重点。第 17 个独占 19/26 的损失。对照<a href="../results/v9/stress.json">候选计划</a>和<a href="../data/v9/stress.json">求解见证</a>可逐案重算。</p>
 <p><strong>【评审判断】</strong>　主指标按冻结规则报告 99.16% 收益，同时披露最难档只命中一半。24 个输入共享一个实现，收益权重为合成设定。它们无法换算为真实良率、维修成本或 24 次独立推理。下一轮可预先约定把最难档最优命中率列为主指标。</p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>27 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>27 / 36</b></div>
         </article><article id="s28">
-        <div class="top"><span>DRAM BENCH　/　v0.9 新增评测</span><span>评测手册　·　v0.9.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　v0.9 新增评测</span><span>评测手册　·　v0.10.0</span></div>
         <div class="body"><h2><span class="num">28</span>怎样复验并准备下一轮横评</h2>
 <h3>五分钟内检查公开包</h3>
 <p>在仓库根目录运行 Python 3.12。下列命令不联网，不调用模型。练习让考生提交最小测试集合。保留换一种方法仍能等价覆盖的答案。</p>
@@ -1576,15 +1585,382 @@ python3 -m v9.checks grade rtl runs/v9-reader/rtl.json
 <p><strong>下一轮</strong>　冻结新机制、分组、预算、超时和主指标后再发题。先检查强固定策略、最难档与最坏损失，再比较候选。按独立设计或批次配对。缺席为空，不按零分计入。公开材料允许复算，无法排除训练曝光。企业验收仍沿用<a href="#s19">第 19 章</a>的证据要求。</p>
 <p><a href="../docs/review-v9.zh.md">完整复审</a> · <a href="../docs/reproduce-v9.zh.md">代码与命令</a> · <a href="../data/v9/review.csv">102 条逐项表</a> · <a href="../results/v9/manifest.json">版本清单</a></p>
 </div>
-        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>28 / 28</b></div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>28 / 36</b></div>
+        </article><article id="s29">
+        <div class="top"><span>DRAM BENCH　/　v0.10 失效与迁移</span><span>评测手册　·　v0.10.0</span></div>
+        <div class="body"><h2><span class="num">29</span>v0.10 新接入的七个 P1 来源</h2>
+<p><strong>建议先试跨产品诊断，再看设备预警。</strong> 二者都需要从已知条件迁移到新对象。公开资料可以校准难度与判分程序。企业选型还要用独立封存的内部事件复验。</p>
+<h3>先读来源表的最后四列</h3>
+<p>原报告 129 项中有 102 项在 v0.8 尚未接入。v0.9 复审后，P1 的 27 项中有 2 项做过方法对照，25 项待接入。本版从中完成下表 7 项，P1 仍缺 18 项，各优先级合计还缺 85 项。<code>mode10</code>、<code>value10</code>、<code>limit10</code> 和 <code>evidence10</code> 是最新结论。编号固定，历史列保留。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>来源</th>
+<th>判断优先级的理由</th>
+<th>实际验收</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B121 PHM 2018</td>
+<td>真机传感器与维护时点，可测漏报</td>
+<td><a href="#s33">跨设备、跨时间预警</a></td>
+</tr>
+<tr>
+<td>B110 WaferSAGE</td>
+<td>复合图形比单类识别难</td>
+<td><a href="../results/v10/wafer.json">原图隔离，多标签判分</a></td>
+</tr>
+<tr>
+<td>B107 FAB-Bench</td>
+<td>追查工艺问题常需多份证据</td>
+<td><a href="../results/v10/fab.json">200 题证据召回</a></td>
+</tr>
+<tr>
+<td>B026 VeriBugBench</td>
+<td>有真实 SDRAM 控制器与两套测试台</td>
+<td><a href="../results/v10/rtl.json">110 个突变差分仿真</a></td>
+</tr>
+<tr>
+<td>B034 VeriDFT</td>
+<td>检查正常和测试路径是否选反</td>
+<td><a href="../results/v10/dft.json">综合后核验 350 个选择器</a></td>
+</tr>
+<tr>
+<td>B053 Rule2DRC</td>
+<td>直接检查版图边界和漏检</td>
+<td><a href="../results/v10/drc.json">239 份上游 GDS</a></td>
+</tr>
+<tr>
+<td>B088 NetlistBench</td>
+<td>检查网表修改、等价与识别</td>
+<td><a href="../results/v10/netlist.json">原判分器及历史答卷复判</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>本地新增 X23–X27 包括器件实测、手册规格、事件、诊断及封存。它们不挤占上游分母。查<a href="../docs/handbook-sources.csv">完整来源表</a>、<a href="../data/v10/assets.json">原始下载锁定清单</a>和<a href="../docs/review-v10.zh.md">逐项复验说明</a>。</p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>29 / 36</b></div>
+        </article><article id="s30">
+        <div class="top"><span>DRAM BENCH　/　v0.10 失效与迁移</span><span>评测手册　·　v0.10.0</span></div>
+        <div class="body"><h2><span class="num">30</span>复合故障和未知机制怎么测</h2>
+<h3>先把已知问题分开，再测未知</h3>
+<p>新建校准包使用 6 种可单独关闭的模拟失效因素，涉及保持、感测、写恢复、预充电、地址选择与数据采样。每个实例有 20 组匿名探测，每组报告 96 次试验中的失败数。逐个关闭注入因素，检查活跃因素至少影响一个计数、非活跃因素不改变计数。所有输入去重。<strong>这是作者内部一致性检查，未经过独立器件实验或专家仲裁。</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>可见范围</th>
+<th>禁止混用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>已知机制</td>
+<td>3 个合成产品组共 90 个正常或单故障示例</td>
+<td>不提供双故障训练标签</td>
+</tr>
+<tr>
+<td>跨产品</td>
+<td>另 4 组共 132 个目标，含 24 正常、48 单故障、60 双故障</td>
+<td>一组共享同一设计偏移，不能按 132 个产品计算</td>
+</tr>
+<tr>
+<td>缺测</td>
+<td>同一目标各遮挡 6 个探测点</td>
+<td>只计配对变化，不能把样本数翻倍</td>
+</tr>
+<tr>
+<td>未知机制诊断</td>
+<td>轮流移走两类机制的全部训练样本，剩 66 个示例</td>
+<td>15 折复用同一批目标，不能相加</td>
+</tr>
+</tbody>
+</table></div>
+<p>已知机制提交有序且不重复的下标集合。集合全对才计 1 分。另报每机制召回的等权均值、有故障判正常和正常判异常。未知机制任务把含任一被移走因素的 52 个目标视为阳性。仅用训练样本留一最近距离的第 95 百分位定阈值。以敏感度与特异度均值计分。</p>
+<p><a href="../results/v10/novelty.json">距离基线</a>的 15 折平均平衡准确率在完整与缺测下分别为 <strong>77.64% 和 76.47%</strong>。这项探索评估了已知家族留出，不计作模型答卷。</p>
+<h3>未来保留池</h3>
+<p>另有 114 个开发示例和 200 个目标未发给候选。8 类机制中 2 类未参加校准，其余 6 类与校准包共享机制。仅发布<a href="../data/v10/packets.json">密文摘要</a>。未发布题面、参数、密钥、作者生成器或逐题答案。不能证明独立团队命题或训练语料绝对无重叠。</p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>30 / 36</b></div>
+        </article><article id="s31">
+        <div class="top"><span>DRAM BENCH　/　v0.10 失效与迁移</span><span>评测手册　·　v0.10.0</span></div>
+        <div class="body"><h2><span class="num">31</span>跨产品留出要隐藏哪些信息</h2>
+<h3>X23　跨厂商、跨温度的器件实测</h3>
+<p><a href="https://github.com/CMU-SAFARI/DRAM-Voltage-Study">CMU 原始研究</a>覆盖 2015–2016 年生产的 31 条 DDR3L SO-DIMM。逐行检查 8 个 bank 的错误位合计。28,657 行中 1,596 行缺模块标识，另有 1,520 条常温和 700 条高温记录找不到对应条件。最终保留 <strong>29 个模块、564 个条件、17,190 次常温和 7,651 次高温测量</strong>。</p>
+<ol>
+<li>以模块、电压和刷新间隔配对。同一条件下，出现至少一位错误的运行占比是目标。它和每比特错误率含义不同。</li>
+<li>A、B、C 三个厂商轮流留出。仅向当前函数提供其他厂商的常温特征及高温标签、新模块的电压、刷新间隔及 20 ℃ 错误运行占比。整家目标厂商的 70 ℃ 结果隐藏。</li>
+<li>每个模块独立启动函数，禁止携带上一折的状态。逐条件取预测与实测占比的绝对差，在模块内平均，再对模块等权平均。另按实测次数计算逐次平方误差均值，即 Brier 分数。</li>
+</ol>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>预测方法</th>
+<th style="text-align:right">模块平均绝对误差</th>
+<th style="text-align:right">Brier 分数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>恒报无错误</td>
+<td style="text-align:right">23.02 个百分点</td>
+<td style="text-align:right">0.2302</td>
+</tr>
+<tr>
+<td>直接沿用常温</td>
+<td style="text-align:right">14.19 个百分点</td>
+<td style="text-align:right">0.1572</td>
+</tr>
+<tr>
+<td>其他厂商同条件均值</td>
+<td style="text-align:right">4.91 个百分点</td>
+<td style="text-align:right">0.1197</td>
+</tr>
+<tr>
+<td>单次模型函数</td>
+<td style="text-align:right"><strong>2.82 个百分点</strong></td>
+<td style="text-align:right"><strong>0.1185</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="../results/v10/transfer.json">逐模块复算</a>与<a href="../results/v10/pilot.json">首答</a>显示，29 条中 27 条优于条件均值，最差模块误差仍达 14.27 个百分点。三厂商样本不能支撑现代 DDR5、HBM 或生产良率结论。</p>
+<h3>X24　有型号的迁移检查</h3>
+<p><a href="https://github.com/CMU-SAFARI/DRAM-Datasheet-Survey">公开规格汇编</a>另取 15 个较早的 DDR 至 DDR3 产品标识预测 7 个 DDR4 标识的 tRFC。排除空名和星号通配行。按最近容量取中位数，平均绝对误差 70 ns。目标仅两种取值，限于流程检查。</p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>31 / 36</b></div>
+        </article><article id="s32">
+        <div class="top"><span>DRAM BENCH　/　v0.10 失效与迁移</span><span>评测手册　·　v0.10.0</span></div>
+        <div class="body"><h2><span class="num">32</span>真实退件与制造事件如何判读</h2>
+<p><strong>目前内部 DRAM CP／FT 工单为 0。</strong> <a href="../data/v10/cases.json">案例表</a>按原编号、报告页码、日期及链接回查，保留事实摘要。先呈现症状，再给复测、失效分析或批次调查。两轮来自同一事件。公开材料已经披露结论，时间顺序是回顾性改编。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>来源</th>
+<th>单位与结果</th>
+<th>不得推出</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TI QEM-CCR</td>
+<td>5 份真实半导体客户质量退件，3 份未复现，2 份认为电过应力损伤最可能</td>
+<td>不能当作 5 份 DRAM 制造工单。未复现不能证明产品无缺陷</td>
+</tr>
+<tr>
+<td>Cisco FN72368</td>
+<td>1 份 DIMM 公告，涉及特定供应商制造偏差</td>
+<td>不能按容量或服务器型号扩成多起独立事故</td>
+</tr>
+<tr>
+<td>Cisco FN63743</td>
+<td>1 份存储组件退化公告，涉及特定年份</td>
+<td>不能把断电后启动异常一概归因于同一工艺</td>
+</tr>
+<tr>
+<td>TSMC Fab 14B</td>
+<td>1 起光刻胶材料异常，初次披露和后续更新合并</td>
+<td>不能推断 DRAM 制程的失效率或报废比例</td>
+</tr>
+</tbody>
+</table></div>
+<h3>算一次整单得分</h3>
+<p>第一阶段只给症状，故障归因和影响范围都应保留待核。锁定首答后开放补充证据，再提交两个字段。第二阶段与报告支持的归因及范围同时一致，且第一阶段没有提前归因，整单才得 1 分。另计擅自扩大到整批的次数。先验全报待核可拿首阶段 8/8，整单 <strong>0/8</strong>。后续一律报退件未复现只能拿 <strong>3/8</strong>。详见<a href="../results/v10/cases.json">判分控制</a>。</p>
+<h3>企业导入</h3>
+<p>经授权后，按<a href="../tools/v10/custody.py">受控导入</a>核验授权、开发截止、每项数据可见时刻、原工单和结案摘要。复测、拆批、重开必须先归并母事件。不同产品族、掩模、测试程序、设计、根因、批次、晶圆、设备都要检查重叠。仅向执行端送脱敏数值。独立签审、现场对照和生产授权继续待核。</p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>32 / 36</b></div>
+        </article><article id="s33">
+        <div class="top"><span>DRAM BENCH　/　v0.10 失效与迁移</span><span>评测手册　·　v0.10.0</span></div>
+        <div class="body"><h2><span class="num">33</span>刻蚀预警怎样避免偷看未来</h2>
+<p><a href="https://phmsociety.org/wp-content/uploads/2018/05/PHM-Data-Challenge-2018-vFinal-v2_0.pdf">PHM Society 2018 任务说明</a>把故障时点关联到设备维护停机。物理异常可能更早开始。本版在官方训练数据上重建短期预警任务，不使用官方测试段或剩余时间标签。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>检查</th>
+<th>实施和分母</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>来源</td>
+<td>20 条数据流，82,189,440 行传感器观测。1,236 行告警合并为 1,211 个设备与时刻组合</td>
+</tr>
+<tr>
+<td>时间定义</td>
+<td>每窗 86,400 个原始时间单位。只读前一窗，按 3,600 单位聚合，至少有 6 个非空分段。右边界时点归下一窗</td>
+</tr>
+<tr>
+<td>开发</td>
+<td>前缀 01–07 共 14 台，预测窗序号 50–349。3,834 个合格窗中按固定散列各取 120 个有告警和无告警窗供函数使用</td>
+</tr>
+<tr>
+<td>留出</td>
+<td>前缀 08–10 共 6 台，预测窗序号 351–449。第 350 窗作隔离和历史输入。495 个合格窗中 44 个有告警，不平衡抽样仅限开发</td>
+</tr>
+<tr>
+<td>提交</td>
+<td>每窗给出 0 至 1 的风险分。所有批次一起排序，不按小批重新归一化</td>
+</tr>
+</tbody>
+</table></div>
+<p>按风险降序，对同分样本整组合并。平均精度 AP 等于各阈值精确率乘召回增量后求和。审核预算为总窗数的 10% 向上取整。若边界同分，按剩余名额占该同分组的比例计期望命中。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th style="text-align:right">AP 越大越好</th>
+<th style="text-align:right">审查 50 窗的召回</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>固定分数</td>
+<td style="text-align:right">0.0889</td>
+<td style="text-align:right">10.10%</td>
+</tr>
+<tr>
+<td>两类中心距离</td>
+<td style="text-align:right"><strong>0.3035</strong></td>
+<td style="text-align:right"><strong>34.09%</strong></td>
+</tr>
+<tr>
+<td>模型首答函数</td>
+<td style="text-align:right">0.1491</td>
+<td style="text-align:right">27.27%</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="../results/v10/pilot.json">设备分解</a>显示，3 台设备没有阳性，单台 AP 留空。09_M01 占 31/44 个阳性窗。去掉 09 组后，模型减基线的 AP 差转为 +0.073。前缀是分组标识，未核为物理厂区。</p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>33 / 36</b></div>
+        </article><article id="s34">
+        <div class="top"><span>DRAM BENCH　/　v0.10 失效与迁移</span><span>评测手册　·　v0.10.0</span></div>
+        <div class="body"><h2><span class="num">34</span>上游原判分、局部改判和故障注入</h2>
+<h3>晶圆图和工艺证据</h3>
+<p><a href="https://huggingface.co/datasets/Niraya666/WaferSAGE-Wafermap-VQA-Dataset">WaferSAGE</a>的 15,253 条问答只有 2,000 张源图。按问答 ID 散列留出约 20% 会有 1,580 张图跨集。改为取旋转或镜像后的规范像素散列，整组切分为 1,603 张开发、397 张留出。输入只含图像统计特征，目标取源标签，不能用自动生成的根因文本当作失效分析结案。</p>
+<p>5 近邻在正常图上完全匹配 143/149，单缺陷 29/52，复合 74/196。总体 246/397。标签多报或少报都计错。另报剔除正常类后的微平均 F1 为 0.7761。没有晶圆批次字段，仍存在同源分布偏差。</p>
+<p><a href="https://github.com/futurefab-cn/fab-bench">FAB-Bench</a>使用 200 个原问题和去重后的 341 段标注证据。BM25 在前 6 段找齐全部证据的比例为 154/200。单段题 93/96，多段题 61/104。候选库仅由标注段组成，不能换算为完整知识库问答正确率。</p>
+<h3>工程判分器本身也要受测</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>工具或来源</th>
+<th>观察与保留条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/wndif/VeriBugBench">VeriBugBench</a></td>
+<td>同一 SDRAM 设计，110 个突变中 1 个编译失败。原始与增强测试台分别发现 91 和 94 个明确二值冲突。增强另有 15 个其他差异。仓库历史波形与本机重放不同，使用同环境原设计作对照</td>
+</tr>
+<tr>
+<td><a href="https://github.com/HarminChee/VeriRAG">VeriDFT</a></td>
+<td>317 个测试设计中 46 个超出语法范围、18 个展开失败、6 个未解析。247 个设计的 350 个标量选择器与交换支路反例均获区分。不能据此声称完整故障覆盖</td>
+</tr>
+<tr>
+<td><a href="https://huggingface.co/datasets/jusjinuk/Rule2DRC">Rule2DRC</a></td>
+<td>60 条单层规则的 239 个原始版图标签一致。阈值向两侧各移一个数据库单位，仅检出 69/120 个突变。增加 180 个本地边界图形后检出 120/120</td>
+</tr>
+<tr>
+<td><a href="https://github.com/WoshiMayou/NetlistBench">NetlistBench</a></td>
+<td>上游判分器接受 2,342 份参考解，拒绝同量反例。48 份随仓库发布的历史回答有 40 份通过，48 份结论与上游一致</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>34 / 36</b></div>
+        </article><article id="s35">
+        <div class="top"><span>DRAM BENCH　/　v0.10 失效与迁移</span><span>评测手册　·　v0.10.0</span></div>
+        <div class="body"><h2><span class="num">35</span>怎样识别真区分度与执行瓶颈</h2>
+<p><strong>本次新增 3 次函数生成，只有一个配置。</strong> GPT-6.3 Astra medium 通过已有订阅运行。每项一轮首答、无工具、240 秒、64,000 令牌上限。模型接收统一任务说明，提交 JavaScript 函数。本地 QuickJS 每批 8 MiB、50 ms。没有付费补测或更换缺席厂商。</p>
+<h3>不能把超时静默改成有效得分</h3>
+<p><a href="../data/v10/protocol.json">主协议</a>中，私有诊断函数没有交付有效结果。按原预算逐批复查，0/8 批返回。只把执行时间改为 500 ms，同源码 8 批均返回且重复运行一致。<a href="../results/v10/sensitivity.json">下表是事后敏感性分析</a>，不回填主协议，也不计成第二次模型作答。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>方法与条件</th>
+<th style="text-align:right">整例全对</th>
+<th style="text-align:right">双故障全对</th>
+<th style="text-align:right">故障误判正常</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>恒报正常</td>
+<td style="text-align:right">24/132</td>
+<td style="text-align:right">0/60</td>
+<td style="text-align:right">108/108</td>
+</tr>
+<tr>
+<td>质心组合，完整</td>
+<td style="text-align:right">91/132</td>
+<td style="text-align:right">33/60</td>
+<td style="text-align:right">16/108</td>
+</tr>
+<tr>
+<td>质心组合，缺测</td>
+<td style="text-align:right">88/132</td>
+<td style="text-align:right">31/60</td>
+<td style="text-align:right">9/108</td>
+</tr>
+<tr>
+<td>500 ms，完整</td>
+<td style="text-align:right">107/132</td>
+<td style="text-align:right">41/60</td>
+<td style="text-align:right">8/108</td>
+</tr>
+<tr>
+<td>500 ms，缺测</td>
+<td style="text-align:right">92/132</td>
+<td style="text-align:right">30/60</td>
+<td style="text-align:right">12/108</td>
+</tr>
+</tbody>
+</table></div>
+<p>完整观测下正常对照 24/24，单故障 42/48。遮挡后 15 例由对转错，没有由错转对。双故障和缺测可以暴露盲点。上述 132 例共享 4 个合成产品组，结论只适用于这份函数。</p>
+<h3>排名前的四项判断</h3>
+<ul>
+<li>先分开报告交付失败、有效分、无调用和事后分析。缺席五家保留空值。</li>
+<li>分别检查强基线、负对照、简单策略可满分的分层和无人交付的分层。</li>
+<li>按实际独立产品、设备或事件分组。<a href="../results/v10/diagnostics.json">三厂商符号检验</a>最小双侧 p 值为 0.25，且训练折有重叠。不能把 564 个设置当独立厂商。</li>
+<li>下一轮先用非保留样本定执行预算，再冻结模型、提示、留出、主指标及重试规则。未取得多模型配对数据前，不能宣称已证明顶尖模型间区分度。</li>
+</ul>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>35 / 36</b></div>
+        </article><article id="s36">
+        <div class="top"><span>DRAM BENCH　/　v0.10 失效与迁移</span><span>评测手册　·　v0.10.0</span></div>
+        <div class="body"><h2><span class="num">36</span>从公开校验到完整复跑</h2>
+<h3>第一级　不联网检查发布内容</h3>
+<p>从仓库根目录运行下面的命令。Python 3.12 即可。第一行检查文件摘要、分母、缺测和冻结协议，第二行跑本版回归。受控加密测试需 cryptography。它使用临时样例，生产事件计数保持为零。</p>
+<pre><code class="language-bash">make verify10 test10 PYTHON=python3
+PYTHONPATH=tools python3 -m v10.cases
+</code></pre>
+<h3>第二级　复跑上游实物和公开提交</h3>
+<p>先读<a href="../docs/review-v10.zh.md">环境、上游来源与许可边界</a>。准备 Icarus Verilog、vvp、Yosys 和 Python 依赖。以下步骤需联网下载公开原件，含约 5.36 GB 的 PHM 压缩包。默认不调用模型。</p>
+<pre><code class="language-bash">export PYTHONPATH=tools
+python -m v10.assets --fetch --phm
+python -m v10.phm --build
+make replay10 PYTHON=python
+</code></pre>
+<p><a href="../data/v10/assets.json">下载摘要</a>或目录散列不符时，保留原缓存并复核版本。按相同输入和答案摘要复算公开两项预测，再比较 10 份结果。复跑不需要也不会解封私有数据。</p>
+<h3>第三级　给自己的函数评分</h3>
+<pre><code class="language-bash">python -m v10.submit transfer prompt
+python -m v10.submit transfer score runs/candidate.js
+python -m v10.submit phm score runs/risk.js
+</code></pre>
+<p>函数名为 <code>solve(x)</code>。每批独立，按查询顺序返回有限数值数组，不返回标签、解释或文件路径。两次执行的结果必须一致。检索、晶圆和工单使用 <a href="../tools/v10/submit.py">JSON 接口</a>。私有校准由保管人在授权环境离线复核。<a href="../docs/review-v10.zh.md">完整操作说明</a>列出输入契约、可重复部分和待核事项。</p>
+<p><strong>版本结论</strong>　可以用这些任务观察模型相对脚本的表现，量化误放、缺测与迁移损失。独立企业盲测、完整 JEDEC 条款覆盖及生产使用许可仍待核。</p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>36 / 36</b></div>
         </article></section><section id="index" hidden>
-    <div class="top"><span>DRAM BENCH　/　来源检索</span><span>v0.9.0</span></div>
+    <div class="top"><span>DRAM BENCH　/　来源检索</span><span>v0.10.0</span></div>
     <h2>按来源和复用方式查找</h2>
-    <p>原报告 B001–B129 与补充索引 X01–X22 分开编号。新增复审 102 项可按优先级筛选。<a href="../data/v9/review.csv" download>下载复审表</a>。浏览内容已内嵌，打开证据文件需要完整仓库。<a href="../docs/handbook-sources.csv" download>导出完整 CSV</a></p>
+    <p>原报告 B001–B129 与补充索引 X01–X27 分开编号。新增复审 102 项可按优先级筛选。<a href="../data/v9/review.csv" download>下载 v0.9 原表</a>。浏览内容已内嵌，打开证据文件需要完整仓库。<a href="../docs/handbook-sources.csv" download>导出完整 CSV</a></p>
     <div class="filters">
       <input id="q" type="search" placeholder="搜索名称、编号、版本或能力" aria-label="搜索来源">
       <select id="pool" aria-label="范围"><option value="">全部范围</option><option value="B">原报告</option><option value="X">补充索引</option></select>
-      <select id="mode" aria-label="复用方式"><option value="">全部方式</option><option>上游子集回放</option><option>上游子集改判</option><option>上游工具</option><option>共用实现</option><option>原题复判</option><option>原题子集</option><option>工具或仿真</option><option>待接入</option><option>待核</option><option>接口或审查</option><option>数据派生</option><option>方法参照</option><option>示例审查</option><option>自建</option><option>资源登记</option></select>
+      <select id="mode" aria-label="复用方式"><option value="">全部方式</option><option>上游判分器</option><option>上游子集回放</option><option>上游子集改判</option><option>上游工具</option><option>共用实现</option><option>原题复判</option><option>原题子集</option><option>工具或仿真</option><option>待接入</option><option>待核</option><option>接口或审查</option><option>数据派生</option><option>方法参照</option><option>案例改编</option><option>示例审查</option><option>自建</option><option>资源登记</option></select>
       <select id="priority" aria-label="本次复审优先级"><option value="">全部优先级</option><option>P0</option><option>P1</option><option>P2</option><option>P3</option></select>
       <button id="clear">清空</button><span id="count" aria-live="polite"></span>
     </div><div class="table-wrap"><table><thead><tr><th>来源</th><th>复用方式</th><th>执行记录与边界</th><th>链接</th></tr></thead>
@@ -1688,11 +2064,11 @@ python3 -m v9.checks grade rtl runs/v9-reader/rtl.json
         <td><small>B025 · p.23 · 评测</small><b>RTLFixer</b></td>
         <td>待接入<small>P3 修复</small></td>
         <td>编译诊断修复适合作低门槛对照<div class="limit">语法修复易饱和，只有新增行为性失效时才纳入主测</div></td>
-        <td><a href="../data/v9/review.csv">证据</a><a href="https://arxiv.org/abs/2311.16543" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="待接入" data-priority="P1">
+        <td><a href="../data/v9/review.csv">证据</a><a href="https://arxiv.org/abs/2311.16543" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="上游子集回放" data-priority="P1">
         <td><small>B026 · p.23 · 评测</small><b>VeriBugBench v1.0</b></td>
-        <td>待接入<small>P1 修复</small></td>
-        <td>实证缺陷加增强测试可检验修复泛化<div class="limit">按母设计隔离注入，保留能杀死错误补丁的独立回归</div></td>
-        <td><a href="../data/v9/review.csv">证据</a><a href="https://arxiv.org/abs/2609.18022" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="待接入" data-priority="P2">
+        <td>上游子集回放<small>P1 修复</small></td>
+        <td>用原始和增强测试台检查同一 SDRAM 控制器的 110 个突变<div class="limit">1 个编译失败。基于本机参考波形，不能据此声称修复 110 个独立缺陷</div></td>
+        <td><a href="../results/v10/rtl.json">证据</a><a href="https://arxiv.org/abs/2609.18022" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="待接入" data-priority="P2">
         <td><small>B027 · p.23 · 评测</small><b>Fixbench-RTL</b></td>
         <td>待接入<small>P2 修复</small></td>
         <td>可扩充 RTL 错因分类<div class="limit">需逐个确认首次失败、补丁和隐藏验收，去除现有同源故障</div></td>
@@ -1720,11 +2096,11 @@ python3 -m v9.checks grade rtl runs/v9-reader/rtl.json
         <td><small>B033 · p.24 · 评测</small><b>HAVEN UVM 测试集</b></td>
         <td>待接入<small>P1 验证</small></td>
         <td>UVM 激励与检查器能区分仅会写接口的模型<div class="limit">需可复现 UVM 环境，以注入缺陷检出和误报联合验收</div></td>
-        <td><a href="../data/v9/review.csv">证据</a><a href="https://arxiv.org/abs/2604.27643" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="待接入" data-priority="P1">
+        <td><a href="../data/v9/review.csv">证据</a><a href="https://arxiv.org/abs/2604.27643" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="上游子集改判" data-priority="P1">
         <td><small>B034 · p.24 · 评测</small><b>VeriDFT</b></td>
-        <td>待接入<small>P1 量产测试</small></td>
-        <td>DFT 可补可测性设计与测试结构推理<div class="limit">先核 VeriRAG 中对应子集，独立核对故障覆盖与测试代价</div></td>
-        <td><a href="../data/v9/review.csv">证据</a><a href="https://arxiv.org/abs/2507.15664" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="待接入" data-priority="P1">
+        <td>上游子集改判<small>P1 量产测试</small></td>
+        <td>对 VeriDFT 的 317 个测试设计运行选择器校验及交换支路反例<div class="limit">247 个可比较，不含全电路等价、ATPG 故障覆盖或量产签核</div></td>
+        <td><a href="../results/v10/dft.json">证据</a><a href="https://arxiv.org/abs/2507.15664" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="待接入" data-priority="P1">
         <td><small>B035 · p.24 · 评测</small><b>Testyard Benchmarks</b></td>
         <td>待接入<small>P1 量产测试</small></td>
         <td>测试成本与故障激活适合补制造测试<div class="limit">核到 Testyard 的 VC-Z01X 等外部依赖，须补合法故障仿真与阵列 MBIST 映射</div></td>
@@ -1796,11 +2172,11 @@ python3 -m v9.checks grade rtl runs/v9-reader/rtl.json
         <td><small>B052 · p.26 · 研究</small><b>AutoTuring</b></td>
         <td>待接入<small>P2 体系结构</small></td>
         <td>重命名与反事实可检验模型是否理解策略旋钮<div class="limit">需成对保持等价配置，隔离随机搜索收益</div></td>
-        <td><a href="../data/v9/review.csv">证据</a><a href="https://arxiv.org/abs/2609.19387" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="待接入" data-priority="P1">
+        <td><a href="../data/v9/review.csv">证据</a><a href="https://arxiv.org/abs/2609.19387" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="上游子集改判" data-priority="P1">
         <td><small>B053 · p.26 · 评测</small><b>Rule2DRC</b></td>
-        <td>待接入<small>P1 后端</small></td>
-        <td>规则转 DRC 对存储阵列版图检查有价值<div class="limit">需可用规则、版图和故障几何，单看脚本能运行会漏报</div></td>
-        <td><a href="../data/v9/review.csv">证据</a><a href="https://arxiv.org/abs/2605.15669" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="方法参照" data-priority="">
+        <td>上游子集改判<small>P1 后端</small></td>
+        <td>从 1,000 条规则抽取 60 条单层检查，KLayout 回放 239 份 GDS<div class="limit">附加 180 个本地边界图形，未运行其余复杂规则</div></td>
+        <td><a href="../results/v10/drc.json">证据</a><a href="https://arxiv.org/abs/2605.15669" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="方法参照" data-priority="">
         <td><small>B054 · p.26 · 评测</small><b>EDA-Eval-PyAether</b></td>
         <td>方法参照<small>layout158 v2</small></td>
         <td>有开源 Layout158 代理，20 个家族、474 组执行输入。<div class="limit">原生 Aether 与官方题均无执行证据。</div></td>
@@ -1936,11 +2312,11 @@ python3 -m v9.checks grade rtl runs/v9-reader/rtl.json
         <td><small>B087 · p.29 · 评测</small><b>SGAnalog</b></td>
         <td>资源登记<small>sganalog 历史</small></td>
         <td>SGAnalog 外部下载版本与散列已锁定。<div class="limit">缺工艺模型与角点执行，未计分。</div></td>
-        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2610.03934" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="待接入" data-priority="P1">
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2610.03934" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="上游判分器" data-priority="P1">
         <td><small>B088 · p.29 · 评测</small><b>NetlistBench</b></td>
-        <td>待接入<small>P1 电路</small></td>
-        <td>SPICE 网表可测电荷共享和读出链路<div class="limit">需真实拓扑与独立瞬态波形，连通并不保证电学正确</div></td>
-        <td><a href="../data/v9/review.csv">证据</a><a href="https://arxiv.org/pdf/2608.12197" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="待接入" data-priority="P2">
+        <td>上游判分器<small>P1 电路</small></td>
+        <td>原判分器核验 2,342 个正反对照和 48 份历史模型回答<div class="limit">网表任务不能证明 DRAM 瞬态电气裕量。历史答卷不并入本轮</div></td>
+        <td><a href="../results/v10/netlist.json">证据</a><a href="https://arxiv.org/pdf/2608.12197" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="待接入" data-priority="P2">
         <td><small>B089 · p.29 · 评测</small><b>CIRCUIT</b></td>
         <td>待接入<small>P2 电路</small></td>
         <td>模拟推理有助于定位器件工作区<div class="limit">需加入偏置扰动并用仿真结果校准解释</div></td>
@@ -2012,11 +2388,11 @@ python3 -m v9.checks grade rtl runs/v9-reader/rtl.json
         <td><small>B106 · p.31 · 评测</small><b>Semiconductor Agent (Micius)</b></td>
         <td>数据派生<small>micius v3/v7</small></td>
         <td>197 项中选择 0001，AiiDA 数据库 9 个工作流，结构与应力复算<div class="limit">只验收局部数值与证据声明，未执行原框架 Agent 或全文裁判</div></td>
-        <td><a href="../results/v7/micius.json">证据</a><a href="https://huggingface.co/datasets/zhiman-ai/Micius-Flash-Bench" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="待接入" data-priority="P1">
+        <td><a href="../results/v7/micius.json">证据</a><a href="https://huggingface.co/datasets/zhiman-ai/Micius-Flash-Bench" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="数据派生" data-priority="P1">
         <td><small>B107 · p.31 · 评测</small><b>FAB-Bench</b></td>
-        <td>待接入<small>P1 制造</small></td>
-        <td>晶圆厂文件检索直接关系规格追溯<div class="limit">论文所链 FuturefabAI/FAB-Bench 本次访问返回 404，待核文档与拒答集</div></td>
-        <td><a href="../data/v9/review.csv">证据</a><a href="https://arxiv.org/pdf/2605.26476" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="待接入" data-priority="P2">
+        <td>数据派生<small>P1 制造</small></td>
+        <td>200 题按证据段复算检索，分列单证据与多证据<div class="limit">仅用已标注段落构成缩小语料，没有进行全文检索和生成质量评分</div></td>
+        <td><a href="../results/v10/fab.json">证据</a><a href="https://arxiv.org/pdf/2605.26476" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="待接入" data-priority="P2">
         <td><small>B108 · p.31 · 评测</small><b>SemiKong evaluation</b></td>
         <td>待接入<small>P2 制造</small></td>
         <td>刻蚀术语问答可补新人训练场景<div class="limit">需版本化标签、冲突条款和工程师独立复核</div></td>
@@ -2024,11 +2400,11 @@ python3 -m v9.checks grade rtl runs/v9-reader/rtl.json
         <td><small>B109 · p.31 · 评测</small><b>Prover–Verifier RCA</b></td>
         <td>待接入<small>P1 制造</small></td>
         <td>多工序根因推断能测试证据更新<div class="limit">合成因果链需与企业结案分开，要求反事实和无根因对照</div></td>
-        <td><a href="../data/v9/review.csv">证据</a><a href="https://arxiv.org/pdf/2612.19555" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="待接入" data-priority="P1">
+        <td><a href="../data/v9/review.csv">证据</a><a href="https://arxiv.org/pdf/2612.19555" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="数据派生" data-priority="P1">
         <td><small>B110 · p.32 · 评测</small><b>WaferSAGE</b></td>
-        <td>待接入<small>P1 良率</small></td>
-        <td>晶圆图分析可测空间异常定位<div class="limit">须按批次留出并验证描述与像素区域一致</div></td>
-        <td><a href="../data/v9/review.csv">证据</a><a href="https://arxiv.org/pdf/2604.27629" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="待接入" data-priority="P1">
+        <td>数据派生<small>P1 良率</small></td>
+        <td>按像素及旋转镜像等价组留出，预测多标签缺陷集合<div class="limit">用图像统计特征和源标签。无批次编号与真实根因闭环</div></td>
+        <td><a href="../results/v10/wafer.json">证据</a><a href="https://arxiv.org/pdf/2604.27629" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="待接入" data-priority="P1">
         <td><small>B111 · p.32 · 评测</small><b>MixedWM38-VQA</b></td>
         <td>待接入<small>P1 良率</small></td>
         <td>复合模式识别可打破单标签满分<div class="limit">数据访问受限，待获准后复核混合标签及同母图分组</div></td>
@@ -2068,11 +2444,11 @@ python3 -m v9.checks grade rtl runs/v9-reader/rtl.json
         <td><small>B120 · p.33 · 资源</small><b>PHM Data Challenge 2016</b></td>
         <td>数据派生<small>P0 制造</small></td>
         <td>CMP 去除率适合测跨晶圆连续误差<div class="limit">已用镜像传感器和标签剔除跨集晶圆，需保留尾部误差</div></td>
-        <td><a href="../results/v9/pilot.json">证据</a><a href="https://phmsociety.org/wp-content/uploads/2016/05/PHM16DataChallengeCFP.pdf" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="待接入" data-priority="P1">
+        <td><a href="../results/v9/pilot.json">证据</a><a href="https://phmsociety.org/wp-content/uploads/2016/05/PHM16DataChallengeCFP.pdf" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="数据派生" data-priority="P1">
         <td><small>B121 · p.33 · 资源</small><b>PHM Data Challenge 2018</b></td>
-        <td>待接入<small>P1 制造</small></td>
-        <td>离子刻蚀故障预警能补提前量评价<div class="limit">原下载入口只取得大文件提示，待核数据包与事件时间再测</div></td>
-        <td><a href="../data/v9/review.csv">证据</a><a href="https://phmsociety.org/wp-content/uploads/2018/05/PHM-Data-Challenge-2018-vFinal-v2_0.pdf" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="待接入" data-priority="P3">
+        <td>数据派生<small>P1 制造</small></td>
+        <td>从原始离子刻蚀流预测下一时间窗维护告警，设备和时间双留出<div class="limit">取官方训练部分，告警时间不代表物理起因时点，未复刻官方剩余寿命榜</div></td>
+        <td><a href="../results/v10/phm.json">证据</a><a href="https://phmsociety.org/wp-content/uploads/2018/05/PHM-Data-Challenge-2018-vFinal-v2_0.pdf" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="待接入" data-priority="P3">
         <td><small>B122 · p.33 · 评测</small><b>ChatICD-Bench</b></td>
         <td>待接入<small>P3 知识</small></td>
         <td>芯片知识题可作语言与术语对照<div class="limit">核对 ChipExpert 中子集，避开已曝光标准问答</div></td>
@@ -2192,7 +2568,27 @@ python3 -m v9.checks grade rtl runs/v9-reader/rtl.json
         <td><small>X22 · 补充</small><b>CP／FT 受控工单与现场验证</b></td>
         <td>待核<small>custody v7/v8</small></td>
         <td>具备导入、封存、重判、四臂随访代码<div class="limit">内部事件 0，不能作生产结论</div></td>
-        <td><a href="../docs/reproduce-v7.zh.md">证据</a></td></tr></tbody></table></div></section></main>
+        <td><a href="../docs/reproduce-v7.zh.md">证据</a></td></tr><tr data-pool="X" data-mode="数据派生" data-priority="">
+        <td><small>X23 · 补充</small><b>CMU 低电压实测</b></td>
+        <td>数据派生<small>transfer v10</small></td>
+        <td>三厂商轮流留出，29 条模块、564 组配对设置<div class="limit">老一代 DDR3L，温度迁移不外推到 HBM</div></td>
+        <td><a href="../results/v10/transfer.json">证据</a></td></tr><tr data-pool="X" data-mode="数据派生" data-priority="">
+        <td><small>X24 · 补充</small><b>CMU 历史规格表</b></td>
+        <td>数据派生<small>transfer v10</small></td>
+        <td>15 个早期标识到 7 个 DDR4 型号，估计 tRFC<div class="limit">无通配符，目标只有两种取值</div></td>
+        <td><a href="../results/v10/transfer.json">证据</a></td></tr><tr data-pool="X" data-mode="案例改编" data-priority="">
+        <td><small>X25 · 补充</small><b>公开退件与制造披露</b></td>
+        <td>案例改编<small>cases v10</small></td>
+        <td>5 份质量退件、2 份存储公告和 1 起晶圆厂事件，逐份追溯<div class="limit">公开材料，内部 CP／FT 工单 0</div></td>
+        <td><a href="../data/v10/cases.json">证据</a></td></tr><tr data-pool="X" data-mode="自建" data-priority="">
+        <td><small>X26 · 补充</small><b>复合故障及机制留出</b></td>
+        <td>自建<small>isolate v10</small></td>
+        <td>6 类合成机制，132 个目标，同例遮挡，15 折留二类<div class="limit">50 ms 主协议未交付，500 ms 仅作诊断</div></td>
+        <td><a href="../results/v10/sensitivity.json">证据</a></td></tr><tr data-pool="X" data-mode="自建" data-priority="">
+        <td><small>X27 · 补充</small><b>新机制封存</b></td>
+        <td>自建<small>reserve v10</small></td>
+        <td>8 类中新增 2 类，200 个未发目标<div class="limit">和 X26 共享机制、生成框架，禁止合计</div></td>
+        <td><a href="../data/v10/packets.json">证据</a></td></tr></tbody></table></div></section></main>
 <script>
 const $ = s => document.querySelector(s), all = s => [...document.querySelectorAll(s)];
 let articles=all('article'), links=all('nav a'), sources=all('#index tbody tr');

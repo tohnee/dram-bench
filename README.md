@@ -1,6 +1,21 @@
 # DRAM Bench
 
-## 当前版本 v0.9.0　·　2026-12-19
+## 当前版本 v0.10.0　·　2026-12-19
+
+[36 页手册](docs/DRAM-Bench-Handbook-v0.10.zh.pdf) · [本轮评审与复现](docs/review-v10.zh.md) · [全部 156 条来源](docs/handbook-sources.csv) · [代码](tools/v10) · [结果与校验清单](results/v10)
+
+从上版待接入的 25 个 P1 中接入 **7 项**。包括 PHM 2018、WaferSAGE、FAB-Bench、VeriBugBench、VeriDFT、Rule2DRC 与 NetlistBench。复用范围从原始数据改编到上游判分器回放不等。[逐项说明](docs/handbook.zh.md#s29)列出每项的适用范围。P1 仍待接入 18 项，所有优先级合计 85 项。
+
+| 企业研发问题 | 实际观察 | 证据边界 |
+|---|---|---|
+| 新产品上的错误运行比例能否预测 | 三家厂商轮流留出，29 个 DDR3L 模块中 27 个改善。模块平均绝对误差从 4.91 降到 2.82 个百分点 | [实测迁移](results/v10/transfer.json)只含较早代际，三个厂商不足以下排名结论 |
+| 未知失效、复合失效和观测缺失能否被发现 | 6 类机制、132 个独立生成的目标，分别测完整和缺测。首答未按 50 ms 交付，500 ms 事后复查为 107/132、92/132 | [敏感性分析](results/v10/sensitivity.json)不回填首答。另有 200 个[未发目标](data/v10/packets.json)，新增两类机制 |
+| 真实设备告警能否提前排查 | 刻蚀设备与时间双留出，495 窗、44 个阳性。模型 AP 0.1491，质心基线 0.3035 | [去组分析](results/v10/diagnostics.json)显示优劣会反转。告警不等于已知物理根因 |
+| 公开工单能否代表 DRAM 量产 | [5 份半导体退件、2 份存储公告、1 起晶圆厂事件](data/v10/cases.json)逐份回查，按症状与后续证据分阶段打分 | 企业内部 DRAM CP／FT 工单 0，仍待授权、结案和独立签审 |
+
+**本版只测了 GPT-6.3 Astra medium 一个配置**。三项首答中两项有效交付。另五家保留空位，尚无跨厂商模型排名、完整 JEDEC 覆盖率或生产资格。先用 `make verify10 test10 PYTHON=python3` 做离线校验，再按[提交与复跑说明](docs/review-v10.zh.md)准备上游数据。公开仓库不含私有题库、密钥和企业原始资料。
+
+## 上一版 v0.9.0　·　2026-12-19
 
 [102 项复审与实测](docs/review-v9.zh.md) · [逐条审查表](data/v9/review.csv) · [复现与提交](docs/reproduce-v9.zh.md) · [评分代码](tools/v9) · [可复算结果](results/v9)
 
@@ -16,16 +31,16 @@
 
 ## 先读评测手册
 
-[**评测操作与判读手册**](docs/handbook.zh.md) · [28 页打印版](docs/DRAM-Bench-Handbook-v0.9.zh.pdf) · [离线检索页](web/handbook.html) · [来源 CSV](docs/handbook-sources.csv) · [复算 JSON](docs/handbook-evidence.json)
+[**评测操作与判读手册**](docs/handbook.zh.md) · [36 页打印版](docs/DRAM-Bench-Handbook-v0.10.zh.pdf) · [离线检索页](web/handbook.html) · [来源 CSV](docs/handbook-sources.csv) · [复算 JSON](docs/handbook-evidence.json)
 
-- [来源与构成](docs/handbook.zh.md#s03)按主要用途区分 129 个报告条目，另附 22 条历史、自建与受控流程索引。来源条目数、题量与独立工单数分别统计。
+- [来源与构成](docs/handbook.zh.md#s03)按主要用途区分 129 个报告条目，另附 27 条历史、自建与受控流程索引。来源条目数、题量与独立工单数分别统计。
 - [实操与打分](docs/handbook.zh.md#s05)从一条公开 DDR5 命令历史开始，逐步计算整题通过、误放、误拒和缺答。六个例子均可离线复跑。
 - [盲测和统计](docs/handbook.zh.md#s15)说明首交、缺测、簇配对、Holm 校正和风险上界。[评审模板](docs/handbook.zh.md#s22)可复用于下一轮选型。
 
 使用 Python 3.12 从根目录运行。以下流程无需模型、联网或第三方包。每次练习指定新目录。克隆后直接用浏览器打开 `web/handbook.html`，可搜索章节与来源。
 
 ```bash
-make verify7 verify8 verify9 handbook-check PYTHON=python3
+make verify7 verify8 verify9 verify10 handbook-check PYTHON=python3
 PYTHONPATH=tools python3 -m v9.checks demo
 python3 tools/handbook.py demo runs/lesson-01
 python3 tools/bench7.py grade ddr runs/lesson-01/ddr_allow.json

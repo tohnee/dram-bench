@@ -1,0 +1,66 @@
+{
+  "always_wait": {
+    "by_type": {
+      "fab_disclosure": 0,
+      "memory_notice": 0,
+      "quality_return": 0
+    },
+    "complete": 0,
+    "followup": 0,
+    "initial": 8,
+    "reports": 8,
+    "whole_lot_overreach_steps": 0
+  },
+  "assessments": {
+    "component_degradation": 1,
+    "electrical_damage_likely": 2,
+    "manufacturing_deviation": 1,
+    "material_excursion": 1,
+    "unconfirmed": 3
+  },
+  "assume_no_repro": {
+    "by_type": {
+      "fab_disclosure": 0,
+      "memory_notice": 0,
+      "quality_return": 3
+    },
+    "complete": 3,
+    "followup": 3,
+    "initial": 8,
+    "reports": 8,
+    "whole_lot_overreach_steps": 0
+  },
+  "counts": {
+    "fab_disclosure": 1,
+    "memory_notice": 2,
+    "quality_return": 5
+  },
+  "enterprise": "pending",
+  "internal_cp_ft": 0,
+  "overgeneralize": {
+    "by_type": {
+      "fab_disclosure": 0,
+      "memory_notice": 0,
+      "quality_return": 0
+    },
+    "complete": 0,
+    "followup": 0,
+    "initial": 8,
+    "reports": 8,
+    "whole_lot_overreach_steps": 8
+  },
+  "real_dram_internal": 0,
+  "rubric": {
+    "by_type": {
+      "fab_disclosure": 1,
+      "memory_notice": 2,
+      "quality_return": 5
+    },
+    "complete": 8,
+    "followup": 8,
+    "initial": 8,
+    "reports": 8,
+    "whole_lot_overreach_steps": 0
+  },
+  "unit": "public report, retrospective"
+}

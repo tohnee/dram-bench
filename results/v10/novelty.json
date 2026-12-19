@@ -1,0 +1,29 @@
+{
+  "full": {
+    "ap": 0.719373185183423,
+    "balanced_accuracy": 0.7764423076923077,
+    "folds": 15,
+    "range_ba": [
+      0.7379807692307692,
+      0.8120192307692309
+    ],
+    "test": 132,
+    "train": 66,
+    "unknown": 52
+  },
+  "method": "leave two mechanisms and four product groups out, fit only on development",
+  "partial": {
+    "ap": 0.7181587856750281,
+    "balanced_accuracy": 0.7647115384615385,
+    "folds": 15,
+    "range_ba": [
+      0.6865384615384615,
+      0.8120192307692309
+    ],
+    "test": 132,
+    "train": 66,
+    "unknown": 52
+  },
+  "rankable": false,
+  "reused_targets": 132
+}

@@ -40,3 +40,16 @@ replay9:
 	PYTHONPATH=tools $(PYTHON) -m v9.pilot replay
 	PYTHONPATH=tools $(PYTHON) -m v9.stress replay
 	PYTHONPATH=tools $(PYTHON) -m v9.statistics9 | diff - results/v9/intervals.json
+
+.PHONY: verify10 test10 replay10
+verify10:
+	PYTHONPATH=tools $(PYTHON) -m v10.evidence
+test10:
+	$(PYTHON) -m unittest discover -s tests -p 'test_*v10.py' -v
+replay10: verify10
+	PYTHONPATH=tools $(PYTHON) -m v10.assets --phm
+	@set -e; for module in rtl dft drc fab netlist wafer cases phm transfer diagnostics; do \
+		echo "Replaying $$module"; \
+		PYTHONPATH=tools $(PYTHON) -m v10.$$module | diff - results/v10/$$module.json; \
+	done
+	PYTHONPATH=tools $(PYTHON) -m v10.pilot replay

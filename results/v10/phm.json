@@ -1,0 +1,162 @@
+{
+  "audit": {
+    "alarm_rows": 1236,
+    "distinct_tool_timestamps": 1211,
+    "ineligible_test": 99,
+    "ineligible_train": 366,
+    "sensor_rows": 82189440
+  },
+  "benchmark": "PHM2018 adapted, train portion only",
+  "controls": {
+    "centroid": {
+      "all_modes": {
+        "ap": 0.30351546755148723,
+        "budget": 50,
+        "n": 495,
+        "positives": 44,
+        "recall_at_budget": 0.3409090909090909
+      },
+      "by_mode": {
+        "FlowCool Pressure Dropped Below Limit": {
+          "ap": 0.28133885122460256,
+          "budget": 50,
+          "n": 495,
+          "positives": 39,
+          "recall_at_budget": 0.3333333333333333
+        },
+        "Flowcool Pressure Too High Check Flowcool Pump": {
+          "ap": 0.03300865800865801,
+          "budget": 50,
+          "n": 495,
+          "positives": 3,
+          "recall_at_budget": 0.6666666666666666
+        },
+        "Flowcool leak": {
+          "ap": 0.01934931506849315,
+          "budget": 50,
+          "n": 495,
+          "positives": 2,
+          "recall_at_budget": 0.0
+        }
+      },
+      "by_tool": {
+        "08_M01": {
+          "ap": 0.10071604127268367,
+          "budget": 9,
+          "n": 85,
+          "positives": 12,
+          "recall_at_budget": 0.0
+        },
+        "08_M02": {
+          "ap": null,
+          "n": 94,
+          "positives": 0,
+          "recall_at_budget": null
+        },
+        "09_M01": {
+          "ap": 0.4315433300159601,
+          "budget": 9,
+          "n": 89,
+          "positives": 31,
+          "recall_at_budget": 0.16129032258064516
+        },
+        "09_M02": {
+          "ap": null,
+          "n": 58,
+          "positives": 0,
+          "recall_at_budget": null
+        },
+        "10_M01": {
+          "ap": 0.015151515151515152,
+          "budget": 8,
+          "n": 78,
+          "positives": 1,
+          "recall_at_budget": 0.0
+        },
+        "10_M02": {
+          "ap": null,
+          "n": 91,
+          "positives": 0,
+          "recall_at_budget": null
+        }
+      }
+    },
+    "constant": {
+      "all_modes": {
+        "ap": 0.08888888888888889,
+        "budget": 50,
+        "n": 495,
+        "positives": 44,
+        "recall_at_budget": 0.10101010101010101
+      },
+      "by_mode": {
+        "FlowCool Pressure Dropped Below Limit": {
+          "ap": 0.07878787878787878,
+          "budget": 50,
+          "n": 495,
+          "positives": 39,
+          "recall_at_budget": 0.10101010101010101
+        },
+        "Flowcool Pressure Too High Check Flowcool Pump": {
+          "ap": 0.006060606060606061,
+          "budget": 50,
+          "n": 495,
+          "positives": 3,
+          "recall_at_budget": 0.10101010101010101
+        },
+        "Flowcool leak": {
+          "ap": 0.00404040404040404,
+          "budget": 50,
+          "n": 495,
+          "positives": 2,
+          "recall_at_budget": 0.10101010101010101
+        }
+      },
+      "by_tool": {
+        "08_M01": {
+          "ap": 0.1411764705882353,
+          "budget": 9,
+          "n": 85,
+          "positives": 12,
+          "recall_at_budget": 0.10588235294117647
+        },
+        "08_M02": {
+          "ap": null,
+          "n": 94,
+          "positives": 0,
+          "recall_at_budget": null
+        },
+        "09_M01": {
+          "ap": 0.34831460674157305,
+          "budget": 9,
+          "n": 89,
+          "positives": 31,
+          "recall_at_budget": 0.10112359550561797
+        },
+        "09_M02": {
+          "ap": null,
+          "n": 58,
+          "positives": 0,
+          "recall_at_budget": null
+        },
+        "10_M01": {
+          "ap": 0.01282051282051282,
+          "budget": 8,
+          "n": 78,
+          "positives": 1,
+          "recall_at_budget": 0.10256410256410256
+        },
+        "10_M02": {
+          "ap": null,
+          "n": 91,
+          "positives": 0,
+          "recall_at_budget": null
+        }
+      }
+    }
+  },
+  "cut": 30240000,
+  "end": 38880000,
+  "train_sample": 240,
+  "training_windows": 3834
+}

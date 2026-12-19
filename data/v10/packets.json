@@ -1,0 +1,4 @@
+{
+  "validation": {"sha256": "04af18660a6752f991c58d29d377687224644bc6e60217d7ef1f52a33352f694", "products": 7, "mechanisms": 6, "training": 90, "target": 132, "type": "new synthetic product transfer", "use": "local calibration"},
+  "reserve": {"sha256": "afa23b04d0d5b328abf0e908a7dcda4d0bdc453b755756dbfa7a15fa01860375", "products": 7, "mechanisms": 8, "new_mechanisms": 2, "training": 114, "target": 200, "type": "synthetic, overlaps six mechanisms", "use": "unissued at sealing"}
+}

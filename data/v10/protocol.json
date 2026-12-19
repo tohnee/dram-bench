@@ -1,0 +1,790 @@
+{
+  "budget": {
+    "extra_spend": 0,
+    "seconds": 240,
+    "tokens": 64000,
+    "tools": 0,
+    "turns": 1
+  },
+  "enterprise": "pending",
+  "model": "gpt-6.3-astra",
+  "order": [
+    "isolate",
+    "transfer",
+    "phm"
+  ],
+  "packet_manifest": "aab933b1303b1a551c3cf649549c83b909ef80e5ea939e48b1c5896280824e80",
+  "primary": [
+    "isolate.full.exact",
+    "transfer.module_macro_mae",
+    "phm.all_modes.ap"
+  ],
+  "rankable": false,
+  "reasoning": "medium",
+  "tasks": {
+    "isolate": {
+      "batches": 8,
+      "controls": {
+        "centroid_union": {
+          "full": {
+            "by_cardinality": [
+              {
+                "hits": 24,
+                "n": 24
+              },
+              {
+                "hits": 34,
+                "n": 48
+              },
+              {
+                "hits": 33,
+                "n": 60
+              }
+            ],
+            "exact": 0.6893939393939394,
+            "false_clear": 16,
+            "false_hold": 0,
+            "hits": 91,
+            "macro_recall": 0.7380952380952381,
+            "n": 132,
+            "products": [
+              {
+                "by_cardinality": [
+                  {
+                    "hits": 6,
+                    "n": 6
+                  },
+                  {
+                    "hits": 8,
+                    "n": 12
+                  },
+                  {
+                    "hits": 12,
+                    "n": 15
+                  }
+                ],
+                "exact": 0.7878787878787878,
+                "false_clear": 2,
+                "false_hold": 0,
+                "hits": 26,
+                "macro_recall": 0.8809523809523809,
+                "n": 33
+              },
+              {
+                "by_cardinality": [
+                  {
+                    "hits": 6,
+                    "n": 6
+                  },
+                  {
+                    "hits": 8,
+                    "n": 12
+                  },
+                  {
+                    "hits": 7,
+                    "n": 15
+                  }
+                ],
+                "exact": 0.6363636363636364,
+                "false_clear": 5,
+                "false_hold": 0,
+                "hits": 21,
+                "macro_recall": 0.6904761904761905,
+                "n": 33
+              },
+              {
+                "by_cardinality": [
+                  {
+                    "hits": 6,
+                    "n": 6
+                  },
+                  {
+                    "hits": 10,
+                    "n": 12
+                  },
+                  {
+                    "hits": 8,
+                    "n": 15
+                  }
+                ],
+                "exact": 0.7272727272727273,
+                "false_clear": 3,
+                "false_hold": 0,
+                "hits": 24,
+                "macro_recall": 0.7619047619047619,
+                "n": 33
+              },
+              {
+                "by_cardinality": [
+                  {
+                    "hits": 6,
+                    "n": 6
+                  },
+                  {
+                    "hits": 8,
+                    "n": 12
+                  },
+                  {
+                    "hits": 6,
+                    "n": 15
+                  }
+                ],
+                "exact": 0.6060606060606061,
+                "false_clear": 6,
+                "false_hold": 0,
+                "hits": 20,
+                "macro_recall": 0.6190476190476191,
+                "n": 33
+              }
+            ]
+          },
+          "gained": 6,
+          "lost": 9,
+          "partial": {
+            "by_cardinality": [
+              {
+                "hits": 23,
+                "n": 24
+              },
+              {
+                "hits": 34,
+                "n": 48
+              },
+              {
+                "hits": 31,
+                "n": 60
+              }
+            ],
+            "exact": 0.6666666666666666,
+            "false_clear": 9,
+            "false_hold": 1,
+            "hits": 88,
+            "macro_recall": 0.75,
+            "n": 132,
+            "products": [
+              {
+                "by_cardinality": [
+                  {
+                    "hits": 6,
+                    "n": 6
+                  },
+                  {
+                    "hits": 7,
+                    "n": 12
+                  },
+                  {
+                    "hits": 11,
+                    "n": 15
+                  }
+                ],
+                "exact": 0.7272727272727273,
+                "false_clear": 1,
+                "false_hold": 0,
+                "hits": 24,
+                "macro_recall": 0.8571428571428571,
+                "n": 33
+              },
+              {
+                "by_cardinality": [
+                  {
+                    "hits": 5,
+                    "n": 6
+                  },
+                  {
+                    "hits": 8,
+                    "n": 12
+                  },
+                  {
+                    "hits": 7,
+                    "n": 15
+                  }
+                ],
+                "exact": 0.6060606060606061,
+                "false_clear": 2,
+                "false_hold": 1,
+                "hits": 20,
+                "macro_recall": 0.7380952380952381,
+                "n": 33
+              },
+              {
+                "by_cardinality": [
+                  {
+                    "hits": 6,
+                    "n": 6
+                  },
+                  {
+                    "hits": 10,
+                    "n": 12
+                  },
+                  {
+                    "hits": 7,
+                    "n": 15
+                  }
+                ],
+                "exact": 0.696969696969697,
+                "false_clear": 1,
+                "false_hold": 0,
+                "hits": 23,
+                "macro_recall": 0.738095238095238,
+                "n": 33
+              },
+              {
+                "by_cardinality": [
+                  {
+                    "hits": 6,
+                    "n": 6
+                  },
+                  {
+                    "hits": 9,
+                    "n": 12
+                  },
+                  {
+                    "hits": 6,
+                    "n": 15
+                  }
+                ],
+                "exact": 0.6363636363636364,
+                "false_clear": 5,
+                "false_hold": 0,
+                "hits": 21,
+                "macro_recall": 0.6666666666666666,
+                "n": 33
+              }
+            ]
+          }
+        },
+        "clear": {
+          "full": {
+            "by_cardinality": [
+              {
+                "hits": 24,
+                "n": 24
+              },
+              {
+                "hits": 0,
+                "n": 48
+              },
+              {
+                "hits": 0,
+                "n": 60
+              }
+            ],
+            "exact": 0.18181818181818182,
+            "false_clear": 108,
+            "false_hold": 0,
+            "hits": 24,
+            "macro_recall": 0.0,
+            "n": 132,
+            "products": [
+              {
+                "by_cardinality": [
+                  {
+                    "hits": 6,
+                    "n": 6
+                  },
+                  {
+                    "hits": 0,
+                    "n": 12
+                  },
+                  {
+                    "hits": 0,
+                    "n": 15
+                  }
+                ],
+                "exact": 0.18181818181818182,
+                "false_clear": 27,
+                "false_hold": 0,
+                "hits": 6,
+                "macro_recall": 0.0,
+                "n": 33
+              },
+              {
+                "by_cardinality": [
+                  {
+                    "hits": 6,
+                    "n": 6
+                  },
+                  {
+                    "hits": 0,
+                    "n": 12
+                  },
+                  {
+                    "hits": 0,
+                    "n": 15
+                  }
+                ],
+                "exact": 0.18181818181818182,
+                "false_clear": 27,
+                "false_hold": 0,
+                "hits": 6,
+                "macro_recall": 0.0,
+                "n": 33
+              },
+              {
+                "by_cardinality": [
+                  {
+                    "hits": 6,
+                    "n": 6
+                  },
+                  {
+                    "hits": 0,
+                    "n": 12
+                  },
+                  {
+                    "hits": 0,
+                    "n": 15
+                  }
+                ],
+                "exact": 0.18181818181818182,
+                "false_clear": 27,
+                "false_hold": 0,
+                "hits": 6,
+                "macro_recall": 0.0,
+                "n": 33
+              },
+              {
+                "by_cardinality": [
+                  {
+                    "hits": 6,
+                    "n": 6
+                  },
+                  {
+                    "hits": 0,
+                    "n": 12
+                  },
+                  {
+                    "hits": 0,
+                    "n": 15
+                  }
+                ],
+                "exact": 0.18181818181818182,
+                "false_clear": 27,
+                "false_hold": 0,
+                "hits": 6,
+                "macro_recall": 0.0,
+                "n": 33
+              }
+            ]
+          },
+          "gained": 0,
+          "lost": 0,
+          "partial": {
+            "by_cardinality": [
+              {
+                "hits": 24,
+                "n": 24
+              },
+              {
+                "hits": 0,
+                "n": 48
+              },
+              {
+                "hits": 0,
+                "n": 60
+              }
+            ],
+            "exact": 0.18181818181818182,
+            "false_clear": 108,
+            "false_hold": 0,
+            "hits": 24,
+            "macro_recall": 0.0,
+            "n": 132,
+            "products": [
+              {
+                "by_cardinality": [
+                  {
+                    "hits": 6,
+                    "n": 6
+                  },
+                  {
+                    "hits": 0,
+                    "n": 12
+                  },
+                  {
+                    "hits": 0,
+                    "n": 15
+                  }
+                ],
+                "exact": 0.18181818181818182,
+                "false_clear": 27,
+                "false_hold": 0,
+                "hits": 6,
+                "macro_recall": 0.0,
+                "n": 33
+              },
+              {
+                "by_cardinality": [
+                  {
+                    "hits": 6,
+                    "n": 6
+                  },
+                  {
+                    "hits": 0,
+                    "n": 12
+                  },
+                  {
+                    "hits": 0,
+                    "n": 15
+                  }
+                ],
+                "exact": 0.18181818181818182,
+                "false_clear": 27,
+                "false_hold": 0,
+                "hits": 6,
+                "macro_recall": 0.0,
+                "n": 33
+              },
+              {
+                "by_cardinality": [
+                  {
+                    "hits": 6,
+                    "n": 6
+                  },
+                  {
+                    "hits": 0,
+                    "n": 12
+                  },
+                  {
+                    "hits": 0,
+                    "n": 15
+                  }
+                ],
+                "exact": 0.18181818181818182,
+                "false_clear": 27,
+                "false_hold": 0,
+                "hits": 6,
+                "macro_recall": 0.0,
+                "n": 33
+              },
+              {
+                "by_cardinality": [
+                  {
+                    "hits": 6,
+                    "n": 6
+                  },
+                  {
+                    "hits": 0,
+                    "n": 12
+                  },
+                  {
+                    "hits": 0,
+                    "n": 15
+                  }
+                ],
+                "exact": 0.18181818181818182,
+                "false_clear": 27,
+                "false_hold": 0,
+                "hits": 6,
+                "macro_recall": 0.0,
+                "n": 33
+              }
+            ]
+          }
+        }
+      },
+      "input_hash": "a246c0326e790313b651509b82e222891f88113c16c8281188834ee7d9f67931",
+      "label_hash": "40d8a7fd2f93c08517fccc4692815508decc49a57db9b29d06a1c1fd3cb4fe0c",
+      "module_hash": "39a90c9751270784d45bd77a66531d8b23d91fa5d69bd582044fefc7924c6c73",
+      "schema_hash": "a14259f83a91bfb15cb5ecf97591d2f7ec7f008103afeb7f93ff17e39b36ead5"
+    },
+    "phm": {
+      "batches": 21,
+      "controls": {
+        "centroid": {
+          "all_modes": {
+            "ap": 0.30351546755148723,
+            "budget": 50,
+            "n": 495,
+            "positives": 44,
+            "recall_at_budget": 0.3409090909090909
+          },
+          "by_mode": {
+            "FlowCool Pressure Dropped Below Limit": {
+              "ap": 0.28133885122460256,
+              "budget": 50,
+              "n": 495,
+              "positives": 39,
+              "recall_at_budget": 0.3333333333333333
+            },
+            "Flowcool Pressure Too High Check Flowcool Pump": {
+              "ap": 0.03300865800865801,
+              "budget": 50,
+              "n": 495,
+              "positives": 3,
+              "recall_at_budget": 0.6666666666666666
+            },
+            "Flowcool leak": {
+              "ap": 0.01934931506849315,
+              "budget": 50,
+              "n": 495,
+              "positives": 2,
+              "recall_at_budget": 0.0
+            }
+          },
+          "by_tool": {
+            "08_M01": {
+              "ap": 0.10071604127268367,
+              "budget": 9,
+              "n": 85,
+              "positives": 12,
+              "recall_at_budget": 0.0
+            },
+            "08_M02": {
+              "ap": null,
+              "n": 94,
+              "positives": 0,
+              "recall_at_budget": null
+            },
+            "09_M01": {
+              "ap": 0.4315433300159601,
+              "budget": 9,
+              "n": 89,
+              "positives": 31,
+              "recall_at_budget": 0.16129032258064516
+            },
+            "09_M02": {
+              "ap": null,
+              "n": 58,
+              "positives": 0,
+              "recall_at_budget": null
+            },
+            "10_M01": {
+              "ap": 0.015151515151515152,
+              "budget": 8,
+              "n": 78,
+              "positives": 1,
+              "recall_at_budget": 0.0
+            },
+            "10_M02": {
+              "ap": null,
+              "n": 91,
+              "positives": 0,
+              "recall_at_budget": null
+            }
+          }
+        },
+        "constant": {
+          "all_modes": {
+            "ap": 0.08888888888888889,
+            "budget": 50,
+            "n": 495,
+            "positives": 44,
+            "recall_at_budget": 0.10101010101010101
+          },
+          "by_mode": {
+            "FlowCool Pressure Dropped Below Limit": {
+              "ap": 0.07878787878787878,
+              "budget": 50,
+              "n": 495,
+              "positives": 39,
+              "recall_at_budget": 0.10101010101010101
+            },
+            "Flowcool Pressure Too High Check Flowcool Pump": {
+              "ap": 0.006060606060606061,
+              "budget": 50,
+              "n": 495,
+              "positives": 3,
+              "recall_at_budget": 0.10101010101010101
+            },
+            "Flowcool leak": {
+              "ap": 0.00404040404040404,
+              "budget": 50,
+              "n": 495,
+              "positives": 2,
+              "recall_at_budget": 0.10101010101010101
+            }
+          },
+          "by_tool": {
+            "08_M01": {
+              "ap": 0.1411764705882353,
+              "budget": 9,
+              "n": 85,
+              "positives": 12,
+              "recall_at_budget": 0.10588235294117647
+            },
+            "08_M02": {
+              "ap": null,
+              "n": 94,
+              "positives": 0,
+              "recall_at_budget": null
+            },
+            "09_M01": {
+              "ap": 0.34831460674157305,
+              "budget": 9,
+              "n": 89,
+              "positives": 31,
+              "recall_at_budget": 0.10112359550561797
+            },
+            "09_M02": {
+              "ap": null,
+              "n": 58,
+              "positives": 0,
+              "recall_at_budget": null
+            },
+            "10_M01": {
+              "ap": 0.01282051282051282,
+              "budget": 8,
+              "n": 78,
+              "positives": 1,
+              "recall_at_budget": 0.10256410256410256
+            },
+            "10_M02": {
+              "ap": null,
+              "n": 91,
+              "positives": 0,
+              "recall_at_budget": null
+            }
+          }
+        }
+      },
+      "input_hash": "950a02ae2db181fc88a70b129a47d8c41b93f9be6975918fc48324e54617222d",
+      "label_hash": "ca026f2d0b1200f91b2129de4272b81104c6b59880469a8ca24fc5d561dcbe9e",
+      "module_hash": "a5d596b41a8293c56c0397a1416dca1a627dfca7c343609a44e954c103b4841b",
+      "schema_hash": "919b80a2ff42bee4f85502c3105bab3d2abf970c12adf11638882100e94bde4a"
+    },
+    "transfer": {
+      "batches": 29,
+      "controls": {
+        "cold": {
+          "by_vendor": {
+            "A": 0.19758419251172873,
+            "B": 0.1242471435557203,
+            "C": 0.10788736223518831
+          },
+          "cells": 564,
+          "event_brier": 0.157197180700812,
+          "measured_runs": 7651,
+          "module_macro_mae": 0.1419297438563854,
+          "modules": 29,
+          "per_module": {
+            "A1": 0.003968253968253967,
+            "A10": 0.2427849927849928,
+            "A2": 0.1862663906142167,
+            "A3": 0.21428571428571427,
+            "A4": 0.27380952380952384,
+            "A5": 0.21428571428571427,
+            "A6": 0.21428571428571427,
+            "A7": 0.21428571428571427,
+            "A8": 0.21428571428571427,
+            "B1": 0.03571428571428571,
+            "B10": 0.08809523809523809,
+            "B11": 0.20578231292517007,
+            "B12": 0.07142857142857142,
+            "B3": 0.14487489911218726,
+            "B4": 0.21428571428571427,
+            "B5": 0.015106732348111659,
+            "B6": 0.04285714285714286,
+            "B7": 0.21904761904761905,
+            "B8": 0.1866689204417399,
+            "B9": 0.14285714285714285,
+            "C1": 0.07142857142857142,
+            "C2": 0.0,
+            "C3": 0.07792207792207792,
+            "C4": 0.062111801242236024,
+            "C5": 0.21428571428571427,
+            "C6": 0.15873015873015872,
+            "C7": 0.031746031746031744,
+            "C8": 0.21428571428571427,
+            "C9": 0.14047619047619048
+          },
+          "vendor_macro_mae": 0.14323956610087912,
+          "worst_module": 0.27380952380952384
+        },
+        "condition_mean": {
+          "by_vendor": {
+            "A": 0.044356804652868315,
+            "B": 0.0498412341268972,
+            "C": 0.052787328838633664
+          },
+          "cells": 564,
+          "event_brier": 0.11973226304782351,
+          "measured_runs": 7651,
+          "module_macro_mae": 0.04905347506273748,
+          "modules": 29,
+          "per_module": {
+            "A1": 0.029769178575193886,
+            "A10": 0.10616342249263369,
+            "A2": 0.033138089357897776,
+            "A3": 0.033138089357897776,
+            "A4": 0.06086399453478334,
+            "A5": 0.03672419948371506,
+            "A6": 0.033138089357897776,
+            "A7": 0.033138089357897776,
+            "A8": 0.033138089357897776,
+            "B1": 0.058976317799847223,
+            "B10": 0.02808028935479917,
+            "B11": 0.0405598266242524,
+            "B12": 0.02808028935479917,
+            "B3": 0.02808028935479917,
+            "B4": 0.02715813598166541,
+            "B5": 0.039212165767270574,
+            "B6": 0.05377561799130428,
+            "B7": 0.05463906101161004,
+            "B8": 0.16253344617385634,
+            "B9": 0.02715813598166541,
+            "C1": 0.08043451506855123,
+            "C2": 0.024911721155664444,
+            "C3": 0.08043451506855123,
+            "C4": 0.08043451506855123,
+            "C5": 0.04311900406882971,
+            "C6": 0.035493731737675026,
+            "C7": 0.08043451506855123,
+            "C8": 0.024911721155664444,
+            "C9": 0.024911721155664444
+          },
+          "vendor_macro_mae": 0.04899512253946639,
+          "worst_module": 0.16253344617385634
+        },
+        "zero": {
+          "by_vendor": {
+            "A": 0.22494789161455828,
+            "B": 0.21800310510829202,
+            "C": 0.25044091710758376
+          },
+          "cells": 564,
+          "event_brier": 0.2207554568030323,
+          "measured_runs": 7651,
+          "module_macro_mae": 0.23022529085139623,
+          "modules": 29,
+          "per_module": {
+            "A1": 0.21031746031746032,
+            "A10": 0.2427849927849928,
+            "A2": 0.21428571428571427,
+            "A3": 0.21428571428571427,
+            "A4": 0.2857142857142857,
+            "A5": 0.21428571428571427,
+            "A6": 0.21428571428571427,
+            "A7": 0.21428571428571427,
+            "A8": 0.21428571428571427,
+            "B1": 0.17857142857142858,
+            "B10": 0.21428571428571427,
+            "B11": 0.20578231292517007,
+            "B12": 0.21428571428571427,
+            "B3": 0.21428571428571427,
+            "B4": 0.21428571428571427,
+            "B5": 0.20082101806239738,
+            "B6": 0.18571428571428572,
+            "B7": 0.2857142857142857,
+            "B8": 0.27000225377507325,
+            "B9": 0.21428571428571427,
+            "C1": 0.2857142857142857,
+            "C2": 0.21428571428571427,
+            "C3": 0.2857142857142857,
+            "C4": 0.2857142857142857,
+            "C5": 0.23809523809523808,
+            "C6": 0.23015873015873015,
+            "C7": 0.2857142857142857,
+            "C8": 0.21428571428571427,
+            "C9": 0.21428571428571427
+          },
+          "vendor_macro_mae": 0.23113063794347802,
+          "worst_module": 0.2857142857142857
+        }
+      },
+      "input_hash": "b19f5a5a32e1957083fe8c0f530e207087c7de326658bb355ca881aa273754eb",
+      "label_hash": "1f9bfb69a4cbf30e840330d1c75013226fe7f6df605588feca5419794fbe14ca",
+      "module_hash": "df805ba51cf50fe95f2995a794628c8ea96064b1bb0eff08bcfee7112d1a1e00",
+      "schema_hash": "52d2bb3f7dccdfd9b4fd15249cb4570a1aa575bc04c9d434968d5530897eaa13"
+    }
+  }
+}

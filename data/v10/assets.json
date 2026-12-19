@@ -1,0 +1,77 @@
+[
+  {
+    "file": "VeriBugBench.tgz",
+    "id": "B026",
+    "sha256": "7c898733e3a304a98db3d68d031e0f68032801ca38c30f1a034b6fa698aea856",
+    "size": 129193733,
+    "tree": "9b97ba9ab822fd72f4169df5d0f49f9469e72b785ef2c65c322345eb15f4451c",
+    "url": "https://codeload.github.com/wndif/VeriBugBench/tar.gz/463d490e261dff247eb6ef82b07b6e924fee19e8"
+  },
+  {
+    "file": "VeriRAG.tgz",
+    "id": "B034",
+    "sha256": "d8293e0868818dab413b83dc8dec5bde15b84bfadc0037ab85d9a5c4c531fdac",
+    "size": 29742467,
+    "tree": "f8ce5bcb60c6bb5c1d5362557507ef830ebd26538d5e8fe7e420364f3a5005bb",
+    "url": "https://codeload.github.com/HarminChee/VeriRAG/tar.gz/c81748abc996e1eec0a57e3c01a8ae795aba1199"
+  },
+  {
+    "file": "NetlistBench.tgz",
+    "id": "B088",
+    "sha256": "094cdb195632c77f4a879bb23df62aa03a5bc3df78dfea2f1a6bf99679b43f16",
+    "size": 1711810,
+    "tree": "0f86a11806d135973bbc3518b3b9b0e6f4a10afad748a99e356708bca5a05c99",
+    "url": "https://codeload.github.com/WoshiMayou/NetlistBench/tar.gz/413c56f4fedd2c574d4be0ffcc66480504f8d364"
+  },
+  {
+    "file": "fab-bench.tgz",
+    "id": "B107",
+    "sha256": "4f82e8e8cf47faf02eba9f7c4242750fef8331d7b44de6eae022cd3afaa23745",
+    "size": 814257,
+    "tree": "160498f2467750bd3e7d37e19edc471cae1d1e504ee69dcf79454e4534b4714d",
+    "url": "https://codeload.github.com/futurefab-cn/fab-bench/tar.gz/9a05d76a44eacd53312a1cfce6f9fa86ac0ce7ec"
+  },
+  {
+    "file": "voltage.tgz",
+    "id": "X23",
+    "sha256": "aa581c6eeacbd8b8f7bbec17a703809273d2e293e743071ae3a1a327da29adb7",
+    "size": 262111,
+    "tree": "33e996bef4633bbc40f588cb0794e34d85ebdf7712e047811ca3bdd418851a2e",
+    "url": "https://codeload.github.com/CMU-SAFARI/DRAM-Voltage-Study/tar.gz/b2089c3c7c2aac1d0936b4cfc572a675f5fd73f4"
+  },
+  {
+    "file": "tasks.parquet",
+    "id": "B053",
+    "sha256": "935316bde899e9fe23abbf8679fc17a12b15c4a6221865ea76b92b556a6fe493",
+    "size": 2139965,
+    "url": "https://huggingface.co/datasets/jusjinuk/Rule2DRC/resolve/2e11260a7ef9f9fc77e4f935e5d9eb1266c1dff3/tasks/test-00000-of-00001.parquet"
+  },
+  {
+    "file": "testcases.parquet",
+    "id": "B053",
+    "sha256": "d48948aeba3ff940e2f63bde1a83f27d7c04da79876d0ecdab3d896fc310d83b",
+    "size": 1932593,
+    "url": "https://huggingface.co/datasets/jusjinuk/Rule2DRC/resolve/2e11260a7ef9f9fc77e4f935e5d9eb1266c1dff3/testcases/test-00000-of-00001.parquet"
+  },
+  {
+    "file": "wafer.parquet",
+    "id": "B110",
+    "sha256": "8b258c562bc60d83b19cc5ae588015171cadcd98fe352e5371768eb3356aada4",
+    "size": 8031374,
+    "url": "https://huggingface.co/datasets/Niraya666/WaferSAGE-Wafermap-VQA-Dataset/resolve/810472caaf732d3228efef45d0afdb4dd912197f/data/train-00000-of-00001.parquet"
+  },
+  {
+    "file": "cmu-dram-datasheet-survey-data.csv",
+    "id": "X24",
+    "sha256": "e04d66fccead70886cc681bee40c18e1ef05ab2485929ae5d25352f7abebbbe4",
+    "size": 35882,
+    "url": "https://raw.githubusercontent.com/CMU-SAFARI/DRAM-Datasheet-Survey/804d4c91c7966ad4d82ad5021e95d08144541d6c/dram-datasheet-survey-data.csv"
+  },
+  {
+    "file": "phm18.tar.gz",
+    "id": "B121",
+    "sha256": "40027e4fdb30cc9f06c2d888d1ac2716cd32376a20b5972c4ff1bbcf4f47b656",
+    "size": 5357121884,
+    "url": "https://drive.google.com/uc?export=download&id=15Jx9Scq9FqpIGn8jbAQB_lcHSXvIoPzb"
+  }
+]

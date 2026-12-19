@@ -1,0 +1,82 @@
+{
+  "enterprise": "pending",
+  "phm_leave_group_out": [
+    {
+      "centroid": {
+        "ap": 0.42195272263820444,
+        "budget": 32,
+        "n": 316,
+        "positives": 32,
+        "recall_at_budget": 0.46875
+      },
+      "delta_ap": -0.2170143982476628,
+      "omitted": "08",
+      "trial": {
+        "ap": 0.20493832439054163,
+        "budget": 32,
+        "n": 316,
+        "positives": 32,
+        "recall_at_budget": 0.25
+      }
+    },
+    {
+      "centroid": {
+        "ap": 0.09506668995268464,
+        "budget": 35,
+        "n": 348,
+        "positives": 13,
+        "recall_at_budget": 0.15384615384615385
+      },
+      "delta_ap": 0.0725654951031289,
+      "omitted": "09",
+      "trial": {
+        "ap": 0.16763218505581354,
+        "budget": 35,
+        "n": 348,
+        "positives": 13,
+        "recall_at_budget": 0.5384615384615384
+      }
+    },
+    {
+      "centroid": {
+        "ap": 0.3082119326879638,
+        "budget": 33,
+        "n": 326,
+        "positives": 43,
+        "recall_at_budget": 0.3023255813953488
+      },
+      "delta_ap": -0.14808552250580787,
+      "omitted": "10",
+      "trial": {
+        "ap": 0.16012641018215595,
+        "budget": 33,
+        "n": 326,
+        "positives": 43,
+        "recall_at_budget": 0.20930232558139536
+      }
+    }
+  ],
+  "rankable": false,
+  "transfer": {
+    "brier_change": -0.0012377307080892186,
+    "improved": 27,
+    "module_mae_change": -0.02085234016083978,
+    "tied": 0,
+    "vendors": {
+      "average": -0.02080295838115126,
+      "clusters": 3,
+      "delta": {
+        "A": -0.024129105458715636,
+        "B": -0.021518994186634773,
+        "C": -0.01676077549810337
+      },
+      "leave_one_out": {
+        "A": -0.019139884842369073,
+        "B": -0.0204449404784095,
+        "C": -0.022824049822675205
+      },
+      "minimum_two_sided_sign_p": 0.25
+    },
+    "worse": 2
+  }
+}

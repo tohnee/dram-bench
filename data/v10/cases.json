@@ -1,0 +1,91 @@
+[
+  {
+    "id": "QEM-CCR-2508-00719",
+    "dated": "2025-09-23",
+    "location": "pp. 2–3, 8–9, 12",
+    "symptom": "放电时复位后出现振荡，断电恢复。",
+    "followup": "三颗样品封装和曲线检查无异常，室温量产程序通过。",
+    "assessment": "unconfirmed",
+    "scope": "returned_units",
+    "kind": "quality_return",
+    "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/14/QEM_2D00_CCR_2D00_2508_2D00_00719-Final-Report-_2800_TNI_2900_.pdf"
+  },
+  {
+    "id": "QEM-CCR-2409-00926",
+    "dated": "2024-09-29",
+    "location": "pp. 2–3, 6–9",
+    "symptom": "晶振不起振，换件后现象随器件移动。",
+    "followup": "退件多引脚对地短路。报告以既往相似件的烧伤分析作辅助证据，判断过压或过流损伤的可能性最高。",
+    "assessment": "electrical_damage_likely",
+    "scope": "returned_units",
+    "kind": "quality_return",
+    "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/171/QEM_2D00_CCR_2D00_2409_2D00_00926-Report.pdf"
+  },
+  {
+    "id": "QEM-CCR-2010-00484",
+    "dated": "2020-10-19",
+    "location": "pp. 2–3, 5–7",
+    "symptom": "功能测试发现单引脚对地短路。",
+    "followup": "封装和声学检查正常，开封后在对应引脚的裸片表面发现电损伤，批次史未显示普遍异常。",
+    "assessment": "electrical_damage_likely",
+    "scope": "returned_units",
+    "kind": "quality_return",
+    "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/388/QEM_2D00_CCR_2D00_2010_2D00_00484-Final-Report.pdf"
+  },
+  {
+    "id": "QEM-CCR-2310-01399",
+    "dated": "2023-12-05",
+    "location": "pp. 2–4",
+    "symptom": "在线测试测到电荷泵引脚电压过低，交叉换件时问题跟随样品。",
+    "followup": "供应商量产自动测试通过，批次复核无系统性异常证据。",
+    "assessment": "unconfirmed",
+    "scope": "returned_units",
+    "kind": "quality_return",
+    "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/138/QEM_2D00_CCR_2D00_2310_2D00_01399-Report.pdf"
+  },
+  {
+    "id": "QEM-CCR-2406-00271",
+    "dated": "2024-07-05",
+    "location": "pp. 2–5",
+    "symptom": "在线测试输出为零，换件后板级测试恢复。",
+    "followup": "曲线和台架验证均通过，没有足够证据指向同批其他器件。",
+    "assessment": "unconfirmed",
+    "scope": "returned_units",
+    "kind": "quality_return",
+    "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/14/QEM_2D00_CCR_2D00_2406_2D00_00271-Rev.B-_2800_1_2900_.pdf"
+  },
+  {
+    "id": "FN72368",
+    "dated": "2026-08-31",
+    "location": "Problem Description / Background / Problem Symptom",
+    "symptom": "服务器出现持续可纠正内存错误，存在重启风险。",
+    "followup": "公告把涉及范围限定在特定时间段组装的部分模块，涉及多种容量，供应商确认制造偏差。",
+    "assessment": "manufacturing_deviation",
+    "scope": "affected_subset",
+    "kind": "memory_notice",
+    "url": "https://www.cisco.com/c/en/us/support/docs/field-notices/723/fn72368.html"
+  },
+  {
+    "id": "FN63743",
+    "dated": "2022-08-02",
+    "location": "Background / Problem Symptom",
+    "symptom": "设备断电重启后无法启动，运行时可能没有先兆。",
+    "followup": "同一供应商特定生产年份的存储组件存在早期退化风险，现场只在部分产品观察到。",
+    "assessment": "component_degradation",
+    "scope": "affected_subset",
+    "kind": "memory_notice",
+    "url": "https://www.cisco.com/c/en/us/support/docs/field-notices/637/fn63743.html"
+  },
+  {
+    "id": "TSMC-F14B-2019",
+    "dated": "2019-02-15",
+    "location": "6-K 2019-01-29 / update 2019-02-15",
+    "symptom": "特定晶圆厂两个制程出现良率问题。",
+    "followup": "调查定位到来料光刻胶中的异常聚合物，影响范围按相关物料和晶圆界定。",
+    "assessment": "material_excursion",
+    "scope": "affected_subset",
+    "kind": "fab_disclosure",
+    "url": "https://pr.tsmc.com/japanese/news/1984",
+    "initial_url": "https://www.sec.gov/Archives/edgar/data/1046179/000119312519019669/d670150d6k.htm"
+  }
+]

@@ -22,7 +22,7 @@ GUIDE = Path("docs/handbook.zh.md")
 CSV = Path("docs/handbook-sources.csv")
 STATS = Path("docs/handbook-evidence.json")
 WEB = Path("web/handbook.html")
-PDF = Path("docs/DRAM-Bench-Handbook-v0.9.zh.pdf")
+PDF = Path("docs/DRAM-Bench-Handbook-v0.10.zh.pdf")
 REFS = Path("data/v7/catalog.csv")
 BASE = "68a19b6adae06ac79bc9004c8e12af32bad665f6"
 EXAMPLES = {
@@ -88,10 +88,16 @@ X18|离散 STA 证明与多轮 ECO|自建|timing-certificate/eco|v7|预算 28 �
 X19|R1 函数工程试点|自建|pilot-v8|v8|六领域各 3 题，18 次首答|单一配置，已曝光给候选|results/v8/pilot.json
 X20|R2 压力试点|自建|stress|v8|六领域各 1 题，6 次首答|看到 R1 结果后设计，部分使用 X18|results/v8/stress.json
 X21|未发题留出池|自建|reserve|v8|12 个机制，576 个隐藏输入|仅作者验证，不计候选分|results/v8/reserve.json
-X22|CP／FT 受控工单与现场验证|待核|custody|v7/v8|具备导入、封存、重判、四臂随访代码|内部事件 0，不能作生产结论|docs/reproduce-v7.zh.md"""
+X22|CP／FT 受控工单与现场验证|待核|custody|v7/v8|具备导入、封存、重判、四臂随访代码|内部事件 0，不能作生产结论|docs/reproduce-v7.zh.md
+X23|CMU 低电压实测|数据派生|transfer|v10|三厂商轮流留出，29 条模块、564 组配对设置|老一代 DDR3L，温度迁移不外推到 HBM|results/v10/transfer.json
+X24|CMU 历史规格表|数据派生|transfer|v10|15 个早期标识到 7 个 DDR4 型号，估计 tRFC|无通配符，目标只有两种取值|results/v10/transfer.json
+X25|公开退件与制造披露|案例改编|cases|v10|5 份质量退件、2 份存储公告和 1 起晶圆厂事件，逐份追溯|公开材料，内部 CP／FT 工单 0|data/v10/cases.json
+X26|复合故障及机制留出|自建|isolate|v10|6 类合成机制，132 个目标，同例遮挡，15 折留二类|50 ms 主协议未交付，500 ms 仅作诊断|results/v10/sensitivity.json
+X27|新机制封存|自建|reserve|v10|8 类中新增 2 类，200 个未发目标|和 X26 共享机制、生成框架，禁止合计|data/v10/packets.json"""
 
 
 def inventory():
+    additions = json.loads(Path("data/v10/upgrade.json").read_text())
     with Path("data/v9/review.csv").open(encoding="utf-8-sig") as fh:
         update = {r["id"]: r for r in csv.DictReader(fh)}
     with REFS.open(encoding="utf-8-sig") as source:
@@ -118,6 +124,15 @@ def inventory():
                     )
                 }
             )
+            mode10, what, limit, slug = additions.get(
+                r["id"], (r["mode09"], r["value"], r["limit_or_next"], "")
+            )
+            r.update(
+                mode10=mode10,
+                value10=what,
+                limit10=limit,
+                evidence10=f"results/v10/{slug}.json" if slug else r["evidence09"],
+            )
     for row in EXTRA.splitlines():
         code, name, mode, unit, rev, what, limit, proof = row.split("|")
         rows.append(
@@ -138,7 +153,7 @@ def inventory():
 
 def ledger():
     out = io.StringIO()
-    fields = "id name type mode unit version execution boundary evidence page v06 v07 result url priority area mode09 value limit_or_next evidence09"
+    fields = "id name type mode unit version execution boundary evidence page v06 v07 result url priority area mode09 value limit_or_next evidence09 mode10 value10 limit10 evidence10"
     w = csv.DictWriter(out, fields.split(), lineterminator="\n")
     w.writeheader()
     w.writerows(inventory())
@@ -240,6 +255,22 @@ def snapshot():
     r = load("v8/resample")["replay"].values()
     return {
         "baseline": BASE,
+        "v10": {
+            "by_status": dict(Counter(x["mode10"] for x in rows if x.get("mode10"))),
+            "pending_p1": sum(
+                x.get("priority") == "P1" and x["mode10"] == "待接入" for x in rows
+            ),
+            "trial": {
+                k: r.get("metrics", r["status"])
+                for k, r in load("v10/pilot")["providers"]["OpenAI"].items()
+            },
+            "controls": load("v10/diagnostics"),
+            "sensitivity": load("v10/sensitivity"),
+            "event_counts": load("v10/cases")["counts"],
+            "reserve": json.loads(Path("data/v10/packets.json").read_bytes())[
+                "reserve"
+            ],
+        },
         "v09": {
             "by_priority": dict(
                 Counter(x["priority"] for x in rows if x.get("priority"))
@@ -282,7 +313,7 @@ def check():
         if path.read_text(encoding="utf-8") != expected:
             raise ValueError(f"stale {path}")
     for r in inventory():
-        for field in ("evidence", "result", "evidence09"):
+        for field in ("evidence", "result", "evidence09", "evidence10"):
             value = r.get(field)
             if value and not Path(value).exists():
                 raise ValueError(value)
@@ -290,7 +321,7 @@ def check():
     for label, count in current["by_use"].items():
         if f"| {label} | {count} |" not in text:
             raise ValueError("review counts in source table: " + label)
-    if len(text.split("<!-- page -->")) != 28:
+    if len(text.split("<!-- page -->")) != 36:
         raise ValueError("review pagination and contents")
 
     anchors = re.findall(r'<a id="(s\d+)"></a>', text)
@@ -324,6 +355,7 @@ def fingerprint():
         Path("tools/render_handbook.py"),
         Path("data/v9/review.csv"),
         Path("results/v9/manifest.json"),
+        Path("results/v10/manifest.json"),
     ]:
         h.update(path.read_bytes())
     return h.hexdigest()

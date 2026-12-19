@@ -1,0 +1,4 @@
+# Optional actual upstream replays on Python 3.12. Aggregate validation uses the standard library.
+-r requirements-v9.txt
+pyarrow==26.0.1
+networkx==3.7

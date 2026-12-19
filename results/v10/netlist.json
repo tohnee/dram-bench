@@ -1,0 +1,414 @@
+{
+  "examples": [
+    {
+      "group": "edit",
+      "ok": false,
+      "task": "complex_compound_068",
+      "upstream": false
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_compound_069",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": false,
+      "task": "complex_compound_068",
+      "upstream": false
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_compound_069",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_compound_068",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_compound_069",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": false,
+      "task": "complex_compound_068",
+      "upstream": false
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_compound_069",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_compound_068",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_compound_069",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_connectivity_edit_081",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_connectivity_edit_082",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_device_add_081",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_device_add_082",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_device_remove_081",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_device_remove_082",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_device_replace_081",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_device_replace_082",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_equivalence_neg_036",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_equivalence_neg_037",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_parameter_edit_081",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_parameter_edit_082",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_rename_propagation_081",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_rename_propagation_082",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_subckt_inline_expand_782",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_subckt_inline_expand_791",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": false,
+      "task": "complex_subckt_internal_compound_068",
+      "upstream": false
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_subckt_internal_compound_069",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_subckt_internal_compound_068",
+      "upstream": true
+    },
+    {
+      "group": "edit",
+      "ok": false,
+      "task": "complex_subckt_internal_compound_069",
+      "upstream": false
+    },
+    {
+      "group": "edit",
+      "ok": false,
+      "task": "complex_subckt_internal_compound_068",
+      "upstream": false
+    },
+    {
+      "group": "edit",
+      "ok": false,
+      "task": "complex_subckt_internal_compound_069",
+      "upstream": false
+    },
+    {
+      "group": "edit",
+      "ok": false,
+      "task": "complex_subckt_port_swap_071",
+      "upstream": false
+    },
+    {
+      "group": "edit",
+      "ok": true,
+      "task": "complex_subckt_port_swap_072",
+      "upstream": true
+    },
+    {
+      "group": "recognition",
+      "ok": true,
+      "task": "1054__T1__42",
+      "upstream": true
+    },
+    {
+      "group": "recognition",
+      "ok": true,
+      "task": "1054__T2a__42",
+      "upstream": true
+    },
+    {
+      "group": "recognition",
+      "ok": true,
+      "task": "1054__T2b__42",
+      "upstream": true
+    },
+    {
+      "group": "recognition",
+      "ok": true,
+      "task": "1054__T3__42",
+      "upstream": true
+    },
+    {
+      "group": "recognition",
+      "ok": true,
+      "task": "1054__T6__42",
+      "upstream": true
+    },
+    {
+      "group": "recognition",
+      "ok": true,
+      "task": "1081__T1__42",
+      "upstream": true
+    },
+    {
+      "group": "recognition",
+      "ok": true,
+      "task": "1081__T2a__42",
+      "upstream": true
+    },
+    {
+      "group": "recognition",
+      "ok": true,
+      "task": "1081__T2b__42",
+      "upstream": true
+    },
+    {
+      "group": "recognition",
+      "ok": true,
+      "task": "1081__T3__42",
+      "upstream": true
+    },
+    {
+      "group": "recognition",
+      "ok": true,
+      "task": "1081__T6__42",
+      "upstream": true
+    },
+    {
+      "group": "recognition",
+      "ok": true,
+      "task": "align_fully_differential_LG_nmos_cr16_1__T4__42",
+      "upstream": true
+    },
+    {
+      "group": "recognition",
+      "ok": true,
+      "task": "align_fully_differential_LG_nmos_cr16_1__T5__42",
+      "upstream": true
+    },
+    {
+      "group": "recognition",
+      "ok": true,
+      "task": "align_fully_differential_LG_nmos_cr2_2__T4__42",
+      "upstream": true
+    },
+    {
+      "group": "recognition",
+      "ok": true,
+      "task": "align_fully_differential_LG_nmos_cr2_2__T5__42",
+      "upstream": true
+    }
+  ],
+  "families": {
+    "basic_compound_edit_sequence_12step": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    },
+    "basic_compound_edit_sequence_15step": {
+      "accepted": 97,
+      "negative_accepted": 0,
+      "total": 97
+    },
+    "basic_compound_edit_sequence_3step": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    },
+    "basic_compound_edit_sequence_6step": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    },
+    "basic_compound_edit_sequence_9step": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    },
+    "connectivity_edit": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    },
+    "device_add": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    },
+    "device_remove": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    },
+    "device_replace": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    },
+    "equivalence_judgment_mixed": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    },
+    "parameter_edit": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    },
+    "recognition_T1": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    },
+    "recognition_T2a": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    },
+    "recognition_T2b": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    },
+    "recognition_T3": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    },
+    "recognition_T4": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    },
+    "recognition_T5": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    },
+    "recognition_T6": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    },
+    "rename_propagation": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    },
+    "subckt_inline_expand": {
+      "accepted": 45,
+      "negative_accepted": 0,
+      "total": 45
+    },
+    "subckt_internal_compound_3step": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    },
+    "subckt_internal_compound_6step": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    },
+    "subckt_internal_compound_9step": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    },
+    "subckt_port_swap": {
+      "accepted": 100,
+      "negative_accepted": 0,
+      "total": 100
+    }
+  }
+}

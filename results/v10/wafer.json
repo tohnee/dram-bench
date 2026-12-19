@@ -1,0 +1,117 @@
+{
+  "controls": {
+    "knn5": {
+      "defect_macro_f1": 0.7986283958703176,
+      "defect_micro_f1": 0.7761194029850746,
+      "exact": 0.6196473551637279,
+      "groups": {
+        "compound": {
+          "hits": 74,
+          "n": 196,
+          "rate": 0.37755102040816324
+        },
+        "normal": {
+          "hits": 143,
+          "n": 149,
+          "rate": 0.959731543624161
+        },
+        "single": {
+          "hits": 29,
+          "n": 52,
+          "rate": 0.5576923076923077
+        }
+      },
+      "n": 397,
+      "per_label_f1": {
+        "Center": 0.7906976744186046,
+        "Donut": 0.8270676691729323,
+        "Edge-Loc": 0.650887573964497,
+        "Edge-Ring": 0.8333333333333334,
+        "Loc": 0.9437229437229437,
+        "Near-full": 1.0,
+        "Random": 0.7142857142857143,
+        "Scratch": 0.6290322580645161
+      }
+    },
+    "normal": {
+      "defect_macro_f1": 0.0,
+      "defect_micro_f1": 0.0,
+      "exact": 0.37531486146095716,
+      "groups": {
+        "compound": {
+          "hits": 0,
+          "n": 196,
+          "rate": 0
+        },
+        "normal": {
+          "hits": 149,
+          "n": 149,
+          "rate": 1
+        },
+        "single": {
+          "hits": 0,
+          "n": 52,
+          "rate": 0
+        }
+      },
+      "n": 397,
+      "per_label_f1": {
+        "Center": 0.0,
+        "Donut": 0.0,
+        "Edge-Loc": 0.0,
+        "Edge-Ring": 0.0,
+        "Loc": 0.0,
+        "Near-full": 0.0,
+        "Random": 0.0,
+        "Scratch": 0.0
+      }
+    },
+    "oracle": {
+      "defect_macro_f1": 1.0,
+      "defect_micro_f1": 1.0,
+      "exact": 1,
+      "groups": {
+        "compound": {
+          "hits": 196,
+          "n": 196,
+          "rate": 1
+        },
+        "normal": {
+          "hits": 149,
+          "n": 149,
+          "rate": 1
+        },
+        "single": {
+          "hits": 52,
+          "n": 52,
+          "rate": 1
+        }
+      },
+      "n": 397,
+      "per_label_f1": {
+        "Center": 1.0,
+        "Donut": 1.0,
+        "Edge-Loc": 1.0,
+        "Edge-Ring": 1.0,
+        "Loc": 1.0,
+        "Near-full": 1.0,
+        "Random": 1.0,
+        "Scratch": 1.0
+      }
+    }
+  },
+  "dimensions": {
+    "morphological": 6286,
+    "root_cause": 4138,
+    "spatial": 4829
+  },
+  "files": 2000,
+  "held": 397,
+  "held_pin": "015ffd6c5439675f9e2ebd3b1f0ca085b90ec642318bad742d60ec08fe16588a",
+  "quarantined": 0,
+  "record_ids": 2000,
+  "row_split_shared": 1580,
+  "rows": 15253,
+  "symmetry_groups": 2000,
+  "training": 1603
+}
