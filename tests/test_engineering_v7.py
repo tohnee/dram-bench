@@ -51,13 +51,21 @@ class Engineering(unittest.TestCase):
     def test_no_future_edits(self):
         with self.assertRaises(ValueError):
             self.m.validate_patch(2420, {"../tb.sv": "ok"})
-        with self.assertRaises(ValueError):
-            self.m.validate_patch(
-                2420,
-                {
-                    "hw/ip/prim/rtl/prim_fifo_sync.sv": 'module x; initial $display("TB_PASS"); endmodule'
-                },
-            )
+        from unittest.mock import patch
+
+        with patch.object(self.m, "asset") as asset:
+            with self.assertRaises(ValueError):
+                self.m.validate_patch(
+                    2420,
+                    {self.m.FIFO: 'module x; initial $display("TB_PASS"); endmodule'},
+                )
+            asset.assert_not_called()
+            asset.return_value.read_text.return_value = "module x; endmodule"
+            with self.assertRaises(ValueError):
+                self.m.validate_patch(
+                    2420, {self.m.FIFO: "module x; initial $finish; endmodule"}
+                )
+            self.m.validate_patch(2420, {self.m.FIFO: "module x; wire a; endmodule"})
 
     def test_feasibility_cannot_relax_frozen_profile(self):
         self.assertEqual(

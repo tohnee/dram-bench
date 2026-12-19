@@ -63,12 +63,6 @@ def validate_patch(n, files):
     require(type(files) == dict and files and set(files) <= set(ALLOWED[n]))
     for k, t in files.items():
         require(type(t) == str and 0 < len(t) <= 120000)
-        # No new system tasks, directives, DPI imports or simulation-only hooks.
-        original = asset(str(n) + "/" + k).read_text()
-        pattern = (
-            r"(?m)^.*(?:\$|\x60|\b(?:initial|final|bind|force|import|export)\b).*$"
-        )
-        require(all(x in original.splitlines() for x in re.findall(pattern, t)))
         require(
             not any(
                 s in t
@@ -80,6 +74,12 @@ def validate_patch(n, files):
                 )
             )
         )
+        # No new system tasks, directives, DPI imports or simulation-only hooks.
+        original = asset(str(n) + "/" + k).read_text()
+        pattern = (
+            r"(?m)^.*(?:\$|\x60|\b(?:initial|final|bind|force|import|export)\b).*$"
+        )
+        require(all(x in original.splitlines() for x in re.findall(pattern, t)))
 
 
 def hwe_source(n, d):
