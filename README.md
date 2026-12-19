@@ -1,6 +1,40 @@
 # DRAM Bench
 
-**v0.8.0　｜　2026-12-19　｜　未发布工程任务试点**
+## 先读评测手册
+
+[**评测操作与判读手册**](docs/handbook.zh.md) · [22 页打印版](docs/DRAM-Bench-Handbook-v0.8.zh.pdf) · [离线检索页](web/handbook.html) · [来源 CSV](docs/handbook-sources.csv) · [复算 JSON](docs/handbook-evidence.json)
+
+- [来源与构成](docs/handbook.zh.md#s03)按主要用途区分 129 个报告条目，另附 22 条历史、自建与受控流程索引。来源条目数、题量与独立工单数分别统计。
+- [实操与打分](docs/handbook.zh.md#s05)从一条公开 DDR5 命令历史开始，逐步计算整题通过、误放、误拒和缺答。六个例子均可离线复跑。
+- [盲测和统计](docs/handbook.zh.md#s15)说明首交、缺测、簇配对、Holm 校正和风险上界。[评审模板](docs/handbook.zh.md#s22)可复用于下一轮选型。
+
+使用 Python 3.12 从根目录运行。以下流程无需模型、联网或第三方包。每次练习指定新目录。克隆后直接用浏览器打开 `web/handbook.html`，可搜索章节与来源。
+
+```bash
+make verify7 verify8 handbook-check PYTHON=python3
+python3 tools/handbook.py demo runs/lesson-01
+python3 tools/bench7.py grade ddr runs/lesson-01/ddr_allow.json
+```
+
+<details>
+<summary>维护者如何重建手册和打印版</summary>
+
+修改 `docs/handbook.zh.md` 与 `tools/handbook.py` 后，使用装有中文字体的 Chromium 重建 HTML 和 PDF。渲染会检查导航、过滤、手机宽度、打印分页和链接。仅作公开数据复算可直接运行 `python3 tools/handbook.py summary`。
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements-handbook.txt
+.venv/bin/python -m playwright install chromium
+make handbook handbook-check PYTHON=.venv/bin/python
+```
+
+已有 Chromium 可通过环境变量 `HANDBOOK_CHROME` 指定可执行路径，省略浏览器安装。依赖版本见 [requirements-handbook.txt](requirements-handbook.txt)。字体或浏览器版本不同可能改变分页，发布前请检查打印版。手册构建不修改冻结成绩。
+
+</details>
+
+## 当前试点 v0.8
+
+**v0.8.0　｜　2026-12-19　｜　封存工程任务试点**
 
 [实验报告](docs/review-v8.zh.md) · [结果浏览](web/v8.html) · [评测与受控复验](docs/reproduce-v8.zh.md) · [脱敏记录](results/v8)
 
@@ -30,7 +64,7 @@
 
 **JEDEC 尚未测全，条款覆盖率不可计算。** 没有经过独立审查的完整适用条款清单，现阶段仅用于公开诊断。模型答题、工具自检、原生参考网、封存企业试验分别记账。没有跨任务综合排名、产品签核或量产放行结论。
 
-## 本版新增
+### v0.5 新增
 
 - [DRAMBench 原生网](docs/dram-native-v5.zh.md)覆盖 9 个公开系列。113 组诊断发现 6 组局部不一致。[Ramulator 2 原生回归](docs/ramulator-v5.zh.md)另跑了 185 个上游设备测试、901 组预设，13 组缺参。两套实现对齐 DDR4‑1866 局部条件后，在 28 个探测点中的 4 个给出相反结论。
 - [SiliconBench](docs/silicon-v5.zh.md) 审查 94 题，其中 34 题完成起始解和参考解对照。[CVDP / ChipAgents](docs/cvdp-v5.zh.md) 记录 394 个交叠 ID，并复现控制器错误通过。[物理流程对照](docs/chip-v5.zh.md) 复现路由器零违规而独立 GDS 检查失败，随后完成修复与缺陷注入。官方 Build-A-Chip-Bench 任务没有执行。
@@ -78,7 +112,7 @@ python3 tools/dramcheck.py export runs/blank
 
 v0.3 把 DRAMBench、SiliconBench、Semiconductor Agent、ICLayout-Bench 接到 DRAM-ProBench 的任务注册和 EvalForge 的离线计分流程。公开开发、第三方结果和企业封存结果分别保留。公开仓库不含企业客户数据。本版未调用付费模型 API。
 
-## 新增工程盲测
+### v0.3 新增工程盲测
 
 | 任务组 | GPT‑6.3 Astra Max 首交 | 最终 | 范围 |
 |---|---:|---:|---|

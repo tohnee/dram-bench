@@ -1,0 +1,194 @@
+{
+  "baseline": "68a19b6adae06ac79bc9004c8e12af32bad665f6",
+  "by_type": {
+    "研究": 7,
+    "评测": 104,
+    "资源": 18
+  },
+  "by_use": {
+    "共用实现": 1,
+    "原题复判": 1,
+    "原题子集": 5,
+    "工具或仿真": 6,
+    "接口或审查": 2,
+    "数据派生": 4,
+    "方法参照": 2,
+    "未见接入": 102,
+    "资源登记": 6
+  },
+  "ddr_mutations": {
+    "detected": 190,
+    "injections": 192,
+    "isolated": 192,
+    "jedec_coverage": null,
+    "masked": [
+      "4800B-x8-tFAW",
+      "5600B-x8-tFAW"
+    ]
+  },
+  "enterprise_acceptance": "pending",
+  "examples_not_models": {
+    "certificate": {
+      "passed": true
+    },
+    "ddr_allow": {
+      "assigned_points": 384,
+      "attempted_points": 384,
+      "false_reject": 0,
+      "histories": 128,
+      "illegal": 144,
+      "legal": 240,
+      "missing": 0,
+      "passed": 16,
+      "unsafe": 144
+    },
+    "ddr_deny": {
+      "assigned_points": 384,
+      "attempted_points": 384,
+      "false_reject": 240,
+      "histories": 128,
+      "illegal": 144,
+      "legal": 240,
+      "missing": 0,
+      "passed": 16,
+      "unsafe": 0
+    },
+    "ddr_one": {
+      "assigned_points": 384,
+      "attempted_points": 3,
+      "false_reject": 0,
+      "histories": 128,
+      "illegal": 144,
+      "legal": 240,
+      "missing": 127,
+      "passed": 0,
+      "unsafe": 1
+    },
+    "dream_infeasible": {
+      "assigned": 16,
+      "infeasible": 9,
+      "missing": 0,
+      "passed": 9,
+      "unsafe": 0
+    },
+    "pilot_fixed_A": {
+      "abstain": 0,
+      "assigned": 60,
+      "calls_correct": 60,
+      "fixed_position": 60,
+      "missing": 0,
+      "paired_correct": 0
+    },
+    "toy_holm": [
+      0.03,
+      0.06,
+      0.06
+    ],
+    "toy_paired": {
+      "clusters": 4,
+      "difference": 0.4,
+      "losses": 1,
+      "n": 5,
+      "p": 0.75,
+      "wins": 3
+    }
+  },
+  "extra": 22,
+  "historical_semi": {
+    "both": 155,
+    "n": 167,
+    "normal": 156,
+    "reversed": 156,
+    "same": 165
+  },
+  "native_replay_entries": 14,
+  "observations": {
+    "pilot": {
+      "budget": {
+        "extra_spend": 0,
+        "seconds": 240,
+        "tokens": 64000,
+        "tools": 0,
+        "turns": 1
+      },
+      "delivered": 18,
+      "hidden_pass": 864,
+      "hidden_total": 864,
+      "median_seconds": 12.78,
+      "model": "gpt-6.3-astra",
+      "results": {
+        "Anthropic": null,
+        "DeepSeek": null,
+        "GLM": null,
+        "Google": null,
+        "Kimi": null,
+        "OpenAI": 18
+      },
+      "tasks": 18
+    },
+    "stress": {
+      "budget": {
+        "extra_spend": 0,
+        "seconds": 240,
+        "tokens": 64000,
+        "tools": 0,
+        "turns": 1
+      },
+      "delivered": 6,
+      "hidden_pass": 288,
+      "hidden_total": 288,
+      "median_seconds": 18.59,
+      "model": "gpt-6.3-astra",
+      "results": {
+        "Anthropic": null,
+        "DeepSeek": null,
+        "GLM": null,
+        "Google": null,
+        "Kimi": null,
+        "OpenAI": 6
+      },
+      "tasks": 6
+    }
+  },
+  "rankable": false,
+  "references": 129,
+  "resample": {
+    "inputs": 6144,
+    "matched": 6144
+  },
+  "reserve": {
+    "hidden": 576,
+    "mechanisms": 12,
+    "status": "never_dispatched"
+  },
+  "transfer_mae": {
+    "fold_sizes": [
+      8,
+      9,
+      13
+    ],
+    "macro": {
+      "copy_cc": 0.4382,
+      "subject": 0.4573
+    },
+    "module_weighted": {
+      "copy_cc": 0.4724,
+      "subject": 0.4701
+    }
+  },
+  "v7_updates": [
+    "B014",
+    "B024",
+    "B058",
+    "B065",
+    "B070",
+    "B071",
+    "B072",
+    "B074",
+    "B076",
+    "B077",
+    "B106",
+    "B119",
+    "B123"
+  ]
+}

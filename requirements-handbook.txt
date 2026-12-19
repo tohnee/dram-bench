@@ -1,0 +1,4 @@
+# Rebuilding the offline page and printable edition only. Python 3.12.
+markdown-it-py==4.4.0
+playwright==1.66.1
+pypdf==7.4.2

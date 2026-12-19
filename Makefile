@@ -22,3 +22,11 @@ verify8:
 	PYTHONPATH=tools $(PYTHON) -m v8.evidence
 test8:
 	$(PYTHON) -m unittest discover -s tests -p 'test_*v8.py' -v
+
+.PHONY: handbook handbook-check
+handbook:
+	$(PYTHON) tools/handbook.py index
+	$(PYTHON) tools/render_handbook.py
+	$(PYTHON) tools/handbook.py check
+handbook-check:
+	$(PYTHON) -m unittest discover -s tests -p 'test_handbook.py' -v

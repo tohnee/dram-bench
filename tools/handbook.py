@@ -1,0 +1,312 @@
+"""Rebuild the public handbook ledger and exercise actual scorers, offline.
+
+Run from the repository root. The check and demo paths use only the Python
+standard library. Browser dependencies are isolated in render_handbook.py.
+"""
+
+import argparse
+import csv
+import hashlib
+import io
+import json
+import math
+import re
+import statistics
+from collections import Counter
+from pathlib import Path
+
+import bench7
+from v7 import panel
+
+GUIDE = Path("docs/handbook.zh.md")
+CSV = Path("docs/handbook-sources.csv")
+STATS = Path("docs/handbook-evidence.json")
+WEB = Path("web/handbook.html")
+PDF = Path("docs/DRAM-Bench-Handbook-v0.8.zh.pdf")
+REFS = Path("data/v7/catalog.csv")
+BASE = "68a19b6adae06ac79bc9004c8e12af32bad665f6"
+EXAMPLES = {
+    "ddr_allow": "ddr",
+    "ddr_deny": "ddr",
+    "ddr_one": "ddr",
+    "pilot_fixed_A": "pilot",
+    "dream_infeasible": "dream",
+    "certificate": "timing-certificate",
+}
+
+# Primary use per report entry. Unit names expose overlaps, not sample IDs.
+# Keep the report's wording in separate columns for independent inspection.
+LINKS = {
+    2: ("原题子集", "silicon", "v3/v5", "docs/silicon-v5.zh.md"),
+    4: ("方法参照", "chip-control", "v5", "docs/chip-v5.zh.md"),
+    12: ("原题子集", "verilog", "v1/v2", "results/v2/sample.json"),
+    13: ("原题子集", "rtllm", "v2", "results/v2/rtllm39.json"),
+    14: ("原题子集", "cvdp", "v5/v7", "results/v7/cvdp.json"),
+    15: ("接口或审查", "chipbench", "v5", "docs/cvdp-v5.zh.md"),
+    20: ("接口或审查", "rtl-repo", "v1", "docs/datasets.zh.md"),
+    24: ("原题子集", "hwe", "v7", "docs/review-v7.zh.md"),
+    32: ("资源登记", "auto", "v1", "data/sources.lock.json"),
+    54: ("方法参照", "layout158", "v2", "results/v2/layout158.json"),
+    58: ("数据派生", "circuits", "v3/v7", "results/v7/circuits.json"),
+    64: ("资源登记", "eda-corpus", "v1", "data/sources.lock.json"),
+    65: ("工具或仿真", "drampy", "v3/v5/v7", "results/v7/drampy.json"),
+    70: ("共用实现", "drampy", "v5/v7", "results/v7/drampy.json"),
+    71: ("工具或仿真", "ddr", "v5/v6/v7", "results/v7/ddr.json"),
+    72: ("工具或仿真", "latency-sys", "v7", "results/v7/dramsys.json"),
+    73: ("资源登记", "drampower", "v1", "data/sources.lock.json"),
+    74: ("工具或仿真", "power", "v7", "results/v7/power.json"),
+    75: ("资源登记", "bender", "历史", "data/v7/catalog.csv"),
+    76: ("工具或仿真", "dream", "v7", "results/v7/dream.json"),
+    77: ("工具或仿真", "latency-sim", "v7", "results/v7/sim.json"),
+    87: ("资源登记", "sganalog", "历史", "data/v7/catalog.csv"),
+    105: ("资源登记", "pcb", "v3", "data/v3/lock.json"),
+    106: ("数据派生", "micius", "v3/v7", "results/v7/micius.json"),
+    117: ("数据派生", "secom", "v1/v2/v6", "results/v6/paired.json"),
+    119: ("数据派生", "etch", "v7", "results/v7/etch.json"),
+    123: ("原题复判", "semi", "v7", "results/v7/semi.json"),
+}
+# Additional crosswalk, not an exhaustive list of software dependencies.
+# These rows are NOT added to the 129-entry reference denominator.
+EXTRA = """X01|DRAM-ProBench Dev|原题子集|dram72|v1/v2|72 个公开单元，严格结构判分|旧 K 轨位置偏差，限回归|data/dram72.jsonl
+X02|HumanEval|原题子集|human164|v1/v2|164 题可导出，抽测 16 道 Python|通用编码，公开污染风险|results/v2/sample.json
+X03|SWE-rebench / SWE-bench-Live|数据派生|repair14|v2/v3|定位 14 项，无定位 SWE-rebench 4 项，按新旧回归判|修改了上下文与验收范围，不能换算官方成绩|docs/v2.zh.md
+X04|SKY130|数据派生|fab16|v2|8 道电路约束选择，与 SECOM 的 8 道 SQL 并列|测量表判读，未自主运行 PDK|results/v2/fab16.json
+X05|SAFARI DRAM 延迟实测|数据派生|latency-study|v4|60 例测量分析，30 对，另有留厂迁移|同一模组内检查相关，历史条件有限|results/v4/latency.json
+X06|SmartMem B 类|数据派生|field|v6|68 个工单，时间隔离后 21 对回溯|公开数据，受上游非商业限制|results/v6/paired.json
+X07|LiteDRAM|数据派生|controller|v6/v7|6 条真实修复，481 增加接口与重启|已公开修复，连续开发链仅一条|results/v7/litedram.json
+X08|SK hynix DDR5 16Gb 手册|数据派生|ddr|v6/v7|52 个单元，156 点，已包含在 v7 扩充集|局部器件解释，未附规范原文|docs/review-v6.zh.md
+X09|48 题诊断|自建|pilot48|v1/v2|编程、半导体、EDA 各 16 题，混用外部材料|与 v7 pilot 不同|results/v2/pilot.json
+X10|半导体参数选择题|自建|semi320|v2/v4|3899 题，抽 320，审查答案泄漏|停用于选型，与 SemiBench 不同|docs/history-v4.zh.md
+X11|Layout158|自建|layout158|v2|20 个题型，158 个表达式，474 组输入|代理任务，仅方法上关联 B054|results/v2/layout158.json
+X12|小仓库、调试、ECO 与制造|自建|v3-local|v3|4 个仓库、3 个调试、2 个 ECO、6 个制造任务|分别统计首次与最终交付|results/v3/max.json
+X13|器件与制造条件对|自建|paired-v4|v4|BIRA、ECC、漂移、谱系、位线各 16 题|与 X05 合为 140 题，模拟与合成占多数|results/v4/max.json
+X14|时序、谱系与监视器|自建|engineering-v5|v5|109 条时序、32 道追溯、1 项监视器|公开契约，分开验收|docs/review-v5.zh.md
+X15|RTL 到 GDS 对照|自建|chip-control|v5|DRAM bank 仲裁器，功能和几何复核|与 B004 共用证据，官方题未跑|docs/chip-v5.zh.md
+X16|DDR5 命令历史|自建|ddr|v7|128 条历史，含 96 条最小间隔与 32 条范围及对照|使用 X08 和 B071，不能累计|results/v7/ddr.json
+X17|本地镜像选择|自建|pilot|v7|60 个内容各两序，六领域，另有首版偏差对照|与 X09 不同，两版重叠|results/v7/balanced
+X18|离散 STA 证明与多轮 ECO|自建|timing-certificate/eco|v7|预算 28 求最小值，32 做反馈与恢复|同一测量表，局部规则|results/v7/sweep.json
+X19|R1 函数工程试点|自建|pilot-v8|v8|六领域各 3 题，18 次首答|单一配置，已曝光给候选|results/v8/pilot.json
+X20|R2 压力试点|自建|stress|v8|六领域各 1 题，6 次首答|看到 R1 结果后设计，部分使用 X18|results/v8/stress.json
+X21|未发题留出池|自建|reserve|v8|12 个机制，576 个隐藏输入|仅作者验证，不计候选分|results/v8/reserve.json
+X22|CP／FT 受控工单与现场验证|待核|custody|v7/v8|具备导入、封存、重判、四臂随访代码|内部事件 0，不能作生产结论|docs/reproduce-v7.zh.md"""
+
+
+def inventory():
+    with REFS.open(encoding="utf-8-sig") as source:
+        rows = list(csv.DictReader(source))
+    for i, r in enumerate(rows, 1):
+        if r["id"] != f"B{i:03d}":
+            raise ValueError("catalog IDs changed")
+        mapped = i in LINKS
+        if mapped != (r["v06"] != "未见接入" or r["v07"] != "沿用审查状态"):
+            raise ValueError("unreviewed mapping: " + r["id"])
+        mode, unit, rev, evidence = LINKS.get(i, ("未见接入", "", "", str(REFS)))
+        r.update(mode=mode, unit=unit, version=rev, evidence=evidence)
+    for row in EXTRA.splitlines():
+        code, name, mode, unit, rev, what, limit, proof = row.split("|")
+        rows.append(
+            {
+                "id": code,
+                "name": name,
+                "type": "补充",
+                "mode": mode,
+                "unit": unit,
+                "version": rev,
+                "execution": what,
+                "boundary": limit,
+                "evidence": proof,
+            }
+        )
+    return rows
+
+
+def ledger():
+    out = io.StringIO()
+    fields = "id name type mode unit version execution boundary evidence page v06 v07 result url"
+    w = csv.DictWriter(out, fields.split(), lineterminator="\n")
+    w.writeheader()
+    w.writerows(inventory())
+    return "\ufeff" + out.getvalue()
+
+
+def load(name):
+    return json.loads(Path("results", name + ".json").read_text(encoding="utf-8"))
+
+
+def dump(data):
+    return (
+        json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True, allow_nan=False)
+        + "\n"
+    )
+
+
+def exercise(dest=None):
+    """Give public questions to fixed policies and send their files to real graders."""
+    forms = {s: bench7.export(s) for s in sorted(set(EXAMPLES.values()))}
+    keys = sorted(forms["ddr"])
+    inputs = {
+        "ddr_allow": dict.fromkeys(keys, [True] * 3),
+        "ddr_deny": dict.fromkeys(keys, [False] * 3),
+        "ddr_one": {keys[0]: [True] * 3},
+        "pilot_fixed_A": dict.fromkeys(forms["pilot"], "A"),
+        "dream_infeasible": dict.fromkeys(forms["dream"]["questions"], "infeasible"),
+        "certificate": {"minimum": 31, "feasible": False},
+    }
+    out = {}
+    if dest:
+        for suite, form in forms.items():
+            (dest / (suite + ".questions.json")).write_text(
+                dump(form), encoding="utf-8"
+            )
+    for name, suite in EXAMPLES.items():
+        answer = dump(inputs[name])
+        details = bench7.grade(suite, bench7.parse(answer))
+        if dest:
+            (dest / (name + ".json")).write_text(answer, encoding="utf-8")
+            (dest / (name + ".score.json")).write_text(dump(details), encoding="utf-8")
+        out[name] = {k: v for k, v in details.items() if k != "outcomes"}
+    out["toy_paired"] = panel.paired([1, 1, 0, -1, 1], ["a", "a", "b", "c", "d"])
+    out["toy_holm"] = panel.holm([0.01, 0.03, 0.04])
+    return out
+
+
+def demo(dest):
+    dest.mkdir(parents=True, exist_ok=False)
+    summary = exercise(dest)
+    (dest / "summary.json").write_text(dump(summary), encoding="utf-8")
+    return summary
+
+
+def transfer():
+    """Recompute the two aggregation rules from the 30 individual predictions."""
+    trial = load("v4/transfer")
+    folds = [fold["points"] for fold in trial["folds"]]
+    if not trial["exploratory"] or trial["production_authorized"]:
+        raise ValueError("transfer trial scope has changed")
+    out = {
+        "fold_sizes": [len(points) for points in folds],
+        "macro": {},
+        "module_weighted": {},
+    }
+    for model in ("subject", "copy_cc"):
+        errors = [
+            [abs(p["target"] - p["predictions"][model]) for p in points]
+            for points in folds
+        ]
+        macro = statistics.mean(statistics.mean(fold) for fold in errors)
+        pooled = statistics.mean(e for fold in errors for e in fold)
+        for name, value in (("macro", macro), ("module_weighted", pooled)):
+            if not math.isclose(value, trial[name]["mae_" + model], abs_tol=1e-10):
+                raise ValueError("transfer aggregation mismatch")
+            out[name][model] = round(value, 4)
+    return out
+
+
+def snapshot():
+    obs = {}
+    for name in ("pilot", "stress"):
+        raw = load("v8/" + name)
+        rec = raw["records"].values()
+        if raw["pairs"] or raw["rankable"] or raw["enterprise_acceptance"] != "pending":
+            raise ValueError("review eligibility before updating the handbook")
+        obs[name] = {
+            "model": raw["model"],
+            "tasks": len(rec),
+            "delivered": sum(a["delivered"] for a in rec),
+            "hidden_pass": sum(a["graded"]["correct"] for a in rec),
+            "hidden_total": sum(a["graded"]["total"] for a in rec),
+            "median_seconds": round(statistics.median(a["seconds"] for a in rec), 2),
+            "results": {k: v["passed"] for k, v in raw["by_provider"].items()},
+            "budget": load(f"v8/{name}-plan")["config"],
+        }
+    src = inventory()
+    rows = [r for r in src if r["type"] != "补充"]
+    r = load("v8/resample")["replay"].values()
+    return {
+        "baseline": BASE,
+        "references": len(rows),
+        "extra": len(src) - len(rows),
+        "by_type": dict(Counter(x["type"] for x in rows)),
+        "by_use": dict(Counter(x["mode"] for x in rows)),
+        "v7_updates": [x["id"] for x in rows if x["v07"] != "沿用审查状态"],
+        "native_replay_entries": len(load("v7/repeat")["matched"]),
+        "ddr_mutations": load("v7/ddr")["mutations"],
+        "historical_semi": load("v7/semi")["summary"],
+        "transfer_mae": transfer(),
+        "observations": obs,
+        "rankable": False,
+        "enterprise_acceptance": "pending",
+        "reserve": {
+            k: load("v8/reserve")[k] for k in ("mechanisms", "hidden", "status")
+        },
+        "resample": {
+            "matched": sum(x["matched"] for x in r),
+            "inputs": sum(x["n"] for x in r),
+        },
+        "examples_not_models": exercise(),
+    }
+
+
+def check():
+    current = snapshot()
+    for path, expected in ((CSV, ledger()), (STATS, dump(current))):
+        if path.read_text(encoding="utf-8") != expected:
+            raise ValueError(f"stale {path}")
+    for r in inventory():
+        for field in ("evidence", "result"):
+            value = r.get(field)
+            if value and not Path(value).exists():
+                raise ValueError(value)
+    text = GUIDE.read_text(encoding="utf-8")
+    for label, count in current["by_use"].items():
+        if f"| {label} | {count} |" not in text:
+            raise ValueError("review counts in source table: " + label)
+    if len(text.split("<!-- page -->")) != 22:
+        raise ValueError("review pagination and contents")
+
+    anchors = re.findall(r'<a id="(s\d+)"></a>', text)
+    if anchors != [f"s{i:02d}" for i in range(1, len(anchors) + 1)] or not anchors:
+        raise ValueError("chapter sequence")
+    for target in re.findall(r"\]\(([^)]+)\)", text):
+        if target.startswith("#") and target[1:] not in anchors:
+            raise ValueError(target)
+        if (
+            not target.startswith(("#", "https://"))
+            and not (GUIDE.parent / target).exists()
+        ):
+            raise ValueError(target)
+    if fingerprint() not in WEB.read_text(encoding="utf-8"):
+        raise ValueError("rebuild offline HTML")
+    if not PDF.read_bytes().startswith(b"%PDF") or hashlib.sha256(
+        PDF.read_bytes()
+    ).hexdigest() not in WEB.read_text(encoding="utf-8"):
+        raise ValueError("missing printable handbook")
+    print(
+        f"Checked {len(anchors)} chapters, {len(inventory())} source rows, public links and offline examples."
+    )
+
+
+def fingerprint():
+    h = hashlib.sha256()
+    for path in [GUIDE, CSV, STATS, Path("tools/render_handbook.py")]:
+        h.update(path.read_bytes())
+    return h.hexdigest()
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    sub = parser.add_subparsers(dest="op", required=True)
+    sub.add_parser("check")
+    sub.add_parser("index")
+    sub.add_parser("summary")
+    sub.add_parser("demo").add_argument("directory", type=Path)
+    args = parser.parse_args()
+    if args.op == "index":
+        CSV.write_text(ledger(), encoding="utf-8")
+        STATS.write_text(dump(snapshot()), encoding="utf-8")
+    elif args.op == "demo":
+        print(dump(demo(args.directory)))
+    elif args.op == "check":
+        check()
+    else:
+        print(dump(snapshot()))

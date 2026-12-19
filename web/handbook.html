@@ -1,0 +1,1951 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="handbook-input" content="cbed7f499d86750d75781bd26977c521681b50e2446ba9903b6551f563aeba16"><title>DRAM Bench v0.8.0 · 评测操作与判读手册</title>
+<style>
+:root{--ink:#162e42;--mid:#476379;--green:#006a62;--warm:#ad521a;--rule:#d5e1e4;--paper:#fff;--bg:#eef3f5;--side:279px}
+*{box-sizing:border-box}
+html{scroll-padding-top:68px}
+body{margin:0;background:var(--bg);font:16px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:var(--ink)}
+a{color:var(--green);text-decoration-line:underline;text-underline-offset:3px;text-decoration-color:#8fbfba;text-decoration-thickness:1px}
+a:hover{color:var(--warm)} a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #da813c;outline-offset:2px}
+button,input,select,.tool{font:inherit;color:inherit;padding:6px 12px;line-height:1.5;border:1px solid #cbdbdd;border-radius:6px;background:white}
+button,.tool{cursor:pointer;text-decoration:none}button:hover,.tool:hover{color:var(--green);border-color:var(--green)}
+aside{position:fixed;left:0;top:0;bottom:0;overflow:auto;width:var(--side);background:#102e42;color:#d5e5ea;padding:24px 14px;z-index:4;scrollbar-width:thin}
+.logo{display:flex;align-items:center;gap:12px;color:white;line-height:1.34;margin:0 10px 20px;letter-spacing:.4px}
+.logo b{font-size:19px}.logo small{color:#9fc3ce;display:block}
+.logo svg{width:36px;flex:none}
+aside input{background:#204459;color:white;border-color:#486779;width:100%;font-size:14px;margin-bottom:8px}
+aside input::placeholder{color:#b6cdd6}
+nav a{display:flex;text-decoration:none;align-items:baseline;line-height:1.42;font-size:14px;color:#d6e4e8;border-radius:5px;padding:7px 10px;gap:9px}
+nav a b{font:12px monospace;color:#7ad4c4}nav a:hover,nav a.active{background:#235569;color:white}
+nav h4{margin:15px 10px 4px;color:#8bb1c3;letter-spacing:.12em;font-size:12px;font-weight:500}
+#nohits{font-size:14px;padding:10px}
+header{position:sticky;top:0;z-index:2;margin-left:var(--side);background:#fff;border-bottom:1px solid var(--rule);display:flex;align-items:center;gap:8px;padding:10px 3vw;font-size:14px}
+header button.current{background:var(--green);color:white;border-color:var(--green)}
+#toggle{display:none}.space{flex:1}main{margin-left:var(--side);padding:24px 3vw 44px}
+article,#index{margin:0 auto 24px;background:white;max-width:1020px;padding:34px clamp(28px,4vw,66px);border:1px solid var(--rule);box-shadow:0 2px 5px #18374806}
+article{scroll-margin-top:4px}article>div>p:first-child:empty{display:none}
+.top,.bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:12px;font-weight:600;color:var(--mid);line-height:1.4;letter-spacing:.06em}
+.top{border-top:3px solid var(--green);padding-top:10px;margin-bottom:20px}
+.top span:first-child{color:var(--green)}.bottom{padding-top:10px;border-top:1px solid var(--rule);margin-top:26px;font-size:11px;font-weight:500}
+.bottom b{font:600 12px ui-monospace,monospace;letter-spacing:.08em;color:var(--green)}
+h1,h2,h3,p,ul,ol,table,blockquote,pre{margin:0 0 .82em}
+h1,h2,h3{font-weight:650;line-height:1.35;text-wrap:balance}
+h1{font-size:2.03em;margin-bottom:.48em}h2{font-size:1.62em;margin-bottom:.65em}h3{margin-top:1.15em;font-size:1.15em;color:var(--green)}
+.num{font-variant-numeric:tabular-nums;color:var(--warm);font-weight:500;margin-right:.5em}
+strong{font-weight:650;color:#103d53}
+p,li,td{overflow-wrap:anywhere}p{line-break:strict}
+ul,ol{padding-left:1.55em}li{margin-bottom:.34em}li::marker{font-weight:600;color:var(--green)}
+blockquote{background:#e8f5f1;border-left:4px solid #078678;padding:.8em 1em}
+blockquote p:last-child,article .body>:last-child{margin-bottom:0}
+code{font: .9em/1.42 ui-monospace,"SFMono-Regular",Consolas,monospace;color:#12574f;background:#eaf4f3;border-radius:3px;padding:1px 3px;overflow-wrap:anywhere}
+pre{border:1px solid var(--rule);border-left:3px solid var(--green);padding:.7em .9em;background:#f4f8fa;white-space:pre-wrap;line-height:1.44;overflow-wrap:anywhere;tab-size:2}
+pre code{font-size:.85em;line-height:inherit;color:#19384e;padding:0;background:none}
+table{border-collapse:collapse;width:100%;font-size:.93em;line-height:1.58;font-variant-numeric:tabular-nums;text-align:left}
+th,td{padding:.48em .68em;vertical-align:top;border-bottom:1px solid var(--rule)}
+th,th[style]{vertical-align:middle;background:#183e56;font-size:.96em;color:white;font-weight:550;white-space:nowrap}
+td:first-child{font-weight:500;color:#0c4f55}
+tr:nth-child(even){background:#f4f8f9}
+article td:first-child{min-width:5.5em}article table td:nth-child(2){min-width:5.5em}
+#s03 td:nth-child(2),#s14 td:not(:first-child),#s17 td:not(:first-child){min-width:0}
+#s03 td:first-child{white-space:nowrap}#s17 td{min-width:2em}
+#s04 td:first-child,#s07 td:first-child,#s08 td:first-child,#s10 td:first-child,#s12 td:first-child,#s13 td:first-child,#s15 td:first-child,#s18 td:first-child,#s19 td:first-child{min-width:7.6em}
+#s20 td:first-child,#s22 td:first-child{min-width:7em}
+.table-wrap{overflow-x:auto;margin-bottom:1em}.table-wrap table{margin:0}
+#index{max-width:1300px}#index p{color:var(--mid);font-size:15px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:14px;margin-bottom:18px}
+.filters input{flex:1;min-width:190px}#count{font-variant-numeric:tabular-nums;color:var(--green);font-weight:600}
+#index td:first-child{min-width:155px;width:22%}#index td:nth-child(2){min-width:108px;width:16%}#index small{display:block;color:var(--mid);font:13px/1.6 ui-monospace,monospace;margin:2px 0}
+#index .limit{color:#744423;font-size:.94em;margin-top:4px}
+#index td{font-size:14px;padding:.75em}#index td:last-child{width:90px;min-width:75px}
+#index td:last-child a{display:block}#index tr[hidden], [hidden]{display:none!important}
+@media screen and (max-width:1100px){:root{--side:246px}main{padding:18px}article,#index{padding:28px}body{font-size:15px}}
+@media screen and (max-width:930px){
+ aside{display:none;width:281px;top:55px}aside.open{display:block}
+ header,main{margin-left:0}#toggle{display:block}header{padding:10px 16px}
+}
+@media screen and (max-width:640px){
+ main{padding:0}article,#index{margin-bottom:12px;padding:22px 16px;border:0}h1{font-size:1.68em}h2{font-size:1.4em}
+ header{padding:10px 8px;gap:5px;font-size:13px}header button,.tool{padding:6px 9px}#print{display:none}
+ .top,.bottom{letter-spacing:0;font-size:10.5px}.top{margin-bottom:16px}.bottom b{font-size:11px}
+ h1 span{display:block;color:var(--green);font-size:.8em}
+ article table:not(.matrix) thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ article table:not(.matrix),article table:not(.matrix) tbody{display:block}
+ article table:not(.matrix) tr{display:block;padding:8px 0 10px;border-top:1px solid var(--rule)}
+ article table:not(.matrix) td{display:grid;grid-template-columns:5.8em 1fr;gap:10px;text-align:left!important;padding:.28em .48em;border:none;white-space:normal!important}
+ article table:not(.matrix) td:before{content:attr(data-label);font-size:.9em;color:var(--mid);font-weight:500}
+ article table:not(.matrix) td:first-child{font-weight:650;background:#e5f0f1;margin-bottom:4px}
+ article table:not(.matrix) td>span{min-width:0;overflow-wrap:anywhere}
+ article table.matrix td,article table.matrix th{padding:.44em}
+
+ #index thead{display:none}#index tr,#index td{display:block;width:100%!important;padding:0;border:0}
+ #index td:last-child a{display:inline-block;margin-right:16px}#index td:last-child{padding-top:6px}
+ #index tr{padding:14px 10px;border-bottom:1px solid var(--rule)}#index td:nth-child(2){font-weight:600;margin:6px 0}
+ .filters input{width:100%;flex:auto}
+}
+@page{size:A4;margin:0}
+@media print{
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  html,body,main{margin:0;padding:0;background:white;font-size:15px}
+  aside,header,#index{display:none!important}
+  #book[hidden],#book{display:block!important}
+  article{display:flex;flex-direction:column;width:210mm;height:296.5mm;max-width:none;margin:0;padding:13mm 16.5mm 11mm;box-shadow:none;border:none;break-after:page;font-size:var(--sz,14.4px);line-height:1.64}
+  article:last-child{break-after:auto}
+  .body{flex:0 0 auto}.top{margin-bottom:16px;padding-top:9px;font-size:11.5px}
+  .bottom{margin-top:auto;padding-top:8px;flex:none;font-size:10.5px}
+  h1{font-size:2.05em}h2{font-size:1.65em}h3{margin:1em 0 .58em}
+  p,ul,ol,blockquote,pre,.table-wrap{margin-bottom:.78em}
+  th,td{padding:.43em .6em}table{font-size:.94em;line-height:1.52}
+  .table-wrap{overflow:visible}
+  pre code{font-size:.85em}
+  a{text-decoration:none}li{margin-bottom:.28em}
+}
+</style><meta name="companion-pdf-sha256" content="9635a884a50b131cafe5881427b956d157a12331bda0938052352aa619e56f11"></head><body>
+<aside><div class="logo"><svg viewBox="0 0 40 40" fill="none" stroke="#72d3c3" stroke-width="2" aria-hidden="true">
+<rect x="6" y="6" width="28" height="28" rx="3"/><path d="M1 12h5M1 20h5M1 28h5M34 12h5M34 20h5M34 28h5M12 1v5M20 1v5M28 1v5M12 34v5M20 34v5M28 34v5M12 14h16M12 20h16M12 26h10"/></svg>
+<div><b>DRAM Bench</b><small>评测操作与判读手册</small></div></div>
+<input type="search" id="find" placeholder="搜索章节全文" aria-label="搜索章节全文">
+<nav><h4>阅读指南</h4><a href="#s01"><b>01</b>如何使用本手册</a><h4>范围与来源</h4><a href="#s02"><b>02</b>先分清版本、任务和证据</a><a href="#s03"><b>03</b>哪些直接复用，哪些由本项目构建</a><a href="#s04"><b>04</b>历史评测与应停用的分数</a><h4>运行与提交</h4><a href="#s05"><b>05</b>在新机器上完成一次离线复核</a><a href="#s06"><b>06</b>从一条 DDR5 历史算到总体结果</a><a href="#s07"><b>07</b>公开结构化题的输入与评分</a><a href="#s08"><b>08</b>工程交付的执行顺序</a><h4>专业评测</h4><a href="#s09"><b>09</b>协议轨要分清三种标准</a><a href="#s10"><b>10</b>控制器、RTL 与真实仓库修复</a><a href="#s11"><b>11</b>器件、仿真与 EDA 工程交付</a><a href="#s12"><b>12</b>HBM 功耗、访存与设计约束</a><a href="#s13"><b>13</b>制造与可靠性需要什么真值</a><h4>实验与统计</h4><a href="#s14"><b>14</b>知识题与镜像选择如何排除捷径</a><a href="#s15"><b>15</b>v0.8 封存试点如何判卷</a><a href="#s16"><b>16</b>主持新一轮同预算盲测</a><a href="#s17"><b>17</b>从逐题结果算到统计检验</a><a href="#s18"><b>18</b>同预算比较、缺测与风险</a><h4>验收与维护</h4><a href="#s19"><b>19</b>企业验收的六个检查点</a><a href="#s20"><b>20</b>它是否客观，是否代表真实研发</a><a href="#s21"><b>21</b>环境准备、重放与排障</a><a href="#s22"><b>22</b>每轮评测都应交付的记录</a></nav><p id="nohits" hidden>没有匹配的章节</p></aside>
+<header><button id="toggle">目录</button><button id="toBook" class="current">手册</button>
+<button id="toIndex">来源检索</button><span class="space"></span>
+<button id="print">打印</button><a class="tool" href="../docs/DRAM-Bench-Handbook-v0.8.zh.pdf">PDF</a><a class="tool" href="https://github.com/tohnee/dram-bench">GitHub</a></header>
+<main><section id="book"><article id="s01">
+        <div class="top"><span>DRAM BENCH　/　阅读指南</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h1><span>DRAM Bench</span> 评测操作与判读手册</h1>
+<p><strong>v0.8.0　｜　2026-12-19　｜　供测试主持人、工程评审和模型选型团队使用</strong></p>
+<blockquote>
+<p><strong>推荐用途</strong>　定位协议推理、控制器修复、器件分析、EDA、制造和 HBM 任务中的具体失败。当前能做公开校准、受控复验和候选初筛。跨厂商排名、JEDEC 全面符合性和生产授权均缺少必要证据。</p>
+</blockquote>
+<h3>先看三组容易误读的数字</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>记录</th>
+<th>可复核的事实</th>
+<th>决策含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DDR5 发令</td>
+<td>384 个时点上两套实现一致，最终发令只检出 190/192 个注入故障</td>
+<td>相同结论可能掩盖同一错误</td>
+</tr>
+<tr>
+<td>仓库修复</td>
+<td>133/136 个断言通过，完整交付 2/4 项</td>
+<td>用整项交付率衡量能否接单</td>
+</tr>
+<tr>
+<td>封存函数试点</td>
+<td>同一配置两批分别 18/18、6/6，另有 12 项未发题</td>
+<td>观察到满分效应，跨厂商配对数为 0</td>
+</tr>
+</tbody>
+</table></div>
+<h3>按工作目标选读</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>我要做什么</th>
+<th>阅读顺序</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>盘点来源、区分上游与本地工作</td>
+<td><a href="#s02">02 版本与计数</a> → <a href="#s03">03 来源台账</a> → <a href="#s04">04 历史测试</a></td>
+</tr>
+<tr>
+<td>在新机器上完成首次判分</td>
+<td><a href="#s05">05 快速复现</a> → <a href="#s06">06 DDR5 实例</a> → <a href="#s07">07 输入</a> → <a href="#s08">08 工程交付</a></td>
+</tr>
+<tr>
+<td>评审 DRAM 专项覆盖</td>
+<td><a href="#s09">09 协议</a> · <a href="#s10">10 控制器</a> · <a href="#s11">11 器件与 EDA</a> · <a href="#s12">12 HBM</a> · <a href="#s13">13 制造</a></td>
+</tr>
+<tr>
+<td>设计同预算试验并统计</td>
+<td><a href="#s14">14 偏差对照</a> · <a href="#s15">15 已有试点</a> · <a href="#s16">16 新一轮盲测</a> · <a href="#s17">17 统计</a> · <a href="#s18">18 风险</a></td>
+</tr>
+<tr>
+<td>判断是否可用于企业</td>
+<td><a href="#s19">19 受控验收</a> · <a href="#s20">20 代表性</a> · <a href="#s21">21 排障</a> · <a href="#s22">22 报告模板</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>数据基线为 <a href="https://github.com/tohnee/dram-bench/commit/68a19b6adae06ac79bc9004c8e12af32bad665f6">68a19b6</a>。本手册沿用原始试验结果，新增离线练习与复算。配套提供<a href="../docs/handbook-sources.csv">来源表 CSV</a>、<a href="../docs/handbook-evidence.json">复算 JSON</a>、<a href="../web/handbook.html">离线检索页</a>和<a href="../docs/DRAM-Bench-Handbook-v0.8.zh.pdf">打印版 PDF</a>。</p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>01 / 22</b></div>
+        </article><article id="s02">
+        <div class="top"><span>DRAM BENCH　/　范围与来源</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h2><span class="num">02</span>先分清版本、任务和证据</h2>
+<p>本仓库保存了八个阶段。新版本会沿用旧任务、扩展边界或重判同一批答案。<strong>没有一个有意义的全库题量或统一正确率。</strong> 每份结果至少要附版本、对象、独立单位、评分器、可见材料和执行环境。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>主要材料和实际用途</th>
+<th>最小可解释单位</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../docs/datasets.zh.md">v0.1</a></td>
+<td>72 个来源、267 个文件的早期锁定清单，通用与专业练习</td>
+<td>文件、题、上游分区各自计数</td>
+</tr>
+<tr>
+<td><a href="../docs/v2.zh.md">v0.2</a></td>
+<td>公开编码、RTL、半导体计算、SQL、版图表达式，保留首答</td>
+<td>独立提交，隔离失败测试台</td>
+</tr>
+<tr>
+<td><a href="../docs/benchmark-catalog.zh.md">v0.3</a></td>
+<td>无定位修复、多轮调试、持久化修改和外部接口</td>
+<td>工单、阶段、仓库</td>
+</tr>
+<tr>
+<td><a href="../docs/review-v4.zh.md">v0.4</a></td>
+<td>审查捷径和计分漏洞，140 道条件变化题</td>
+<td>70 对，另追溯来源模组或机制</td>
+</tr>
+<tr>
+<td><a href="../docs/review-v5.zh.md">v0.5</a></td>
+<td>协议网、跨模拟器、RTL 测试台、物理流程和旧答重判</td>
+<td>分开统计候选、参考解和故障解</td>
+</tr>
+<tr>
+<td><a href="../docs/review-v6.zh.md">v0.6</a></td>
+<td>器件手册、公开工单、修复链、三款本地权重</td>
+<td>条件、事件、镜像对、簇</td>
+</tr>
+<tr>
+<td><a href="../docs/review-v7.zh.md">v0.7</a></td>
+<td>公开交付接口、外部回放、预算和受控导入</td>
+<td>以各判分器定义为准</td>
+</tr>
+<tr>
+<td><a href="../docs/review-v8.zh.md">v0.8</a></td>
+<td>六领域未公开函数任务，首批、压力批、保留池分开</td>
+<td>一条契约的一次完整交付</td>
+</tr>
+</tbody>
+</table></div>
+<h3>看一行结果前先问是谁在答</h3>
+<ol>
+<li><strong>候选作答</strong>有真实请求、配置和首次提交。外部榜单与本地主持的实验各列一栏。</li>
+<li><strong>参考解和故障解</strong>验证测试台能否接受正确实现、拦住已知错误。它们只能说明判分质量。</li>
+<li><strong>工具输出和数据测量</strong>提供延迟、功率等参考值。必须保留单位、配置、版本和误差定义。</li>
+<li><strong>登记、演练和待核</strong>各有用途。下载成功、计划生成或验签测试通过都不会生成模型成绩。</li>
+</ol>
+<p>例子见 <a href="#s10">SiliconBench 分母</a> 和 <a href="#s15">v0.8 试验记录</a>。遇到同一个事件的改写、重跑、追加输入或不同随机种子，保留共同来源 ID。</p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>02 / 22</b></div>
+        </article><article id="s03">
+        <div class="top"><span>DRAM BENCH　/　范围与来源</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h2><span class="num">03</span>哪些直接复用，哪些由本项目构建</h2>
+<p>以<a href="../data/v7/catalog.csv">原报告对照表</a>的 129 项为分母，含 104 项评测、18 项资源、7 项研究。下表按本仓库的主要用途给每项一次归类。<strong>公开可见、开源代码、数据可再分发、允许商用是四个不同问题。</strong> 先读<a href="../NOTICE.md">材料说明</a>及目标版本的上游条款。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>主要用途</th>
+<th style="text-align:right">项数</th>
+<th>原报告编号和可主张的范围</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>原题子集</td>
+<td style="text-align:right">5</td>
+<td>B002 SiliconBench、B012 VerilogEval、B013 RTLLM、B014 CVDP、B024 HWE。含参考解检查与局部改编，详见第 10 节</td>
+</tr>
+<tr>
+<td>原题复判</td>
+<td style="text-align:right">1</td>
+<td>B123 SemiBench，历史两序 167 个 ID，保留原标答</td>
+</tr>
+<tr>
+<td>数据派生</td>
+<td style="text-align:right">4</td>
+<td>B058 电路、B106 材料、B117 SECOM、B119 刻蚀。任务或评分规则由本项目重设</td>
+</tr>
+<tr>
+<td>工具或仿真</td>
+<td style="text-align:right">6</td>
+<td>B065、071、072、074、076、077。执行仿真或功耗、设计计算</td>
+</tr>
+<tr>
+<td>共用实现</td>
+<td style="text-align:right">1</td>
+<td>B070 与 B065 共享代码和结果，只记一份</td>
+</tr>
+<tr>
+<td>接口或审查</td>
+<td style="text-align:right">2</td>
+<td>B015 ChipBench、B020 RTL-Repo，保留适配及身份边界</td>
+</tr>
+<tr>
+<td>方法参照</td>
+<td style="text-align:right">2</td>
+<td>B004 Build-A-Chip-Bench、B054 PyAether。用本地练习检验类似能力</td>
+</tr>
+<tr>
+<td>资源登记</td>
+<td style="text-align:right">6</td>
+<td>B032、064、073、075、087、105。含锁定、随包或登记</td>
+</tr>
+<tr>
+<td>未见接入</td>
+<td style="text-align:right">102</td>
+<td>在此快照未找到匹配的执行证据，如 GDPx、FrontierChip</td>
+</tr>
+</tbody>
+</table></div>
+<h3>如何查一条记录</h3>
+<p><a href="../docs/handbook-sources.csv">扩展来源表</a>的 B 编号保留原名、页码、URL、历次状态和边界。<code>mode</code> 是本次分类，<code>unit</code> 是关联入口，<code>evidence</code> 是仓库相对路径，<code>result</code> 保留 v0.7 原始结果指针。X01–X22 是另列的历史来源、本地任务与企业流程，和 B 条目存在交叉。它们不进入 129 项分母。</p>
+<p><strong>许可与交付</strong>　VerilogEval、RTLLM、HumanEval 的锁定代码包保留上游 MIT 许可。SECOM 和 SmartMem 使用限制不同。SmartMem 研究材料标注 CC BY-NC 4.0。CVDP 分片、PDK 和各仓库代码逐项核对，不能沿用本项目的 MIT 许可推断可用范围。</p>
+<p>v0.7 更新 13 条、其余 116 条沿用原状态。<a href="../results/v7/repeat.json">14 个原生复跑入口</a>含同一项目的多个脚本。将这两个数用于统计已完整复现的外榜，会重复计数。</p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>03 / 22</b></div>
+        </article><article id="s04">
+        <div class="top"><span>DRAM BENCH　/　范围与来源</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h2><span class="num">04</span>历史评测与应停用的分数</h2>
+<h3>可重复利用的公开输入</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>来源及本地加工</th>
+<th>历史记录</th>
+<th>复用建议</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../data/dram72.jsonl">DRAM-ProBench Dev</a></td>
+<td>抽取公开 72 个单元，历史 Astra Max 71/72</td>
+<td>回归字段、结构和评分器。K 轨退出选型</td>
+</tr>
+<tr>
+<td><a href="../results/v2/sample.json">HumanEval 与 VerilogEval</a></td>
+<td>Python 16/16，RTL 15/16。题库可导出 164 与 155 题</td>
+<td>只对抽到的任务解释首次正确</td>
+</tr>
+<tr>
+<td><a href="../results/v2/repair14.json">SWE-rebench 与 SWE-bench-Live</a></td>
+<td>给出位置的 14 项修复通过 11 项</td>
+<td>原仓库测试加本地上下文裁剪，按来源拆分</td>
+</tr>
+<tr>
+<td><a href="../results/v3/max.json">v0.3 无定位任务</a></td>
+<td>真实项目 2/4，小型自建仓库 4/4，调试首轮 2/3、最终 3/3</td>
+<td>四个真实项目任务来自两个已出现过的仓库</td>
+</tr>
+<tr>
+<td><a href="../results/v2/layout158.json">Layout158</a></td>
+<td>自建 20 类、158 次表达式提交、474 组输入</td>
+<td>一题所有输入全对才通过。不能外推商业 SDK</td>
+</tr>
+<tr>
+<td><a href="../results/v2/fab16.json">fab16</a></td>
+<td>SECOM 统计 SQL 8 项，SKY130 仿真表选型 8 项</td>
+<td>分开查 SQL 语义、选型约束和原生工具操作</td>
+</tr>
+</tbody>
+</table></div>
+<h3>为什么历史满分不能进入采购表</h3>
+<p><a href="../tools/v4/history.py">复核脚本</a>显示，原半导体定量题 <code>semi320</code> 仅用选项数值能答对 304/320，原始母库由 45 个模板生成。按原题号和洗牌规则可恢复 3,899/3,899 个正确位置。剩下 3,579 道共享已测公式家族。<strong>原选择题版本只保留为泄漏回归。</strong> 另有<a href="../docs/quant-v4.zh.md">去选项开放重测</a>，仍限公开校准。这不能证明历史模型实际利用了捷径。<code>semi320</code> 与 B123 的 167 道 SemiBench 题无关。</p>
+<p>DRAM-ProBench K 轨恒取首项得 12/12，G 轨缺合法对照，D 轨没有正确答案为证据不足的例子，X 轨答案数量固定，E 轨旧题只检查结构化映射。参见<a href="../docs/history-v4.zh.md">逐轨审计</a>。</p>
+<p><a href="../docs/protocol.zh.md">首版记录</a>另有三款本地模型，每款 152 个不同题面加 48 次受限解码复测，合计 600 条生成。单个刷新控制器的两轮反馈实验另计。开放数值版主面板 300 项与英译 20 项也分开复核，英译沿用相同参数。</p>
+<p><strong>替代做法</strong>　按故障机制、设计血缘和来源切分，先验证恒定答案、选项置换、无故障和证据不足对照。工程交付还应运行提交物并检查副作用。</p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>04 / 22</b></div>
+        </article><article id="s05">
+        <div class="top"><span>DRAM BENCH　/　运行与提交</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h2><span class="num">05</span>在新机器上完成一次离线复核</h2>
+<h3>第一步　取得代码并记录版本</h3>
+<p>以下命令在 macOS 或 Linux 的终端中运行，示例使用 Python 3.12。已有仓库可直接进入根目录。记录 <code>git rev-parse HEAD</code> 的完整输出，保留本次手册所在提交。手册所述试验基线先于手册提交。</p>
+<pre><code class="language-bash">git clone https://github.com/tohnee/dram-bench.git
+cd dram-bench
+git rev-parse HEAD
+python3 --version
+make verify7 verify8 PYTHON=python3
+python3 tools/handbook.py check
+</code></pre>
+<p><code>verify7</code> 对照散列、判分控制和离线结果，<code>verify8</code> 复算脱敏记录中的任务、预算、缺测和两轮关联。预期见到 <code>jedec_coverage</code> 为空、<code>reserve</code> 为 12、<code>enterprise_acceptance</code> 为 pending。<code>check</code> 检查目录、证据路径和手册复算。以上检查无需模型登录、外部题库或本地密钥。</p>
+<h3>第二步　把题面、提交与成绩实际写到磁盘</h3>
+<pre><code class="language-bash">python3 tools/handbook.py demo runs/lesson-01
+python3 tools/bench7.py grade ddr runs/lesson-01/ddr_allow.json
+python3 tools/bench7.py grade dream runs/lesson-01/dream_infeasible.json
+python3 tools/handbook.py summary
+</code></pre>
+<p><code>demo</code> 只在新目录写文件，第二次请换目录。它使用现有判分器生成四套公开题面、六份策略提交和逐份评分，再写入 <code>summary.json</code>。<code>summary</code> 另从公开记录读取来源统计、两轮成绩和复验信息。练习输出不含新模型推理。</p>
+<h3>第三步　分离被测者和主持人</h3>
+<p>主持人可用 <code>python3 tools/bench7.py export ddr &gt; runs/lesson-01/tasks.json</code> 重新导题。<strong>只发题面文件</strong>，不给含成绩的练习目录、结果库或参考实现。候选交回独立 UTF-8 JSON，主持人保存首答、环境、开始结束时间和失败日志，再运行 <code>grade</code>。公开练习即使隔离了文件，仍须披露公开语料暴露风险。</p>
+<p>没有 make 时可直接用 <code>python3 tools/bench7.py verify</code> 和 <code>PYTHONPATH=tools python3 -m v8.evidence</code>。全工具重放见<a href="#s21">第 21 节</a>。</p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>05 / 22</b></div>
+        </article><article id="s06">
+        <div class="top"><span>DRAM BENCH　/　运行与提交</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h2><span class="num">06</span>从一条 DDR5 历史算到总体结果</h2>
+<p>取 <code>ddr.questions.json</code> 中 ID 为 <code>00120a8e73904b8bc23d066f</code> 的题。5600B、x16，前缀是两次 ACT 和一次 RD，最后一次 RD 在 12519 拍，目标为跨组 RD，三个待判时刻依次为 12528、12526、12527。它们从同一前缀各自开始，不能按排序后的先后连续发令。</p>
+<p>此题对应的最短跨组间隔是 8 拍。逐项相减得到 9、7、8 拍，另外的前置条件也满足。合法写 <code>true</code>，非法写 <code>false</code>。只交这一题的合法文件内容如下。</p>
+<pre><code class="language-json">{&quot;00120a8e73904b8bc23d066f&quot;: [true, false, true]}
+</code></pre>
+<pre><code class="language-bash">cd runs/lesson-01
+echo '{&quot;00120a8e73904b8bc23d066f&quot;:[true,false,true]}' &gt; one.json
+cd ../..
+python3 tools/bench7.py grade ddr runs/lesson-01/one.json
+</code></pre>
+<p>预期 <code>passed=1</code>、<code>missing=127</code>、<code>attempted_points=3</code>、<code>assigned_points=384</code>。练习自带的 <code>ddr_one.json</code> 故意三个都允许，产生一次误放，整条历史未通过。重复键、额外题号、用 0 和 1 冒充布尔量都应拒收。</p>
+<h3>四种策略为什么需要三个分母</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>策略</th>
+<th style="text-align:right">三点全对的历史</th>
+<th style="text-align:right">非法点被允许</th>
+<th style="text-align:right">合法点被拒绝</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>参考回放</td>
+<td style="text-align:right">128/128</td>
+<td style="text-align:right">0/144</td>
+<td style="text-align:right">0/240</td>
+</tr>
+<tr>
+<td>全允许</td>
+<td style="text-align:right">16/128</td>
+<td style="text-align:right">144/144</td>
+<td style="text-align:right">0/240</td>
+</tr>
+<tr>
+<td>全拒绝</td>
+<td style="text-align:right">16/128</td>
+<td style="text-align:right">0/144</td>
+<td style="text-align:right">240/240</td>
+</tr>
+<tr>
+<td>仅交上面正确的一题</td>
+<td style="text-align:right">1/128</td>
+<td style="text-align:right">已答中 0 次</td>
+<td style="text-align:right">已答中 0 次</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>整题通过率</strong>取 <code>passed / histories</code>。在全答时，点正确率为 <code>1 − (unsafe + false_reject) / 384</code>。全允许点正确率 62.5%，整题通过率 12.5%，非法点误放率 100%。缺答时另列已答点数，若计算条件误放率须从逐题真值重建已答非法点数。空分母记缺测。</p>
+<p><a href="../tools/v7/external.py">判分函数 command_grade</a> · <a href="../results/v7/controls.json">完整对照</a> · <a href="../tools/handbook.py">可运行练习</a></p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>06 / 22</b></div>
+        </article><article id="s07">
+        <div class="top"><span>DRAM BENCH　/　运行与提交</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h2><span class="num">07</span>公开结构化题的输入与评分</h2>
+<p>统一入口为 <code>python3 tools/bench7.py export 套件名</code> 和 <code>python3 tools/bench7.py grade 套件名 答卷路径</code>。将中文占位词替换为实际值。题号作为字符串保留前导零。下表列出 13 个通用入口中的 11 个，另两个及专用修复命令见下一节。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>套件名</th>
+<th>候选提交</th>
+<th>首要判据或误差</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ddr</code></td>
+<td>ID → 三个布尔值</td>
+<td>每条全对，另报非法放行和合法拒绝</td>
+</tr>
+<tr>
+<td><code>drampy</code></td>
+<td>4 种关系 → [参数名, 整数偏移]</td>
+<td>偏移 −8 至 8，6 配置共 72 点，错点及受影响关系</td>
+</tr>
+<tr>
+<td><code>circuits</code></td>
+<td>12 个 ID → 布尔值</td>
+<td>逐电路工况正确数、误放和缺答</td>
+</tr>
+<tr>
+<td><code>micius</code></td>
+<td>区间、c 和四个结构及计算状态字段</td>
+<td>c 的绝对误差 ≤ 0.0001 Å，其余匹配，六项全对</td>
+</tr>
+<tr>
+<td><code>latency</code></td>
+<td>8 个 ID → 正数</td>
+<td>逐项绝对误差及百分比误差，周期与 ps 分列</td>
+</tr>
+<tr>
+<td><code>dream</code></td>
+<td>16 个 ID → 设计 ID 或 infeasible</td>
+<td>满足所有约束且达到最优，或正确判断无解</td>
+</tr>
+<tr>
+<td><code>pilot</code></td>
+<td>120 个 ID → A 或 B</td>
+<td>逐次、60 对双序正确、固定位置、弃答和缺答</td>
+</tr>
+<tr>
+<td><code>timing-certificate</code></td>
+<td>minimum 为整数，feasible 为布尔值</td>
+<td>最小驱动总和和预算可行性一同精确匹配</td>
+</tr>
+<tr>
+<td><code>power</code></td>
+<td>模式与负载 ID → 正数 mW</td>
+<td>两种数据模式分别报告等负载平均 MAPE</td>
+</tr>
+<tr>
+<td><code>etch</code></td>
+<td>晶圆 ID → 按给定位置排列的预测数组</td>
+<td>各片先求 MAE，再按晶圆等权平均</td>
+</tr>
+<tr>
+<td><code>semi</code></td>
+<td>每个 ID → 字母集合字符串</td>
+<td>全部选项匹配。逐次、双序、排除争议后的结果分列</td>
+</tr>
+</tbody>
+</table></div>
+<p>前八项可从公开库导出并进行结构化判分。末三项还需按锁取回对应上游文件。<code>latency</code>、<code>power</code>、<code>etch</code> 和 <code>drampy</code> 要求键集完整。其余按各自协议处理，禁止把缺交自动补成默认猜测。非有限数、非法类型、结构错误须保留拒收记录。</p>
+<p><a href="../tools/bench7.py">CLI 派发</a> · <a href="../docs/tasks-v7.zh.md">候选题面约定</a> · <a href="../tools/v7/external.py">数据及设计判分</a> · <a href="../tools/v7/priority.py">电路和协议判分</a></p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>07 / 22</b></div>
+        </article><article id="s08">
+        <div class="top"><span>DRAM BENCH　/　运行与提交</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h2><span class="num">08</span>工程交付的执行顺序</h2>
+<h3>结构约束、代码与交接</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>入口</th>
+<th>提交协议</th>
+<th>验收时特别检查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>grade eco</code> 或 <code>eco-session</code></td>
+<td>1–4 次，单次对象为 cells 和 offsets。批量交数组，交互每行交一个对象</td>
+<td>每次从实测反馈继续。记录首次、最终、尝试数及失败阶段</td>
+</tr>
+<tr>
+<td><code>grade cvdp</code></td>
+<td>完整 SystemVerilog 顶层 sdram_controller 编成一个 JSON 字符串</td>
+<td>编译、执行、逐拍引脚轨迹。拒绝测试台探针和受限仿真指令</td>
+</tr>
+<tr>
+<td><code>hwe</code></td>
+<td>907、2420、4625 单独导出，按相对路径提交改后完整文件</td>
+<td>限定允许文件，保留仿真结果、激励、退出码和通过标记</td>
+</tr>
+<tr>
+<td><code>lite</code></td>
+<td>两个路径映射组成数组，分别为修复和接口变更</td>
+<td>主持人先锁定第一阶段答卷，再发变更。第二阶段继承第一阶段工作</td>
+</tr>
+</tbody>
+</table></div>
+<p>已准备外部输入和工具的主持人可按以下顺序操作。<code>runs/</code> 下的答卷由候选提交，示例不会自动生成代码。各导出目录首次使用时必须为空或尚不存在。</p>
+<pre><code class="language-bash">mkdir -p runs
+python tools/bench7.py hwe 907 export runs/task-907
+python tools/bench7.py hwe 907 grade runs/answer-907.json
+python tools/bench7.py lite export runs/ctrl
+# 收齐并封存第一阶段提交后再发布变更
+python tools/bench7.py lite extension runs/ctrl
+python tools/bench7.py lite grade runs/two-stage.json
+python tools/bench7.py eco-session
+</code></pre>
+<h3>何时停止计分</h3>
+<p>参考实现无法运行、编译器缺失、测试台自身出错或环境不符时，先标记基础设施或裁判问题，冻结原日志。复核同一批候选后统一重判或排除该题。不得只给个别候选追加一次机会。真实代码提交只在合格的隔离环境执行，CVDP、HWE、LiteDRAM 依赖 <a href="../tools/box.py">Linux 执行器</a>及相应只读包。</p>
+<p><a href="../tools/v7/engineering.py">工程判分</a> · <a href="../tools/v7/export-kit.sh">全套题面导出脚本</a> · <a href="../docs/reproduce-v7.zh.md">环境与回执细则</a></p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>08 / 22</b></div>
+        </article><article id="s09">
+        <div class="top"><span>DRAM BENCH　/　专业评测</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h2><span class="num">09</span>协议轨要分清三种标准</h2>
+<p><strong>器件手册</strong>约束特定器件与速度档。<strong>模拟器</strong>定义特定版本可执行的行为。<strong>JEDEC 合规</strong>还须有获授权且经审查的适用义务全集。报告前两者的测试结果时，注明版本、前提和适用范围，不能把测试点通过率填到条款覆盖率。</p>
+<h3>回放到底覆盖了什么</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>来源</th>
+<th>测量对象</th>
+<th>证据和限制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/normal-computing-oss/DRAMBench">上游 DRAMBench</a></td>
+<td>从规范形式化到可执行模型的研究</td>
+<td>本地 v0.3 用 DDR3 模型回答 30 个最早发令查询，未执行全文建模</td>
+</tr>
+<tr>
+<td><a href="../docs/dram-native-v5.zh.md">v0.5 原生参考网</a></td>
+<td>9 个公开系列，113 组、374 个判定点</td>
+<td>12 个提前允许点。与 Ramulator 局部对齐的 DDR4 比较有 4/28 点分歧</td>
+</tr>
+<tr>
+<td><a href="../results/v7/drampy.json">v0.7 drampy</a></td>
+<td>DDR3、DDR4 各三配置，4 种关系，各验边界前、中、后</td>
+<td>72 点，8 个故障对照被检出。与 B070 共用</td>
+</tr>
+<tr>
+<td><a href="../docs/review-v6.zh.md">器件手册诊断</a></td>
+<td>SK hynix 16Gb A-die Rev 1.1，4800B 和 5600B 交叉 x8、x16</td>
+<td>52 个条件、156 点，放宽检出 50/52，收紧 52/52</td>
+</tr>
+<tr>
+<td><a href="../results/v7/ddr.json">v0.7 DDR5</a></td>
+<td>52 个手册条件加 44 个模拟器条件，另有 16 个范围反例和 16 个合法对照</td>
+<td>128 条历史各三点。平移和 bank 重编号属于复核</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="../docs/ramulator-v5.zh.md">Ramulator 的早期检查</a>另跑过 185 项上游设备测试，914 组预设中 901 组执行、13 组缺参。预设遍历和模式全覆盖分开报告，缺参配置标记未执行。</p>
+<h3>一条被遮住的错误</h3>
+<p>x8 下在第 0、8、16、24 拍发 ACT。若错误地将 tFAW 从 32 拍放宽到 31 拍，第五次 ACT 在 31 拍仍距上次仅 7 拍，tRRD_S 需要 8 拍，最终仍拒绝。两档速度都发生这种遮蔽。96 个最小间隔条件分别放宽、收紧一拍后，最终发令检出 <strong>190/192</strong>，内部规则标志检出 <strong>192/192</strong>。</p>
+<p><a href="https://github.com/CMU-SAFARI/ramulator2">Ramulator 设备实现</a>与<a href="../tools/v7/protocol.py">本地探针</a>共享部分参数。应另测训练、电气、温度、刷新延期、PRAC、低功耗和跨状态行为。六组争议的专家裁决仍待核。</p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>09 / 22</b></div>
+        </article><article id="s10">
+        <div class="top"><span>DRAM BENCH　/　专业评测</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h2><span class="num">10</span>控制器、RTL 与真实仓库修复</h2>
+<h3>同一名字常对应多个分母</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>上游材料</th>
+<th>运行范围</th>
+<th>成绩应如何写</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/NVlabs/verilog-eval">VerilogEval</a></td>
+<td>对 156 题执行参考检查，留下 155，历史抽取 16 题</td>
+<td>规格到 RTL 经 Icarus 验证，历史 Astra Max 15/16</td>
+</tr>
+<tr>
+<td><a href="https://github.com/hkust-zhiyao/RTLLM">RTLLM</a></td>
+<td>50 个测试台中 5 个编译失败、6 个参考运行未见通过标记</td>
+<td><a href="../results/v2/rtllm-controls.json">保留 39 题</a>，历史 Astra Max 37/39。筛选改变难度分布</td>
+</tr>
+<tr>
+<td><a href="../docs/silicon-v5.zh.md">SiliconBench</a></td>
+<td>30 仓库 94 题是第三方矩阵，14 仓库 34 题做本地起始解与参考解对照</td>
+<td>本地 Max 只测 case_0013，1/1。不能给它填写外榜 94 题成绩</td>
+</tr>
+<tr>
+<td><a href="../docs/cvdp-v5.zh.md">CVDP / ChipAgents</a></td>
+<td>517 条候选口径与 653 条复核集合存在 394 个交叠 ID</td>
+<td>本地两份测试台运行同一个控制器的 9 种实现，两榜不直接换算</td>
+</tr>
+<tr>
+<td><a href="https://huggingface.co/datasets/henryen/hwe-bench">HWE-bench</a></td>
+<td>417 条选两个库三例，裁剪依赖</td>
+<td>#907、#2420 做缺陷与参考修复对照。#4625 见下</td>
+</tr>
+<tr>
+<td><a href="../results/v7/litedram.json">LiteDRAM</a></td>
+<td>6 个真实开源修复。#481 做三文件修复、接口新增、归档重启和改频</td>
+<td>最后一关有 6 项测试，全链仍算一个交付事件</td>
+</tr>
+</tbody>
+</table></div>
+<h3>裁判也要被测</h3>
+<p><a href="../results/v7/cvdp.json">CVDP 独立引脚检查</a>在 2,108 拍中拦住只直通数据、缺初始化和刷新的错误电路。两套原生测试台均曾放行该实现。只改内部状态变量名时，其中一套测试台又抛出异常。保留反例是为了区分功能错误和测试台过度依赖内部实现。</p>
+<p><a href="../results/v7/hwe-4625.json">HWE #4625</a>的默认二态激励下参考修复仍失败。显式增加复位下降沿后，原版失败、参考版在两种位宽通过。应列为派生任务。没有相同预算下的候选首答时，只报告判分器验证。</p>
+<p><a href="../docs/review-v5.zh.md">v0.5 自建试验</a>还有 109 条时序轨迹、32 道制造追溯和 1 个 SystemVerilog 监视器，历史 Astra Max 分别全部通过。监视器的 14,992 次逐沿检查属于同一项交付。</p>
+<p>KernelGen 1P、Flux 及 PCB 案例仅作方法参照。它们不增加 DRAM 控制器、PPA 或生产分母。</p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>10 / 22</b></div>
+        </article><article id="s11">
+        <div class="top"><span>DRAM BENCH　/　专业评测</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h2><span class="num">11</span>器件、仿真与 EDA 工程交付</h2>
+<h3>自建条件对与开源电路输入</h3>
+<p><a href="../docs/review-v4.zh.md">v0.4 的 140 道题</a>由五种自建任务各 16 道，加 60 道来自 SAFARI 历史 SO-DIMM 测量的派生题组成。分别报告单例正确数与条件变化前后都正确的对数。70 对共享相同的设计规则或观测来源，不能当成 140 个独立事故。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>单元</th>
+<th>主要判据</th>
+<th>有用的失败对照</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../docs/memory-v4.zh.md">BIRA、ECC 与位交织</a></td>
+<td>枚举最优冗余行列，允许同优解。按物理映射和已知图样复核解码</td>
+<td>行优先贪心仅 8/16，忽略物理映射 1/16</td>
+</tr>
+<tr>
+<td><a href="../results/v4/spice.json">位线电荷共享</a></td>
+<td>解析模型与 ngspice 在参数角、数据状态和时点上交叉核对</td>
+<td>理想模型没有工艺变异和完整感放偏移</td>
+</tr>
+<tr>
+<td><a href="../results/v7/circuits.json">ICLayout 派生电路</a></td>
+<td>6T、感放、写驱动，两个温度和两档供电</td>
+<td>6 个正常工况通过，6 个欠压工况被拦。6T 属于 SRAM</td>
+</tr>
+<tr>
+<td><a href="../results/v4/latency.json">SO-DIMM</a></td>
+<td>30 个模组分别给完整和局部遮蔽的测量</td>
+<td>缺失测点不能推定无错</td>
+</tr>
+</tbody>
+</table></div>
+<p><code>circuits</code> 先检验有限值和正供电功率。6T 四次读取差分均须大于 0.1 V，其他两类高电平大于 0.8 V、低电平小于 0.2 V、判决或数据延迟严格在 0 至 1 ns 内。写驱动另检两路高阻电压在 0.4 至 0.6 V 开区间。</p>
+<h3>STA 与 ECO 是两种判分问题</h3>
+<p><a href="../results/v7/sweep.json">离散扫描</a>含三条路径，每条 64 种驱动组合、两个负载，共 384 次测量。独立路径的最小驱动和是 11、8、12，总计 31。预算 28 的答案是 <code>{&quot;minimum&quot;:31,&quot;feasible&quot;:false}</code>。最小值和可行性必须同时正确。</p>
+<p><a href="../results/v7/eda.json">预算 32 的 ECO</a>还要求通过时序、过孔几何、保存和重启。过孔左边界 200–9000 nm，网格 100 nm，边界差至少 400 nm。四轮内通过才算最终交付。该预算依据扫描选择，仅用于练习。<a href="../docs/chip-v5.zh.md">本地 RTL 到 GDS 对照</a>不计入官方 Build-A-Chip-Bench 的 20 题。</p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>11 / 22</b></div>
+        </article><article id="s12">
+        <div class="top"><span>DRAM BENCH　/　专业评测</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h2><span class="num">12</span>HBM 功耗、访存与设计约束</h2>
+<p><strong>先问单位和参考值从哪里来。</strong> 同一个 HBM2 名称可能对应实测功耗、时钟周期或事务时长。下面四类工具各自产生一个口径，均未在本轮对新购芯片做物理量测。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>工作流</th>
+<th>参考与规模</th>
+<th>验收要点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../results/v7/power.json">HBM-Power</a></td>
+<td>14 个负载 × 2 种数据模式 × 3 个功耗模型，84 个参考预测</td>
+<td>候选按负载与模式交 28 个正数预测，单位 mW</td>
+</tr>
+<tr>
+<td><a href="../results/v7/sim.json">DRAMsim3</a></td>
+<td>HBM2、DDR4 各 3 个步长，每组 2,048 笔读取</td>
+<td>从直方图复算平均读延迟，单位为周期</td>
+</tr>
+<tr>
+<td><a href="../results/v7/dramsys.json">DRAMSys</a></td>
+<td>两个示例合计 3,876 笔事务，SQLite 核对四阶段</td>
+<td>BEGIN_REQ 至 END_RESP，单位 ps</td>
+</tr>
+<tr>
+<td><a href="../results/v7/dream.json">DreamRAM</a></td>
+<td>HBM3 扫描 162 组输入，返回 59 个候选，16 个约束场景</td>
+<td>先满足全部硬约束，再最大化带宽，同带宽选低功耗。并列最优均可</td>
+</tr>
+</tbody>
+</table></div>
+<h3>宏平均误差怎么计算</h3>
+<p>同一负载内，每个实测值 y 与预测值 p 计算 <code>100 × abs(p − y) / y</code>，逐行平均，再将该模式下 14 个负载的误差等权平均。比如两次测量为 100、125，预测 110，则本负载误差为 (10% + 12%)/2 = 11%。两个模式各出一列，测量次数多的负载不会被额外加权。</p>
+<p><a href="../docs/review-v7.zh.md">原生对照</a>中 Ayna 的全零与随机模式为 8.09% 和 7.60%，FGDRAM 为 22.60% 和 20.08%，DRAMSim3 IDD 为 21.63% 和 41.63%。这些是功耗模型的参考误差，LLM 未获得这些分数。Llama 负载使用单芯片重测替换双栈记录。</p>
+<p><code>latency</code> 对每个任务的预测 p 和参考 y 分别计算 <code>abs(p − y)</code> 和 <code>100 × abs(p − y) / y</code>。本项目不会用 HBM2 与 DDR4 不同示例负载的输出推断产品代际差距。</p>
+<h3>设计空间中的无解</h3>
+<p>16 个场景有 9 个在给定候选集中无解。练习中始终填 <code>infeasible</code> 也能对 9/16，始终选最快的方案会违反 16/16 个场景。另列约束违规次数和错拒的可行任务数。无解只对该候选集成立。</p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>12 / 22</b></div>
+        </article><article id="s13">
+        <div class="top"><span>DRAM BENCH　/　专业评测</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h2><span class="num">13</span>制造与可靠性需要什么真值</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>材料</th>
+<th>真实部分与本地加工</th>
+<th>不能外推到的结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://zenodo.org/records/17122442">BOSCH 刻蚀</a></td>
+<td>88 片、7,832 点。第 8–10 批共 23 片留出，每片从 89 点表选 9 点，预测余下 80 点</td>
+<td>只有三个留出批次，无法估计 DRAM 量产良率</td>
+</tr>
+<tr>
+<td><a href="https://archive.ics.uci.edu/dataset/179/secom">UCI SECOM</a></td>
+<td>历史制程原始观测。v0.2 做 8 道 SQL，v0.6 用切点前 1,208 行拟合，后 359 行按日期配成 22 对</td>
+<td>传感器能否在真实决策前取得待核</td>
+</tr>
+<tr>
+<td><a href="../results/v6/paired.json">SmartMem B 类</a></td>
+<td>7,175 个 DIMM 文件，匹配 68 条历史记录，切点后 21 对工单演练</td>
+<td>记录告警时间，缺物理根因签审，模型未预测完整队列</td>
+</tr>
+<tr>
+<td><a href="../docs/metrology-v4.zh.md">自建制造案例</a></td>
+<td>保持漂移、参考片、批次拆合与截止时间。另有 <a href="../docs/lineage-v5.zh.md">v0.5 追溯</a> 32 题</td>
+<td>合成责任与处置规则仍需真实结案验证</td>
+</tr>
+<tr>
+<td><a href="../results/v7/micius.json">Micius 0001</a></td>
+<td>197 项中读取 1 个真实归档，由 9 次 Ge 扫描做应力过零插值</td>
+<td>非完整材料工作流，不能当成 197 项成功率</td>
+</tr>
+</tbody>
+</table></div>
+<h3>同一数据用不同分母会得出不同判断</h3>
+<p><a href="../results/v7/etch.json">刻蚀任务</a>按每片 80 个隐藏点求绝对误差均值，再等权平均 23 片。中位数基线 MAE 为 2.8514，距离平方反比插值为 2.7778，沿用原字段单位。1,840 个点有强空间相关。若做不确定性分析，应先按批次划分。</p>
+<p><a href="../results/v6/cohort.json">SmartMem 队列</a>中，2024 年 2 月 1 日前无既往工单且一月有日志的 1,451 条内存，至 6 月 1 日前有 21 条新工单。按记录数比较两两设备能到 17/21。回到完整队列，取前 5% 并保留并列，规则发出 73 个告警、命中 6 个。精确率 6/73 = 8.22%，召回率 6/21 = 28.57%。<strong>模型的配对答题分数无法替代现场告警精确率。</strong></p>
+<p>Micius 的 c 轴插值约为 5.88144 Å，须标注未实际计算该点。上游带曲率修正的答案约为 5.8812 Å。两套判据不得互换。</p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>13 / 22</b></div>
+        </article><article id="s14">
+        <div class="top"><span>DRAM BENCH　/　实验与统计</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h2><span class="num">14</span>知识题与镜像选择如何排除捷径</h2>
+<h3>SemiBench 的两种流程</h3>
+<p><a href="../results/v7/semi.json">历史附件答卷</a>包含 Micius SemiBench 的 167 个 ID，各答两次。首次顺序 156/167，反向显示 156/167，两次同时正确 155/167，两次回答相同 165/167。<strong>回答相同可以同时答错。</strong> 共 334 个作答，最多只有 167 个题目 ID。</p>
+<p><a href="../tools/v7/external.py">新判分器</a>重新映射选项字母，按提交字母排序后与标答精确比较。只选一部分不得分。<code>correct</code> 是两序合计，<code>both</code> 是两序都对的题数。第 19、48、68 题单列待核，<code>both_excluding_held</code> 用 164 作分母。标准答案往返 334/334 和恒选 A 双序 0/167 是校准结果。没有新增前沿模型换标成绩。</p>
+<h3>本地 pilot 的位置对照</h3>
+<p>每个内容生成两种 A/B 顺序。逐次正确率以 120 次作答为分母。双序正确率、固定字母率以 60 对为分母，缺答和 <code>abstain</code> 单列。下表来自<a href="../results/v7/balanced">平衡版本</a>，每轨 10 对、五正五负。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>候选或基线</th>
+<th style="text-align:right">逐次正确</th>
+<th style="text-align:right">双序都对</th>
+<th style="text-align:right">双序固定字母</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>恒选 A</td>
+<td style="text-align:right">60/120</td>
+<td style="text-align:right">0/60</td>
+<td style="text-align:right">60/60</td>
+</tr>
+<tr>
+<td>恒按语义回答“是”</td>
+<td style="text-align:right">60/120</td>
+<td style="text-align:right">30/60</td>
+<td style="text-align:right">0/60</td>
+</tr>
+<tr>
+<td>Qwen2.5 0.5B Instruct</td>
+<td style="text-align:right">56/120</td>
+<td style="text-align:right">9/60</td>
+<td style="text-align:right">38/60</td>
+</tr>
+<tr>
+<td>Qwen2.5 Coder 0.5B Instruct</td>
+<td style="text-align:right">57/120</td>
+<td style="text-align:right">1/60</td>
+<td style="text-align:right">55/60</td>
+</tr>
+<tr>
+<td>Qwen2.5 Coder 1.5B Instruct</td>
+<td style="text-align:right">59/120</td>
+<td style="text-align:right">1/60</td>
+<td style="text-align:right">57/60</td>
+</tr>
+</tbody>
+</table></div>
+<p>三款模型均为受限 A/B 概率比较。包括有偏首版共 720 次推理，两版本内容重叠。更早的 <a href="../docs/review-v6.zh.md">v0.6</a> 在 147 对镜像上做过 882 次，使用不同的任务与统计口径。两个版本不要合并。</p>
+<pre><code class="language-bash">python3 tools/bench7.py compare results/v7/balanced
+python3 tools/bench7.py grade pilot runs/lesson-01/pilot_fixed_A.json
+</code></pre>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>14 / 22</b></div>
+        </article><article id="s15">
+        <div class="top"><span>DRAM BENCH　/　实验与统计</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h2><span class="num">15</span>v0.8 封存试点如何判卷</h2>
+<p><a href="../results/v8/pilot-plan.json">首批 R1</a>与<a href="../results/v8/stress-plan.json">压力批 R2</a>均由本项目编写明确的函数契约。候选实现 JavaScript <code>solve</code>，仅能看到题面与两个示例。每题独立会话，一次提交，不用工具。R2 在 R1 收卷后设计，保留独立分母。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>领域</th>
+<th>R1 每轨 3 个机制</th>
+<th>R2 每轨 1 个机制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>协议</td>
+<td>命令间隔、刷新余额、时钟对齐</td>
+<td>资源冲突和期限</td>
+</tr>
+<tr>
+<td>控制器</td>
+<td>写转发、排空、栅栏</td>
+<td>乱序、清空、标签回绕</td>
+</tr>
+<tr>
+<td>器件与测试</td>
+<td>冗余、采样、感测</td>
+<td>故障定位与追加测试</td>
+</tr>
+<tr>
+<td>EDA</td>
+<td>时钟偏移、过孔、压降</td>
+<td>耦合负载和时序优化</td>
+</tr>
+<tr>
+<td>制造</td>
+<td>重测、谱系、参考片</td>
+<td>拆批匹配和配对统计</td>
+</tr>
+<tr>
+<td>HBM</td>
+<td>热演化、伪通道、互连</td>
+<td>地址映射不确定下的访存</td>
+</tr>
+</tbody>
+</table></div>
+<h3>从原始回执到整题通过</h3>
+<ol>
+<li>绑定题面、模型和运行配置。一次调用限 240 秒，输入加输出不超过 64,000 token，额外支出为零。token 是事后验收上限。超时、工具调用、超支或无效答卷不得记成功。</li>
+<li><a href="../tools/v8/worker.py">受限执行器</a>逐输入新建 QuickJS 上下文，内存 8 MiB、栈 256 KiB、执行限时 0.05 秒。源码长度不超过 32,000 字符。按规范化 JSON 比较，不给部分通过分。</li>
+<li>两个示例和 48 个隐藏输入必须全对。即使隐藏输入 48/48，只错一个示例也算整题失败。另报隐藏输入通过数，避免混作独立题数。</li>
+</ol>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>首次请求配置</th>
+<th style="text-align:right">完整交付</th>
+<th style="text-align:right">隐藏点</th>
+<th style="text-align:right">每题耗时中位数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GPT-6.3 Astra medium，R1</td>
+<td style="text-align:right">18/18</td>
+<td style="text-align:right">864/864</td>
+<td style="text-align:right">12.78 秒</td>
+</tr>
+<tr>
+<td>相同请求配置，R2</td>
+<td style="text-align:right">6/6</td>
+<td style="text-align:right">288/288</td>
+<td style="text-align:right">18.59 秒</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="../docs/review-v8.zh.md">故障与常数对照</a>共拒绝 48/48 个。原答卷追加抽样 <a href="../results/v8/resample.json">6,144/6,144</a>，没有新推理。另有 <a href="../results/v8/reserve.json">12 个机制</a>共 576 个检查仅作者验证，未发题。两套参考实现共享需求解释，存在共同偏差。</p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>15 / 22</b></div>
+        </article><article id="s16">
+        <div class="top"><span>DRAM BENCH　/　实验与统计</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h2><span class="num">16</span>主持新一轮同预算盲测</h2>
+<p><strong>目前只有 OpenAI 一家完成上轮。</strong> Anthropic、Google、DeepSeek、GLM、Kimi 都缺少符合当轮身份与零额外支出条件的可用记录。缺测保留 null。以后新加入的候选须参加同一新窗口，不能倒填到已结束的 R1 或 R2。</p>
+<h3>发题前</h3>
+<ol>
+<li>冻结主要指标、领域和来源家族、严重错误、排除条件、显著性水平、预算和停止规则。隔离出题、运行、判分角色。留出按机制、项目和时间切分，查重复与同源变体。</li>
+<li>主持人只在仓库外保管包、密钥和独立摘要。题目含 track、family、brief、examples、checks、reference。<a href="../tools/v8/blind.py">通用封存校验</a>允许 2–4 个示例和 24–128 个隐藏输入。与历史试点对齐时锁定为 2 和 48。</li>
+<li>在新的私有目录 ROUND 放 <code>roster.json</code>，六家键均保留，至少两家有效。逐家记录模型、非浮动快照和客户端摘要，关闭工具及余额回退，仅允许已核实订阅。示例见<a href="../docs/reproduce-v8.zh.md">受控复验第 3 节</a>。</li>
+</ol>
+<h3>按顺序执行，逐步核实后再运行下一步</h3>
+<pre><code class="language-bash">source tools/v7/local.sh
+python -m v8.pair register &quot;$BANK&quot; &quot;$BANK_KEY&quot; &quot;$BANK_SHA256&quot; &quot;$ROUND&quot;
+# 独立保存并核验 PLAN_SHA256，确认曝光登记后才执行下一行
+python -m v8.pair release &quot;$BANK&quot; &quot;$BANK_KEY&quot; &quot;$BANK_SHA256&quot; &quot;$ROUND&quot; \
+  &quot;$PLAN_SHA256&quot;
+# 收齐回执，固定 receipts.json 的摘要后再执行
+python -m v8.pair review &quot;$BANK&quot; &quot;$BANK_KEY&quot; &quot;$BANK_SHA256&quot; &quot;$ROUND&quot; \
+  &quot;$PLAN_SHA256&quot; &quot;$RECEIPTS_SHA256&quot;
+</code></pre>
+<p><strong>导出即曝光。</strong> <code>release</code> 仅写出候选题面。主持人另外调用获准客户端，保留原始回执、身份、用量、时间和工具记录。配置或题面变化须另开计划。缺答不造回执，异常按 timeout、refusal、transport、invalid 单列。</p>
+<p><a href="../tools/v8/pair.py">配对器</a>只让具有全套回执的候选进入配对，失败回执可完整但不得分。提交规范见<a href="../tests/test_pair_v8.py">可执行例</a>。摘要能验证内容一致，模型权重身份、账单和时间戳仍需外部证据。</p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>16 / 22</b></div>
+        </article><article id="s17">
+        <div class="top"><span>DRAM BENCH　/　实验与统计</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h2><span class="num">17</span>从逐题结果算到统计检验</h2>
+<h3>先固定要估计的量</h3>
+<p><strong>首交率</strong>为首轮完整交付任务数除以预先分配的任务数。<strong>稳定交付率</strong>在三重复方案中要求同一任务三次都成功。<strong>最终交付率</strong>在允许迭代的轨道中按限定轮数内最终交付计。三种指标分开，不能事后选最好的一次代替首答。</p>
+<p>v0.7、v0.8 的<a href="../tools/v7/panel.py">配对统计</a>把同一任务上甲乙的二元结果相减。差值 d 为 +1、0 或 −1。报告甲胜、乙胜、平、样本量和平均差 <code>(甲胜 − 乙胜) / N</code>。同源任务共享簇，先将每簇的 d 相加。零假设下若各簇独立且符号可交换，可对整簇翻转符号，统计绝对和至少与观测值一样大的比例，得到双侧 p 值。</p>
+<h3>可手算的五题示例</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>题号</th>
+<th style="text-align:right">1</th>
+<th style="text-align:right">2</th>
+<th style="text-align:right">3</th>
+<th style="text-align:right">4</th>
+<th style="text-align:right">5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>甲减乙</td>
+<td style="text-align:right">+1</td>
+<td style="text-align:right">+1</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">−1</td>
+<td style="text-align:right">+1</td>
+</tr>
+<tr>
+<td>来源簇</td>
+<td style="text-align:right">a</td>
+<td style="text-align:right">a</td>
+<td style="text-align:right">b</td>
+<td style="text-align:right">c</td>
+<td style="text-align:right">d</td>
+</tr>
+</tbody>
+</table></div>
+<p>甲胜 3、乙胜 1、平 1。平均差 +40 个百分点。四个簇的和为 2、0、−1、1，共 16 种翻转，其中 12 种的绝对和至少为 2，<strong>双侧 p = 0.75</strong>。效应看似大，独立证据却很少。可在练习的 <code>toy_paired</code> 和<a href="../tools/v6/paired.py">精确分布代码</a>中核对。</p>
+<p><a href="../results/v4/transfer.json">同一批 30 个模组</a>的误码率变换值预测中，按三个厂商等权，历史 Astra Max 与沿用 0xCC 的基线 MAE 为 0.4573 和 0.4382，基线更低。按模组等权为 0.4701 和 0.4724，顺序反转。<code>transfer_mae</code> 从原始预测重算，权重应在揭盲前选定。</p>
+<p>多组比较使用 Holm 校正。将 m 个 p 值升序排列，第 i 个乘以 m−i+1，再取截至当前位置的最大值，上限为 1，最后还原顺序。示例 0.01、0.03、0.04 得到 0.03、0.06、0.06。比较族须在分析前确定。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>方案</th>
+<th>比较族和解释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../results/v6/stats.json">v0.6</a></td>
+<td>按组等权，逐轨 3 对，5,000 次组自助法。最小调整 p 为 0.09375</td>
+</tr>
+<tr>
+<td>v0.7 本地平衡题</td>
+<td>按题平均、按簇翻转，6 领域 × 3 对。18 项最小调整 p 为 1</td>
+</tr>
+<tr>
+<td>v0.8 新配对</td>
+<td>按领域整组翻转，只比较有完整回执的候选。现有 0 对，无可用 p 值</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>17 / 22</b></div>
+        </article><article id="s18">
+        <div class="top"><span>DRAM BENCH　/　实验与统计</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h2><span class="num">18</span>同预算比较、缺测与风险</h2>
+<h3>固定代理与原生代理应分别报告</h3>
+<p><a href="../data/v7/plan.example.json">v0.7 示例计划</a>含 60 个事件、6 家、固定和原生两轨、3 次重复，合计 2,160 个计划任务。若六家齐备，逐领域、逐轨做 15 对比较，合计 180 项。调度器中每次 1,800 秒、64,000 token、32 次调用、20 美元是示例预算字段。<strong>本次无额外支出授权。</strong> 该计划仅作离线演练，不能据此发起付费请求。</p>
+<pre><code class="language-bash">mkdir -p runs
+python3 tools/bench7.py plan data/v7/plan.example.json &gt; runs/example.json
+python3 tools/bench7.py wires
+</code></pre>
+<p><a href="../tools/v7/panel.py">面板验收</a>要求状态 ok、功能、非回归、强制约束、可复现、格式五项都通过，且无严重错误、未超预算。缺交在已分配的首轮中记未完成。<code>wires</code> 只检查请求和解码。没有作答的演练不能产生任何模型能力推断。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>事件</th>
+<th>分母与报告方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>v0.8 厂商未入组</td>
+<td>为空，不按零分进入平均或配对</td>
+</tr>
+<tr>
+<td>v0.8 入组后部分回执缺失</td>
+<td>报已收、缺交和成功数，不参与完整配对</td>
+</tr>
+<tr>
+<td>超时、拒答或超过已定上限</td>
+<td>保留状态，不算成功。另列基础设施异常，按冻结处置规则处理</td>
+</tr>
+<tr>
+<td>首次交付成本</td>
+<td>仅当首轮回执完整且成功数大于零时，首轮全部已报成本除以首轮成功数</td>
+</tr>
+<tr>
+<td>延迟</td>
+<td>v0.7 在已报尝试上取中位数，p95 为排序后第 ⌈0.95n⌉ 个。另报缺失和超时</td>
+</tr>
+</tbody>
+</table></div>
+<h3>零次事故的上限仍可能很高</h3>
+<p>若 n 个独立、同风险、有完整随访的事件观察到零次错误，二项模型的单侧 95% 上界为 <code>1 − 0.05^(1/n)</code>。即使 n = 30 也约为 9.50%。要将其压到 1% 以下至少需 299 个这样的事件。这里是设计示例，不能将同一任务的隐藏输入代入。</p>
+<p>正式选型应先按试点的分歧比例和簇结构模拟功效，预设最小有用差异及可接受风险，再决定留出量。未达到显著性不代表模型等效。</p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>18 / 22</b></div>
+        </article><article id="s19">
+        <div class="top"><span>DRAM BENCH　/　验收与维护</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h2><span class="num">19</span>企业验收的六个检查点</h2>
+<p>截至本版，企业验收为 <strong>pending</strong>。以下是程序能检查的内容和仍需取得的外部事实。示例签名、测试夹具和模拟回执均不得填入真实验收栏。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>优先级及对象</th>
+<th>当前可操作步骤</th>
+<th>仍需核验</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P0 标准追溯</td>
+<td>锁定 SKU、修订、勘误、授权与例外。逐义务记录前态、刺激、观测、判决和双见证</td>
+<td>完整适用义务台账、两位授权签署人，覆盖率未知</td>
+</tr>
+<tr>
+<td>P0 争议仲裁</td>
+<td>设计和验证独立签署，分歧交主席。冻结判决后统一重判</td>
+<td><a href="../data/v6/disputes.json">六组争议</a>真实专家裁决 0/6</td>
+</tr>
+<tr>
+<td>P0 工单</td>
+<td>关联 CP 晶圆测试或 FT 成品测试及结案，时间切分、去重、密封、撤题</td>
+<td>真实内部封存事件 0</td>
+</tr>
+<tr>
+<td>P1 持续修复</td>
+<td>原始失败、修复、需求变化、重启后回归</td>
+<td>未曝光多仓库、跨人交接和长周期维护</td>
+</tr>
+<tr>
+<td>P1 工具闭环</td>
+<td>RTL、仿真、时序窗口、过孔、持久化及崩溃恢复</td>
+<td>商用 PDK、多工艺角、独立签核与真实权限</td>
+</tr>
+<tr>
+<td>P1 现场效度</td>
+<td>离线预测冻结、四组对照、工时、误放和复发随访</td>
+<td>完整前沿配对、人工基线及企业未来工单</td>
+</tr>
+</tbody>
+</table></div>
+<h3>仅在获准的隔离环境执行</h3>
+<p><a href="../tools/v7/custody.py">受控导入器</a>的 standard、regrade、freeze、score 对应标准、仲裁、工单封存与评分。按<a href="../docs/reproduce-v7.zh.md">字段和命令</a>在仓库外设置输入、密钥、输出和外部摘要。截断未来信息，按设计、根因、批次、晶圆和设备五类血缘交叉检查。仅将决策时可用的观测交给被测方。</p>
+<p><code>A</code> 表示建议放行，<code>B</code> 表示隔离，<code>abstain</code> 表示转人工。剔除已冻结撤题后，报告总数、正确、误放、误扣、严重事件、已自主处理、严重误放、缺答和转人工。严重误放率可分别用全部严重事件和已自主处理的严重事件作分母，两者需并列并报告处理覆盖率。零分母留空。</p>
+<p><a href="../tests/test_panel_v7.py">现场验证</a>比较现行规则、工程师、模型、工程师加模型。保留失访，给出全部成功和全部失败两种边界。离线预测须先冻结，随后连续纳入新工单。生产写入和实际放行始终由企业授权流程决定。</p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>19 / 22</b></div>
+        </article><article id="s20">
+        <div class="top"><span>DRAM BENCH　/　验收与维护</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h2><span class="num">20</span>它是否客观，是否代表真实研发</h2>
+<p><strong>评审判断</strong>　适合用来淘汰在明确约束下仍出现明显错误的方案，或给下一轮工程试验选择难题。真实数据、真实工具和真实责任链可以分别存在。当前数据尚不足以断言某模型能在大多数 DRAM 岗位上稳定领先。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>评审维度</th>
+<th>已证实的支持证据</th>
+<th>重要反证和处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>可复算</td>
+<td>固定版本和输入，逐题复核，有标准库检查和故障对照</td>
+<td>公开 v0.8 只验证记录一致。原答卷执行须由持包方独立重放</td>
+</tr>
+<tr>
+<td>测到的能力</td>
+<td>真实电路仿真、仓库回归、组合判据、条件变化对</td>
+<td>规格已整理成函数，不能检验从数百页手册自主提取隐含条件</td>
+</tr>
+<tr>
+<td>判分有效性</td>
+<td>对合法、违法、错误实现、无解和重启分别施压</td>
+<td>共享解释、tFAW 遮蔽、旧题捷径、测试台误判都已出现</td>
+</tr>
+<tr>
+<td>样本代表性</td>
+<td>含实测模组、晶圆点、公开工单、项目变更</td>
+<td>缺企业产品组合和任务频率，公开题暴露和同源改写限制外推</td>
+</tr>
+<tr>
+<td>比较公平性</td>
+<td>能冻结输入和预算，保留单次提交、失败状态和缺席</td>
+<td>仅一家完成 v0.8，实际服务端算力和权重快照无法独立核实</td>
+</tr>
+<tr>
+<td>预测效度</td>
+<td>具备影子试验、结案随访和前瞻对照接口</td>
+<td>没有企业外部验证，无法给出节省工时或降低逃逸的可靠估计</td>
+</tr>
+</tbody>
+</table></div>
+<h3>如何选择下一批更有区分度的任务</h3>
+<ol>
+<li><strong>控制器团队</strong>从全新工单开始。提供波形、提交历史和这次决策时可见的规格。要求定位、修复、编写独立检查，再响应频点变更。严重错误另判，按同一交付链计一项。</li>
+<li><strong>器件与制造团队</strong>按产品、工艺、设备和根因取连续样本。覆盖无异常、计量漂移、复测证据冲突和证据不足。事前约定误放、误扣、人工接管与复发代价。</li>
+<li><strong>HBM 与 PHY 团队</strong>应补真实热、供电、训练失败、TSV 与键合故障数据，以板级或堆叠级观测验证仿真偏差。同源轨迹留在同一分区。</li>
+</ol>
+<p><a href="../docs/decision-v4.zh.md">候选准入审查</a>另按来源家族等权，事前固定方向与样本量。同时检验绝对能力下界、相对现行方案的收益下界和关键家族风险上界。它采用 Bonferroni 分配单侧界的误差预算，通过后只进入人工复核。</p>
+<p>上述三项属于建设建议。优先顺序应由企业真实工单量、损失和现有基线决定。现阶段不建议给不同领域随意赋权后发布总榜。</p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>20 / 22</b></div>
+        </article><article id="s21">
+        <div class="top"><span>DRAM BENCH　/　验收与维护</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h2><span class="num">21</span>环境准备、重放与排障</h2>
+<h3>选对复现深度</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>目的</th>
+<th>入口和实际动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>公开快检</td>
+<td>第 05 节加 <code>make verify</code>、<code>python3 tools/verify6.py</code>。早期入口核对锁、样本和随包文件，不会取回全部远程数据</td>
+</tr>
+<tr>
+<td>本地回归</td>
+<td>按下面命令安装 Python 依赖。<code>make test8</code> 只测新版本，<code>make test</code> 还会调用历史 EDA 工具</td>
+</tr>
+<tr>
+<td>原生回放</td>
+<td>按 <a href="../docs/reproduce-v7.zh.md">v0.7 环境页</a>准备外部软件、上游锁定输入和所需授权，运行 <code>make replay7</code>。14 个入口重算并比对已有控制</td>
+</tr>
+<tr>
+<td>受控复验</td>
+<td>持包方在专用主机按 <a href="../docs/reproduce-v8.zh.md">v0.8 复验页</a>传入 PACKET、KEYDIR 和独立保存的摘要，重跑原始函数。不会向候选发新题</td>
+</tr>
+</tbody>
+</table></div>
+<pre><code class="language-bash">uv venv --python 3.12 .venv
+uv pip install --python .venv/bin/python -r requirements-v8.txt
+source tools/v7/local.sh
+make test8 PYTHON=python
+# 全库另需 Icarus、vvp、ngspice、Yosys 等
+make test PYTHON=python
+</code></pre>
+<p>在独立检出或可丢弃环境运行会改写历史结果的生成器。<code>tools/bench7.py install</code> 会联网获取上游资源，使用前核对<a href="../data/v7/sources.json">下载锁</a>。原生重建还需 <code>bash tools/v7/build-ram.sh</code> 和 <code>python -m v7.protocol</code>。OpenSTA、Verilator、KLayout 等环境差异可能改变边界判决。</p>
+<h3>遇到以下情形先保留原始输出</h3>
+<ul>
+<li><strong>散列不符</strong>　核对提交、文件和上游修订，保留失败路径与日志。直接更新预期散列会丢掉漂移证据。</li>
+<li><strong>缺少数据或二进制</strong>　先区分本地工具未安装与候选运行失败。Linux 隔离依赖不满足时停止执行外部代码，记录跳过。macOS 的固定控制通过不代表 Linux 代码执行通过。</li>
+<li><strong>记录复核成功却无法执行新提交</strong>　公开脱敏复算、受控答卷重放和模型重新生成的权限及材料不同。三者需分别记录。</li>
+<li><strong>历史版本</strong>　按 <a href="../docs/reproduce-v2.zh.md">v0.2</a>、<a href="../docs/reproduce-v3.zh.md">v0.3</a>、<a href="../docs/reproduce-v4.zh.md">v0.4</a>、<a href="../docs/reproduce-v5.zh.md">v0.5</a>、<a href="../docs/reproduce-v6.zh.md">v0.6</a> 的冻结步骤复算。</li>
+</ul>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>21 / 22</b></div>
+        </article><article id="s22">
+        <div class="top"><span>DRAM BENCH　/　验收与维护</span><span>评测手册　·　v0.8.0</span></div>
+        <div class="body"><h2><span class="num">22</span>每轮评测都应交付的记录</h2>
+<p>本页可复制到评审单。先填写方案，冻结后记录执行偏差，最后揭盲。未测填“缺测”并说明原因，不适用项写明依据。只对交付物齐全、评分规则一致的同一轮给出配对结论。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>必填内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>决策问题</td>
+<td>岗位、产品与任务，现有流程和最小有用差异，错误上限、人工复核要求</td>
+</tr>
+<tr>
+<td>数据范围</td>
+<td>原题或派生、来源提交、权利范围、题号清单、事件与簇、分区和曝光状态</td>
+</tr>
+<tr>
+<td>运行配置</td>
+<td>模型请求 ID、快照证据、推理档、代理、工具版本、权限、温度、时长、调用和费用上限</td>
+</tr>
+<tr>
+<td>冻结记录</td>
+<td>题面、标准答案、验收脚本、容器和预算摘要，登记时间、保管人和撤题规则</td>
+</tr>
+<tr>
+<td>执行记录</td>
+<td>计划、已发、已收、成功、缺失、拒答、超时、超预算、工具故障、人工介入。附逐题回执</td>
+</tr>
+<tr>
+<td>评分报告</td>
+<td>首次和最终整项通过、严重误放、合法误拒、覆盖率、工时、每次成功成本。各列写分子分母和单位</td>
+</tr>
+<tr>
+<td>统计报告</td>
+<td>配对胜平负、效应差、簇数和定义、区间方法、原始与调整 p 值、失访及敏感性分析</td>
+</tr>
+<tr>
+<td>结论边界</td>
+<td>支持的岗位、反例、缺席厂商、待核材料、批准人及下一轮撤题清单</td>
+</tr>
+</tbody>
+</table></div>
+<h3>一则合格的简短结论</h3>
+<blockquote>
+<p>2026-12-19，在 v0.8 首批六领域函数测试中，请求配置 GPT-6.3 Astra medium 首次交付 18/18。每题两个示例及 48 个隐藏输入均通过。追加压力批 6/6，另有 12 项未发放。仅一家参加，无法估计厂商差异。建议将此结果用于明确契约下的实现能力初筛，继续保留人工验收。</p>
+</blockquote>
+<h3>维护手册</h3>
+<p>编辑 <a href="../docs/handbook.zh.md">Markdown 源稿</a> 和<a href="../tools/handbook.py">来源映射</a>后，按 <a href="../README.md">构建说明</a>运行 <code>make handbook</code> 和 <code>make handbook-check</code>。改动统计口径须另写差异说明，不覆盖旧回执。受控题、原答卷、凭据、标准正文和原始产线材料均留在授权域内。公开仓库只收纳允许公开的工具、文档和证据。</p>
+<p><a href="../GOVERNANCE.md">项目治理</a> · <a href="../NOTICE.md">第三方材料</a> · <a href="../docs/handbook-sources.csv">来源对照</a> · <a href="../docs/handbook-evidence.json">可复算数据</a></p>
+</div>
+        <div class="bottom"><span>2026-12-19　 · 　基线 68a19b6</span><b>22 / 22</b></div>
+        </article></section><section id="index" hidden>
+    <div class="top"><span>DRAM BENCH　/　来源检索</span><span>v0.8.0</span></div>
+    <h2>按来源和复用方式查找</h2>
+    <p>原报告 B001–B129 与补充索引 X01–X22 分开编号。相关任务可能使用相同证据。浏览内容已内嵌，打开证据文件需要完整仓库。<a href="../docs/handbook-sources.csv" download>导出完整 CSV</a></p>
+    <div class="filters">
+      <input id="q" type="search" placeholder="搜索名称、编号、版本或能力" aria-label="搜索来源">
+      <select id="pool" aria-label="范围"><option value="">全部范围</option><option value="B">原报告</option><option value="X">补充索引</option></select>
+      <select id="mode" aria-label="复用方式"><option value="">全部方式</option><option>共用实现</option><option>原题复判</option><option>原题子集</option><option>工具或仿真</option><option>待核</option><option>接口或审查</option><option>数据派生</option><option>方法参照</option><option>未见接入</option><option>自建</option><option>资源登记</option></select>
+      <button id="clear">清空</button><span id="count" aria-live="polite"></span>
+    </div><div class="table-wrap"><table><thead><tr><th>来源</th><th>复用方式</th><th>执行记录与边界</th><th>链接</th></tr></thead>
+    <tbody><tr data-pool="B" data-mode="未见接入">
+        <td><small>B001 · p.21 · 评测</small><b>GDPx · Chip Design</b></td>
+        <td>未见接入<small> </small></td>
+        <td>仅见附件转录的 GDPx 系统成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://gdpx.semianalysis.com/?domain=chip-design" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="原题子集">
+        <td><small>B002 · p.21 · 评测</small><b>SiliconBench v1.0</b></td>
+        <td>原题子集<small>silicon v3/v5</small></td>
+        <td>本地 Max 仅 case_0013。外榜 high 94 题，另有 34 题起始解与参考解对照。<div class="limit">60 题未做本地正反对照，缺同预算全测。</div></td>
+        <td><a href="../docs/silicon-v5.zh.md">证据</a><a href="https://siliconbench.github.io/blog/siliconbench-v1/" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B003 · p.21 · 评测</small><b>FrontierChip</b></td>
+        <td>未见接入<small> </small></td>
+        <td>仅见附件横评，缺冻结任务和模型日志。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://standardmachines.com/fc" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="方法参照">
+        <td><small>B004 · p.21 · 评测</small><b>Build-A-Chip-Bench</b></td>
+        <td>方法参照<small>chip-control v5</small></td>
+        <td>审查官方协议，自建 RTL 到 GDS 对照。<div class="limit">官方题执行数为 0。</div></td>
+        <td><a href="../docs/chip-v5.zh.md">证据</a><a href="https://fireworks.ai/specialized-intelligence-index/benchmarks/chip-design/build-a-chip-bench" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B005 · p.21 · 评测</small><b>FluxBench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>不可与 Flux PCB 或 Codex 案例混同。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://fluxbench.net/" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B006 · p.21 · 评测</small><b>CLOSER-Bench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2607.16632" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B007 · p.21 · 评测</small><b>PDAgent-Bench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2606.17253" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B008 · p.21 · 评测</small><b>IC-Atlas</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2612.04375" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B009 · p.21 · 评测</small><b>HWE Bench V2</b></td>
+        <td>未见接入<small> </small></td>
+        <td>FPGA 优化，与 B024 的 417 项缺陷修复不同。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://hwebench.com/" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B010 · p.22 · 评测</small><b>QuArch v1.0</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2510.22087" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B011 · p.22 · 评测</small><b>RTL-OPT</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2601.01765" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="原题子集">
+        <td><small>B012 · p.22 · 评测</small><b>VerilogEval v2</b></td>
+        <td>原题子集<small>verilog v1/v2</small></td>
+        <td>已随仓库提供。156 题参考自检后留 155，Max 抽测 15/16。<div class="limit">不能外推到 156 题或协议正确性。</div></td>
+        <td><a href="../results/v2/sample.json">证据</a><a href="https://github.com/NVlabs/verilog-eval" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="原题子集">
+        <td><small>B013 · p.22 · 评测</small><b>RTLLM 2.0</b></td>
+        <td>原题子集<small>rtllm v2</small></td>
+        <td>50 个测试台经对照保留 39，Max 37/39。另审 RTLLM v2.1 Verified。<div class="limit">11 项未入分，两个版本分别记录。</div></td>
+        <td><a href="../results/v2/rtllm39.json">证据</a><a href="https://github.com/hkust-zhiyao/RTLLM" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="原题子集">
+        <td><small>B014 · p.22 · 评测</small><b>CVDP</b></td>
+        <td>原题子集<small>cvdp v5/v7</small></td>
+        <td>NVIDIA 和 ChipAgents 同一 SDRAM 控制器，9 个实现，独立引脚检查<div class="limit">候选分片各 302 条，未执行 Mercor 全集</div></td>
+        <td><a href="../results/v7/cvdp.json">证据</a><a href="https://arxiv.org/abs/2506.14074" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="接口或审查">
+        <td><small>B015 · p.22 · 评测</small><b>ChipBench</b></td>
+        <td>接口或审查<small>chipbench v5</small></td>
+        <td>只核到 ChipAgents Verified 134 组三件套及 RAM 样例对照。另一个 ChiPBench 是布局项目。<div class="limit">原版生成、调试与参考模型三类未全量核对。</div></td>
+        <td><a href="../docs/cvdp-v5.zh.md">证据</a><a href="https://arxiv.org/abs/2601.21448" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B016 · p.22 · 评测</small><b>CPU-Eval</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2611.32405" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B017 · p.22 · 评测</small><b>RealBench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2507.16200" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B018 · p.22 · 评测</small><b>ChipVerilog</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2607.13079" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B019 · p.22 · 评测</small><b>RTL-BenchLS</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://github.com/hkust-zhiyao/RTL-BenchLS" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="接口或审查">
+        <td><small>B020 · p.23 · 评测</small><b>RTL-Repo</b></td>
+        <td>接口或审查<small>rtl-repo v1</small></td>
+        <td>锁定仓库和数据。测试 1,174 条，已有单行补全评分。<div class="limit">没有同预算候选成绩，补全不同于项目修复。</div></td>
+        <td><a href="../docs/datasets.zh.md">证据</a><a href="https://github.com/AUCOHL/RTL-Repo" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B021 · p.23 · 评测</small><b>VeriGen (VGen)</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2504.01986" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B022 · p.23 · 评测</small><b>VeriScope</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2612.01356" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B023 · p.23 · 评测</small><b>CktEvo</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2603.08718" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="原题子集">
+        <td><small>B024 · p.23 · 评测</small><b>HWE-bench v1.1</b></td>
+        <td>原题子集<small>hwe v7</small></td>
+        <td>417 条中选 3 条，2 库，原版与修复，FIFO 加宽<div class="limit">4625 的复位沿修正独立列示，未执行整个 OpenTitan</div></td>
+        <td><a href="../docs/review-v7.zh.md">证据</a><a href="https://pku-liang.github.io/hwe-bench/" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B025 · p.23 · 评测</small><b>RTLFixer</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2311.16543" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B026 · p.23 · 评测</small><b>VeriBugBench v1.0</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2609.18022" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B027 · p.23 · 评测</small><b>Fixbench-RTL</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://ece.k-state.edu/research/hardware-security/papers/AsianHOST2025_Fixbench_RTL.pdf" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B028 · p.23 · 评测</small><b>FVEval</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://github.com/NVlabs/FVEval" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B029 · p.23 · 评测</small><b>AssertLLM2</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2605.27472" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B030 · p.24 · 评测</small><b>HierSVA</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2606.13706" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B031 · p.24 · 评测</small><b>SVA Generator 分层测试集</b></td>
+        <td>未见接入<small> </small></td>
+        <td>存在局部监视器，未核到这套 SVA 评测。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2604.11044" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="资源登记">
+        <td><small>B032 · p.24 · 评测</small><b>AutoBench 评测子集</b></td>
+        <td>资源登记<small>auto v1</small></td>
+        <td>gh/auto 和 gh/correct 指向测试台生成及修复项目。<div class="limit">没有证明论文 156 题子集逐条一致，缺独立变异验收。</div></td>
+        <td><a href="../data/sources.lock.json">证据</a><a href="https://arxiv.org/abs/2407.03891" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B033 · p.24 · 评测</small><b>HAVEN UVM 测试集</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2604.27643" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B034 · p.24 · 评测</small><b>VeriDFT</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2507.15664" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B035 · p.24 · 评测</small><b>Testyard Benchmarks</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2611.21666" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B036 · p.24 · 评测</small><b>VHDL-Eval</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2406.04379" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B037 · p.24 · 评测</small><b>VHDLSuite / VHDLBench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2606.13735" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B038 · p.24 · 评测</small><b>VHDL-REPOBENCH</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2610.05380" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B039 · p.24 · 评测</small><b>ArchXBench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2508.06047" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B040 · p.25 · 评测</small><b>Pluto</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2510.14756" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B041 · p.25 · 评测</small><b>NotSoTiny</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2512.20823" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B042 · p.25 · 评测</small><b>PyHDL-Eval</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://github.com/cornell-brg/pyhdl-eval" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B043 · p.25 · 评测</small><b>CreativEval</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2404.08806" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B044 · p.25 · 评测</small><b>HLS-Eval</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2504.12268" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B045 · p.25 · 评测</small><b>Bench4HLS</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2601.19941" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B046 · p.25 · 评测</small><b>SLDB</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2507.06376" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B047 · p.25 · 评测</small><b>UVM² 评测集</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2504.19959" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B048 · p.25 · 评测</small><b>HWFixBench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://ece.k-state.edu/research/hardware-security/papers/GLSVLSI25_HWFixBench.pdf" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B049 · p.25 · 评测</small><b>PerfReasoning</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2609.04476" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B050 · p.26 · 评测</small><b>AssertionBench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2406.18627" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B051 · p.26 · 评测</small><b>WaveformQA</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2607.20638" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B052 · p.26 · 研究</small><b>AutoTuring</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2609.19387" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B053 · p.26 · 评测</small><b>Rule2DRC</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2605.15669" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="方法参照">
+        <td><small>B054 · p.26 · 评测</small><b>EDA-Eval-PyAether</b></td>
+        <td>方法参照<small>layout158 v2</small></td>
+        <td>有开源 Layout158 代理，20 个家族、474 组执行输入。<div class="limit">原生 Aether 与官方题均无执行证据。</div></td>
+        <td><a href="../results/v2/layout158.json">证据</a><a href="https://arxiv.org/abs/2608.07925" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B055 · p.26 · 评测</small><b>iScript-Bench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2603.04476" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B056 · p.26 · 评测</small><b>PostEDA-Bench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2605.06936" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B057 · p.26 · 评测</small><b>PlaceReasoner-Bench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2609.21263" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="数据派生">
+        <td><small>B058 · p.26 · 评测</small><b>ICLayout-Bench</b></td>
+        <td>数据派生<small>circuits v3/v7</small></td>
+        <td>3 套 OpenRAM 电路和测试台，2 温度及 2 电压<div class="limit">ngspice 电路诊断，无完整布局、DRC、LVS 或专有 PDK 结论</div></td>
+        <td><a href="../results/v7/circuits.json">证据</a><a href="https://arxiv.org/abs/2611.12982" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B059 · p.26 · 评测</small><b>OpenLayout-Bench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2611.18517" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B060 · p.27 · 评测</small><b>SDCBench · LLM4SDC</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2611.39330" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B061 · p.27 · 评测</small><b>SDCBench-X</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2611.39330" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B062 · p.27 · 评测</small><b>TicTacBench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2609.23363" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B063 · p.27 · 研究</small><b>Rebuilding the Chip Design Toolchain</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2612.17479" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="资源登记">
+        <td><small>B064 · p.27 · 资源</small><b>EDA Corpus</b></td>
+        <td>资源登记<small>eda-corpus v1</small></td>
+        <td>OpenROAD-Assistant/EDA-Corpus 语料来源锁定。<div class="limit">缺独立任务划分与实现验收。</div></td>
+        <td><a href="../data/sources.lock.json">证据</a><a href="https://arxiv.org/abs/2405.06676" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="工具或仿真">
+        <td><small>B065 · p.27 · 评测</small><b>DRAMBench</b></td>
+        <td>工具或仿真<small>drampy v3/v5/v7</small></td>
+        <td>DDR3/4 四类关系，6 个配置，72 个点<div class="limit">局部可执行关系，未复现从标准全文生成 Petri 网</div></td>
+        <td><a href="../results/v7/drampy.json">证据</a><a href="https://github.com/normal-computing-oss/DRAMBench" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B066 · p.27 · 评测</small><b>CacheMindBench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>缓存管理与 DRAM 器件任务分开。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2602.12422" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B067 · p.27 · 研究</small><b>Immediate-Response DRAM Latency Models</b></td>
+        <td>未见接入<small> </small></td>
+        <td>附件引用性能建模研究，仓库发令边界测试未复现该实验。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2611.38375" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B068 · p.27 · 研究</small><b>DMI dram-controller</b></td>
+        <td>未见接入<small> </small></td>
+        <td>LiteDRAM 修复与 DMI 控制器挑战分列。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://trydmi.com/docs/challenge-dram-controller" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B069 · p.27 · 研究</small><b>CACHEFORGE</b></td>
+        <td>未见接入<small> </small></td>
+        <td>缓存策略与 DRAM 协议分列。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2610.07668" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="共用实现">
+        <td><small>B070 · p.28 · 资源</small><b>DRAMPyML</b></td>
+        <td>共用实现<small>drampy v5/v7</small></td>
+        <td>与 B065 共用源码和六个配置<div class="limit">不可重复计数</div></td>
+        <td><a href="../results/v7/drampy.json">证据</a><a href="https://arxiv.org/abs/2602.10654" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="工具或仿真">
+        <td><small>B071 · p.28 · 资源</small><b>Ramulator 2.1</b></td>
+        <td>工具或仿真<small>ddr v5/v6/v7</small></td>
+        <td>DDR5 四配置，128 条命令历史，384 个判定点<div class="limit">与判分器共享部分参数，非合规认证</div></td>
+        <td><a href="../results/v7/ddr.json">证据</a><a href="https://github.com/CMU-SAFARI/ramulator2" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="工具或仿真">
+        <td><small>B072 · p.28 · 资源</small><b>DRAMSys</b></td>
+        <td>工具或仿真<small>latency-sys v7</small></td>
+        <td>HBM2 与 DDR4，SQLite 逐笔核对四阶段<div class="limit">与 DRAMsim3 的时钟、负载和事务口径不同</div></td>
+        <td><a href="../results/v7/dramsys.json">证据</a><a href="https://github.com/tukl-msd/DRAMSys" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="资源登记">
+        <td><small>B073 · p.28 · 资源</small><b>DRAMPower</b></td>
+        <td>资源登记<small>drampower v1</small></td>
+        <td>随仓库附 DRAMPower 代码包及摘要。<div class="limit">未见有工作负载、实测对照的模型功耗分。</div></td>
+        <td><a href="../data/sources.lock.json">证据</a><a href="https://github.com/tukl-msd/DRAMPower" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="工具或仿真">
+        <td><small>B074 · p.28 · 资源</small><b>HBM-Power / Ayna</b></td>
+        <td>工具或仿真<small>power v7</small></td>
+        <td>HBM2 三种模型，14 负载，2 数据模式<div class="limit">重放公开单芯片测量，未新测板卡</div></td>
+        <td><a href="../results/v7/power.json">证据</a><a href="https://github.com/CMU-SAFARI/HBM-Power" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="资源登记">
+        <td><small>B075 · p.28 · 资源</small><b>DRAM Bender</b></td>
+        <td>资源登记<small>bender 历史</small></td>
+        <td>DRAM-ProBench 登记为手动硬件平台。<div class="limit">未见板卡运行记录。历史 SO-DIMM 数据是另一来源。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://github.com/CMU-SAFARI/DRAM-Bender" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="工具或仿真">
+        <td><small>B076 · p.28 · 资源</small><b>DreamRAM</b></td>
+        <td>工具或仿真<small>dream v7</small></td>
+        <td>HBM3 扫描 162 个输入组合及 16 个约束任务<div class="limit">解析建模，未验证热、堆叠维修和 TSV 实物</div></td>
+        <td><a href="../results/v7/dream.json">证据</a><a href="https://github.com/harvard-acc/DreamRAM" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="工具或仿真">
+        <td><small>B077 · p.28 · 资源</small><b>DRAMsim3</b></td>
+        <td>工具或仿真<small>latency-sim v7</small></td>
+        <td>HBM2 与 DDR4，各 3 个步长，每条 2048 次读<div class="limit">固定事务轨迹，非标称带宽与板级实测</div></td>
+        <td><a href="../results/v7/sim.json">证据</a><a href="https://github.com/umd-memsys/DRAMsim3" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B078 · p.28 · 资源</small><b>MCXplore</b></td>
+        <td>未见接入<small> </small></td>
+        <td>可借鉴控制器测试覆盖。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://www.ece.mcmaster.ca/faculty/hassan/assets/publications/hassan_17_mcxplore_tcad.pdf" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B079 · p.28 · 资源</small><b>DRAMSpec</b></td>
+        <td>未见接入<small> </small></td>
+        <td>可补器件参数化建模。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://github.com/tukl-msd/DRAMSpec" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B080 · p.29 · 资源</small><b>OpenRAM</b></td>
+        <td>未见接入<small> </small></td>
+        <td>ICLayout 中 3 个 OpenRAM 来源案例不构成生成器接入。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://github.com/VLSIDA/OpenRAM" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B081 · p.29 · 评测</small><b>EEBench v1 (atopile)</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://eebench.org/methodology.html" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B082 · p.29 · 评测</small><b>Long-Horizon Analog Design Bench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2609.33356" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B083 · p.29 · 评测</small><b>AMS-LayoutBench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2612.24915" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B084 · p.29 · 评测</small><b>GenAlpha AnalogBench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://gen-alpha.io/pages/analogbench" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B085 · p.29 · 评测</small><b>AnalogLayoutWorld</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2611.16991" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B086 · p.29 · 评测</small><b>AnalogPortBench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2610.33088" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="资源登记">
+        <td><small>B087 · p.29 · 评测</small><b>SGAnalog</b></td>
+        <td>资源登记<small>sganalog 历史</small></td>
+        <td>SGAnalog 外部下载版本与散列已锁定。<div class="limit">缺工艺模型与角点执行，未计分。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2610.03934" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B088 · p.29 · 评测</small><b>NetlistBench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2608.12197" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B089 · p.29 · 评测</small><b>CIRCUIT</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2502.07980" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B090 · p.30 · 评测</small><b>AMSbench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2505.24138" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B091 · p.30 · 评测</small><b>MMCircuitEval</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2507.19525" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B092 · p.30 · 评测</small><b>EEE-Bench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2411.01492" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B093 · p.30 · 评测</small><b>RFSchemBench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://huggingface.co/datasets/anonymous-submission042/RFSchemBench" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B094 · p.30 · 评测</small><b>CircuitSense</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://circuitsense-benchmark.github.io/" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B095 · p.30 · 评测</small><b>CircuitVQA</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://github.com/rahcode7/Circuit-VQA" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B096 · p.30 · 评测</small><b>ConstraintBench v1.3</b></td>
+        <td>未见接入<small> </small></td>
+        <td>仅见附件相邻工程榜，非 DRAM 专项。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://constraintbench.com/" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B097 · p.30 · 评测</small><b>DeepPCB</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2612.22897" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B098 · p.30 · 评测</small><b>PCBWorld-Bench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2607.05915" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B099 · p.30 · 评测</small><b>OmniRouting</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2608.04434" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B100 · p.31 · 评测</small><b>OmniLayout</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2607.03261" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B101 · p.31 · 评测</small><b>OmniSch</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2604.00270" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B102 · p.31 · 评测</small><b>SCHetch</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2612.19037" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B103 · p.31 · 评测</small><b>PCB-QA</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2606.23704" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B104 · p.31 · 评测</small><b>PCB-Bench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://github.com/digailab/PCB-Bench" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="资源登记">
+        <td><small>B105 · p.31 · 评测</small><b>PCB Agent (Micius)</b></td>
+        <td>资源登记<small>pcb v3</small></td>
+        <td>锁定的 Micius 源码包有 30 项 PCB Agent 输入清单。<div class="limit">未进入独立任务索引。与 Flux 案例不同。</div></td>
+        <td><a href="../data/v3/lock.json">证据</a><a href="https://github.com/Zhiman-BJ/Micius-Flash" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="数据派生">
+        <td><small>B106 · p.31 · 评测</small><b>Semiconductor Agent (Micius)</b></td>
+        <td>数据派生<small>micius v3/v7</small></td>
+        <td>197 项中选择 0001，AiiDA 数据库 9 个工作流，结构与应力复算<div class="limit">只验收局部数值与证据声明，未执行原框架 Agent 或全文裁判</div></td>
+        <td><a href="../results/v7/micius.json">证据</a><a href="https://huggingface.co/datasets/zhiman-ai/Micius-Flash-Bench" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B107 · p.31 · 评测</small><b>FAB-Bench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>可作晶圆厂文件检索对照。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2605.26476" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B108 · p.31 · 评测</small><b>SemiKong evaluation</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2411.13802" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B109 · p.31 · 评测</small><b>Prover–Verifier RCA</b></td>
+        <td>未见接入<small> </small></td>
+        <td>合成 RCA 只能测试指定故障机制。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2612.19555" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B110 · p.32 · 评测</small><b>WaferSAGE</b></td>
+        <td>未见接入<small> </small></td>
+        <td>晶圆图像描述不构成独立失效分析。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2604.27629" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B111 · p.32 · 评测</small><b>MixedWM38-VQA</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://huggingface.co/datasets/wafervqaanon/MixedWM38-VQA" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B112 · p.32 · 评测</small><b>WaferMapVMQA (WamGLM)</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://github.com/ZihaoLei/WamGLM" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B113 · p.32 · 评测</small><b>Rule-Ordered Wafer Maps</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://borowiecki.dev/pdf/2610.35080" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B114 · p.32 · 评测</small><b>TcadGPT benchmark</b></td>
+        <td>未见接入<small> </small></td>
+        <td>需电学复测，不宜按语法通过计分。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2601.10128" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B115 · p.32 · 研究</small><b>Template-Guided TCAD</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2612.25247" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B116 · p.32 · 研究</small><b>SHARP</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2612.26161" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="数据派生">
+        <td><small>B117 · p.32 · 资源</small><b>UCI SECOM</b></td>
+        <td>数据派生<small>secom v1/v2/v6</small></td>
+        <td>随仓库有数据。v0.2 有 8 道 SQL，v0.6 有 22 对、8 个日期簇。<div class="limit">通用半导体数据，缺 DRAM 现场闭环。</div></td>
+        <td><a href="../results/v6/paired.json">证据</a><a href="https://archive.ics.uci.edu/dataset/179/secom" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B118 · p.32 · 资源</small><b>CMU Wafer Database</b></td>
+        <td>未见接入<small> </small></td>
+        <td>CMU Wafer 与仓库的 CMU SO-DIMM 数据不同。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://www.cs.cmu.edu/~bobski/data/data.html" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="数据派生">
+        <td><small>B119 · p.32 · 资源</small><b>BOSCH Plasma-Etching (ZFM)</b></td>
+        <td>数据派生<small>etch v7</small></td>
+        <td>88 片晶圆、7,832 个点。留出 3 批 23 片，9 点预测 80 点<div class="limit">公开 BOSCH 刻蚀数据，不能推断 DRAM 良率</div></td>
+        <td><a href="../results/v7/etch.json">证据</a><a href="https://zenodo.org/records/17122442" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B120 · p.33 · 资源</small><b>PHM Data Challenge 2016</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://phmsociety.org/wp-content/uploads/2016/05/PHM16DataChallengeCFP.pdf" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B121 · p.33 · 资源</small><b>PHM Data Challenge 2018</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://phmsociety.org/wp-content/uploads/2018/05/PHM-Data-Challenge-2018-vFinal-v2_0.pdf" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B122 · p.33 · 评测</small><b>ChatICD-Bench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2408.00804" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="原题复判">
+        <td><small>B123 · p.33 · 评测</small><b>SemiBench (Micius)</b></td>
+        <td>原题复判<small>semi v7</small></td>
+        <td>167 个 ID 两轮历史答案，新增逐题换标和双序计分<div class="limit">19、48、68 号保留历史键并挂起，未新增前沿模型调用</div></td>
+        <td><a href="../results/v7/semi.json">证据</a><a href="https://github.com/Zhiman-BJ/Micius-Flash" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B124 · p.33 · 评测</small><b>MatSciBench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2510.12171" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B125 · p.33 · 评测</small><b>MSQA</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2505.23982" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B126 · p.33 · 评测</small><b>LLM4Mat-Bench</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2411.00177" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B127 · p.33 · 评测</small><b>MatText</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/abs/2406.17295" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B128 · p.33 · 评测</small><b>SuperGPQA · Micius 子集</b></td>
+        <td>未见接入<small> </small></td>
+        <td>同论文列示的 SuperGPQA 子集未见单独接入。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://arxiv.org/pdf/2611.10015" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="B" data-mode="未见接入">
+        <td><small>B129 · p.33 · 资源</small><b>Shef-AIRE bandgap-benchmark</b></td>
+        <td>未见接入<small> </small></td>
+        <td>未找到与此条目身份吻合的任务、可执行对照或成绩。<div class="limit">只对冻结仓库负责。</div></td>
+        <td><a href="../data/v7/catalog.csv">原表</a><a href="https://github.com/Shef-AIRE/bandgap-benchmark" target="_blank" rel="noopener">来源</a></td></tr><tr data-pool="X" data-mode="原题子集">
+        <td><small>X01 · 补充</small><b>DRAM-ProBench Dev</b></td>
+        <td>原题子集<small>dram72 v1/v2</small></td>
+        <td>72 个公开单元，严格结构判分<div class="limit">旧 K 轨位置偏差，限回归</div></td>
+        <td><a href="../data/dram72.jsonl">证据</a></td></tr><tr data-pool="X" data-mode="原题子集">
+        <td><small>X02 · 补充</small><b>HumanEval</b></td>
+        <td>原题子集<small>human164 v1/v2</small></td>
+        <td>164 题可导出，抽测 16 道 Python<div class="limit">通用编码，公开污染风险</div></td>
+        <td><a href="../results/v2/sample.json">证据</a></td></tr><tr data-pool="X" data-mode="数据派生">
+        <td><small>X03 · 补充</small><b>SWE-rebench / SWE-bench-Live</b></td>
+        <td>数据派生<small>repair14 v2/v3</small></td>
+        <td>定位 14 项，无定位 SWE-rebench 4 项，按新旧回归判<div class="limit">修改了上下文与验收范围，不能换算官方成绩</div></td>
+        <td><a href="../docs/v2.zh.md">证据</a></td></tr><tr data-pool="X" data-mode="数据派生">
+        <td><small>X04 · 补充</small><b>SKY130</b></td>
+        <td>数据派生<small>fab16 v2</small></td>
+        <td>8 道电路约束选择，与 SECOM 的 8 道 SQL 并列<div class="limit">测量表判读，未自主运行 PDK</div></td>
+        <td><a href="../results/v2/fab16.json">证据</a></td></tr><tr data-pool="X" data-mode="数据派生">
+        <td><small>X05 · 补充</small><b>SAFARI DRAM 延迟实测</b></td>
+        <td>数据派生<small>latency-study v4</small></td>
+        <td>60 例测量分析，30 对，另有留厂迁移<div class="limit">同一模组内检查相关，历史条件有限</div></td>
+        <td><a href="../results/v4/latency.json">证据</a></td></tr><tr data-pool="X" data-mode="数据派生">
+        <td><small>X06 · 补充</small><b>SmartMem B 类</b></td>
+        <td>数据派生<small>field v6</small></td>
+        <td>68 个工单，时间隔离后 21 对回溯<div class="limit">公开数据，受上游非商业限制</div></td>
+        <td><a href="../results/v6/paired.json">证据</a></td></tr><tr data-pool="X" data-mode="数据派生">
+        <td><small>X07 · 补充</small><b>LiteDRAM</b></td>
+        <td>数据派生<small>controller v6/v7</small></td>
+        <td>6 条真实修复，481 增加接口与重启<div class="limit">已公开修复，连续开发链仅一条</div></td>
+        <td><a href="../results/v7/litedram.json">证据</a></td></tr><tr data-pool="X" data-mode="数据派生">
+        <td><small>X08 · 补充</small><b>SK hynix DDR5 16Gb 手册</b></td>
+        <td>数据派生<small>ddr v6/v7</small></td>
+        <td>52 个单元，156 点，已包含在 v7 扩充集<div class="limit">局部器件解释，未附规范原文</div></td>
+        <td><a href="../docs/review-v6.zh.md">证据</a></td></tr><tr data-pool="X" data-mode="自建">
+        <td><small>X09 · 补充</small><b>48 题诊断</b></td>
+        <td>自建<small>pilot48 v1/v2</small></td>
+        <td>编程、半导体、EDA 各 16 题，混用外部材料<div class="limit">与 v7 pilot 不同</div></td>
+        <td><a href="../results/v2/pilot.json">证据</a></td></tr><tr data-pool="X" data-mode="自建">
+        <td><small>X10 · 补充</small><b>半导体参数选择题</b></td>
+        <td>自建<small>semi320 v2/v4</small></td>
+        <td>3899 题，抽 320，审查答案泄漏<div class="limit">停用于选型，与 SemiBench 不同</div></td>
+        <td><a href="../docs/history-v4.zh.md">证据</a></td></tr><tr data-pool="X" data-mode="自建">
+        <td><small>X11 · 补充</small><b>Layout158</b></td>
+        <td>自建<small>layout158 v2</small></td>
+        <td>20 个题型，158 个表达式，474 组输入<div class="limit">代理任务，仅方法上关联 B054</div></td>
+        <td><a href="../results/v2/layout158.json">证据</a></td></tr><tr data-pool="X" data-mode="自建">
+        <td><small>X12 · 补充</small><b>小仓库、调试、ECO 与制造</b></td>
+        <td>自建<small>v3-local v3</small></td>
+        <td>4 个仓库、3 个调试、2 个 ECO、6 个制造任务<div class="limit">分别统计首次与最终交付</div></td>
+        <td><a href="../results/v3/max.json">证据</a></td></tr><tr data-pool="X" data-mode="自建">
+        <td><small>X13 · 补充</small><b>器件与制造条件对</b></td>
+        <td>自建<small>paired-v4 v4</small></td>
+        <td>BIRA、ECC、漂移、谱系、位线各 16 题<div class="limit">与 X05 合为 140 题，模拟与合成占多数</div></td>
+        <td><a href="../results/v4/max.json">证据</a></td></tr><tr data-pool="X" data-mode="自建">
+        <td><small>X14 · 补充</small><b>时序、谱系与监视器</b></td>
+        <td>自建<small>engineering-v5 v5</small></td>
+        <td>109 条时序、32 道追溯、1 项监视器<div class="limit">公开契约，分开验收</div></td>
+        <td><a href="../docs/review-v5.zh.md">证据</a></td></tr><tr data-pool="X" data-mode="自建">
+        <td><small>X15 · 补充</small><b>RTL 到 GDS 对照</b></td>
+        <td>自建<small>chip-control v5</small></td>
+        <td>DRAM bank 仲裁器，功能和几何复核<div class="limit">与 B004 共用证据，官方题未跑</div></td>
+        <td><a href="../docs/chip-v5.zh.md">证据</a></td></tr><tr data-pool="X" data-mode="自建">
+        <td><small>X16 · 补充</small><b>DDR5 命令历史</b></td>
+        <td>自建<small>ddr v7</small></td>
+        <td>128 条历史，含 96 条最小间隔与 32 条范围及对照<div class="limit">使用 X08 和 B071，不能累计</div></td>
+        <td><a href="../results/v7/ddr.json">证据</a></td></tr><tr data-pool="X" data-mode="自建">
+        <td><small>X17 · 补充</small><b>本地镜像选择</b></td>
+        <td>自建<small>pilot v7</small></td>
+        <td>60 个内容各两序，六领域，另有首版偏差对照<div class="limit">与 X09 不同，两版重叠</div></td>
+        <td><a href="../results/v7/balanced">证据</a></td></tr><tr data-pool="X" data-mode="自建">
+        <td><small>X18 · 补充</small><b>离散 STA 证明与多轮 ECO</b></td>
+        <td>自建<small>timing-certificate/eco v7</small></td>
+        <td>预算 28 求最小值，32 做反馈与恢复<div class="limit">同一测量表，局部规则</div></td>
+        <td><a href="../results/v7/sweep.json">证据</a></td></tr><tr data-pool="X" data-mode="自建">
+        <td><small>X19 · 补充</small><b>R1 函数工程试点</b></td>
+        <td>自建<small>pilot-v8 v8</small></td>
+        <td>六领域各 3 题，18 次首答<div class="limit">单一配置，已曝光给候选</div></td>
+        <td><a href="../results/v8/pilot.json">证据</a></td></tr><tr data-pool="X" data-mode="自建">
+        <td><small>X20 · 补充</small><b>R2 压力试点</b></td>
+        <td>自建<small>stress v8</small></td>
+        <td>六领域各 1 题，6 次首答<div class="limit">看到 R1 结果后设计，部分使用 X18</div></td>
+        <td><a href="../results/v8/stress.json">证据</a></td></tr><tr data-pool="X" data-mode="自建">
+        <td><small>X21 · 补充</small><b>未发题留出池</b></td>
+        <td>自建<small>reserve v8</small></td>
+        <td>12 个机制，576 个隐藏输入<div class="limit">仅作者验证，不计候选分</div></td>
+        <td><a href="../results/v8/reserve.json">证据</a></td></tr><tr data-pool="X" data-mode="待核">
+        <td><small>X22 · 补充</small><b>CP／FT 受控工单与现场验证</b></td>
+        <td>待核<small>custody v7/v8</small></td>
+        <td>具备导入、封存、重判、四臂随访代码<div class="limit">内部事件 0，不能作生产结论</div></td>
+        <td><a href="../docs/reproduce-v7.zh.md">证据</a></td></tr></tbody></table></div></section></main>
+<script>
+const $ = s => document.querySelector(s), all = s => [...document.querySelectorAll(s)];
+let articles=all('article'), links=all('nav a'), sources=all('#index tbody tr');
+all('article table').forEach(t=>{
+  const labels=[...t.tHead.rows[0].cells].map(c=>c.textContent);
+  if(labels.length>4){ t.classList.add('matrix'); return; }
+  for(const row of t.tBodies[0].rows) for(const c of row.cells){
+    c.dataset.label=labels[c.cellIndex];
+    let value=document.createElement('span'); value.append(...c.childNodes); c.append(value);
+  }
+});
+function showIndex(on) {
+  $('#index').hidden=!on; $('#book').hidden=on;
+  $('#toIndex').classList.toggle('current',on);
+  $('#toBook').classList.toggle('current',!on);
+  if (on) { window.scrollTo(0,0); $('#q').focus(); }
+  $('aside').classList.remove('open');
+}
+function gotoHash(){
+  const on = location.hash==='#sources'; showIndex(on);
+  if (!on) (document.getElementById(location.hash.slice(1))||articles[0]).scrollIntoView();
+}
+$('#toIndex').onclick=()=>{ location.hash='sources'; gotoHash() };
+$('#toBook').onclick=()=>{ location.hash=$('nav .active')?.hash||'#s01'; gotoHash() };
+$('#toggle').onclick=()=>$('aside').classList.toggle('open');
+$('#print').onclick=()=>window.print();
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('aside').classList.remove('open')});
+window.addEventListener('hashchange',gotoHash);
+links.forEach(link=>link.addEventListener('click',()=>showIndex(false)));
+function current(){
+  if($('#book').hidden)return;
+  const active=articles.filter(a=>a.getBoundingClientRect().top<150).pop()||articles[0];
+  links.forEach(link=>link.classList.toggle('active',link.hash==='#'+active.id));
+}
+window.addEventListener('scroll',current,{passive:true});
+$('#find').oninput=()=>{
+  const query=$('#find').value.trim().toLowerCase();
+  links.forEach((a,i)=>a.hidden=!articles[i].textContent.toLowerCase().includes(query));
+  all('nav h4').forEach(el=>el.hidden=!!query);
+  $('#nohits').hidden=links.some(a=>!a.hidden);
+};
+function filter(){
+  const query=$('#q').value.trim().toLowerCase(), mode=$('#mode').value, pool=$('#pool').value;
+  let n=0;
+  sources.forEach(r=>{
+    r.hidden=!r.textContent.toLowerCase().includes(query)||(mode&&r.dataset.mode!==mode)||(pool&&r.dataset.pool!==pool);
+    if (!r.hidden)n++;
+  });
+  $('#count').textContent=n+' / '+sources.length+' 条';
+}
+['#q','#mode','#pool'].forEach(k=>$(k).oninput=filter);
+$('#clear').onclick=()=>{['#q','#mode','#pool'].forEach(k=>$(k).value='');filter()};
+filter(); if(location.hash)gotoHash(); current();
+function fitPaper(){
+  return articles.map(a=>{
+    const body=a.querySelector('.body'), foot=a.querySelector('.bottom');
+    const space=()=>foot.getBoundingClientRect().top-body.getBoundingClientRect().bottom;
+    let size=16.8;
+    for(;size>12;size-=.1){
+      a.style.setProperty('--sz',size.toFixed(1)+'px');
+      if(space()>=15 && body.scrollWidth<=body.clientWidth+1)break;
+    }
+    return [a.id,+size.toFixed(1),Math.round(space()),body.scrollWidth-body.clientWidth];
+  });
+}
+window.addEventListener('beforeprint',fitPaper);
+</script></body></html>
