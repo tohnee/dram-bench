@@ -1,0 +1,77 @@
+{
+  "B006": {
+    "sha256": "84280d8b1a79924c5742fa1536fd1c48622cf93b7dd407d348b02c5b4750ac28",
+    "size": 265738,
+    "url": "https://arxiv.org/pdf/2607.16632"
+  },
+  "B049": {
+    "sha256": "cbbf318f5a053cd6da38770a0799388e93a597d2f3e3d86be512ba58c401755c",
+    "size": 409125,
+    "url": "https://arxiv.org/pdf/2609.04476"
+  },
+  "B060": {
+    "sha256": "332d794e00f31b2fe344e2d90cb86fccb10907e5ed6db5e50fca6b553e82a791",
+    "size": 476884,
+    "url": "https://arxiv.org/pdf/2611.39330"
+  },
+  "B109": {
+    "sha256": "ad07520a734342fd465726e9c66ab905240428d1c82915a6b19e7670771ac8f4",
+    "size": 1772819,
+    "url": "https://arxiv.org/pdf/2612.19555"
+  },
+  "B115": {
+    "sha256": "d752b2f725c185aa9695f76df4f5c7154bfac0f3106193bc32fcac5343dddb6b",
+    "size": 719778,
+    "url": "https://arxiv.org/pdf/2612.25247"
+  },
+  "B116": {
+    "sha256": "9688fae023faa13bae5ab9bf856104ffd7374ab5d0e64a4a1ee83e4f09d8d9ee",
+    "size": 4016180,
+    "url": "https://arxiv.org/pdf/2612.26161"
+  },
+  "calchas.csv": {
+    "sha256": "088c3ca6b54b9757f16500646060711f6b60716dc29932d182c12571d0556af1",
+    "size": 1532039,
+    "url": "https://raw.githubusercontent.com/wrl297/Calchas/9d3955cf0a1687731f35baa8e38aa7bc25108773/Data/raw_data/dataset(opensource).csv"
+  },
+  "gcpp": {
+    "sha256": "6ab921a18dffbb03dae59025dfbd748354b7ef6510ff700a9cd90ded8ef1084c",
+    "size": 82041,
+    "url": "https://raw.githubusercontent.com/gem5/gem5/c727f28d55ded8ecce61f4af3e1180dc2787d446/src/mem/dram_interface.cc"
+  },
+  "gem": {
+    "sha256": "45a0cc3e4f860bfd9e448786e69a670a9a7b1e8b657c3ef833f0fe3af086f08e",
+    "size": 60064,
+    "url": "https://raw.githubusercontent.com/gem5/gem5/c727f28d55ded8ecce61f4af3e1180dc2787d446/src/mem/DRAMInterface.py"
+  },
+  "gem2": {
+    "sha256": "f189f9a83b852588e9dd7d242d3644269c0ea39fcbdb8b2ca3cd029a68e2e6f5",
+    "size": 9609,
+    "url": "https://raw.githubusercontent.com/gem5/gem5/c727f28d55ded8ecce61f4af3e1180dc2787d446/src/python/gem5/components/memory/dram_interfaces/ddr5.py"
+  },
+  "ghh": {
+    "sha256": "e8487e395c34a6c4ef360705ebe9cb5f66f68f552105aa36e6aa8f145f01a80d",
+    "size": 25504,
+    "url": "https://raw.githubusercontent.com/gem5/gem5/c727f28d55ded8ecce61f4af3e1180dc2787d446/src/mem/dram_interface.hh"
+  },
+  "nangate.lib": {
+    "sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "size": 6692032,
+    "url": "https://raw.githubusercontent.com/fenggev56/PlaceReasoner-Beta/5a0c65b88f1931a4c3efb4d9c28f81251f296449/Digital_lib/Nangate45/lib/NangateOpenCellLibrary_typical.lib"
+  },
+  "nccl": {
+    "sha256": "94787501c342db33a333dee27fd6d4e3f8f9c8e86a78430511e528cd868fb756",
+    "size": 35524,
+    "url": "https://api.github.com/repos/NVIDIA/nccl/issues/1453"
+  },
+  "tcad.csv": {
+    "sha256": "5864e99c593c9a3eeb89c8b3202d21daa5a805714630219f7fcbd7e7f98329ea",
+    "size": 1481,
+    "url": "https://raw.githubusercontent.com/czf-mq/agentic-tcad/752cb126d2c1c4453a9d90d3b28926ec9e2d2d54/docs/results/benchmark_100nm_3trials.csv"
+  },
+  "wm.zip": {
+    "sha256": "2d83a461291c820ee8a775316add0b2489e187cd341a3c61d51134bae33c1925",
+    "size": 22835813,
+    "url": "https://www.kaggle.com/api/v1/datasets/download/co1d7era/mixedtype-wafer-defect-datasets"
+  }
+}

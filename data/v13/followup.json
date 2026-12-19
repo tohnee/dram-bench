@@ -1,0 +1,15 @@
+{
+  "c": "f826357a586c4ef440f2b74c8d010a31fb4643efcc80cf92c4d202be07b6a472",
+  "design": "69981b74e29438a462f142703acd524158f680ccb4dcfe949382a76cc079e258",
+  "endpoint": "Same utility and costs. All runs. No omission for infeasibility. No new model requests.",
+  "independent_hosts_added": 0,
+  "n": 60,
+  "post_hoc": true,
+  "runner": "6f3b3e724687685720ec8f931e681ae0d9c03cfc8a698e6c55a96f5651dba97d",
+  "seed": "6a26ae0dfb2ce67185c33a7cfc0ba340828b5e573e55dee525127579aba53d0e",
+  "source": {
+    "gpt-6.2-astra": "4039a6c5ab6e33b192eabca7ebacdcf761f4c8bfe5722bad04324c821a6d4687",
+    "gpt-6.2-sol": "13e66c8fa7248e5907778773e0bfefa9d3c046df14f5b451ca979306f60e3537",
+    "gpt-6.3-astra": "2969155803a64046acb35b5bb939a73042e4c3198d743791ad8235387cc0e608"
+  }
+}

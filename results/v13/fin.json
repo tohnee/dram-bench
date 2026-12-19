@@ -1,0 +1,48 @@
+{
+  "bounds": [
+    {
+      "certain": 17,
+      "first_certain": 27,
+      "possible": 17,
+      "tolerance_px": 0,
+      "uncertain": []
+    },
+    {
+      "certain": 17,
+      "first_certain": 27,
+      "possible": 17,
+      "tolerance_px": 1,
+      "uncertain": []
+    },
+    {
+      "certain": 17,
+      "first_certain": 27,
+      "possible": 18,
+      "tolerance_px": 2,
+      "uncertain": [
+        33
+      ]
+    },
+    {
+      "certain": 14,
+      "first_certain": 34,
+      "possible": 19,
+      "tolerance_px": 3,
+      "uncertain": [
+        27,
+        30,
+        32,
+        33,
+        38
+      ]
+    }
+  ],
+  "iterations": 50,
+  "missing_centers": [
+    6,
+    25
+  ],
+  "printed_count": 17,
+  "printed_first": 27,
+  "simulator_runs": 0
+}

@@ -1,0 +1,201 @@
+{
+  "B006": {
+    "boundary_mutations": 12,
+    "drc_and_nonnegative_slack": [
+      "PicoRV32"
+    ],
+    "full_trajectories": 0,
+    "golden_alarms": 1,
+    "minutes": 43.5,
+    "repair_passes": 6,
+    "tiers": [
+      [
+        40,
+        10,
+        3,
+        14400
+      ],
+      [
+        100,
+        25,
+        8,
+        36000
+      ],
+      [
+        null,
+        60,
+        20,
+        86400
+      ]
+    ],
+    "verify_kills": [
+      17,
+      1,
+      null
+    ]
+  },
+  "B049": {
+    "best_beats_final": 15,
+    "configurations": 41,
+    "improved": 7,
+    "means_by_round": [
+      14.0366,
+      18.1902,
+      14.8805,
+      16.7317,
+      22.9171
+    ],
+    "new_model_answers": 0,
+    "regressed": 10
+  },
+  "B060": {
+    "load_minus_semantic_pass1": [
+      0,
+      2,
+      6,
+      1,
+      0,
+      0,
+      0,
+      0,
+      3,
+      3,
+      0
+    ],
+    "official_reexecuted": 0,
+    "rows": 11,
+    "semantic_gain_at5": [
+      0,
+      2,
+      8,
+      3,
+      1,
+      0,
+      1,
+      1,
+      3,
+      2,
+      1
+    ],
+    "tasks": 22
+  },
+  "B061": {
+    "load_minus_semantic_pass1": [
+      35,
+      33,
+      45,
+      63,
+      0,
+      0,
+      0,
+      0,
+      11,
+      11,
+      2
+    ],
+    "official_reexecuted": 0,
+    "rows": 11,
+    "semantic_gain_at5": [
+      7,
+      8,
+      30,
+      20,
+      0,
+      0,
+      1,
+      0,
+      4,
+      3,
+      1
+    ],
+    "tasks": 140
+  },
+  "B109": {
+    "denominator": [
+      818,
+      182
+    ],
+    "individual_lot_records": 0,
+    "nominal_only_accuracy": 0.818,
+    "reconstructed": [
+      {
+        "nominal_misses": 0,
+        "sensor_hits": 171,
+        "tool_hits": 174
+      },
+      {
+        "nominal_misses": 0,
+        "sensor_hits": 129,
+        "tool_hits": 171
+      },
+      {
+        "nominal_misses": 8,
+        "sensor_hits": 94,
+        "tool_hits": 112
+      },
+      {
+        "nominal_misses": 0,
+        "sensor_hits": 160,
+        "tool_hits": 172
+      },
+      {
+        "nominal_misses": 0,
+        "sensor_hits": 103,
+        "tool_hits": 167
+      },
+      {
+        "nominal_misses": 8,
+        "sensor_hits": 70,
+        "tool_hits": 76
+      }
+    ]
+  },
+  "B115": {
+    "adjacent_100nm": {
+      "bo": {
+        "penalized_median": 26,
+        "success": 1
+      },
+      "cbo": {
+        "penalized_median": 11,
+        "success": 3
+      },
+      "llm": {
+        "penalized_median": 5,
+        "success": 3
+      },
+      "random": {
+        "penalized_median": 26,
+        "success": 1
+      }
+    },
+    "rows": [
+      {
+        "log_ratio": 1.75449,
+        "printed": 1.75,
+        "threshold_met": false
+      },
+      {
+        "log_ratio": 4.54799,
+        "printed": 4.55,
+        "threshold_met": false
+      },
+      {
+        "log_ratio": 5.82391,
+        "printed": 5.82,
+        "threshold_met": true
+      },
+      {
+        "log_ratio": 5.44663,
+        "printed": 5.45,
+        "threshold_met": true
+      }
+    ],
+    "tcad_simulations": 0,
+    "threshold_row": {
+      "log_ratio": 4.89597,
+      "printed": 4.9,
+      "threshold_met": true
+    }
+  }
+}

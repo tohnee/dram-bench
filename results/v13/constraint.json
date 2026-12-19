@@ -1,0 +1,83 @@
+{
+  "baseline": [
+    "create_clock -name main_ck -period 8.0000 [get_ports {kid_clk}]",
+    "set_case_analysis 1 [get_ports {plicrst_b}]",
+    "set_clock_uncertainty -setup 0.1970 main_ck",
+    "set_false_path -from [get_ports {plicrst_b}]",
+    "set_input_delay 0.5900 -clock [get_clocks {main_ck}] -min -add_delay [get_ports {din}]",
+    "set_input_delay 3.3280 -clock [get_clocks {main_ck}] -max -add_delay [get_ports {din}]",
+    "set_multicycle_path -hold -from [get_cells {_44_}] 1",
+    "set_multicycle_path -setup -from [get_cells {_44_}] 2",
+    "set_output_delay 0.9560 -clock [get_clocks {main_ck}] -min -add_delay [get_ports {dout}]",
+    "set_output_delay 2.9770 -clock [get_clocks {main_ck}] -max -add_delay [get_ports {dout}]"
+  ],
+  "official_tasks": 0,
+  "probes": {
+    "clock": {
+      "accepted": false,
+      "extra": 1,
+      "missing": 1
+    },
+    "equivalent_literal": {
+      "accepted": true,
+      "extra": 0,
+      "missing": 0
+    },
+    "omit_1": {
+      "accepted": false,
+      "extra": 0,
+      "missing": 1
+    },
+    "omit_2": {
+      "accepted": false,
+      "extra": 0,
+      "missing": 1
+    },
+    "omit_3": {
+      "accepted": false,
+      "extra": 2,
+      "missing": 2
+    },
+    "omit_4": {
+      "accepted": false,
+      "extra": 2,
+      "missing": 2
+    },
+    "omit_5": {
+      "accepted": false,
+      "extra": 2,
+      "missing": 2
+    },
+    "omit_6": {
+      "accepted": false,
+      "extra": 2,
+      "missing": 2
+    },
+    "omit_7": {
+      "accepted": false,
+      "extra": 0,
+      "missing": 1
+    },
+    "omit_8": {
+      "accepted": false,
+      "extra": 0,
+      "missing": 1
+    },
+    "omit_9": {
+      "accepted": false,
+      "extra": 0,
+      "missing": 1
+    },
+    "wrong_object": {
+      "accepted": false,
+      "extra": 2,
+      "missing": 2
+    },
+    "wrong_uncertainty": {
+      "accepted": false,
+      "extra": 1,
+      "missing": 1
+    }
+  },
+  "shared_example": true
+}

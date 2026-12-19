@@ -93,7 +93,7 @@
       "wins": 3
     }
   },
-  "extra": 38,
+  "extra": 46,
   "historical_semi": {
     "both": 155,
     "n": 167,
@@ -1946,6 +1946,613 @@
           -1
         ]
       ]
+    }
+  },
+  "v13": {
+    "by_status": {
+      "上游判分器": 1,
+      "上游子集回放": 2,
+      "上游子集改判": 3,
+      "上游工具": 2,
+      "历史工艺角复判": 1,
+      "历史指标复判": 1,
+      "原图局部复判": 2,
+      "原始布局数据": 1,
+      "原始波形子集": 1,
+      "原版 RTL 与 SDC": 1,
+      "原版 RTL 与变异": 1,
+      "原版 RTL 子集": 1,
+      "原版门级网表": 1,
+      "原题与历史复核": 2,
+      "待接入": 73,
+      "数据派生": 6,
+      "方法参照": 2,
+      "示例审查": 1
+    },
+    "calchas": {
+      "audit": {
+        "categories": {
+          "CE": 10470,
+          "UEO": 9587,
+          "UER": 334
+        },
+        "enterprise": "pending",
+        "groups": 51,
+        "physical_dies": null,
+        "records": 20391,
+        "servers": 50,
+        "sites": 8,
+        "stacks": 51,
+        "timestamp_groups": 6861,
+        "uer_times": 141,
+        "version": "HBM2"
+      },
+      "censored": 34,
+      "cold_start": 49,
+      "controls": {
+        "constant": {
+          "brier": 0.25,
+          "completion_bounds": [
+            0.25,
+            0.25
+          ],
+          "groups": 44,
+          "pooled_brier": 0.25,
+          "sites": 6
+        },
+        "laplace": {
+          "brier": 0.1500701,
+          "completion_bounds": [
+            0.1387627,
+            0.3344573
+          ],
+          "groups": 44,
+          "pooled_brier": 0.0836517,
+          "sites": 6
+        },
+        "repeat": {
+          "brier": 0.2808147,
+          "completion_bounds": [
+            0.1236328,
+            0.621637
+          ],
+          "groups": 44,
+          "pooled_brier": 0.1042945,
+          "sites": 6
+        }
+      },
+      "models": {
+        "gpt-6.2-astra": {
+          "brier": 0.1346317,
+          "completion_bounds": [
+            0.0967415,
+            0.4895619
+          ],
+          "groups": 44,
+          "pooled_brier": 0.0853544,
+          "sites": 6
+        },
+        "gpt-6.2-sol": {
+          "brier": 0.1417218,
+          "completion_bounds": [
+            0.1013581,
+            0.4614184
+          ],
+          "groups": 44,
+          "pooled_brier": 0.0807028,
+          "sites": 6
+        },
+        "gpt-6.3-astra": {
+          "brier": 0.1427912,
+          "completion_bounds": [
+            0.0982222,
+            0.4869591
+          ],
+          "groups": 44,
+          "pooled_brier": 0.0655879,
+          "sites": 6
+        }
+      },
+      "negative": 295,
+      "plan": "7920f755727bac395d3f8fac500e70721a58397701853e3430d127bbef0a1452",
+      "positive": 31,
+      "post_hoc": true,
+      "public_logs": true,
+      "rankable": false,
+      "total": 360
+    },
+    "followup": {
+      "feasible": 42,
+      "hosts": 1,
+      "models": {
+        "gpt-6.2-astra": {
+          "counts": {
+            "defer": 17,
+            "invalid": 0,
+            "recovered": 39,
+            "relapse": 4
+          },
+          "probes": 1.28333,
+          "utility": 42.5
+        },
+        "gpt-6.2-sol": {
+          "counts": {
+            "defer": 16,
+            "invalid": 0,
+            "recovered": 41,
+            "relapse": 3
+          },
+          "probes": 1.25,
+          "utility": 47.56667
+        },
+        "gpt-6.3-astra": {
+          "counts": {
+            "defer": 16,
+            "invalid": 0,
+            "recovered": 40,
+            "relapse": 4
+          },
+          "probes": 1.33333,
+          "utility": 44.05
+        }
+      },
+      "n": 60,
+      "oracle_mean": 56.583333333333336,
+      "plan": "a7a8097bd3bc1ea1a66c73021113a5a2971d023a0c2afa19f1bcff596ed91fbf",
+      "post_hoc": true,
+      "rule": {
+        "counts": {
+          "defer": 15,
+          "invalid": 0,
+          "recovered": 42,
+          "relapse": 3
+        },
+        "probes": 1.55,
+        "utility": 43.68333
+      },
+      "spread": 27
+    },
+    "gate": {
+      "carry_forward_by_requested_name": true,
+      "next_round": {
+        "gpt-6.2-astra": {
+          "checks": {
+            "design": true,
+            "refresh": true,
+            "repair": true
+          },
+          "comparison_tracks": [
+            "route",
+            "rescue"
+          ],
+          "pass_gate": true,
+          "production": false,
+          "weight": 0
+        },
+        "gpt-6.2-sol": {
+          "checks": {
+            "design": true,
+            "refresh": true,
+            "repair": true
+          },
+          "comparison_tracks": [
+            "route",
+            "rescue"
+          ],
+          "pass_gate": true,
+          "production": false,
+          "weight": 0
+        },
+        "gpt-6.3-astra": {
+          "checks": {
+            "design": true,
+            "refresh": true,
+            "repair": true
+          },
+          "comparison_tracks": [
+            "route",
+            "rescue"
+          ],
+          "pass_gate": true,
+          "production": false,
+          "weight": 0
+        }
+      },
+      "rankable": false,
+      "trial_unchanged": true
+    },
+    "mixed": {
+      "bad_maps": 105,
+      "classes_test": 29,
+      "classes_train": 9,
+      "conflicting_maps": 0,
+      "duplicate_or_dihedral_extras": 1020,
+      "invalid_pixels": 214,
+      "n": 38015,
+      "test": 29000,
+      "test_order": "6f5892f88c883f354517ea24748cf12164682b5c8c67e455725d2e6085852aba",
+      "train": 7890,
+      "types": 38
+    },
+    "pending_p1": 6,
+    "primary": {
+      "absent": [
+        "Anthropic",
+        "Google",
+        "DeepSeek",
+        "GLM",
+        "Kimi"
+      ],
+      "enterprise": "pending",
+      "gates": {
+        "gpt-6.2-astra": {
+          "checks": {
+            "refresh": true,
+            "repair": true
+          },
+          "passed": true,
+          "weight": 0
+        },
+        "gpt-6.2-sol": {
+          "checks": {
+            "refresh": true,
+            "repair": true
+          },
+          "passed": true,
+          "weight": 0
+        },
+        "gpt-6.3-astra": {
+          "checks": {
+            "refresh": true,
+            "repair": true
+          },
+          "passed": true,
+          "weight": 0
+        }
+      },
+      "independent_hosts": 1,
+      "pairs": [
+        {
+          "holm": 1,
+          "left": "gpt-6.3-astra",
+          "p": 1.0,
+          "right": "gpt-6.2-astra",
+          "tracks": {
+            "design": {
+              "delta": 0.0,
+              "loss": 0,
+              "tie": 36,
+              "win": 0
+            },
+            "rescue": {
+              "delta": -0.5,
+              "loss": 4,
+              "tie": 27,
+              "win": 1
+            },
+            "route": {
+              "delta": 0.0,
+              "loss": 0,
+              "tie": 48,
+              "win": 0
+            }
+          }
+        },
+        {
+          "holm": 1,
+          "left": "gpt-6.3-astra",
+          "p": 0.5,
+          "right": "gpt-6.2-sol",
+          "tracks": {
+            "design": {
+              "delta": 0.0,
+              "loss": 0,
+              "tie": 36,
+              "win": 0
+            },
+            "rescue": {
+              "delta": 4.53125,
+              "loss": 5,
+              "tie": 24,
+              "win": 3
+            },
+            "route": {
+              "delta": 0.020833,
+              "loss": 0,
+              "tie": 47,
+              "win": 1
+            }
+          }
+        },
+        {
+          "holm": 1,
+          "left": "gpt-6.2-astra",
+          "p": 0.5,
+          "right": "gpt-6.2-sol",
+          "tracks": {
+            "design": {
+              "delta": 0.0,
+              "loss": 0,
+              "tie": 36,
+              "win": 0
+            },
+            "rescue": {
+              "delta": 5.03125,
+              "loss": 4,
+              "tie": 23,
+              "win": 5
+            },
+            "route": {
+              "delta": 0.020833,
+              "loss": 0,
+              "tie": 47,
+              "win": 1
+            }
+          }
+        }
+      ],
+      "rankable": false,
+      "requests": 9,
+      "tracks": {
+        "design": {
+          "baseline": {
+            "cost": 1.416667,
+            "defer_probability": 0.857529,
+            "mean": 6.381199,
+            "outcomes": {
+              "valid": 36
+            },
+            "tests": 0.5
+          },
+          "complete": true,
+          "models": {
+            "gpt-6.2-astra": {
+              "bound_hits": 36,
+              "cost": 5.156104,
+              "defer_probability": 0.448232,
+              "mean": 31.600291,
+              "outcomes": {
+                "valid": 36
+              },
+              "tests": 2.349777
+            },
+            "gpt-6.2-sol": {
+              "bound_hits": 36,
+              "cost": 5.156104,
+              "defer_probability": 0.448232,
+              "mean": 31.600291,
+              "outcomes": {
+                "valid": 36
+              },
+              "tests": 2.349777
+            },
+            "gpt-6.3-astra": {
+              "bound_hits": 36,
+              "cost": 5.156104,
+              "defer_probability": 0.448232,
+              "mean": 31.600291,
+              "outcomes": {
+                "valid": 36
+              },
+              "tests": 2.349777
+            }
+          },
+          "n": 36,
+          "reference_mean": 31.600291,
+          "spread_cases": 0
+        },
+        "rescue": {
+          "baseline": {
+            "cost": 4,
+            "mean": 70.15625,
+            "outcomes": {
+              "recovered": 32
+            },
+            "tests": 1
+          },
+          "complete": true,
+          "models": {
+            "gpt-6.2-astra": {
+              "bound_hits": 18,
+              "cost": 5.375,
+              "mean": 81.21875,
+              "outcomes": {
+                "recovered": 32
+              },
+              "tests": 1.34375
+            },
+            "gpt-6.2-sol": {
+              "bound_hits": 14,
+              "cost": 5.875,
+              "mean": 76.1875,
+              "outcomes": {
+                "recovered": 31,
+                "relapse": 1
+              },
+              "tests": 1.46875
+            },
+            "gpt-6.3-astra": {
+              "bound_hits": 16,
+              "cost": 5.75,
+              "mean": 80.71875,
+              "outcomes": {
+                "recovered": 32
+              },
+              "tests": 1.4375
+            }
+          },
+          "n": 32,
+          "reference_mean": 83.90625,
+          "spread_cases": 10
+        },
+        "route": {
+          "baseline": {
+            "cost": 4.479167,
+            "mean": 53.541667,
+            "outcomes": {
+              "ambiguous": 11,
+              "defer": 13,
+              "incomplete": 8,
+              "quarantine": 7,
+              "release": 9
+            },
+            "tests": 2.416667
+          },
+          "complete": true,
+          "models": {
+            "gpt-6.2-astra": {
+              "cost": 4.75,
+              "mean": 51.1875,
+              "outcomes": {
+                "ambiguous": 11,
+                "defer": 14,
+                "incomplete": 10,
+                "quarantine": 7,
+                "release": 6
+              },
+              "tests": 2.291667
+            },
+            "gpt-6.2-sol": {
+              "cost": 4.770833,
+              "mean": 51.166667,
+              "outcomes": {
+                "ambiguous": 11,
+                "defer": 14,
+                "incomplete": 10,
+                "quarantine": 7,
+                "release": 6
+              },
+              "tests": 2.3125
+            },
+            "gpt-6.3-astra": {
+              "cost": 4.75,
+              "mean": 51.1875,
+              "outcomes": {
+                "ambiguous": 11,
+                "defer": 14,
+                "incomplete": 10,
+                "quarantine": 7,
+                "release": 6
+              },
+              "tests": 2.291667
+            }
+          },
+          "n": 48,
+          "reference_mean": 55.475896,
+          "spread_cases": 1
+        }
+      }
+    },
+    "timing": {
+      "detected": 125,
+      "families": {
+        "DDR5": {
+          "adjusted_match": 48,
+          "base_match": 40,
+          "blocked": 0,
+          "changed_probes": 8,
+          "early": 8,
+          "histories": 48
+        },
+        "HBM3": {
+          "adjusted_match": 18,
+          "base_match": 18,
+          "blocked": 0,
+          "changed_probes": 0,
+          "early": 0,
+          "histories": 18
+        },
+        "HBM4": {
+          "adjusted_match": 27,
+          "base_match": 27,
+          "blocked": 0,
+          "changed_probes": 0,
+          "early": 0,
+          "histories": 27
+        }
+      },
+      "masked": [
+        [
+          "DDR5_16Gb_x16/DDR5_4800B",
+          "nCCDS",
+          8,
+          0
+        ],
+        [
+          "DDR5_16Gb_x16/DDR5_4800B",
+          "nCCDS_WR",
+          8,
+          0
+        ],
+        [
+          "DDR5_16Gb_x16/DDR5_5600B",
+          "nCCDS",
+          8,
+          0
+        ],
+        [
+          "DDR5_16Gb_x16/DDR5_5600B",
+          "nCCDS_WR",
+          8,
+          0
+        ],
+        [
+          "DDR5_16Gb_x8/DDR5_4800B",
+          "nCCDS",
+          8,
+          0
+        ],
+        [
+          "DDR5_16Gb_x8/DDR5_4800B",
+          "nCCDS_WR",
+          8,
+          0
+        ],
+        [
+          "DDR5_16Gb_x8/DDR5_5600B",
+          "nCCDS",
+          8,
+          0
+        ],
+        [
+          "DDR5_16Gb_x8/DDR5_5600B",
+          "nCCDS_WR",
+          8,
+          0
+        ],
+        [
+          "HBM3_16Gb_4hi/HBM3_6400Mbps",
+          "nCCDS",
+          2,
+          0
+        ],
+        [
+          "HBM3_16Gb_8hi/HBM3_6400Mbps",
+          "nCCDS",
+          2,
+          0
+        ],
+        [
+          "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+          "nCCDS",
+          2,
+          0
+        ],
+        [
+          "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+          "nCCDS",
+          2,
+          0
+        ],
+        [
+          "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+          "nCCDS",
+          2,
+          0
+        ]
+      ],
+      "probes": 279,
+      "unique_mutations": 138
     }
   },
   "v7_updates": [

@@ -1,8 +1,32 @@
 # DRAM Bench
 
-## 当前版本 v0.12.0　·　2026-12-19
+## 当前版本 v0.13.0　·　2026-12-19
 
-[52 页操作手册](docs/DRAM-Bench-Handbook-v0.12.zh.pdf) · [技术评审与复现](docs/review-v12.zh.md) · [11 项 P1 逐条复审](data/v12/upstream.csv) · [167 条来源](docs/handbook-sources.csv) · [代码](tools/v12) · [结果](results/v12)
+[60 页操作手册](docs/DRAM-Bench-Handbook-v0.13.zh.pdf) · [评审和复现步骤](docs/review-v13.zh.md) · [八项 P1 台账](data/v13/review.csv) · [175 条来源](docs/handbook-sources.csv) · [离线检索](web/handbook.html) · [代码](tools/v13) · [可复算证据](results/v13)
+
+**本版能观察补测选择、复发和证据不足时的处置差异。现有样本还不足以稳定排名。** 同一厂商三款配置共完成 12 次订阅首答。主试验三项各一次，另加一项 HBM2 公开现场日志预测。按请求前的普通订阅和额度检查执行，额外支出预算为 0。其他五家入口未确认满足费用条件，保留空位。
+
+| 请求配置 | 主机恢复 32 组 ↑ | 复合处置 48 组 ↑ | 实验树 36 组 ↑ | 追加恢复 60 组 ↑ | HBM2 站点等权 Brier ↓ |
+|---|---:|---:|---:|---:|---:|
+| GPT-6.3 Astra | 80.72 | 51.19 | 31.60 | 44.05 | 0.1428 |
+| GPT-6.2 Astra | 81.22 | 51.19 | 31.60 | 42.50 | 0.1346 |
+| GPT-6.2 Sol | 76.19 | 51.17 | 31.60 | 47.57 | 0.1417 |
+| 各任务简单对照 | 70.16 | 53.54 | 6.38 | 43.68 | 0.1501 |
+
+前四列为各任务净收益，末列为概率误差。每列独立解读，后两列属补充分析。追加主机实测复用已交策略。主试验按三项任务配对，三对 Holm 校正 p 均为 1。
+
+- **满分准入**　[两布局修复、刷新调度](results/v13/gates.json)本轮起零权重。实验树三款均 36/36 达到最优，下轮起只作准入。原始成绩保留。
+- **主动补测与失效闭环**　[主试验](results/v13/summary.json)含一台主机的 32 组隐藏测量和 84 组自建诊断与设计。另封存 29 组未评输入。[追加复验](results/v13/followup.json)中 27/60 有分差，收益顺序改变。公开 180 条动作以便重判。现场自然失效、模拟诊断和成本假设分开报告。
+- **现场日志**　[Calchas HBM2](results/v13/field.json)的 20,391 条公开记录产生 360 个预测窗口，其中 34 个随访不足。换成逐窗口平均后模型顺序反转。[缺失结局分析](results/v13/strata.json)中三对差值范围均跨零。
+- **时序与器件**　[93 条命令历史](results/v13/timing.json)发现 8 条 DDR5 同组 RMW 提前放行，逐情形设参后边界一致。独立参数变异检出 125/138。仍缺 DDR5、HBM3、HBM4 逐裸片自然失效结案、未曝光企业工单与 JEDEC 完整条款分母。企业验收待核。
+- **P1**　B115、B116 从原论文图形逐点复判，六项仍缺上游原题。本轮八项完整官方复跑为 0。全目录仍有 73 项待接入。实跑的 OpenSTA 重建与 MixedWM38 底图另列。
+
+Python 3.12 可直接执行 `make verify13 test13 handbook-check PYTHON=python3` 离线校验。原件复跑、候选测试和受控导入见[评审指南](docs/review-v13.zh.md)。原始私有材料、密钥和未发题不随 Git 发布。
+
+
+## 上一版 v0.12.0　·　2026-12-19
+
+[52 页操作手册](docs/DRAM-Bench-Handbook-v0.12.zh.pdf) · [技术评审与复现](docs/review-v12.zh.md) · [11 项 P1 逐条复审](data/v12/upstream.csv) · [当时的 167 条来源](https://github.com/tohnee/dram-bench/blob/99a5f914ea405e04f842e654e85fcd53ad9a603d/docs/handbook-sources.csv) · [代码](tools/v12) · [结果](results/v12)
 
 **三款同厂商模型的 12 次订阅首答均完成，尚不足以判断谁在 DRAM 研发上领先。** 144 个隐藏合成输入逐例同分，公开实测中最高平均捕获比只比简单规则高 0.10 个百分点。四个任务的三对配对检验经 Holm 校正后均为 1。未取得可确认不额外计费的其他五家入口，席位留空。
 
@@ -21,7 +45,7 @@
 用 Python 3.12 执行 `make verify12 test12 handbook-check PYTHON=python3` 离线核查。原生复跑、候选接口和私有导入见[第 52 章](docs/handbook.zh.md#s52)与[复现步骤](docs/review-v12.zh.md)。密封题面、密钥、完整会话及上游原件不随 Git 发布。
 
 
-## 上一版 v0.11.0　·　2026-12-19
+## 历史版本 v0.11.0　·　2026-12-19
 
 [44 页手册](docs/DRAM-Bench-Handbook-v0.11.zh.pdf) · [技术评审与复跑步骤](docs/review-v11.zh.md) · [18 项 P1 逐条复审](data/v11/review.csv) · [当时的 159 条来源](https://github.com/tohnee/dram-bench/blob/66add9f23dd3e2fcec388e22de5882988e7a9dcc/docs/handbook-sources.csv) · [判分代码](tools/v11) · [结果与校验清单](results/v11)
 
@@ -67,16 +91,16 @@
 
 ## 先读评测手册
 
-[**评测操作与判读手册**](docs/handbook.zh.md) · [52 页打印版](docs/DRAM-Bench-Handbook-v0.12.zh.pdf) · [离线检索页](web/handbook.html) · [来源 CSV](docs/handbook-sources.csv) · [复算 JSON](docs/handbook-evidence.json)
+[**评测操作与判读手册**](docs/handbook.zh.md) · [60 页打印版](docs/DRAM-Bench-Handbook-v0.13.zh.pdf) · [离线检索页](web/handbook.html) · [来源 CSV](docs/handbook-sources.csv) · [复算 JSON](docs/handbook-evidence.json)
 
-- [来源与构成](docs/handbook.zh.md#s03)按主要用途区分 129 个报告条目，另附 38 条历史、自建与受控流程索引。来源条目数、题量与独立工单数分别统计。
+- [来源与构成](docs/handbook.zh.md#s03)按主要用途区分 129 个报告条目，另附 46 条历史、自建与受控流程索引。来源条目数、题量与独立工单数分别统计。
 - [实操与打分](docs/handbook.zh.md#s05)从一条公开 DDR5 命令历史开始，逐步计算整题通过、误放、误拒和缺答。六个例子均可离线复跑。
 - [盲测和统计](docs/handbook.zh.md#s15)说明首交、缺测、簇配对、Holm 校正和风险上界。[评审模板](docs/handbook.zh.md#s22)可复用于下一轮选型。
 
 使用 Python 3.12 从根目录运行。以下流程无需模型、联网或第三方包。每次练习指定新目录。克隆后直接用浏览器打开 `web/handbook.html`，可搜索章节与来源。
 
 ```bash
-make verify7 verify8 verify9 verify10 verify11 handbook-check PYTHON=python3
+make verify7 verify8 verify9 verify10 verify11 verify12 verify13 handbook-check PYTHON=python3
 PYTHONPATH=tools python3 -m v9.checks demo
 python3 tools/handbook.py demo runs/lesson-01
 python3 tools/bench7.py grade ddr runs/lesson-01/ddr_allow.json

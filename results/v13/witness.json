@@ -1,0 +1,250 @@
+{
+  "models": {
+    "gpt-6.2-astra": {
+      "conditional_by_target": {
+        "13": {
+          "counts": {
+            "defer": 2,
+            "invalid": 0,
+            "recovered": 6,
+            "relapse": 4
+          },
+          "probes": 1.58333,
+          "utility": 0.58333
+        },
+        "17": {
+          "counts": {
+            "defer": 0,
+            "invalid": 0,
+            "recovered": 12,
+            "relapse": 0
+          },
+          "probes": 1.58333,
+          "utility": 79.16667
+        },
+        "21": {
+          "counts": {
+            "defer": 0,
+            "invalid": 0,
+            "recovered": 12,
+            "relapse": 0
+          },
+          "probes": 1,
+          "utility": 79.16667
+        },
+        "5": {
+          "counts": {
+            "defer": 10,
+            "invalid": 0,
+            "recovered": 2,
+            "relapse": 0
+          },
+          "probes": 0.91667,
+          "utility": 10.66667
+        },
+        "9": {
+          "counts": {
+            "defer": 5,
+            "invalid": 0,
+            "recovered": 7,
+            "relapse": 0
+          },
+          "probes": 1.33333,
+          "utility": 42.91667
+        }
+      },
+      "feasible_deferred": 2,
+      "fixed_action_repricing": {
+        "100": 42.5,
+        "200": 35.83333,
+        "50": 45.83333
+      },
+      "infeasible_deferred": 15
+    },
+    "gpt-6.2-sol": {
+      "conditional_by_target": {
+        "13": {
+          "counts": {
+            "defer": 2,
+            "invalid": 0,
+            "recovered": 7,
+            "relapse": 3
+          },
+          "probes": 1.33333,
+          "utility": 17.66667
+        },
+        "17": {
+          "counts": {
+            "defer": 0,
+            "invalid": 0,
+            "recovered": 12,
+            "relapse": 0
+          },
+          "probes": 1.25,
+          "utility": 80.5
+        },
+        "21": {
+          "counts": {
+            "defer": 0,
+            "invalid": 0,
+            "recovered": 12,
+            "relapse": 0
+          },
+          "probes": 1.41667,
+          "utility": 79
+        },
+        "5": {
+          "counts": {
+            "defer": 9,
+            "invalid": 0,
+            "recovered": 3,
+            "relapse": 0
+          },
+          "probes": 1.08333,
+          "utility": 17.08333
+        },
+        "9": {
+          "counts": {
+            "defer": 5,
+            "invalid": 0,
+            "recovered": 7,
+            "relapse": 0
+          },
+          "probes": 1.16667,
+          "utility": 43.58333
+        }
+      },
+      "feasible_deferred": 1,
+      "fixed_action_repricing": {
+        "100": 47.56667,
+        "200": 42.56667,
+        "50": 50.06667
+      },
+      "infeasible_deferred": 15
+    },
+    "gpt-6.3-astra": {
+      "conditional_by_target": {
+        "13": {
+          "counts": {
+            "defer": 2,
+            "invalid": 0,
+            "recovered": 6,
+            "relapse": 4
+          },
+          "probes": 1.41667,
+          "utility": 1.25
+        },
+        "17": {
+          "counts": {
+            "defer": 0,
+            "invalid": 0,
+            "recovered": 12,
+            "relapse": 0
+          },
+          "probes": 1.75,
+          "utility": 78.5
+        },
+        "21": {
+          "counts": {
+            "defer": 0,
+            "invalid": 0,
+            "recovered": 12,
+            "relapse": 0
+          },
+          "probes": 1.33333,
+          "utility": 79.5
+        },
+        "5": {
+          "counts": {
+            "defer": 9,
+            "invalid": 0,
+            "recovered": 3,
+            "relapse": 0
+          },
+          "probes": 0.91667,
+          "utility": 17.75
+        },
+        "9": {
+          "counts": {
+            "defer": 5,
+            "invalid": 0,
+            "recovered": 7,
+            "relapse": 0
+          },
+          "probes": 1.25,
+          "utility": 43.25
+        }
+      },
+      "feasible_deferred": 1,
+      "fixed_action_repricing": {
+        "100": 44.05,
+        "200": 37.38333,
+        "50": 47.38333
+      },
+      "infeasible_deferred": 15
+    },
+    "rule": {
+      "conditional_by_target": {
+        "13": {
+          "counts": {
+            "defer": 1,
+            "invalid": 0,
+            "recovered": 8,
+            "relapse": 3
+          },
+          "probes": 1.33333,
+          "utility": 19.16667
+        },
+        "17": {
+          "counts": {
+            "defer": 0,
+            "invalid": 0,
+            "recovered": 12,
+            "relapse": 0
+          },
+          "probes": 1,
+          "utility": 76.16667
+        },
+        "21": {
+          "counts": {
+            "defer": 0,
+            "invalid": 0,
+            "recovered": 12,
+            "relapse": 0
+          },
+          "probes": 1,
+          "utility": 71.25
+        },
+        "5": {
+          "counts": {
+            "defer": 9,
+            "invalid": 0,
+            "recovered": 3,
+            "relapse": 0
+          },
+          "probes": 2.58333,
+          "utility": 11.08333
+        },
+        "9": {
+          "counts": {
+            "defer": 5,
+            "invalid": 0,
+            "recovered": 7,
+            "relapse": 0
+          },
+          "probes": 1.83333,
+          "utility": 40.75
+        }
+      },
+      "feasible_deferred": 0,
+      "fixed_action_repricing": {
+        "100": 43.68333,
+        "200": 38.68333,
+        "50": 46.18333
+      },
+      "infeasible_deferred": 15
+    }
+  },
+  "post_hoc": true,
+  "rankable": false
+}

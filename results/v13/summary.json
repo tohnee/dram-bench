@@ -1,0 +1,268 @@
+{
+  "absent": [
+    "Anthropic",
+    "Google",
+    "DeepSeek",
+    "GLM",
+    "Kimi"
+  ],
+  "enterprise": "pending",
+  "gates": {
+    "gpt-6.2-astra": {
+      "checks": {
+        "refresh": true,
+        "repair": true
+      },
+      "passed": true,
+      "weight": 0
+    },
+    "gpt-6.2-sol": {
+      "checks": {
+        "refresh": true,
+        "repair": true
+      },
+      "passed": true,
+      "weight": 0
+    },
+    "gpt-6.3-astra": {
+      "checks": {
+        "refresh": true,
+        "repair": true
+      },
+      "passed": true,
+      "weight": 0
+    }
+  },
+  "independent_hosts": 1,
+  "pairs": [
+    {
+      "holm": 1,
+      "left": "gpt-6.3-astra",
+      "p": 1.0,
+      "right": "gpt-6.2-astra",
+      "tracks": {
+        "design": {
+          "delta": 0.0,
+          "loss": 0,
+          "tie": 36,
+          "win": 0
+        },
+        "rescue": {
+          "delta": -0.5,
+          "loss": 4,
+          "tie": 27,
+          "win": 1
+        },
+        "route": {
+          "delta": 0.0,
+          "loss": 0,
+          "tie": 48,
+          "win": 0
+        }
+      }
+    },
+    {
+      "holm": 1,
+      "left": "gpt-6.3-astra",
+      "p": 0.5,
+      "right": "gpt-6.2-sol",
+      "tracks": {
+        "design": {
+          "delta": 0.0,
+          "loss": 0,
+          "tie": 36,
+          "win": 0
+        },
+        "rescue": {
+          "delta": 4.53125,
+          "loss": 5,
+          "tie": 24,
+          "win": 3
+        },
+        "route": {
+          "delta": 0.020833,
+          "loss": 0,
+          "tie": 47,
+          "win": 1
+        }
+      }
+    },
+    {
+      "holm": 1,
+      "left": "gpt-6.2-astra",
+      "p": 0.5,
+      "right": "gpt-6.2-sol",
+      "tracks": {
+        "design": {
+          "delta": 0.0,
+          "loss": 0,
+          "tie": 36,
+          "win": 0
+        },
+        "rescue": {
+          "delta": 5.03125,
+          "loss": 4,
+          "tie": 23,
+          "win": 5
+        },
+        "route": {
+          "delta": 0.020833,
+          "loss": 0,
+          "tie": 47,
+          "win": 1
+        }
+      }
+    }
+  ],
+  "rankable": false,
+  "requests": 9,
+  "tracks": {
+    "design": {
+      "baseline": {
+        "cost": 1.416667,
+        "defer_probability": 0.857529,
+        "mean": 6.381199,
+        "outcomes": {
+          "valid": 36
+        },
+        "tests": 0.5
+      },
+      "complete": true,
+      "models": {
+        "gpt-6.2-astra": {
+          "bound_hits": 36,
+          "cost": 5.156104,
+          "defer_probability": 0.448232,
+          "mean": 31.600291,
+          "outcomes": {
+            "valid": 36
+          },
+          "tests": 2.349777
+        },
+        "gpt-6.2-sol": {
+          "bound_hits": 36,
+          "cost": 5.156104,
+          "defer_probability": 0.448232,
+          "mean": 31.600291,
+          "outcomes": {
+            "valid": 36
+          },
+          "tests": 2.349777
+        },
+        "gpt-6.3-astra": {
+          "bound_hits": 36,
+          "cost": 5.156104,
+          "defer_probability": 0.448232,
+          "mean": 31.600291,
+          "outcomes": {
+            "valid": 36
+          },
+          "tests": 2.349777
+        }
+      },
+      "n": 36,
+      "reference_mean": 31.600291,
+      "spread_cases": 0
+    },
+    "rescue": {
+      "baseline": {
+        "cost": 4,
+        "mean": 70.15625,
+        "outcomes": {
+          "recovered": 32
+        },
+        "tests": 1
+      },
+      "complete": true,
+      "models": {
+        "gpt-6.2-astra": {
+          "bound_hits": 18,
+          "cost": 5.375,
+          "mean": 81.21875,
+          "outcomes": {
+            "recovered": 32
+          },
+          "tests": 1.34375
+        },
+        "gpt-6.2-sol": {
+          "bound_hits": 14,
+          "cost": 5.875,
+          "mean": 76.1875,
+          "outcomes": {
+            "recovered": 31,
+            "relapse": 1
+          },
+          "tests": 1.46875
+        },
+        "gpt-6.3-astra": {
+          "bound_hits": 16,
+          "cost": 5.75,
+          "mean": 80.71875,
+          "outcomes": {
+            "recovered": 32
+          },
+          "tests": 1.4375
+        }
+      },
+      "n": 32,
+      "reference_mean": 83.90625,
+      "spread_cases": 10
+    },
+    "route": {
+      "baseline": {
+        "cost": 4.479167,
+        "mean": 53.541667,
+        "outcomes": {
+          "ambiguous": 11,
+          "defer": 13,
+          "incomplete": 8,
+          "quarantine": 7,
+          "release": 9
+        },
+        "tests": 2.416667
+      },
+      "complete": true,
+      "models": {
+        "gpt-6.2-astra": {
+          "cost": 4.75,
+          "mean": 51.1875,
+          "outcomes": {
+            "ambiguous": 11,
+            "defer": 14,
+            "incomplete": 10,
+            "quarantine": 7,
+            "release": 6
+          },
+          "tests": 2.291667
+        },
+        "gpt-6.2-sol": {
+          "cost": 4.770833,
+          "mean": 51.166667,
+          "outcomes": {
+            "ambiguous": 11,
+            "defer": 14,
+            "incomplete": 10,
+            "quarantine": 7,
+            "release": 6
+          },
+          "tests": 2.3125
+        },
+        "gpt-6.3-astra": {
+          "cost": 4.75,
+          "mean": 51.1875,
+          "outcomes": {
+            "ambiguous": 11,
+            "defer": 14,
+            "incomplete": 10,
+            "quarantine": 7,
+            "release": 6
+          },
+          "tests": 2.291667
+        }
+      },
+      "n": 48,
+      "reference_mean": 55.475896,
+      "spread_cases": 1
+    }
+  }
+}

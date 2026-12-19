@@ -1,0 +1,1806 @@
+{
+  "device_measurement": false,
+  "jedec_coverage": null,
+  "references": {
+    "archive": "13085ead38025b0045572d9dca05ea4168f1edfb175d2438f294691f82fc33b1",
+    "ddr5": {
+      "page_anchor_counts": {
+        "23": 2,
+        "396": 3,
+        "398": 3,
+        "426": 2,
+        "427": 10,
+        "428": 11
+      },
+      "sha256": "e0d4974c15bfdc4f3b6be3e7fdbe6f1309576d2d954e205e7e550030dca14bcb",
+      "source": "v11/X08"
+    }
+  },
+  "rows": [
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDL",
+      "gap": 12,
+      "mode": "read",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 12,
+      "profile": "DDR5_16Gb_x8/DDR5_4800B",
+      "scope": "same",
+      "setting": 12,
+      "source": "RD",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nWTRL",
+      "gap": 70,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 24,
+      "profile": "DDR5_16Gb_x8/DDR5_4800B",
+      "scope": "same",
+      "setting": 24,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDL_WR",
+      "gap": 24,
+      "mode": "JW",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 24,
+      "profile": "DDR5_16Gb_x8/DDR5_4800B",
+      "scope": "same",
+      "setting": 24,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "111",
+      "family": "DDR5",
+      "field": "nCCDL_WR",
+      "gap": 48,
+      "mode": "RMW",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 24,
+      "profile": "DDR5_16Gb_x8/DDR5_4800B",
+      "scope": "same",
+      "setting": 48,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDM",
+      "gap": 12,
+      "mode": "read",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 12,
+      "profile": "DDR5_16Gb_x8/DDR5_4800B",
+      "scope": "sibling",
+      "setting": 12,
+      "source": "RD",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nWTRM",
+      "gap": 70,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 24,
+      "profile": "DDR5_16Gb_x8/DDR5_4800B",
+      "scope": "sibling",
+      "setting": 24,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDM_WR",
+      "gap": 24,
+      "mode": "JW",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 24,
+      "profile": "DDR5_16Gb_x8/DDR5_4800B",
+      "scope": "sibling",
+      "setting": 24,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "111",
+      "family": "DDR5",
+      "field": "nCCDM_WR",
+      "gap": 48,
+      "mode": "RMW",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 24,
+      "profile": "DDR5_16Gb_x8/DDR5_4800B",
+      "scope": "sibling",
+      "setting": 48,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDS",
+      "gap": 8,
+      "mode": "read",
+      "mutant": [
+        "011",
+        "001"
+      ],
+      "preset": 8,
+      "profile": "DDR5_16Gb_x8/DDR5_4800B",
+      "scope": "other_group",
+      "setting": 8,
+      "source": "RD",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nWTRS",
+      "gap": 52,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 6,
+      "profile": "DDR5_16Gb_x8/DDR5_4800B",
+      "scope": "other_group",
+      "setting": 6,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDS_WR",
+      "gap": 8,
+      "mode": "JW",
+      "mutant": [
+        "011",
+        "001"
+      ],
+      "preset": 8,
+      "profile": "DDR5_16Gb_x8/DDR5_4800B",
+      "scope": "other_group",
+      "setting": 8,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDS_WR",
+      "gap": 8,
+      "mode": "RMW",
+      "mutant": [
+        "011",
+        "001"
+      ],
+      "preset": 8,
+      "profile": "DDR5_16Gb_x8/DDR5_4800B",
+      "scope": "other_group",
+      "setting": 8,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDL",
+      "gap": 14,
+      "mode": "read",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 14,
+      "profile": "DDR5_16Gb_x8/DDR5_5600B",
+      "scope": "same",
+      "setting": 14,
+      "source": "RD",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nWTRL",
+      "gap": 80,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 28,
+      "profile": "DDR5_16Gb_x8/DDR5_5600B",
+      "scope": "same",
+      "setting": 28,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDL_WR",
+      "gap": 28,
+      "mode": "JW",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 28,
+      "profile": "DDR5_16Gb_x8/DDR5_5600B",
+      "scope": "same",
+      "setting": 28,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "111",
+      "family": "DDR5",
+      "field": "nCCDL_WR",
+      "gap": 56,
+      "mode": "RMW",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 28,
+      "profile": "DDR5_16Gb_x8/DDR5_5600B",
+      "scope": "same",
+      "setting": 56,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDM",
+      "gap": 14,
+      "mode": "read",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 14,
+      "profile": "DDR5_16Gb_x8/DDR5_5600B",
+      "scope": "sibling",
+      "setting": 14,
+      "source": "RD",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nWTRM",
+      "gap": 80,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 28,
+      "profile": "DDR5_16Gb_x8/DDR5_5600B",
+      "scope": "sibling",
+      "setting": 28,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDM_WR",
+      "gap": 28,
+      "mode": "JW",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 28,
+      "profile": "DDR5_16Gb_x8/DDR5_5600B",
+      "scope": "sibling",
+      "setting": 28,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "111",
+      "family": "DDR5",
+      "field": "nCCDM_WR",
+      "gap": 56,
+      "mode": "RMW",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 28,
+      "profile": "DDR5_16Gb_x8/DDR5_5600B",
+      "scope": "sibling",
+      "setting": 56,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDS",
+      "gap": 8,
+      "mode": "read",
+      "mutant": [
+        "011",
+        "001"
+      ],
+      "preset": 8,
+      "profile": "DDR5_16Gb_x8/DDR5_5600B",
+      "scope": "other_group",
+      "setting": 8,
+      "source": "RD",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nWTRS",
+      "gap": 59,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 7,
+      "profile": "DDR5_16Gb_x8/DDR5_5600B",
+      "scope": "other_group",
+      "setting": 7,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDS_WR",
+      "gap": 8,
+      "mode": "JW",
+      "mutant": [
+        "011",
+        "001"
+      ],
+      "preset": 8,
+      "profile": "DDR5_16Gb_x8/DDR5_5600B",
+      "scope": "other_group",
+      "setting": 8,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDS_WR",
+      "gap": 8,
+      "mode": "RMW",
+      "mutant": [
+        "011",
+        "001"
+      ],
+      "preset": 8,
+      "profile": "DDR5_16Gb_x8/DDR5_5600B",
+      "scope": "other_group",
+      "setting": 8,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDL",
+      "gap": 12,
+      "mode": "read",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 12,
+      "profile": "DDR5_16Gb_x16/DDR5_4800B",
+      "scope": "same",
+      "setting": 12,
+      "source": "RD",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nWTRL",
+      "gap": 70,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 24,
+      "profile": "DDR5_16Gb_x16/DDR5_4800B",
+      "scope": "same",
+      "setting": 24,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDL_WR",
+      "gap": 24,
+      "mode": "JW",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 24,
+      "profile": "DDR5_16Gb_x16/DDR5_4800B",
+      "scope": "same",
+      "setting": 24,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "111",
+      "family": "DDR5",
+      "field": "nCCDL_WR",
+      "gap": 48,
+      "mode": "RMW",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 24,
+      "profile": "DDR5_16Gb_x16/DDR5_4800B",
+      "scope": "same",
+      "setting": 48,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDM",
+      "gap": 12,
+      "mode": "read",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 12,
+      "profile": "DDR5_16Gb_x16/DDR5_4800B",
+      "scope": "sibling",
+      "setting": 12,
+      "source": "RD",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nWTRM",
+      "gap": 70,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 24,
+      "profile": "DDR5_16Gb_x16/DDR5_4800B",
+      "scope": "sibling",
+      "setting": 24,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDM_WR",
+      "gap": 24,
+      "mode": "JW",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 24,
+      "profile": "DDR5_16Gb_x16/DDR5_4800B",
+      "scope": "sibling",
+      "setting": 24,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "111",
+      "family": "DDR5",
+      "field": "nCCDM_WR",
+      "gap": 48,
+      "mode": "RMW",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 24,
+      "profile": "DDR5_16Gb_x16/DDR5_4800B",
+      "scope": "sibling",
+      "setting": 48,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDS",
+      "gap": 8,
+      "mode": "read",
+      "mutant": [
+        "011",
+        "001"
+      ],
+      "preset": 8,
+      "profile": "DDR5_16Gb_x16/DDR5_4800B",
+      "scope": "other_group",
+      "setting": 8,
+      "source": "RD",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nWTRS",
+      "gap": 52,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 6,
+      "profile": "DDR5_16Gb_x16/DDR5_4800B",
+      "scope": "other_group",
+      "setting": 6,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDS_WR",
+      "gap": 8,
+      "mode": "JW",
+      "mutant": [
+        "011",
+        "001"
+      ],
+      "preset": 8,
+      "profile": "DDR5_16Gb_x16/DDR5_4800B",
+      "scope": "other_group",
+      "setting": 8,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDS_WR",
+      "gap": 8,
+      "mode": "RMW",
+      "mutant": [
+        "011",
+        "001"
+      ],
+      "preset": 8,
+      "profile": "DDR5_16Gb_x16/DDR5_4800B",
+      "scope": "other_group",
+      "setting": 8,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDL",
+      "gap": 14,
+      "mode": "read",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 14,
+      "profile": "DDR5_16Gb_x16/DDR5_5600B",
+      "scope": "same",
+      "setting": 14,
+      "source": "RD",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nWTRL",
+      "gap": 80,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 28,
+      "profile": "DDR5_16Gb_x16/DDR5_5600B",
+      "scope": "same",
+      "setting": 28,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDL_WR",
+      "gap": 28,
+      "mode": "JW",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 28,
+      "profile": "DDR5_16Gb_x16/DDR5_5600B",
+      "scope": "same",
+      "setting": 28,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "111",
+      "family": "DDR5",
+      "field": "nCCDL_WR",
+      "gap": 56,
+      "mode": "RMW",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 28,
+      "profile": "DDR5_16Gb_x16/DDR5_5600B",
+      "scope": "same",
+      "setting": 56,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDM",
+      "gap": 14,
+      "mode": "read",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 14,
+      "profile": "DDR5_16Gb_x16/DDR5_5600B",
+      "scope": "sibling",
+      "setting": 14,
+      "source": "RD",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nWTRM",
+      "gap": 80,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 28,
+      "profile": "DDR5_16Gb_x16/DDR5_5600B",
+      "scope": "sibling",
+      "setting": 28,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDM_WR",
+      "gap": 28,
+      "mode": "JW",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 28,
+      "profile": "DDR5_16Gb_x16/DDR5_5600B",
+      "scope": "sibling",
+      "setting": 28,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "111",
+      "family": "DDR5",
+      "field": "nCCDM_WR",
+      "gap": 56,
+      "mode": "RMW",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 28,
+      "profile": "DDR5_16Gb_x16/DDR5_5600B",
+      "scope": "sibling",
+      "setting": 56,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDS",
+      "gap": 8,
+      "mode": "read",
+      "mutant": [
+        "011",
+        "001"
+      ],
+      "preset": 8,
+      "profile": "DDR5_16Gb_x16/DDR5_5600B",
+      "scope": "other_group",
+      "setting": 8,
+      "source": "RD",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nWTRS",
+      "gap": 59,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "001"
+      ],
+      "preset": 7,
+      "profile": "DDR5_16Gb_x16/DDR5_5600B",
+      "scope": "other_group",
+      "setting": 7,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDS_WR",
+      "gap": 8,
+      "mode": "JW",
+      "mutant": [
+        "011",
+        "001"
+      ],
+      "preset": 8,
+      "profile": "DDR5_16Gb_x16/DDR5_5600B",
+      "scope": "other_group",
+      "setting": 8,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "DDR5",
+      "field": "nCCDS_WR",
+      "gap": 8,
+      "mode": "RMW",
+      "mutant": [
+        "011",
+        "001"
+      ],
+      "preset": 8,
+      "profile": "DDR5_16Gb_x16/DDR5_5600B",
+      "scope": "other_group",
+      "setting": 8,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM3",
+      "field": "nCCDL",
+      "gap": 8,
+      "mode": "write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 4,
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "scope": "same",
+      "setting": 4,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM3",
+      "field": "nWTRL",
+      "gap": 44,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 10,
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "scope": "same",
+      "setting": 10,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM3",
+      "field": "nRTW",
+      "gap": 34,
+      "mode": "read-write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 17,
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "scope": "same",
+      "setting": 17,
+      "source": "RD",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM3",
+      "field": "nCCDL",
+      "gap": 8,
+      "mode": "write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 4,
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "scope": "sibling",
+      "setting": 4,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM3",
+      "field": "nWTRL",
+      "gap": 44,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 10,
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "scope": "sibling",
+      "setting": 10,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM3",
+      "field": "nRTW",
+      "gap": 34,
+      "mode": "read-write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 17,
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "scope": "sibling",
+      "setting": 17,
+      "source": "RD",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM3",
+      "field": "nCCDS",
+      "gap": 4,
+      "mode": "write",
+      "mutant": [
+        "011",
+        "000"
+      ],
+      "preset": 2,
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "scope": "other_group",
+      "setting": 2,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM3",
+      "field": "nWTRS",
+      "gap": 38,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 7,
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "scope": "other_group",
+      "setting": 7,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM3",
+      "field": "nRTW",
+      "gap": 34,
+      "mode": "read-write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 17,
+      "profile": "HBM3_16Gb_4hi/HBM3_6400Mbps",
+      "scope": "other_group",
+      "setting": 17,
+      "source": "RD",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM3",
+      "field": "nCCDL",
+      "gap": 8,
+      "mode": "write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 4,
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "scope": "same",
+      "setting": 4,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM3",
+      "field": "nWTRL",
+      "gap": 44,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 10,
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "scope": "same",
+      "setting": 10,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM3",
+      "field": "nRTW",
+      "gap": 34,
+      "mode": "read-write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 17,
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "scope": "same",
+      "setting": 17,
+      "source": "RD",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM3",
+      "field": "nCCDL",
+      "gap": 8,
+      "mode": "write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 4,
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "scope": "sibling",
+      "setting": 4,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM3",
+      "field": "nWTRL",
+      "gap": 44,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 10,
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "scope": "sibling",
+      "setting": 10,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM3",
+      "field": "nRTW",
+      "gap": 34,
+      "mode": "read-write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 17,
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "scope": "sibling",
+      "setting": 17,
+      "source": "RD",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM3",
+      "field": "nCCDS",
+      "gap": 4,
+      "mode": "write",
+      "mutant": [
+        "011",
+        "000"
+      ],
+      "preset": 2,
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "scope": "other_group",
+      "setting": 2,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM3",
+      "field": "nWTRS",
+      "gap": 38,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 7,
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "scope": "other_group",
+      "setting": 7,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM3",
+      "field": "nRTW",
+      "gap": 34,
+      "mode": "read-write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 17,
+      "profile": "HBM3_16Gb_8hi/HBM3_6400Mbps",
+      "scope": "other_group",
+      "setting": 17,
+      "source": "RD",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nCCDL",
+      "gap": 10,
+      "mode": "write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 5,
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "scope": "same",
+      "setting": 5,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nWTRL",
+      "gap": 50,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 13,
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "scope": "same",
+      "setting": 13,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nRTW",
+      "gap": 36,
+      "mode": "read-write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 18,
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "scope": "same",
+      "setting": 18,
+      "source": "RD",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nCCDL",
+      "gap": 10,
+      "mode": "write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 5,
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "scope": "sibling",
+      "setting": 5,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nWTRL",
+      "gap": 50,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 13,
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "scope": "sibling",
+      "setting": 13,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nRTW",
+      "gap": 36,
+      "mode": "read-write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 18,
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "scope": "sibling",
+      "setting": 18,
+      "source": "RD",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nCCDS",
+      "gap": 4,
+      "mode": "write",
+      "mutant": [
+        "011",
+        "000"
+      ],
+      "preset": 2,
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "scope": "other_group",
+      "setting": 2,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nWTRS",
+      "gap": 42,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 9,
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "scope": "other_group",
+      "setting": 9,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nRTW",
+      "gap": 36,
+      "mode": "read-write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 18,
+      "profile": "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+      "scope": "other_group",
+      "setting": 18,
+      "source": "RD",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nCCDL",
+      "gap": 10,
+      "mode": "write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 5,
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "scope": "same",
+      "setting": 5,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nWTRL",
+      "gap": 50,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 13,
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "scope": "same",
+      "setting": 13,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nRTW",
+      "gap": 36,
+      "mode": "read-write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 18,
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "scope": "same",
+      "setting": 18,
+      "source": "RD",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nCCDL",
+      "gap": 10,
+      "mode": "write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 5,
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "scope": "sibling",
+      "setting": 5,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nWTRL",
+      "gap": 50,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 13,
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "scope": "sibling",
+      "setting": 13,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nRTW",
+      "gap": 36,
+      "mode": "read-write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 18,
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "scope": "sibling",
+      "setting": 18,
+      "source": "RD",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nCCDS",
+      "gap": 4,
+      "mode": "write",
+      "mutant": [
+        "011",
+        "000"
+      ],
+      "preset": 2,
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "scope": "other_group",
+      "setting": 2,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nWTRS",
+      "gap": 42,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 9,
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "scope": "other_group",
+      "setting": 9,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nRTW",
+      "gap": 36,
+      "mode": "read-write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 18,
+      "profile": "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+      "scope": "other_group",
+      "setting": 18,
+      "source": "RD",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nCCDL",
+      "gap": 10,
+      "mode": "write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 5,
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "scope": "same",
+      "setting": 5,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nWTRL",
+      "gap": 50,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 13,
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "scope": "same",
+      "setting": 13,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nRTW",
+      "gap": 36,
+      "mode": "read-write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 18,
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "scope": "same",
+      "setting": 18,
+      "source": "RD",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nCCDL",
+      "gap": 10,
+      "mode": "write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 5,
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "scope": "sibling",
+      "setting": 5,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nWTRL",
+      "gap": 50,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 13,
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "scope": "sibling",
+      "setting": 13,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nRTW",
+      "gap": 36,
+      "mode": "read-write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 18,
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "scope": "sibling",
+      "setting": 18,
+      "source": "RD",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nCCDS",
+      "gap": 4,
+      "mode": "write",
+      "mutant": [
+        "011",
+        "000"
+      ],
+      "preset": 2,
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "scope": "other_group",
+      "setting": 2,
+      "source": "WR",
+      "target": "WR"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nWTRS",
+      "gap": 42,
+      "mode": "write-read",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 9,
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "scope": "other_group",
+      "setting": 9,
+      "source": "WR",
+      "target": "RD"
+    },
+    {
+      "adjusted": "011",
+      "default": "011",
+      "family": "HBM4",
+      "field": "nRTW",
+      "gap": 36,
+      "mode": "read-write",
+      "mutant": [
+        "111",
+        "000"
+      ],
+      "preset": 18,
+      "profile": "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+      "scope": "other_group",
+      "setting": 18,
+      "source": "RD",
+      "target": "WR"
+    }
+  ],
+  "summary": {
+    "detected": 125,
+    "families": {
+      "DDR5": {
+        "adjusted_match": 48,
+        "base_match": 40,
+        "blocked": 0,
+        "changed_probes": 8,
+        "early": 8,
+        "histories": 48
+      },
+      "HBM3": {
+        "adjusted_match": 18,
+        "base_match": 18,
+        "blocked": 0,
+        "changed_probes": 0,
+        "early": 0,
+        "histories": 18
+      },
+      "HBM4": {
+        "adjusted_match": 27,
+        "base_match": 27,
+        "blocked": 0,
+        "changed_probes": 0,
+        "early": 0,
+        "histories": 27
+      }
+    },
+    "masked": [
+      [
+        "DDR5_16Gb_x16/DDR5_4800B",
+        "nCCDS",
+        8,
+        0
+      ],
+      [
+        "DDR5_16Gb_x16/DDR5_4800B",
+        "nCCDS_WR",
+        8,
+        0
+      ],
+      [
+        "DDR5_16Gb_x16/DDR5_5600B",
+        "nCCDS",
+        8,
+        0
+      ],
+      [
+        "DDR5_16Gb_x16/DDR5_5600B",
+        "nCCDS_WR",
+        8,
+        0
+      ],
+      [
+        "DDR5_16Gb_x8/DDR5_4800B",
+        "nCCDS",
+        8,
+        0
+      ],
+      [
+        "DDR5_16Gb_x8/DDR5_4800B",
+        "nCCDS_WR",
+        8,
+        0
+      ],
+      [
+        "DDR5_16Gb_x8/DDR5_5600B",
+        "nCCDS",
+        8,
+        0
+      ],
+      [
+        "DDR5_16Gb_x8/DDR5_5600B",
+        "nCCDS_WR",
+        8,
+        0
+      ],
+      [
+        "HBM3_16Gb_4hi/HBM3_6400Mbps",
+        "nCCDS",
+        2,
+        0
+      ],
+      [
+        "HBM3_16Gb_8hi/HBM3_6400Mbps",
+        "nCCDS",
+        2,
+        0
+      ],
+      [
+        "HBM4_32Gb_16Hi/HBM4_8000Mbps",
+        "nCCDS",
+        2,
+        0
+      ],
+      [
+        "HBM4_32Gb_4Hi/HBM4_8000Mbps",
+        "nCCDS",
+        2,
+        0
+      ],
+      [
+        "HBM4_32Gb_8Hi/HBM4_8000Mbps",
+        "nCCDS",
+        2,
+        0
+      ]
+    ],
+    "probes": 279,
+    "unique_mutations": 138
+  }
+}

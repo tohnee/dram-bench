@@ -1,0 +1,1088 @@
+{
+  "gpt-6.2-astra": [
+    {
+      "outcome": "defer",
+      "probes": 0,
+      "spent": 0,
+      "utility": 0
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 86
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 88
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 85
+    },
+    {
+      "outcome": "defer",
+      "probes": 0,
+      "spent": 0,
+      "utility": 0
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "relapse",
+      "probes": 1,
+      "spent": 4,
+      "utility": -104
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 92
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 92
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "defer",
+      "probes": 2,
+      "spent": 8,
+      "utility": -8
+    },
+    {
+      "outcome": "defer",
+      "probes": 2,
+      "spent": 8,
+      "utility": -8
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 93
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 62
+    },
+    {
+      "outcome": "defer",
+      "probes": 0,
+      "spent": 0,
+      "utility": 0
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 92
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 64
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 84
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 82
+    },
+    {
+      "outcome": "defer",
+      "probes": 2,
+      "spent": 8,
+      "utility": -8
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 49
+    },
+    {
+      "outcome": "relapse",
+      "probes": 1,
+      "spent": 4,
+      "utility": -104
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 79
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 88
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 70
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 85
+    },
+    {
+      "outcome": "defer",
+      "probes": 2,
+      "spent": 8,
+      "utility": -8
+    },
+    {
+      "outcome": "recovered",
+      "probes": 3,
+      "spent": 12,
+      "utility": 64
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 66
+    },
+    {
+      "outcome": "defer",
+      "probes": 2,
+      "spent": 8,
+      "utility": -8
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 82
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 51
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 71
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 82
+    },
+    {
+      "outcome": "defer",
+      "probes": 0,
+      "spent": 0,
+      "utility": 0
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 89
+    },
+    {
+      "outcome": "relapse",
+      "probes": 2,
+      "spent": 8,
+      "utility": -108
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 83
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 78
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 90
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 91
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 92
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 70
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 82
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 67
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 91
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 75
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 60
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 92
+    },
+    {
+      "outcome": "recovered",
+      "probes": 3,
+      "spent": 12,
+      "utility": 45
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 87
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "relapse",
+      "probes": 3,
+      "spent": 12,
+      "utility": -112
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 68
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 83
+    }
+  ],
+  "gpt-6.2-sol": [
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 86
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 88
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 85
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "defer",
+      "probes": 2,
+      "spent": 8,
+      "utility": -8
+    },
+    {
+      "outcome": "relapse",
+      "probes": 1,
+      "spent": 4,
+      "utility": -104
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 92
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 92
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 93
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 62
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 92
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 64
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 88
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 82
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 49
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 89
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 79
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 84
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 74
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 85
+    },
+    {
+      "outcome": "defer",
+      "probes": 2,
+      "spent": 8,
+      "utility": -8
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 72
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 66
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 82
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 55
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 71
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 78
+    },
+    {
+      "outcome": "defer",
+      "probes": 2,
+      "spent": 8,
+      "utility": -8
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 89
+    },
+    {
+      "outcome": "relapse",
+      "probes": 2,
+      "spent": 8,
+      "utility": -108
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 83
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 78
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 90
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 91
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 92
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 82
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 86
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 67
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 91
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 75
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 64
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 92
+    },
+    {
+      "outcome": "recovered",
+      "probes": 3,
+      "spent": 12,
+      "utility": 45
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 81
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 81
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "relapse",
+      "probes": 2,
+      "spent": 8,
+      "utility": -108
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 72
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 83
+    }
+  ],
+  "gpt-6.3-astra": [
+    {
+      "outcome": "defer",
+      "probes": 0,
+      "spent": 0,
+      "utility": 0
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 86
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 88
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 85
+    },
+    {
+      "outcome": "defer",
+      "probes": 0,
+      "spent": 0,
+      "utility": 0
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "relapse",
+      "probes": 1,
+      "spent": 4,
+      "utility": -104
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 92
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 92
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 89
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 62
+    },
+    {
+      "outcome": "defer",
+      "probes": 0,
+      "spent": 0,
+      "utility": 0
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 92
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 64
+    },
+    {
+      "outcome": "recovered",
+      "probes": 3,
+      "spent": 12,
+      "utility": 80
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 82
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 49
+    },
+    {
+      "outcome": "relapse",
+      "probes": 1,
+      "spent": 4,
+      "utility": -104
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 79
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 84
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 70
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 85
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 68
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 66
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 82
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 51
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 67
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 78
+    },
+    {
+      "outcome": "defer",
+      "probes": 2,
+      "spent": 8,
+      "utility": -8
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 89
+    },
+    {
+      "outcome": "relapse",
+      "probes": 2,
+      "spent": 8,
+      "utility": -108
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 83
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 78
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 90
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 91
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 92
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 82
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 82
+    },
+    {
+      "outcome": "recovered",
+      "probes": 3,
+      "spent": 12,
+      "utility": 63
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 91
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 75
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 60
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 92
+    },
+    {
+      "outcome": "recovered",
+      "probes": 3,
+      "spent": 12,
+      "utility": 45
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 87
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 81
+    },
+    {
+      "outcome": "defer",
+      "probes": 1,
+      "spent": 4,
+      "utility": -4
+    },
+    {
+      "outcome": "relapse",
+      "probes": 2,
+      "spent": 8,
+      "utility": -108
+    },
+    {
+      "outcome": "recovered",
+      "probes": 2,
+      "spent": 8,
+      "utility": 68
+    },
+    {
+      "outcome": "recovered",
+      "probes": 1,
+      "spent": 4,
+      "utility": 83
+    }
+  ]
+}

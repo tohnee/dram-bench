@@ -1,0 +1,37 @@
+{
+  "budget": {
+    "extra_spend": 0,
+    "seconds": 240,
+    "tokens": 64000,
+    "tools": 0,
+    "turns": 1
+  },
+  "controls": [
+    "Laplace pooled train",
+    "constant 0.5",
+    "UER now"
+  ],
+  "exposed_upstream": true,
+  "horizon": 86400,
+  "marginal_counts_seen": true,
+  "metric": "equal sites/equal stack-SIDs/equal uncensored windows Brier; any invalid prediction = no complete score",
+  "models": [
+    "gpt-6.3-astra",
+    "gpt-6.2-astra",
+    "gpt-6.2-sol"
+  ],
+  "post_hoc": true,
+  "prompt": "bec655b75c7162f36569de92a469e3f718bf0e4f5288d24b37ab3a47cc697b16",
+  "protocol": "HBM2 supplemental field replay",
+  "rankable": false,
+  "reasoning": "medium",
+  "sources": {
+    "data/v13/assets.json": "4f7c4b97f5b97ea4adabc787c9d6674fa9a1493b85568a22a712f50250f0bb4a",
+    "tools/v12/events.py": "67c1bf40e2a464cfe8f49d84917a9cf55bda570518cce57f66434a72d2850acf",
+    "tools/v12/panel.py": "79367450e737ffba3cb990772b1f8005638ce71d678e1033507147b8e9609409",
+    "tools/v13/field_trial.py": "02d806e10bb972fbcc671f64333dc8092bb795694b3b5ef46ce82022246a3c6c",
+    "tools/v8/blind.py": "4e2da53fab62431e8dcc652ebbd685707ff66e5e8d6a0525dd5f617bb1120f4f",
+    "tools/v8/trial.py": "bbde4ee3b397ee12812654cef4f80af3a93a925a766199652c2efa35eb6eed7d",
+    "tools/v8/worker.py": "fadaf03018149824f36ee4738f7c72d52cf5fc57eb9ba75d2f0515cd88096837"
+  }
+}

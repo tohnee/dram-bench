@@ -1,0 +1,92 @@
+{
+  "audit": {
+    "categories": {
+      "CE": 10470,
+      "UEO": 9587,
+      "UER": 334
+    },
+    "enterprise": "pending",
+    "groups": 51,
+    "physical_dies": null,
+    "records": 20391,
+    "servers": 50,
+    "sites": 8,
+    "stacks": 51,
+    "timestamp_groups": 6861,
+    "uer_times": 141,
+    "version": "HBM2"
+  },
+  "censored": 34,
+  "cold_start": 49,
+  "controls": {
+    "constant": {
+      "brier": 0.25,
+      "completion_bounds": [
+        0.25,
+        0.25
+      ],
+      "groups": 44,
+      "pooled_brier": 0.25,
+      "sites": 6
+    },
+    "laplace": {
+      "brier": 0.1500701,
+      "completion_bounds": [
+        0.1387627,
+        0.3344573
+      ],
+      "groups": 44,
+      "pooled_brier": 0.0836517,
+      "sites": 6
+    },
+    "repeat": {
+      "brier": 0.2808147,
+      "completion_bounds": [
+        0.1236328,
+        0.621637
+      ],
+      "groups": 44,
+      "pooled_brier": 0.1042945,
+      "sites": 6
+    }
+  },
+  "models": {
+    "gpt-6.2-astra": {
+      "brier": 0.1346317,
+      "completion_bounds": [
+        0.0967415,
+        0.4895619
+      ],
+      "groups": 44,
+      "pooled_brier": 0.0853544,
+      "sites": 6
+    },
+    "gpt-6.2-sol": {
+      "brier": 0.1417218,
+      "completion_bounds": [
+        0.1013581,
+        0.4614184
+      ],
+      "groups": 44,
+      "pooled_brier": 0.0807028,
+      "sites": 6
+    },
+    "gpt-6.3-astra": {
+      "brier": 0.1427912,
+      "completion_bounds": [
+        0.0982222,
+        0.4869591
+      ],
+      "groups": 44,
+      "pooled_brier": 0.0655879,
+      "sites": 6
+    }
+  },
+  "negative": 295,
+  "plan": "7920f755727bac395d3f8fac500e70721a58397701853e3430d127bbef0a1452",
+  "positive": 31,
+  "post_hoc": true,
+  "public_logs": true,
+  "rankable": false,
+  "total": 360
+}

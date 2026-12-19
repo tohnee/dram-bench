@@ -84,3 +84,18 @@ replay12: verify12
 		echo "Replaying $$module"; \
 		PYTHONPATH=tools $(PYTHON) -m v12.$$module | diff - results/v12/$$name.json; \
 	done
+
+.PHONY: verify13 test13 assets13 replay13
+verify13:
+	PYTHONPATH=tools $(PYTHON) -m v13.evidence
+test13:
+	$(PYTHON) -m unittest discover -s tests -p 'test_*v13.py' -v
+assets13:
+	PYTHONPATH=tools $(PYTHON) -m v13.assets
+	PYTHONPATH=tools $(PYTHON) -m v12.evidence --timing-assets
+replay13: verify13
+	@set -e; for module in timing papers fin shift constraint mixed device gate analysis followup witness field_trial strata; do \
+		case $$module in analysis) name=summary;; gate) name=gates;; field_trial) name=field;; *) name=$$module;; esac; \
+		echo "Replaying $$module"; \
+		OPENBLAS_NUM_THREADS=1 PYTHONPATH=tools $(PYTHON) -m v13.$$module | diff - results/v13/$$name.json; \
+	done

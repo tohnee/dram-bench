@@ -1,0 +1,78 @@
+{
+  "gem5_3490": {
+    "DDR5_4400_4x8": {
+      "tWTR": {
+        "difference_ps": 13637,
+        "implemented_ps": 33406,
+        "manual_rate_in_scope": true,
+        "remove_duplicate_ps": 19769,
+        "same_term_repeated": true
+      },
+      "tWTR_L": {
+        "difference_ps": 13637,
+        "implemented_ps": 40906,
+        "manual_rate_in_scope": true,
+        "remove_duplicate_ps": 27269,
+        "same_term_repeated": true
+      }
+    },
+    "DDR5_6400_4x8": {
+      "tWTR": {
+        "difference_ps": 13751,
+        "implemented_ps": 32498,
+        "manual_rate_in_scope": false,
+        "remove_duplicate_ps": 18747,
+        "same_term_repeated": true
+      },
+      "tWTR_L": {
+        "difference_ps": 13751,
+        "implemented_ps": 39998,
+        "manual_rate_in_scope": false,
+        "remove_duplicate_ps": 26247,
+        "same_term_repeated": true
+      }
+    },
+    "DDR5_8400_4x8": {
+      "tWTR": {
+        "difference_ps": 13809,
+        "implemented_ps": 32022,
+        "manual_rate_in_scope": false,
+        "remove_duplicate_ps": 18213,
+        "same_term_repeated": true
+      },
+      "tWTR_L": {
+        "difference_ps": 13809,
+        "implemented_ps": 39522,
+        "manual_rate_in_scope": false,
+        "remove_duplicate_ps": 25713,
+        "same_term_repeated": true
+      }
+    }
+  },
+  "method": "pinned source and arithmetic, no simulator build",
+  "natural_failure_counts": {
+    "DDR5": null,
+    "HBM3": null,
+    "HBM4": null
+  },
+  "nccl_1453": {
+    "aggregate_ce_ue": [
+      0,
+      0
+    ],
+    "can_attribute_to_die": false,
+    "exposure_hours": null,
+    "remap_failed": false,
+    "root_cause": null,
+    "unit": "H100 80GB HBM3 GPU snapshot",
+    "volatile_ce_ue": [
+      0,
+      0
+    ]
+  },
+  "verified_die_trajectories": {
+    "DDR5": 0,
+    "HBM3": 0,
+    "HBM4": 0
+  }
+}

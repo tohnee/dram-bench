@@ -1,0 +1,51 @@
+{
+  "feasible": 42,
+  "hosts": 1,
+  "models": {
+    "gpt-6.2-astra": {
+      "counts": {
+        "defer": 17,
+        "invalid": 0,
+        "recovered": 39,
+        "relapse": 4
+      },
+      "probes": 1.28333,
+      "utility": 42.5
+    },
+    "gpt-6.2-sol": {
+      "counts": {
+        "defer": 16,
+        "invalid": 0,
+        "recovered": 41,
+        "relapse": 3
+      },
+      "probes": 1.25,
+      "utility": 47.56667
+    },
+    "gpt-6.3-astra": {
+      "counts": {
+        "defer": 16,
+        "invalid": 0,
+        "recovered": 40,
+        "relapse": 4
+      },
+      "probes": 1.33333,
+      "utility": 44.05
+    }
+  },
+  "n": 60,
+  "oracle_mean": 56.583333333333336,
+  "plan": "a7a8097bd3bc1ea1a66c73021113a5a2971d023a0c2afa19f1bcff596ed91fbf",
+  "post_hoc": true,
+  "rule": {
+    "counts": {
+      "defer": 15,
+      "invalid": 0,
+      "recovered": 42,
+      "relapse": 3
+    },
+    "probes": 1.55,
+    "utility": 43.68333
+  },
+  "spread": 27
+}

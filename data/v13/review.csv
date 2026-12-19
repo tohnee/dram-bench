@@ -1,0 +1,9 @@
+id,mode13,value13,limit13,evidence13,source
+B006,待接入,检查三级预算的 12 个边界并分开验收时序和布线及 AXI 结果,缺原始工具时间序列和重启快照。预算压力为本地对照,results/v13/papers.json,https://arxiv.org/pdf/2607.16632
+B049,待接入,复算表 3 的 41 组多轮轨迹汇总及事后挑选偏差,无同版批量 Timeloop 输入和逐题程序,results/v13/papers.json,https://arxiv.org/pdf/2609.04476
+B060,待接入,复核 22 题的 11 行历史成绩并在最小电路重建 SDCoder 图 2,示例与 B061 共用。非 22 个原始 RTL,results/v13/constraint.json,https://cedar.cse.cuhk.edu.hk/cedar-research-presented-at-dac-2026-llm4sdc-leveraging-multi-agent-system-for-automated-sdc-generation-and-benchmarking/
+B061,待接入,复核 140 题的 11 行汇总并对重建示例运行 OpenSTA,未取得逐题规格和参考约束状态。共用示例只算一次,results/v13/constraint.json,https://arxiv.org/pdf/2611.39330
+B109,待接入,还原 6 行异常定位与正常批误报分母。新增合成闭环另列,仍缺 1000 个批次原始遥测与标签,results/v13/papers.json,https://arxiv.org/pdf/2612.19555
+B111,待接入,单独运行 MixedWM38 底图的未见混合类型测试,原版 VQA 手工准入。底图混有生成数据不能替代问答,results/v13/mixed.json,https://huggingface.co/datasets/wafervqaanon/MixedWM38-VQA
+B115,原图局部复判,从图 3 重判 50 次 SiGe 迭代的双门限。另查表 I 和独立 100 nm 对照,图像有量化和截断。无原始 Sentaurus 工程或仿真重跑,results/v13/fin.json,https://arxiv.org/pdf/2612.25247
+B116,原图局部复判,从补图 8 的 216 条曲线抽取阈值并比对补图 7 的 207 个点,同源图间验证。无原始仪器控制和校准记录,results/v13/shift.json,https://arxiv.org/pdf/2612.26161

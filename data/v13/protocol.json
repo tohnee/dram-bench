@@ -1,0 +1,140 @@
+{
+  "budget": {
+    "extra_spend": 0,
+    "seconds": 240,
+    "tokens": 64000,
+    "tools": 0,
+    "turns": 1
+  },
+  "capture": {
+    "binary": "eaf9695e05dd68a225f3aafec6b900fe66f1e39a825cd930adb795462e60184d",
+    "c": "f826357a586c4ef440f2b74c8d010a31fb4643efcc80cf92c4d202be07b6a472",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+    "driver": "fd3273aa033fd52af67ea37be4938632c3d7672d0bd017ebf1bc2c2c80ebedcf"
+  },
+  "carry_forward_qualification": {
+    "gpt-6.2-astra": {
+      "checks": {
+        "refresh": true,
+        "repair": true
+      },
+      "passed": true,
+      "weight": 0
+    },
+    "gpt-6.2-sol": {
+      "checks": {
+        "refresh": true,
+        "repair": true
+      },
+      "passed": true,
+      "weight": 0
+    },
+    "gpt-6.3-astra": {
+      "checks": {
+        "refresh": true,
+        "repair": true
+      },
+      "passed": true,
+      "weight": 0
+    }
+  },
+  "cross_vendor_pairs": 0,
+  "diagnostic": "Within-task case differences only. Sign flip on three paired task differences; Holm on three comparisons. One host. Not independent industrial events.",
+  "enterprise": "pending",
+  "execution": {
+    "MiB": 8,
+    "double_run": true,
+    "quickjs_ms": 50
+  },
+  "files": {
+    "results/v12/panel.json": "66e58a7cc0d3611834f44f10861c2d47e3ecbc263248ef4aaa44ab801fbb5bd4",
+    "results/v13/timing.json": "4bf8dfc004aa1274ec20716877bd9893e3d639c21d0e6364e699d20616f86c22",
+    "tools/v12/events.py": "67c1bf40e2a464cfe8f49d84917a9cf55bda570518cce57f66434a72d2850acf",
+    "tools/v12/panel.py": "79367450e737ffba3cb990772b1f8005638ce71d678e1033507147b8e9609409",
+    "tools/v12/timing.py": "79c4976127a65af4b0c892c6f765e82bce962a42151306007af5845ebd3102ba",
+    "tools/v13/acquire.py": "fd3273aa033fd52af67ea37be4938632c3d7672d0bd017ebf1bc2c2c80ebedcf",
+    "tools/v13/measure.c": "f826357a586c4ef440f2b74c8d010a31fb4643efcc80cf92c4d202be07b6a472",
+    "tools/v13/panel.py": "00b5be528941978a0f241df0f76c65a52c69df13600ed929e51d3fc0b0ea2bd1",
+    "tools/v13/policy.py": "d91b409af4e06beb1a48f98810af68ed7a39968c1ae17a9cab57ccc873408a8b",
+    "tools/v13/situations.py": "e3f0e7a3e00b75abebaba36ebb1d36222511c2111e8ce374297d86bc555d3fa9",
+    "tools/v13/timing.py": "0c0ef85f5e833d9caee0a795b01a29e129f0909b6d36b94ecd27eb3e6aa93533",
+    "tools/v8/blind.py": "4e2da53fab62431e8dcc652ebbd685707ff66e5e8d6a0525dd5f617bb1120f4f",
+    "tools/v8/evidence.py": "c0dab5cc9ad9aed1e08b47b6a956593eda222ceadda3f9e32785e1b96806b56c",
+    "tools/v8/trial.py": "bbde4ee3b397ee12812654cef4f80af3a93a925a766199652c2efa35eb6eed7d",
+    "tools/v8/worker.py": "fadaf03018149824f36ee4738f7c72d52cf5fc57eb9ba75d2f0515cd88096837"
+  },
+  "gate_basis": "same requested IDs and profiles only, not evidence of immutable backend snapshots",
+  "invalid": "Invalid or non-repeatable action: task penalty. Missing invocation: null. No retry or replacement.",
+  "models": [
+    "gpt-6.3-astra",
+    "gpt-6.2-astra",
+    "gpt-6.2-sol"
+  ],
+  "order": [
+    [
+      "rescue",
+      "gpt-6.3-astra"
+    ],
+    [
+      "rescue",
+      "gpt-6.2-astra"
+    ],
+    [
+      "rescue",
+      "gpt-6.2-sol"
+    ],
+    [
+      "route",
+      "gpt-6.2-astra"
+    ],
+    [
+      "route",
+      "gpt-6.2-sol"
+    ],
+    [
+      "route",
+      "gpt-6.3-astra"
+    ],
+    [
+      "design",
+      "gpt-6.2-sol"
+    ],
+    [
+      "design",
+      "gpt-6.3-astra"
+    ],
+    [
+      "design",
+      "gpt-6.2-astra"
+    ]
+  ],
+  "packets": {
+    "cases": "c5c5686c3d2d4a6ac427d621c291a4df40a8cb66a42ceaa850388c1c124bb1c7",
+    "future": "c30abb0447fe7912090e0feb7bf44b6b8f27f804c0c1445f978805cad17be3c6",
+    "live": "fb81e37c81dd9ae62d24078a8a7fc16fbecadbe82b2dadd63cb60160988af126",
+    "reserve": "f0dadaf66714f983d62397d845748b45cddda14564f27135281f11de60686f90"
+  },
+  "primary": "Three paired utility means reported separately. No ranking. Same task inputs are nested in one submitted policy.",
+  "rankable": false,
+  "reasoning": "medium",
+  "tasks": {
+    "design": {
+      "n": 36,
+      "prompt": "cddeec76bc6ce1cf54dda4b825f2f4a50f9422fe6cca6180f054718c7024ddbf"
+    },
+    "rescue": {
+      "n": 32,
+      "prompt": "4bc54447882a62f638ef401230492ba5e55f5111c63f0643e0b21bc36f2c6abc"
+    },
+    "route": {
+      "n": 48,
+      "prompt": "38ac81d4a731b3f843c225eacab3ec0219418f871fe5454e2838ae578fe635df"
+    }
+  },
+  "unissued": {
+    "design": 9,
+    "rescue": 8,
+    "route": 12
+  },
+  "version": "0.13.0"
+}

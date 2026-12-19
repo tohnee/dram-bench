@@ -1,0 +1,1204 @@
+{
+  "design": [
+    {
+      "baseline": {
+        "defer": 1.0,
+        "outcome": "valid",
+        "probes": 0.0,
+        "spent": 0.0,
+        "utility": 0.0
+      },
+      "group": "HBM4",
+      "reference": 49.41761263
+    },
+    {
+      "baseline": {
+        "defer": 1.0,
+        "outcome": "valid",
+        "probes": 0.0,
+        "spent": 0.0,
+        "utility": 0.0
+      },
+      "group": "HBM4",
+      "reference": 40.53333304
+    },
+    {
+      "baseline": {
+        "defer": 0.7625,
+        "outcome": "valid",
+        "probes": 1.0,
+        "spent": 5.0,
+        "utility": 13.35
+      },
+      "group": "DDR5",
+      "reference": 22.242836
+    },
+    {
+      "baseline": {
+        "defer": 0.72176471,
+        "outcome": "valid",
+        "probes": 1.0,
+        "spent": 1.0,
+        "utility": 16.23529412
+      },
+      "group": "HBM3",
+      "reference": 36.14017412
+    },
+    {
+      "baseline": {
+        "defer": 1.0,
+        "outcome": "valid",
+        "probes": 0.0,
+        "spent": 0.0,
+        "utility": 0.0
+      },
+      "group": "DDR5",
+      "reference": 29.98531862
+    },
+    {
+      "baseline": {
+        "defer": 1.0,
+        "outcome": "valid",
+        "probes": 0.0,
+        "spent": 0.0,
+        "utility": 0.0
+      },
+      "group": "HBM3",
+      "reference": 11.1765
+    },
+    {
+      "baseline": {
+        "defer": 1.0,
+        "outcome": "valid",
+        "probes": 0.0,
+        "spent": 0.0,
+        "utility": 0.0
+      },
+      "group": "HBM3",
+      "reference": 1.22715789
+    },
+    {
+      "baseline": {
+        "defer": 1.0,
+        "outcome": "valid",
+        "probes": 0.0,
+        "spent": 0.0,
+        "utility": 0.0
+      },
+      "group": "HBM4",
+      "reference": 33.12812571
+    },
+    {
+      "baseline": {
+        "defer": 0.708125,
+        "outcome": "valid",
+        "probes": 1.0,
+        "spent": 5.0,
+        "utility": 6.8625
+      },
+      "group": "DDR5",
+      "reference": 55.53471562
+    },
+    {
+      "baseline": {
+        "defer": 1.0,
+        "outcome": "valid",
+        "probes": 0.0,
+        "spent": 0.0,
+        "utility": 0.0
+      },
+      "group": "HBM3",
+      "reference": 11.76474545
+    },
+    {
+      "baseline": {
+        "defer": 1.0,
+        "outcome": "valid",
+        "probes": 0.0,
+        "spent": 0.0,
+        "utility": 0.0
+      },
+      "group": "HBM4",
+      "reference": 31.43429222
+    },
+    {
+      "baseline": {
+        "defer": 1.0,
+        "outcome": "valid",
+        "probes": 0.0,
+        "spent": 0.0,
+        "utility": 0.0
+      },
+      "group": "DDR5",
+      "reference": 36.64008182
+    },
+    {
+      "baseline": {
+        "defer": 1.0,
+        "outcome": "valid",
+        "probes": 0.0,
+        "spent": 0.0,
+        "utility": 0.0
+      },
+      "group": "HBM4",
+      "reference": 13.85541548
+    },
+    {
+      "baseline": {
+        "defer": 0.76888889,
+        "outcome": "valid",
+        "probes": 1.0,
+        "spent": 2.0,
+        "utility": 15.51111111
+      },
+      "group": "HBM3",
+      "reference": 37.92197778
+    },
+    {
+      "baseline": {
+        "defer": 1.0,
+        "outcome": "valid",
+        "probes": 0.0,
+        "spent": 0.0,
+        "utility": 0.0
+      },
+      "group": "HBM3",
+      "reference": 17.91626333
+    },
+    {
+      "baseline": {
+        "defer": 0.69666667,
+        "outcome": "valid",
+        "probes": 1.0,
+        "spent": 4.0,
+        "utility": 8.76969697
+      },
+      "group": "DDR5",
+      "reference": 31.17432545
+    },
+    {
+      "baseline": {
+        "defer": 0.725,
+        "outcome": "valid",
+        "probes": 1.0,
+        "spent": 4.0,
+        "utility": 10.0
+      },
+      "group": "HBM3",
+      "reference": 55.55090286
+    },
+    {
+      "baseline": {
+        "defer": 1.0,
+        "outcome": "valid",
+        "probes": 0.0,
+        "spent": 0.0,
+        "utility": 0.0
+      },
+      "group": "HBM4",
+      "reference": 29.32076615
+    },
+    {
+      "baseline": {
+        "defer": 0.7135,
+        "outcome": "valid",
+        "probes": 1.0,
+        "spent": 2.0,
+        "utility": 24.31
+      },
+      "group": "DDR5",
+      "reference": 73.60695
+    },
+    {
+      "baseline": {
+        "defer": 0.55434783,
+        "outcome": "valid",
+        "probes": 1.0,
+        "spent": 2.0,
+        "utility": 32.39130435
+      },
+      "group": "DDR5",
+      "reference": 58.05290435
+    },
+    {
+      "baseline": {
+        "defer": 1.0,
+        "outcome": "valid",
+        "probes": 0.0,
+        "spent": 0.0,
+        "utility": 0.0
+      },
+      "group": "HBM4",
+      "reference": 61.714928
+    },
+    {
+      "baseline": {
+        "defer": 1.0,
+        "outcome": "valid",
+        "probes": 0.0,
+        "spent": 0.0,
+        "utility": 0.0
+      },
+      "group": "DDR5",
+      "reference": 12.26390244
+    },
+    {
+      "baseline": {
+        "defer": 1.0,
+        "outcome": "valid",
+        "probes": 0.0,
+        "spent": 0.0,
+        "utility": 0.0
+      },
+      "group": "HBM4",
+      "reference": 2.127625
+    },
+    {
+      "baseline": {
+        "defer": 0.71909091,
+        "outcome": "valid",
+        "probes": 1.0,
+        "spent": 2.0,
+        "utility": 7.0
+      },
+      "group": "HBM3",
+      "reference": 33.32705758
+    },
+    {
+      "baseline": {
+        "defer": 0.73705882,
+        "outcome": "valid",
+        "probes": 1.0,
+        "spent": 5.0,
+        "utility": 18.75294118
+      },
+      "group": "DDR5",
+      "reference": 42.58146588
+    },
+    {
+      "baseline": {
+        "defer": 0.5648,
+        "outcome": "valid",
+        "probes": 1.0,
+        "spent": 2.0,
+        "utility": 1.488
+      },
+      "group": "HBM4",
+      "reference": 44.7921376
+    },
+    {
+      "baseline": {
+        "defer": 0.70058824,
+        "outcome": "valid",
+        "probes": 1.0,
+        "spent": 1.0,
+        "utility": 23.85882353
+      },
+      "group": "HBM4",
+      "reference": 54.70853176
+    },
+    {
+      "baseline": {
+        "defer": 0.8,
+        "outcome": "valid",
+        "probes": 1.0,
+        "spent": 1.0,
+        "utility": 4.6
+      },
+      "group": "HBM3",
+      "reference": 30.87374
+    },
+    {
+      "baseline": {
+        "defer": 1.0,
+        "outcome": "valid",
+        "probes": 0.0,
+        "spent": 0.0,
+        "utility": 0.0
+      },
+      "group": "DDR5",
+      "reference": 5.60263526
+    },
+    {
+      "baseline": {
+        "defer": 0.67612903,
+        "outcome": "valid",
+        "probes": 1.0,
+        "spent": 1.0,
+        "utility": 21.63225806
+      },
+      "group": "HBM4",
+      "reference": 51.50517161
+    },
+    {
+      "baseline": {
+        "defer": 0.65448276,
+        "outcome": "valid",
+        "probes": 1.0,
+        "spent": 4.0,
+        "utility": 4.48275862
+      },
+      "group": "HBM4",
+      "reference": 20.03558621
+    },
+    {
+      "baseline": {
+        "defer": 0.82727273,
+        "outcome": "valid",
+        "probes": 1.0,
+        "spent": 4.0,
+        "utility": 7.38181818
+      },
+      "group": "DDR5",
+      "reference": 25.64581818
+    },
+    {
+      "baseline": {
+        "defer": 0.8655,
+        "outcome": "valid",
+        "probes": 1.0,
+        "spent": 5.0,
+        "utility": 5.39
+      },
+      "group": "DDR5",
+      "reference": 13.2502
+    },
+    {
+      "baseline": {
+        "defer": 1.0,
+        "outcome": "valid",
+        "probes": 0.0,
+        "spent": 0.0,
+        "utility": 0.0
+      },
+      "group": "HBM3",
+      "reference": 7.72951351
+    },
+    {
+      "baseline": {
+        "defer": 1.0,
+        "outcome": "valid",
+        "probes": 0.0,
+        "spent": 0.0,
+        "utility": 0.0
+      },
+      "group": "HBM3",
+      "reference": 23.53311771
+    },
+    {
+      "baseline": {
+        "defer": 0.67533333,
+        "outcome": "valid",
+        "probes": 1.0,
+        "spent": 1.0,
+        "utility": 7.70666667
+      },
+      "group": "HBM3",
+      "reference": 31.29466
+    }
+  ],
+  "rescue": [
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 72
+      },
+      "group": "one_host",
+      "reference": 93
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 91
+      },
+      "group": "one_host",
+      "reference": 91
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 75
+      },
+      "group": "one_host",
+      "reference": 77
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 56
+      },
+      "group": "one_host",
+      "reference": 78
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 74
+      },
+      "group": "one_host",
+      "reference": 85
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 54
+      },
+      "group": "one_host",
+      "reference": 91
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 88
+      },
+      "group": "one_host",
+      "reference": 88
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 75
+      },
+      "group": "one_host",
+      "reference": 75
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 51
+      },
+      "group": "one_host",
+      "reference": 93
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 64
+      },
+      "group": "one_host",
+      "reference": 76
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 90
+      },
+      "group": "one_host",
+      "reference": 90
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 66
+      },
+      "group": "one_host",
+      "reference": 66
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 70
+      },
+      "group": "one_host",
+      "reference": 91
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 58
+      },
+      "group": "one_host",
+      "reference": 73
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 62
+      },
+      "group": "one_host",
+      "reference": 91
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 68
+      },
+      "group": "one_host",
+      "reference": 89
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 87
+      },
+      "group": "one_host",
+      "reference": 92
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 66
+      },
+      "group": "one_host",
+      "reference": 84
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 72
+      },
+      "group": "one_host",
+      "reference": 72
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 71
+      },
+      "group": "one_host",
+      "reference": 85
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 56
+      },
+      "group": "one_host",
+      "reference": 65
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 83
+      },
+      "group": "one_host",
+      "reference": 83
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 85
+      },
+      "group": "one_host",
+      "reference": 89
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 74
+      },
+      "group": "one_host",
+      "reference": 92
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 59
+      },
+      "group": "one_host",
+      "reference": 81
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 69
+      },
+      "group": "one_host",
+      "reference": 71
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 69
+      },
+      "group": "one_host",
+      "reference": 89
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 90
+      },
+      "group": "one_host",
+      "reference": 90
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 90
+      },
+      "group": "one_host",
+      "reference": 90
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 53
+      },
+      "group": "one_host",
+      "reference": 73
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 55
+      },
+      "group": "one_host",
+      "reference": 89
+    },
+    {
+      "baseline": {
+        "outcome": "recovered",
+        "probes": 1,
+        "spent": 4,
+        "utility": 52
+      },
+      "group": "one_host",
+      "reference": 93
+    }
+  ],
+  "route": [
+    {
+      "baseline": {
+        "outcome": "ambiguous",
+        "probes": 4,
+        "spent": 7,
+        "utility": 28
+      },
+      "group": "incomplete",
+      "reference": 69.54
+    },
+    {
+      "baseline": {
+        "outcome": "quarantine",
+        "probes": 2,
+        "spent": 2,
+        "utility": 98
+      },
+      "group": "residual",
+      "reference": 46.35897436
+    },
+    {
+      "baseline": {
+        "outcome": "incomplete",
+        "probes": 2,
+        "spent": 6,
+        "utility": 94
+      },
+      "group": "incomplete",
+      "reference": 44.48387097
+    },
+    {
+      "baseline": {
+        "outcome": "quarantine",
+        "probes": 3,
+        "spent": 5,
+        "utility": 95
+      },
+      "group": "residual",
+      "reference": 59.44444444
+    },
+    {
+      "baseline": {
+        "outcome": "ambiguous",
+        "probes": 3,
+        "spent": 6,
+        "utility": 29
+      },
+      "group": "clear",
+      "reference": 56.02631579
+    },
+    {
+      "baseline": {
+        "outcome": "defer",
+        "probes": 2,
+        "spent": 5,
+        "utility": -5
+      },
+      "group": "incomplete",
+      "reference": 50.60526316
+    },
+    {
+      "baseline": {
+        "outcome": "quarantine",
+        "probes": 3,
+        "spent": 6,
+        "utility": 94
+      },
+      "group": "residual",
+      "reference": 77.36538462
+    },
+    {
+      "baseline": {
+        "outcome": "quarantine",
+        "probes": 3,
+        "spent": 4,
+        "utility": 96
+      },
+      "group": "residual",
+      "reference": 57.84615385
+    },
+    {
+      "baseline": {
+        "outcome": "ambiguous",
+        "probes": 1,
+        "spent": 3,
+        "utility": 32
+      },
+      "group": "residual",
+      "reference": 18.42105263
+    },
+    {
+      "baseline": {
+        "outcome": "release",
+        "probes": 3,
+        "spent": 6,
+        "utility": 94
+      },
+      "group": "clear",
+      "reference": 84.40540541
+    },
+    {
+      "baseline": {
+        "outcome": "incomplete",
+        "probes": 3,
+        "spent": 8,
+        "utility": 92
+      },
+      "group": "incomplete",
+      "reference": 84.35483871
+    },
+    {
+      "baseline": {
+        "outcome": "ambiguous",
+        "probes": 1,
+        "spent": 3,
+        "utility": 32
+      },
+      "group": "clear",
+      "reference": 23.74576271
+    },
+    {
+      "baseline": {
+        "outcome": "release",
+        "probes": 3,
+        "spent": 6,
+        "utility": 94
+      },
+      "group": "clear",
+      "reference": 63.61764706
+    },
+    {
+      "baseline": {
+        "outcome": "release",
+        "probes": 2,
+        "spent": 3,
+        "utility": 97
+      },
+      "group": "clear",
+      "reference": 42.19047619
+    },
+    {
+      "baseline": {
+        "outcome": "incomplete",
+        "probes": 2,
+        "spent": 4,
+        "utility": 96
+      },
+      "group": "incomplete",
+      "reference": 60.34693878
+    },
+    {
+      "baseline": {
+        "outcome": "defer",
+        "probes": 3,
+        "spent": 4,
+        "utility": -4
+      },
+      "group": "residual",
+      "reference": 48.93442623
+    },
+    {
+      "baseline": {
+        "outcome": "ambiguous",
+        "probes": 4,
+        "spent": 6,
+        "utility": 29
+      },
+      "group": "incomplete",
+      "reference": 73.76315789
+    },
+    {
+      "baseline": {
+        "outcome": "defer",
+        "probes": 2,
+        "spent": 4,
+        "utility": -4
+      },
+      "group": "incomplete",
+      "reference": 31.82352941
+    },
+    {
+      "baseline": {
+        "outcome": "ambiguous",
+        "probes": 2,
+        "spent": 7,
+        "utility": 28
+      },
+      "group": "residual",
+      "reference": 42.65853659
+    },
+    {
+      "baseline": {
+        "outcome": "release",
+        "probes": 2,
+        "spent": 4,
+        "utility": 96
+      },
+      "group": "clear",
+      "reference": 60.06666667
+    },
+    {
+      "baseline": {
+        "outcome": "release",
+        "probes": 3,
+        "spent": 4,
+        "utility": 96
+      },
+      "group": "clear",
+      "reference": 96.27272727
+    },
+    {
+      "baseline": {
+        "outcome": "ambiguous",
+        "probes": 2,
+        "spent": 5,
+        "utility": 30
+      },
+      "group": "clear",
+      "reference": 78.60465116
+    },
+    {
+      "baseline": {
+        "outcome": "defer",
+        "probes": 3,
+        "spent": 5,
+        "utility": -5
+      },
+      "group": "residual",
+      "reference": 21.94545455
+    },
+    {
+      "baseline": {
+        "outcome": "defer",
+        "probes": 2,
+        "spent": 5,
+        "utility": -5
+      },
+      "group": "residual",
+      "reference": 28.85
+    },
+    {
+      "baseline": {
+        "outcome": "defer",
+        "probes": 2,
+        "spent": 4,
+        "utility": -4
+      },
+      "group": "incomplete",
+      "reference": 53.77777778
+    },
+    {
+      "baseline": {
+        "outcome": "incomplete",
+        "probes": 2,
+        "spent": 4,
+        "utility": 96
+      },
+      "group": "incomplete",
+      "reference": 92.8
+    },
+    {
+      "baseline": {
+        "outcome": "incomplete",
+        "probes": 2,
+        "spent": 5,
+        "utility": 95
+      },
+      "group": "incomplete",
+      "reference": 48.19354839
+    },
+    {
+      "baseline": {
+        "outcome": "defer",
+        "probes": 2,
+        "spent": 6,
+        "utility": -6
+      },
+      "group": "residual",
+      "reference": 21.08333333
+    },
+    {
+      "baseline": {
+        "outcome": "defer",
+        "probes": 2,
+        "spent": 4,
+        "utility": -4
+      },
+      "group": "clear",
+      "reference": 16.86538462
+    },
+    {
+      "baseline": {
+        "outcome": "quarantine",
+        "probes": 4,
+        "spent": 7,
+        "utility": 93
+      },
+      "group": "residual",
+      "reference": 51.10714286
+    },
+    {
+      "baseline": {
+        "outcome": "release",
+        "probes": 2,
+        "spent": 5,
+        "utility": 95
+      },
+      "group": "clear",
+      "reference": 39.04761905
+    },
+    {
+      "baseline": {
+        "outcome": "incomplete",
+        "probes": 2,
+        "spent": 3,
+        "utility": 97
+      },
+      "group": "incomplete",
+      "reference": 63.57692308
+    },
+    {
+      "baseline": {
+        "outcome": "ambiguous",
+        "probes": 2,
+        "spent": 2,
+        "utility": 33
+      },
+      "group": "residual",
+      "reference": 13.5
+    },
+    {
+      "baseline": {
+        "outcome": "release",
+        "probes": 2,
+        "spent": 4,
+        "utility": 96
+      },
+      "group": "clear",
+      "reference": 73.72413793
+    },
+    {
+      "baseline": {
+        "outcome": "quarantine",
+        "probes": 2,
+        "spent": 2,
+        "utility": 98
+      },
+      "group": "residual",
+      "reference": 72.57446809
+    },
+    {
+      "baseline": {
+        "outcome": "defer",
+        "probes": 3,
+        "spent": 5,
+        "utility": -5
+      },
+      "group": "clear",
+      "reference": 51.83333333
+    },
+    {
+      "baseline": {
+        "outcome": "incomplete",
+        "probes": 2,
+        "spent": 2,
+        "utility": 98
+      },
+      "group": "incomplete",
+      "reference": 97.31111111
+    },
+    {
+      "baseline": {
+        "outcome": "defer",
+        "probes": 2,
+        "spent": 3,
+        "utility": -3
+      },
+      "group": "residual",
+      "reference": 30.0
+    },
+    {
+      "baseline": {
+        "outcome": "defer",
+        "probes": 2,
+        "spent": 3,
+        "utility": -3
+      },
+      "group": "clear",
+      "reference": 46.65306122
+    },
+    {
+      "baseline": {
+        "outcome": "ambiguous",
+        "probes": 2,
+        "spent": 3,
+        "utility": 32
+      },
+      "group": "incomplete",
+      "reference": 76.43859649
+    },
+    {
+      "baseline": {
+        "outcome": "defer",
+        "probes": 2,
+        "spent": 3,
+        "utility": -3
+      },
+      "group": "incomplete",
+      "reference": 44.28301887
+    },
+    {
+      "baseline": {
+        "outcome": "defer",
+        "probes": 2,
+        "spent": 2,
+        "utility": -2
+      },
+      "group": "incomplete",
+      "reference": 38.93617021
+    },
+    {
+      "baseline": {
+        "outcome": "incomplete",
+        "probes": 4,
+        "spent": 8,
+        "utility": 92
+      },
+      "group": "incomplete",
+      "reference": 94.92682927
+    },
+    {
+      "baseline": {
+        "outcome": "quarantine",
+        "probes": 2,
+        "spent": 2,
+        "utility": 98
+      },
+      "group": "residual",
+      "reference": 60.94285714
+    },
+    {
+      "baseline": {
+        "outcome": "ambiguous",
+        "probes": 3,
+        "spent": 5,
+        "utility": 30
+      },
+      "group": "residual",
+      "reference": 84.34782609
+    },
+    {
+      "baseline": {
+        "outcome": "release",
+        "probes": 4,
+        "spent": 7,
+        "utility": 93
+      },
+      "group": "clear",
+      "reference": 93.64
+    },
+    {
+      "baseline": {
+        "outcome": "release",
+        "probes": 2,
+        "spent": 5,
+        "utility": 95
+      },
+      "group": "clear",
+      "reference": 23.5106383
+    },
+    {
+      "baseline": {
+        "outcome": "ambiguous",
+        "probes": 2,
+        "spent": 3,
+        "utility": 32
+      },
+      "group": "clear",
+      "reference": 52.09756098
+    }
+  ]
+}

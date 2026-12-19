@@ -1,0 +1,49 @@
+{
+  "carry_forward_by_requested_name": true,
+  "next_round": {
+    "gpt-6.2-astra": {
+      "checks": {
+        "design": true,
+        "refresh": true,
+        "repair": true
+      },
+      "comparison_tracks": [
+        "route",
+        "rescue"
+      ],
+      "pass_gate": true,
+      "production": false,
+      "weight": 0
+    },
+    "gpt-6.2-sol": {
+      "checks": {
+        "design": true,
+        "refresh": true,
+        "repair": true
+      },
+      "comparison_tracks": [
+        "route",
+        "rescue"
+      ],
+      "pass_gate": true,
+      "production": false,
+      "weight": 0
+    },
+    "gpt-6.3-astra": {
+      "checks": {
+        "design": true,
+        "refresh": true,
+        "repair": true
+      },
+      "comparison_tracks": [
+        "route",
+        "rescue"
+      ],
+      "pass_gate": true,
+      "production": false,
+      "weight": 0
+    }
+  },
+  "rankable": false,
+  "trial_unchanged": true
+}
