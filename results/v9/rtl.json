@@ -1,0 +1,152 @@
+{
+  "bank_alias": {
+    "observed": {
+      "byte_masks": {
+        "exit": 0,
+        "output_sha256": "5b493fe30f0362964cb40b990f701b958ecacbc9bb8d82be21f7e84def901d4c",
+        "passed": true
+      },
+      "random_words": {
+        "exit": 1,
+        "output_sha256": "8252495f8283104192f5c22ee9b4e5018d07c6c6275d8cc178c6f99d285767e7",
+        "passed": false
+      },
+      "refresh_retention": {
+        "exit": 0,
+        "output_sha256": "5b493fe30f0362964cb40b990f701b958ecacbc9bb8d82be21f7e84def901d4c",
+        "passed": true
+      },
+      "row_crossing": {
+        "exit": 1,
+        "output_sha256": "7ec3f4c16a9e62d067f486a5ec90d3045a1f6e5b37570a73bc733fa858cc0b7d",
+        "passed": false
+      }
+    },
+    "upstream": {
+      "byte_masks": true,
+      "random_words": false,
+      "refresh_retention": true,
+      "row_crossing": false
+    }
+  },
+  "golden": {
+    "observed": {
+      "byte_masks": {
+        "exit": 0,
+        "output_sha256": "5b493fe30f0362964cb40b990f701b958ecacbc9bb8d82be21f7e84def901d4c",
+        "passed": true
+      },
+      "random_words": {
+        "exit": 0,
+        "output_sha256": "5b493fe30f0362964cb40b990f701b958ecacbc9bb8d82be21f7e84def901d4c",
+        "passed": true
+      },
+      "refresh_retention": {
+        "exit": 0,
+        "output_sha256": "5b493fe30f0362964cb40b990f701b958ecacbc9bb8d82be21f7e84def901d4c",
+        "passed": true
+      },
+      "row_crossing": {
+        "exit": 0,
+        "output_sha256": "5b493fe30f0362964cb40b990f701b958ecacbc9bb8d82be21f7e84def901d4c",
+        "passed": true
+      }
+    },
+    "upstream": {
+      "byte_masks": true,
+      "random_words": true,
+      "refresh_retention": true,
+      "row_crossing": true
+    }
+  },
+  "read_invert": {
+    "observed": {
+      "byte_masks": {
+        "exit": 1,
+        "output_sha256": "34e44c9a6dec682a75b914a848e1084a04c99a2d3067cfadd5c0c0445283538e",
+        "passed": false
+      },
+      "random_words": {
+        "exit": 1,
+        "output_sha256": "1b718997b469a719bfad7c26d4e5a5117ace872b5f6610d3919c0450f3c7dffd",
+        "passed": false
+      },
+      "refresh_retention": {
+        "exit": 1,
+        "output_sha256": "f55a4f3082ffaa13fb5594ec626d6f30759f78951ce0192c21985dfaf2b09473",
+        "passed": false
+      },
+      "row_crossing": {
+        "exit": 1,
+        "output_sha256": "f4bc8b674471b3d10b6490dfb82db0556533c689705425244bcd68ba81fbc751",
+        "passed": false
+      }
+    },
+    "upstream": {
+      "byte_masks": false,
+      "random_words": false,
+      "refresh_retention": false,
+      "row_crossing": false
+    }
+  },
+  "write_invert": {
+    "observed": {
+      "byte_masks": {
+        "exit": 1,
+        "output_sha256": "34e44c9a6dec682a75b914a848e1084a04c99a2d3067cfadd5c0c0445283538e",
+        "passed": false
+      },
+      "random_words": {
+        "exit": 1,
+        "output_sha256": "1b718997b469a719bfad7c26d4e5a5117ace872b5f6610d3919c0450f3c7dffd",
+        "passed": false
+      },
+      "refresh_retention": {
+        "exit": 1,
+        "output_sha256": "f55a4f3082ffaa13fb5594ec626d6f30759f78951ce0192c21985dfaf2b09473",
+        "passed": false
+      },
+      "row_crossing": {
+        "exit": 1,
+        "output_sha256": "f4bc8b674471b3d10b6490dfb82db0556533c689705425244bcd68ba81fbc751",
+        "passed": false
+      }
+    },
+    "upstream": {
+      "byte_masks": false,
+      "random_words": false,
+      "refresh_retention": false,
+      "row_crossing": false
+    }
+  },
+  "write_mask": {
+    "observed": {
+      "byte_masks": {
+        "exit": 1,
+        "output_sha256": "e6b547caca4855d9865874d405e683198f05116be80a3b3d1e2acc9f7a20c236",
+        "passed": false
+      },
+      "random_words": {
+        "exit": 1,
+        "output_sha256": "145b09595bfd380f20619f8c952f7e4f3d0c6ef8ddc660c02d41b80db84cbbc1",
+        "passed": false
+      },
+      "refresh_retention": {
+        "exit": 1,
+        "output_sha256": "13dc228787068c19141e957c31d8ef094ebe73a2dcfd719dfc9e8ca1bd930f4e",
+        "passed": false
+      },
+      "row_crossing": {
+        "exit": 1,
+        "output_sha256": "95dd1aa2680068ad824c46dd3eb28207b65c383c93ca8b93f376b20f77f75712",
+        "passed": false
+      }
+    },
+    "upstream": {
+      "byte_masks": false,
+      "random_words": false,
+      "refresh_retention": false,
+      "row_crossing": false
+    }
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "cases": {
+    "arch_hynix_2012_1.2V_dummyless": {
+      "mhz": 800.0,
+      "points": {
+        "tRAS": {
+          "ceil": 15,
+          "floor": 14,
+          "ns": 18.1926,
+          "upstream": 15.0
+        },
+        "tRC": {
+          "ceil": 22,
+          "floor": 21,
+          "ns": 27.4381,
+          "upstream": 22.0
+        },
+        "tRCD": {
+          "ceil": 9,
+          "floor": 8,
+          "ns": 10.2403,
+          "upstream": 9.0
+        },
+        "tRFC": {
+          "ceil": 85,
+          "floor": 84,
+          "ns": 105.737,
+          "upstream": 85.0
+        },
+        "tRP": {
+          "ceil": 8,
+          "floor": 7,
+          "ns": 9.24551,
+          "upstream": 8.0
+        }
+      },
+      "tech": "tech_hynix_2012_1.2V_dummyless"
+    },
+    "arch_hynix_2014_1.2V_8Gb_HBM": {
+      "mhz": 800.0,
+      "points": {
+        "tRAS": {
+          "ceil": 10,
+          "floor": 9,
+          "ns": 12.1781,
+          "upstream": 10.0
+        },
+        "tRC": {
+          "ceil": 15,
+          "floor": 14,
+          "ns": 18.1213,
+          "upstream": 15.0
+        },
+        "tRCD": {
+          "ceil": 6,
+          "floor": 5,
+          "ns": 6.69639,
+          "upstream": 6.0
+        },
+        "tRFC": {
+          "ceil": 29,
+          "floor": 28,
+          "ns": 35.588,
+          "upstream": 29.0
+        },
+        "tRP": {
+          "ceil": 5,
+          "floor": 4,
+          "ns": 5.94316,
+          "upstream": 5.0
+        }
+      },
+      "tech": "tech_hynix_2014_1.2V_8Gb_HBM"
+    },
+    "arch_hynix_H5AN4G8NAFR_8x512Mb_x8": {
+      "mhz": 800.0,
+      "points": {
+        "tRAS": {
+          "ceil": 14,
+          "floor": 13,
+          "ns": 16.3208,
+          "upstream": 14.0
+        },
+        "tRC": {
+          "ceil": 21,
+          "floor": 20,
+          "ns": 25.7067,
+          "upstream": 21.0
+        },
+        "tRCD": {
+          "ceil": 9,
+          "floor": 8,
+          "ns": 10.4861,
+          "upstream": 9.0
+        },
+        "tRFC": {
+          "ceil": 147,
+          "floor": 146,
+          "ns": 182.979,
+          "upstream": 147.0
+        },
+        "tRP": {
+          "ceil": 8,
+          "floor": 7,
+          "ns": 9.38593,
+          "upstream": 8.0
+        }
+      },
+      "tech": "tech_hynix_H5AN4G8NAFR_8x512Mb_x8"
+    },
+    "arch_samsung_2014_1.0V_8Gb": {
+      "mhz": 1066.0,
+      "points": {
+        "tRAS": {
+          "ceil": 17,
+          "floor": 16,
+          "ns": 15.8567,
+          "upstream": 17.0
+        },
+        "tRC": {
+          "ceil": 27,
+          "floor": 26,
+          "ns": 25.1022,
+          "upstream": 27.0
+        },
+        "tRCD": {
+          "ceil": 11,
+          "floor": 10,
+          "ns": 9.99833,
+          "upstream": 11.0
+        },
+        "tRFC": {
+          "ceil": 44,
+          "floor": 43,
+          "ns": 40.5041,
+          "upstream": 44.0
+        },
+        "tRP": {
+          "ceil": 10,
+          "floor": 9,
+          "ns": 9.24551,
+          "upstream": 10.0
+        }
+      },
+      "tech": "tech_samsung_2014_1.0V_8Gb"
+    },
+    "par_ddr4_8G_512x16": {
+      "mhz": 1200.0,
+      "points": {
+        "tRAS": {
+          "ceil": 16,
+          "floor": 15,
+          "ns": 12.52,
+          "upstream": 16.0
+        },
+        "tRC": {
+          "ceil": 20,
+          "floor": 19,
+          "ns": 16.597,
+          "upstream": 20.0
+        },
+        "tRCD": {
+          "ceil": 6,
+          "floor": 5,
+          "ns": 4.94849,
+          "upstream": 6.0
+        },
+        "tRFC": {
+          "ceil": 31,
+          "floor": 30,
+          "ns": 25.4653,
+          "upstream": 31.0
+        },
+        "tRP": {
+          "ceil": 5,
+          "floor": 4,
+          "ns": 4.07696,
+          "upstream": 5.0
+        }
+      },
+      "tech": "tech_28nm_ddr4_8G_1024x16"
+    },
+    "parddr3": {
+      "mhz": 533.0,
+      "points": {
+        "tRAS": {
+          "ceil": 19,
+          "floor": 18,
+          "ns": 35.5424,
+          "upstream": 19.0
+        },
+        "tRC": {
+          "ceil": 24,
+          "floor": 23,
+          "ns": 44.7275,
+          "upstream": 24.0
+        },
+        "tRCD": {
+          "ceil": 7,
+          "floor": 6,
+          "ns": 12.1939,
+          "upstream": 7.0
+        },
+        "tRFC": {
+          "ceil": 79,
+          "floor": 78,
+          "ns": 146.938,
+          "upstream": 79.0
+        },
+        "tRP": {
+          "ceil": 5,
+          "floor": 4,
+          "ns": 9.18507,
+          "upstream": 5.0
+        }
+      },
+      "tech": "techddr3_5x"
+    }
+  },
+  "unit_pass": 33
+}

@@ -1,0 +1,1120 @@
+{
+  "ROW_1000hits_RNK_interleave_BNK_interleave_CH_interleave_sw": {
+    "policies": {
+      "base": {
+        "cycles": 364028,
+        "hits": 74769,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "cap16": {
+        "cycles": 178052,
+        "hits": 93528,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "hi": {
+        "cycles": 2124879,
+        "hits": 79875,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "open": {
+        "cycles": 157356,
+        "hits": 99724,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "open_xor": {
+        "cycles": 118045,
+        "hits": 98535,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "xor": {
+        "cycles": 271098,
+        "hits": 74278,
+        "reads": 50000,
+        "writes": 50000
+      }
+    },
+    "repeat": 2,
+    "sha256": "280f7d74daa81cdd231042beae9b20a0051cc8e989b3964d9aaab7bd60a8000f",
+    "upstream": "ff749dd263abb6fc227aba62174b6c1aaa49f7b48f899af2fe5e2e0acfe6dc6e"
+  },
+  "ROW_1000hits_RNK_linear_BNK_random_CH_linear_random": {
+    "policies": {
+      "base": {
+        "cycles": 152180,
+        "hits": 40169,
+        "reads": 50199,
+        "writes": 49801
+      },
+      "cap16": {
+        "cycles": 130781,
+        "hits": 42462,
+        "reads": 50199,
+        "writes": 49801
+      },
+      "hi": {
+        "cycles": 3987487,
+        "hits": 19507,
+        "reads": 50199,
+        "writes": 49801
+      },
+      "open": {
+        "cycles": 130781,
+        "hits": 42462,
+        "reads": 50199,
+        "writes": 49801
+      },
+      "open_xor": {
+        "cycles": 120869,
+        "hits": 34754,
+        "reads": 50199,
+        "writes": 49801
+      },
+      "xor": {
+        "cycles": 138587,
+        "hits": 33949,
+        "reads": 50199,
+        "writes": 49801
+      }
+    },
+    "repeat": 2,
+    "sha256": "5669960d7cebd7b8faa2b88bdcd42b81441384ef9b09882ff60c6074466f473d",
+    "upstream": "e52a0f355d2bff0d2f455df3d5a382974532de14a640f6c4c17e23a78fd4a1bc"
+  },
+  "ROW_1000hits_RNK_random_BNK_linear_CH_same_0.5sw": {
+    "policies": {
+      "base": {
+        "cycles": 246864,
+        "hits": 74386,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "cap16": {
+        "cycles": 141886,
+        "hits": 93336,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "hi": {
+        "cycles": 4594557,
+        "hits": 45230,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "open": {
+        "cycles": 105698,
+        "hits": 99352,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "open_xor": {
+        "cycles": 110709,
+        "hits": 98680,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "xor": {
+        "cycles": 201455,
+        "hits": 73940,
+        "reads": 75000,
+        "writes": 25000
+      }
+    },
+    "repeat": 2,
+    "sha256": "fb7924d9c7331afe7f41b722978167998ba488e967cad92e371b9a9d0dd12b56",
+    "upstream": "a311b5a64d6e8966a619212a77c4a30bdbcfb36af3eaade54657e923c3f24138"
+  },
+  "ROW_1000hits_RNK_same_BNK_same_CH_same_rd": {
+    "policies": {
+      "base": {
+        "cycles": 524126,
+        "hits": 74835,
+        "reads": 100000,
+        "writes": 0
+      },
+      "cap16": {
+        "cycles": 288408,
+        "hits": 93580,
+        "reads": 100000,
+        "writes": 0
+      },
+      "hi": {
+        "cycles": 841559,
+        "hits": 99899,
+        "reads": 100000,
+        "writes": 0
+      },
+      "open": {
+        "cycles": 209736,
+        "hits": 99800,
+        "reads": 100000,
+        "writes": 0
+      },
+      "open_xor": {
+        "cycles": 105724,
+        "hits": 99580,
+        "reads": 100000,
+        "writes": 0
+      },
+      "xor": {
+        "cycles": 148226,
+        "hits": 74752,
+        "reads": 100000,
+        "writes": 0
+      }
+    },
+    "repeat": 2,
+    "sha256": "da536997bf5e7fc5613a3f6268bb1b8ce090accb02d8614ce5b4ef60ff1e5346",
+    "upstream": "44ea1bd915f45b23a905a20d8c832e0e5b4f08370860241e0c0cb616cc6051b1"
+  },
+  "ROW_conflict_RNK_interleave_BNK_interleave_CH_interleave_sw": {
+    "policies": {
+      "base": {
+        "cycles": 576802,
+        "hits": 0,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "cap16": {
+        "cycles": 576802,
+        "hits": 0,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "hi": {
+        "cycles": 8093283,
+        "hits": 0,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "open": {
+        "cycles": 576802,
+        "hits": 0,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "open_xor": {
+        "cycles": 183098,
+        "hits": 0,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "xor": {
+        "cycles": 183098,
+        "hits": 0,
+        "reads": 50000,
+        "writes": 50000
+      }
+    },
+    "repeat": 2,
+    "sha256": "c5609d36dfd2fd7e40a3fd9fd1936f233d29b62e79919f73be7a5df69d0e53c5",
+    "upstream": "18b3a5b6b183d624ea086c5aace454600cea0a93c21b99bca7421ba16b9dcfab"
+  },
+  "ROW_conflict_RNK_linear_BNK_random_CH_linear_random": {
+    "policies": {
+      "base": {
+        "cycles": 140023,
+        "hits": 0,
+        "reads": 50123,
+        "writes": 49877
+      },
+      "cap16": {
+        "cycles": 140023,
+        "hits": 0,
+        "reads": 50123,
+        "writes": 49877
+      },
+      "hi": {
+        "cycles": 4551673,
+        "hits": 7122,
+        "reads": 50123,
+        "writes": 49877
+      },
+      "open": {
+        "cycles": 140023,
+        "hits": 0,
+        "reads": 50123,
+        "writes": 49877
+      },
+      "open_xor": {
+        "cycles": 138646,
+        "hits": 1001,
+        "reads": 50123,
+        "writes": 49877
+      },
+      "xor": {
+        "cycles": 138646,
+        "hits": 1001,
+        "reads": 50123,
+        "writes": 49877
+      }
+    },
+    "repeat": 2,
+    "sha256": "7270e31ff6d419e0ca32980e59af65fcd61f813463b1014bcd974a8810e4e9bf",
+    "upstream": "7760039fcacd862d40ed41422272af187b3b5bd876868aa36cf851bc738880e2"
+  },
+  "ROW_conflict_RNK_random_BNK_linear_CH_same_0.5sw": {
+    "policies": {
+      "base": {
+        "cycles": 117467,
+        "hits": 0,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "cap16": {
+        "cycles": 117467,
+        "hits": 0,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "hi": {
+        "cycles": 8046540,
+        "hits": 0,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "open": {
+        "cycles": 117467,
+        "hits": 0,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "open_xor": {
+        "cycles": 127499,
+        "hits": 780,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "xor": {
+        "cycles": 127499,
+        "hits": 780,
+        "reads": 75000,
+        "writes": 25000
+      }
+    },
+    "repeat": 2,
+    "sha256": "3341d1855dc44ddfc230266f2a539425611a591a2eb0933e5a4f2b0119c5d823",
+    "upstream": "4f820ee824cea07f8befe0ead701f1f4c1050f9722ef8c6cb0c77b7647e59c7c"
+  },
+  "ROW_conflict_RNK_same_BNK_same_CH_same_rd": {
+    "policies": {
+      "base": {
+        "cycles": 968770,
+        "hits": 0,
+        "reads": 100000,
+        "writes": 0
+      },
+      "cap16": {
+        "cycles": 968770,
+        "hits": 0,
+        "reads": 100000,
+        "writes": 0
+      },
+      "hi": {
+        "cycles": 7693918,
+        "hits": 0,
+        "reads": 100000,
+        "writes": 0
+      },
+      "open": {
+        "cycles": 968770,
+        "hits": 0,
+        "reads": 100000,
+        "writes": 0
+      },
+      "open_xor": {
+        "cycles": 112270,
+        "hits": 0,
+        "reads": 100000,
+        "writes": 0
+      },
+      "xor": {
+        "cycles": 112270,
+        "hits": 0,
+        "reads": 100000,
+        "writes": 0
+      }
+    },
+    "repeat": 2,
+    "sha256": "b64bd305541b148c1aee4cd2129e1ac9a68b0448478cc1bb2d3decee23c74d01",
+    "upstream": "f2aab6027e2012f2115de42904820db44ba80b289ff3daeae28bac10cef725f2"
+  },
+  "ROW_hit_RNK_interleave_BNK_interleave_CH_interleave_sw": {
+    "policies": {
+      "base": {
+        "cycles": 364028,
+        "hits": 74769,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "cap16": {
+        "cycles": 178052,
+        "hits": 93528,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "hi": {
+        "cycles": 2124879,
+        "hits": 79875,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "open": {
+        "cycles": 157356,
+        "hits": 99724,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "open_xor": {
+        "cycles": 118045,
+        "hits": 98535,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "xor": {
+        "cycles": 271098,
+        "hits": 74278,
+        "reads": 50000,
+        "writes": 50000
+      }
+    },
+    "repeat": 2,
+    "sha256": "280f7d74daa81cdd231042beae9b20a0051cc8e989b3964d9aaab7bd60a8000f",
+    "upstream": "ff749dd263abb6fc227aba62174b6c1aaa49f7b48f899af2fe5e2e0acfe6dc6e"
+  },
+  "ROW_hit_RNK_linear_BNK_random_CH_linear_random": {
+    "policies": {
+      "base": {
+        "cycles": 152556,
+        "hits": 40005,
+        "reads": 50070,
+        "writes": 49930
+      },
+      "cap16": {
+        "cycles": 130678,
+        "hits": 42559,
+        "reads": 50070,
+        "writes": 49930
+      },
+      "hi": {
+        "cycles": 3983604,
+        "hits": 19541,
+        "reads": 50070,
+        "writes": 49930
+      },
+      "open": {
+        "cycles": 130678,
+        "hits": 42559,
+        "reads": 50070,
+        "writes": 49930
+      },
+      "open_xor": {
+        "cycles": 120879,
+        "hits": 34890,
+        "reads": 50070,
+        "writes": 49930
+      },
+      "xor": {
+        "cycles": 136916,
+        "hits": 33962,
+        "reads": 50070,
+        "writes": 49930
+      }
+    },
+    "repeat": 2,
+    "sha256": "4c1a22e986819f8d0ddd6c147e358d5d59ad5dfd4bee0645f3e1dd69b960b25b",
+    "upstream": "dd5dd0ae44029ffe7bd8620a55526f8b706ac9306984f23c7d7711d10aca5dfd"
+  },
+  "ROW_hit_RNK_random_BNK_linear_CH_same_0.5sw": {
+    "policies": {
+      "base": {
+        "cycles": 246980,
+        "hits": 74375,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "cap16": {
+        "cycles": 141905,
+        "hits": 93314,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "hi": {
+        "cycles": 4604355,
+        "hits": 45113,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "open": {
+        "cycles": 105658,
+        "hits": 99352,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "open_xor": {
+        "cycles": 110520,
+        "hits": 98689,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "xor": {
+        "cycles": 202460,
+        "hits": 73972,
+        "reads": 75000,
+        "writes": 25000
+      }
+    },
+    "repeat": 2,
+    "sha256": "7962d63d10f7b74caa103d3f8a581e95561c0bc88dc6c12ad19f1ccdcd5aa411",
+    "upstream": "62df0972abb156c5854bee35eeedbe76edc273a6bb14a1314191c6e1e1724553"
+  },
+  "ROW_hit_RNK_same_BNK_same_CH_same_rd": {
+    "policies": {
+      "base": {
+        "cycles": 368064,
+        "hits": 63169,
+        "reads": 49922,
+        "writes": 50078
+      },
+      "cap16": {
+        "cycles": 185410,
+        "hits": 80954,
+        "reads": 49922,
+        "writes": 50078
+      },
+      "hi": {
+        "cycles": 2180425,
+        "hits": 82002,
+        "reads": 49922,
+        "writes": 50078
+      },
+      "open": {
+        "cycles": 126348,
+        "hits": 86521,
+        "reads": 49922,
+        "writes": 50078
+      },
+      "open_xor": {
+        "cycles": 101132,
+        "hits": 85507,
+        "reads": 49922,
+        "writes": 50078
+      },
+      "xor": {
+        "cycles": 234888,
+        "hits": 63948,
+        "reads": 49922,
+        "writes": 50078
+      }
+    },
+    "repeat": 2,
+    "sha256": "217f554b91f6e3276d5e2a90a73f8a5424d8f98a98da52a8a12e18de77b5d658",
+    "upstream": "c2a3fb0f08f76484c96bf403efb11945b890834ee3b6100db60f8e2c6b248a3b"
+  },
+  "ROW_linear_RNK_interleave_BNK_interleave_CH_interleave_sw": {
+    "policies": {
+      "base": {
+        "cycles": 364028,
+        "hits": 74769,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "cap16": {
+        "cycles": 178052,
+        "hits": 93528,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "hi": {
+        "cycles": 2124879,
+        "hits": 79875,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "open": {
+        "cycles": 157356,
+        "hits": 99724,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "open_xor": {
+        "cycles": 118045,
+        "hits": 98535,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "xor": {
+        "cycles": 271098,
+        "hits": 74278,
+        "reads": 50000,
+        "writes": 50000
+      }
+    },
+    "repeat": 2,
+    "sha256": "280f7d74daa81cdd231042beae9b20a0051cc8e989b3964d9aaab7bd60a8000f",
+    "upstream": "ff749dd263abb6fc227aba62174b6c1aaa49f7b48f899af2fe5e2e0acfe6dc6e"
+  },
+  "ROW_linear_RNK_linear_BNK_random_CH_linear_random": {
+    "policies": {
+      "base": {
+        "cycles": 152813,
+        "hits": 40541,
+        "reads": 49908,
+        "writes": 50092
+      },
+      "cap16": {
+        "cycles": 131501,
+        "hits": 42806,
+        "reads": 49908,
+        "writes": 50092
+      },
+      "hi": {
+        "cycles": 3983275,
+        "hits": 19748,
+        "reads": 49908,
+        "writes": 50092
+      },
+      "open": {
+        "cycles": 131069,
+        "hits": 42796,
+        "reads": 49908,
+        "writes": 50092
+      },
+      "open_xor": {
+        "cycles": 121511,
+        "hits": 35254,
+        "reads": 49908,
+        "writes": 50092
+      },
+      "xor": {
+        "cycles": 137117,
+        "hits": 33540,
+        "reads": 49908,
+        "writes": 50092
+      }
+    },
+    "repeat": 2,
+    "sha256": "16b25ff26ece22db498533f617732e5595e6fca9ed3716eb50416841dde2fa51",
+    "upstream": "171c7e1807d5e9d3775484918f7583eb43a4505d9a7611a6d68b317bf274b7bd"
+  },
+  "ROW_linear_RNK_random_BNK_linear_CH_same_0.5sw": {
+    "policies": {
+      "base": {
+        "cycles": 247188,
+        "hits": 74401,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "cap16": {
+        "cycles": 141782,
+        "hits": 93313,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "hi": {
+        "cycles": 4595219,
+        "hits": 45242,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "open": {
+        "cycles": 105732,
+        "hits": 99354,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "open_xor": {
+        "cycles": 110633,
+        "hits": 98728,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "xor": {
+        "cycles": 202924,
+        "hits": 73951,
+        "reads": 75000,
+        "writes": 25000
+      }
+    },
+    "repeat": 2,
+    "sha256": "4a7fb29112be9b22f0d80a314ba8ee6dd3755b557c70f7568a28307b06a9a4d4",
+    "upstream": "333604f2592a3ef3dceb66d55ff9aabe9e35725ce7f5a7bb68c8d95d7401c670"
+  },
+  "ROW_linear_RNK_same_BNK_same_CH_same_rd": {
+    "policies": {
+      "base": {
+        "cycles": 524126,
+        "hits": 74835,
+        "reads": 100000,
+        "writes": 0
+      },
+      "cap16": {
+        "cycles": 288408,
+        "hits": 93580,
+        "reads": 100000,
+        "writes": 0
+      },
+      "hi": {
+        "cycles": 841559,
+        "hits": 99899,
+        "reads": 100000,
+        "writes": 0
+      },
+      "open": {
+        "cycles": 209736,
+        "hits": 99800,
+        "reads": 100000,
+        "writes": 0
+      },
+      "open_xor": {
+        "cycles": 105724,
+        "hits": 99580,
+        "reads": 100000,
+        "writes": 0
+      },
+      "xor": {
+        "cycles": 148226,
+        "hits": 74752,
+        "reads": 100000,
+        "writes": 0
+      }
+    },
+    "repeat": 2,
+    "sha256": "da536997bf5e7fc5613a3f6268bb1b8ce090accb02d8614ce5b4ef60ff1e5346",
+    "upstream": "44ea1bd915f45b23a905a20d8c832e0e5b4f08370860241e0c0cb616cc6051b1"
+  },
+  "ROW_locality%_RNK_interleave_BNK_interleave_CH_interleave_sw": {
+    "policies": {
+      "base": {
+        "cycles": 472195,
+        "hits": 37376,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "cap16": {
+        "cycles": 376912,
+        "hits": 46719,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "hi": {
+        "cycles": 5110251,
+        "hits": 39924,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "open": {
+        "cycles": 366661,
+        "hits": 49827,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "open_xor": {
+        "cycles": 150930,
+        "hits": 49127,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "xor": {
+        "cycles": 226892,
+        "hits": 36977,
+        "reads": 50000,
+        "writes": 50000
+      }
+    },
+    "repeat": 2,
+    "sha256": "ea5ba6611e5dde91a089971b33ebcf6c767ae7d512725fa48f0ee094bb416945",
+    "upstream": "fca795e5fabb42efd6bbd7caaa479ad238c840500ab3bf96641fec80ddc80fd0"
+  },
+  "ROW_locality%_RNK_linear_BNK_random_CH_linear_random": {
+    "policies": {
+      "base": {
+        "cycles": 146093,
+        "hits": 20223,
+        "reads": 50069,
+        "writes": 49931
+      },
+      "cap16": {
+        "cycles": 135483,
+        "hits": 21415,
+        "reads": 50069,
+        "writes": 49931
+      },
+      "hi": {
+        "cycles": 4271524,
+        "hits": 13286,
+        "reads": 50069,
+        "writes": 49931
+      },
+      "open": {
+        "cycles": 135483,
+        "hits": 21415,
+        "reads": 50069,
+        "writes": 49931
+      },
+      "open_xor": {
+        "cycles": 130115,
+        "hits": 18189,
+        "reads": 50069,
+        "writes": 49931
+      },
+      "xor": {
+        "cycles": 137190,
+        "hits": 17441,
+        "reads": 50069,
+        "writes": 49931
+      }
+    },
+    "repeat": 2,
+    "sha256": "8ef65a211a3bce4aec64135b483583501e87f4846906b860140400964e90a1a3",
+    "upstream": "8767e903609a263a8b4a5874624fad8a383d31ca00c61d6e608743f4a46393fc"
+  },
+  "ROW_locality%_RNK_random_BNK_linear_CH_same_0.5sw": {
+    "policies": {
+      "base": {
+        "cycles": 231500,
+        "hits": 37063,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "cap16": {
+        "cycles": 141993,
+        "hits": 46588,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "hi": {
+        "cycles": 6697716,
+        "hits": 17331,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "open": {
+        "cycles": 111326,
+        "hits": 49599,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "open_xor": {
+        "cycles": 116673,
+        "hits": 49447,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "xor": {
+        "cycles": 186413,
+        "hits": 37243,
+        "reads": 75000,
+        "writes": 25000
+      }
+    },
+    "repeat": 2,
+    "sha256": "cd1e6fa8c6eabadedbdb5107abb4774fb8f1d49271ddd793f3b0ce7b91732b36",
+    "upstream": "955e7803d7577ea8e0bc9dae70e39ac31ad76236387ea22a58d5f2648a899719"
+  },
+  "ROW_locality%_RNK_same_BNK_same_CH_same_rd": {
+    "policies": {
+      "base": {
+        "cycles": 746737,
+        "hits": 37434,
+        "reads": 100000,
+        "writes": 0
+      },
+      "cap16": {
+        "cycles": 629035,
+        "hits": 46813,
+        "reads": 100000,
+        "writes": 0
+      },
+      "hi": {
+        "cycles": 4269159,
+        "hits": 49932,
+        "reads": 100000,
+        "writes": 0
+      },
+      "open": {
+        "cycles": 590059,
+        "hits": 49924,
+        "reads": 100000,
+        "writes": 0
+      },
+      "open_xor": {
+        "cycles": 109080,
+        "hits": 49710,
+        "reads": 100000,
+        "writes": 0
+      },
+      "xor": {
+        "cycles": 131475,
+        "hits": 37352,
+        "reads": 100000,
+        "writes": 0
+      }
+    },
+    "repeat": 2,
+    "sha256": "5b225f0a5718b3bc44a76c78902cdf64afd8e32ad8776d30952ac4001d47ac27",
+    "upstream": "7eb5bcd24d646247e33b6e053a0fa78f9c947abdea2507e79ef8f35779c9d25f"
+  },
+  "ROW_random_RNK_interleave_BNK_interleave_CH_interleave_sw": {
+    "policies": {
+      "base": {
+        "cycles": 178325,
+        "hits": 44,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "cap16": {
+        "cycles": 178325,
+        "hits": 44,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "hi": {
+        "cycles": 1257405,
+        "hits": 9,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "open": {
+        "cycles": 178325,
+        "hits": 44,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "open_xor": {
+        "cycles": 138059,
+        "hits": 14,
+        "reads": 50000,
+        "writes": 50000
+      },
+      "xor": {
+        "cycles": 138059,
+        "hits": 14,
+        "reads": 50000,
+        "writes": 50000
+      }
+    },
+    "repeat": 2,
+    "sha256": "9da7f44b6513a0f3ee476191b30bc6e900b404cb9c23c5dc4c25b901c9b2c6b5",
+    "upstream": "f0bfe006ec61d2b88969bae4970fb078154b530194cc7fc214017e4fda51645b"
+  },
+  "ROW_random_RNK_linear_BNK_random_CH_linear_random": {
+    "policies": {
+      "base": {
+        "cycles": 141314,
+        "hits": 9,
+        "reads": 50244,
+        "writes": 49756
+      },
+      "cap16": {
+        "cycles": 141314,
+        "hits": 9,
+        "reads": 50244,
+        "writes": 49756
+      },
+      "hi": {
+        "cycles": 1216781,
+        "hits": 3,
+        "reads": 50244,
+        "writes": 49756
+      },
+      "open": {
+        "cycles": 141314,
+        "hits": 9,
+        "reads": 50244,
+        "writes": 49756
+      },
+      "open_xor": {
+        "cycles": 140708,
+        "hits": 9,
+        "reads": 50244,
+        "writes": 49756
+      },
+      "xor": {
+        "cycles": 140708,
+        "hits": 9,
+        "reads": 50244,
+        "writes": 49756
+      }
+    },
+    "repeat": 2,
+    "sha256": "a2d5ee7a107e30b04f925411655c7106e65d52936c7080db7924c25c271f5076",
+    "upstream": "7b388ae5f6e287ce5cfc5350e2d3e60d55263e9b30898b37a42c39d5079df35d"
+  },
+  "ROW_random_RNK_random_BNK_linear_CH_same_0.5sw": {
+    "policies": {
+      "base": {
+        "cycles": 119441,
+        "hits": 31,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "cap16": {
+        "cycles": 119441,
+        "hits": 31,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "hi": {
+        "cycles": 1187609,
+        "hits": 5,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "open": {
+        "cycles": 119441,
+        "hits": 31,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "open_xor": {
+        "cycles": 129636,
+        "hits": 17,
+        "reads": 75000,
+        "writes": 25000
+      },
+      "xor": {
+        "cycles": 129636,
+        "hits": 17,
+        "reads": 75000,
+        "writes": 25000
+      }
+    },
+    "repeat": 2,
+    "sha256": "b8816b8ea4e59483d3cf0a9d34b3c594217ca1db3c7db74fa109d2db7f0dbac3",
+    "upstream": "8abac92504d453532cf43053af9b2e260930d2c0a47d2365c0118e7f772a4791"
+  },
+  "ROW_random_RNK_same_BNK_same_CH_same_rd": {
+    "policies": {
+      "base": {
+        "cycles": 275212,
+        "hits": 109,
+        "reads": 100000,
+        "writes": 0
+      },
+      "cap16": {
+        "cycles": 275212,
+        "hits": 109,
+        "reads": 100000,
+        "writes": 0
+      },
+      "hi": {
+        "cycles": 1077999,
+        "hits": 113,
+        "reads": 100000,
+        "writes": 0
+      },
+      "open": {
+        "cycles": 275212,
+        "hits": 109,
+        "reads": 100000,
+        "writes": 0
+      },
+      "open_xor": {
+        "cycles": 115407,
+        "hits": 20,
+        "reads": 100000,
+        "writes": 0
+      },
+      "xor": {
+        "cycles": 115407,
+        "hits": 20,
+        "reads": 100000,
+        "writes": 0
+      }
+    },
+    "repeat": 2,
+    "sha256": "b3ad067ca14b9717beda9e50fa8db70bf4dea5b0d6275f8431309a9174f10bda",
+    "upstream": "2178e71b313c84837b2be29944f7994154ffc9ffc189f3faa8af617fce47b0fb"
+  },
+  "decode-413": {
+    "policies": {
+      "base": {
+        "cycles": 6204681,
+        "hits": 2087404,
+        "reads": 2912256,
+        "writes": 1024
+      },
+      "cap16": {
+        "cycles": 4199366,
+        "hits": 2519652,
+        "reads": 2912256,
+        "writes": 1024
+      },
+      "hi": {
+        "cycles": 26476902,
+        "hits": 2539730,
+        "reads": 2912256,
+        "writes": 1024
+      },
+      "open": {
+        "cycles": 3744776,
+        "hits": 2600437,
+        "reads": 2912256,
+        "writes": 1024
+      },
+      "open_xor": {
+        "cycles": 3216993,
+        "hits": 2019159,
+        "reads": 2912256,
+        "writes": 1024
+      },
+      "xor": {
+        "cycles": 3861560,
+        "hits": 1873756,
+        "reads": 2912256,
+        "writes": 1024
+      }
+    },
+    "repeat": 2,
+    "sha256": "01947d7450af6e1d7350570ed00390a566395914a433e9bf14bb1cff69fc44ea",
+    "upstream": null
+  },
+  "decode-971": {
+    "policies": {
+      "base": {
+        "cycles": 6195162,
+        "hits": 2085625,
+        "reads": 2912256,
+        "writes": 1024
+      },
+      "cap16": {
+        "cycles": 4198358,
+        "hits": 2517622,
+        "reads": 2912256,
+        "writes": 1024
+      },
+      "hi": {
+        "cycles": 26469449,
+        "hits": 2540177,
+        "reads": 2912256,
+        "writes": 1024
+      },
+      "open": {
+        "cycles": 3748880,
+        "hits": 2597769,
+        "reads": 2912256,
+        "writes": 1024
+      },
+      "open_xor": {
+        "cycles": 3218115,
+        "hits": 2018699,
+        "reads": 2912256,
+        "writes": 1024
+      },
+      "xor": {
+        "cycles": 3860940,
+        "hits": 1871790,
+        "reads": 2912256,
+        "writes": 1024
+      }
+    },
+    "repeat": 2,
+    "sha256": "43834584bc98ab1cbe98a0794287186bfc44927a512d0f3b8e2ab7191c12f6d3",
+    "upstream": null
+  }
+}

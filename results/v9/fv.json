@@ -1,0 +1,106 @@
+{
+  "15": {
+    "digest": "f896c3a5f9841b6e1f0a22bd35a6a1bc5efb28aaa23b66301ec8098ce57cf99a",
+    "false": 1,
+    "mismatch": 0,
+    "quarantined": false,
+    "task": "fifo_1r1w/fifo_0",
+    "vectors": 4
+  },
+  "16": {
+    "digest": "f896c3a5f9841b6e1f0a22bd35a6a1bc5efb28aaa23b66301ec8098ce57cf99a",
+    "false": 1,
+    "mismatch": 0,
+    "quarantined": false,
+    "task": "fifo_1r1w/fifo_1",
+    "vectors": 4
+  },
+  "17": {
+    "digest": "a1dde967b37410ad431d49f3c14c4334c7a368fc9dbc83e5f03d0f197622ada2",
+    "false": 12,
+    "mismatch": 0,
+    "quarantined": false,
+    "task": "fifo_1r1w/fifo_2",
+    "vectors": 32
+  },
+  "67": {
+    "digest": "3b939975a30ba87254d92741c31bc9d5107eca40dba8c9f606e564471448b011",
+    "false": 28,
+    "mismatch": 0,
+    "quarantined": true,
+    "task": "fifo_1r1w_bypass/fifo_0",
+    "vectors": 128
+  },
+  "68": {
+    "digest": "d9a12d8449e2e1da619e4dd7b9c859316fdbbe1e1b123c7b0054420880a699fd",
+    "false": 1,
+    "mismatch": 0,
+    "quarantined": true,
+    "task": "fifo_1r1w_bypass/fifo_1",
+    "vectors": 8
+  },
+  "69": {
+    "digest": "8c07ecc26fb907573a08f74d23e8622590d03f525721373c3b48da0450eb5d52",
+    "false": 48,
+    "mismatch": 96,
+    "quarantined": true,
+    "task": "fifo_1r1w_bypass/fifo_2",
+    "vectors": 512
+  },
+  "72": {
+    "digest": "794733414b96299e1fd0b7147855dbdbdf83a67e8987c5ef35af1f97c59be6fa",
+    "false": 6,
+    "mismatch": 0,
+    "quarantined": false,
+    "task": "ram/ram_0",
+    "vectors": 32
+  },
+  "73": {
+    "digest": "794733414b96299e1fd0b7147855dbdbdf83a67e8987c5ef35af1f97c59be6fa",
+    "false": 6,
+    "mismatch": 0,
+    "quarantined": false,
+    "task": "ram/ram_1",
+    "vectors": 32
+  },
+  "74": {
+    "digest": "0077a6bc3df8cf0ed10b1c7a31fa202528ffebef8813d5cd2f10eaae8d92e341",
+    "false": 4,
+    "mismatch": 0,
+    "quarantined": false,
+    "task": "ram/ram_2",
+    "vectors": 64
+  },
+  "75": {
+    "digest": "0077a6bc3df8cf0ed10b1c7a31fa202528ffebef8813d5cd2f10eaae8d92e341",
+    "false": 4,
+    "mismatch": 0,
+    "quarantined": false,
+    "task": "ram/ram_3",
+    "vectors": 64
+  },
+  "76": {
+    "digest": "0077a6bc3df8cf0ed10b1c7a31fa202528ffebef8813d5cd2f10eaae8d92e341",
+    "false": 4,
+    "mismatch": 0,
+    "quarantined": false,
+    "task": "ram/ram_4",
+    "vectors": 64
+  },
+  "77": {
+    "digest": "b477b00152fc2545f6df4d76ee131ff055a1ce3d6e08587fc8f749065a72140a",
+    "false": 4,
+    "mismatch": 0,
+    "quarantined": false,
+    "task": "ram/ram_5",
+    "vectors": 64
+  },
+  "78": {
+    "digest": "7d47898dc8a13484bdf81afc384143309b9e9b1aa1298f6495a0ae26e203cd19",
+    "false": 6,
+    "mismatch": 0,
+    "quarantined": false,
+    "task": "ram/ram_6",
+    "vectors": 16
+  }
+}

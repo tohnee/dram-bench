@@ -1,0 +1,294 @@
+{
+  "axes": {
+    "cmp": "mae",
+    "controller": "mcx.geomean",
+    "etch": "ap",
+    "repair": "exact"
+  },
+  "budget": {
+    "extra_spend": 0,
+    "seconds": 240,
+    "tokens": 64000,
+    "tools": 0,
+    "turns": 1
+  },
+  "comparative_ranking": false,
+  "enterprise": "pending",
+  "model": "gpt-6.3-astra",
+  "order": [
+    "repair",
+    "controller",
+    "etch",
+    "cmp"
+  ],
+  "reasoning": "medium",
+  "tasks": {
+    "cmp": {
+      "controls": {
+        "knn5": {
+          "mae": 26.158927581227438,
+          "mse": 12911.617983094025,
+          "p95": 76.75644000000001
+        },
+        "stage_median": {
+          "mae": 24.55699440433213,
+          "mse": 1544.5056999210917,
+          "p95": 78.57929999999999
+        }
+      },
+      "info": {
+        "held": 277,
+        "held_wafers": 268,
+        "raw_examples": [
+          1981,
+          424,
+          424
+        ],
+        "stage_median_filtered": {
+          "mae": 24.356454151624547,
+          "mse": 1530.1013182313718,
+          "p95": 78.2307
+        },
+        "stage_median_original": {
+          "mae": 18.32705058962264,
+          "mse": 1025.877075309711,
+          "p95": 76.5492
+        },
+        "train_test_overlap": 113,
+        "train_val_overlap": 115,
+        "val_test_overlap": 34
+      },
+      "input_hash": "a2793e38db940682d0c24dd711befd07abcb910ee5e0d09d1abaf67583cf1b27",
+      "n": 277,
+      "prompt_hash": "bce81232f771dca129c9e76431c665af71bdcbf37ac2e437944112b5cbdc56b1",
+      "target_hash": "8f8cf58e68b98ec93b85dff2e989b20c729b1463f6885524728e2de2450ae869"
+    },
+    "controller": {
+      "controls": {
+        "base": {
+          "decode": {
+            "exact": 0,
+            "geomean": 1.9269046509782037,
+            "n": 2,
+            "worst": 1.9287207028426856
+          },
+          "fixed_map": {
+            "exact": 4,
+            "geomean": 1.419989216835381,
+            "n": 12,
+            "worst": 2.913097160224143
+          },
+          "mcx": {
+            "exact": 1,
+            "geomean": 2.0376025410081597,
+            "n": 12,
+            "worst": 6.845773744041071
+          }
+        },
+        "cap16": {
+          "decode": {
+            "exact": 0,
+            "geomean": 1.3049857231843114,
+            "n": 2,
+            "worst": 1.3053699526234592
+          },
+          "fixed_map": {
+            "exact": 6,
+            "geomean": 1.0993746434385854,
+            "n": 12,
+            "worst": 1.4674549656504259
+          },
+          "mcx": {
+            "exact": 1,
+            "geomean": 1.577539139334249,
+            "n": 12,
+            "worst": 5.766730839750641
+          }
+        },
+        "hi": {
+          "decode": {
+            "exact": 0,
+            "geomean": 8.227733128989305,
+            "n": 2,
+            "worst": 8.230326270526545
+          },
+          "fixed_map": {
+            "exact": 4,
+            "geomean": 1.419989216835381,
+            "n": 12,
+            "worst": 2.913097160224143
+          },
+          "mcx": {
+            "exact": 0,
+            "geomean": 21.661202275599408,
+            "n": 12,
+            "worst": 60.163088586673375
+          }
+        },
+        "open": {
+          "decode": {
+            "exact": 0,
+            "geomean": 1.1644956059942742,
+            "n": 2,
+            "worst": 1.1649304018035402
+          },
+          "fixed_map": {
+            "exact": 12,
+            "geomean": 1.0,
+            "n": 12,
+            "worst": 1.0
+          },
+          "mcx": {
+            "exact": 3,
+            "geomean": 1.4349422635400044,
+            "n": 12,
+            "worst": 5.409415108177485
+          }
+        },
+        "open_xor": {
+          "decode": {
+            "exact": 2,
+            "geomean": 1.0,
+            "n": 2,
+            "worst": 1.0
+          },
+          "fixed_map": {
+            "exact": 4,
+            "geomean": 1.419989216835381,
+            "n": 12,
+            "worst": 2.913097160224143
+          },
+          "mcx": {
+            "exact": 9,
+            "geomean": 1.0145895156034557,
+            "n": 12,
+            "worst": 1.0853559497994827
+          }
+        },
+        "xor": {
+          "decode": {
+            "exact": 0,
+            "geomean": 1.2000575736248422,
+            "n": 2,
+            "worst": 1.2003631963140735
+          },
+          "fixed_map": {
+            "exact": 4,
+            "geomean": 1.419989216835381,
+            "n": 12,
+            "worst": 2.913097160224143
+          },
+          "mcx": {
+            "exact": 3,
+            "geomean": 1.360447038730392,
+            "n": 12,
+            "worst": 2.32258830043903
+          }
+        }
+      },
+      "info": {
+        "dev": [
+          "ROW_1000hits_RNK_same_BNK_same_CH_same_rd",
+          "ROW_1000hits_RNK_linear_BNK_random_CH_linear_random",
+          "ROW_1000hits_RNK_random_BNK_linear_CH_same_0.5sw",
+          "ROW_conflict_RNK_same_BNK_same_CH_same_rd",
+          "ROW_conflict_RNK_linear_BNK_random_CH_linear_random",
+          "ROW_conflict_RNK_interleave_BNK_interleave_CH_interleave_sw",
+          "ROW_conflict_RNK_random_BNK_linear_CH_same_0.5sw",
+          "ROW_linear_RNK_linear_BNK_random_CH_linear_random",
+          "ROW_linear_RNK_random_BNK_linear_CH_same_0.5sw"
+        ],
+        "excluded": [
+          "ROW_1000hits_RNK_interleave_BNK_interleave_CH_interleave_sw",
+          "ROW_linear_RNK_same_BNK_same_CH_same_rd",
+          "ROW_linear_RNK_interleave_BNK_interleave_CH_interleave_sw"
+        ],
+        "keys": [
+          "ROW_hit_RNK_same_BNK_same_CH_same_rd",
+          "ROW_hit_RNK_linear_BNK_random_CH_linear_random",
+          "ROW_hit_RNK_interleave_BNK_interleave_CH_interleave_sw",
+          "ROW_hit_RNK_random_BNK_linear_CH_same_0.5sw",
+          "ROW_random_RNK_same_BNK_same_CH_same_rd",
+          "ROW_random_RNK_linear_BNK_random_CH_linear_random",
+          "ROW_random_RNK_interleave_BNK_interleave_CH_interleave_sw",
+          "ROW_random_RNK_random_BNK_linear_CH_same_0.5sw",
+          "ROW_locality%_RNK_same_BNK_same_CH_same_rd",
+          "ROW_locality%_RNK_linear_BNK_random_CH_linear_random",
+          "ROW_locality%_RNK_interleave_BNK_interleave_CH_interleave_sw",
+          "ROW_locality%_RNK_random_BNK_linear_CH_same_0.5sw",
+          "decode-413",
+          "decode-971"
+        ]
+      },
+      "input_hash": "a301642e2a6e18effe838ad1bbab3f59587b2cd2b54cbd4d7c13b9413375366c",
+      "n": 26,
+      "prompt_hash": "222b96c628e3048a1c85b364de9ce2f184f412e529aac67879d7a375283ddbd8",
+      "target_hash": "326c46f617e6682ffe7e81e18703c713607eba1274bfae4977d5812ccb399c41"
+    },
+    "etch": {
+      "controls": {
+        "constant": {
+          "ap": 0.19076923076923077,
+          "budget": 33,
+          "positives": 62,
+          "recall_at_budget": 0.10153846153846154
+        },
+        "knn5": {
+          "ap": 0.8608993110676139,
+          "budget": 33,
+          "positives": 62,
+          "recall_at_budget": 0.532258064516129
+        }
+      },
+      "info": {
+        "abnormal": [
+          65,
+          62
+        ],
+        "runs": [
+          70,
+          34
+        ],
+        "wafers": [
+          869,
+          325
+        ]
+      },
+      "input_hash": "d52e97415ef8eceaa6c27f5e5ac0e71350f405a6da3dad758ced59a8744394bd",
+      "n": 325,
+      "prompt_hash": "ccd89308a3ddc968566780d4cb13226baa25b57d707445591da2bf089afa9288",
+      "target_hash": "d002f5ee61d3b2663db6e5070f65abd67a27e900155a0a81bc4fa7214fb4fff3"
+    },
+    "repair": {
+      "controls": {
+        "first": {
+          "by_tier": [
+            4,
+            0,
+            0
+          ],
+          "exact": 4,
+          "feasible": 48,
+          "n": 48,
+          "weight_score": 0.3738003838771593
+        },
+        "none": {
+          "by_tier": [
+            0,
+            0,
+            0
+          ],
+          "exact": 0,
+          "feasible": 0,
+          "n": 48,
+          "weight_score": 0.0
+        }
+      },
+      "info": {},
+      "input_hash": "2b3a699d907452c09d5265464e91cca62cedbb2197c58b1f343ef8abab500987",
+      "n": 48,
+      "prompt_hash": "07243659d8fe95c93f40234f4edb0a1eb8908429e453064f01708f828aa983f0",
+      "target_hash": "897a1535dffd3f44d2c372bef9a98cb4f8e2022b80baa8a19d24d45b59a674b3"
+    }
+  }
+}

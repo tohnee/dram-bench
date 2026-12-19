@@ -1,0 +1,920 @@
+[
+  {
+    "http": 200,
+    "id": "B001",
+    "ok": true,
+    "sha256": "11a99188ea48d122712073d04e2265b2835f8296c14333d6e39e9078d86b2c15",
+    "title": "GDPx",
+    "url": "https://gdpx.semianalysis.com/?domain=chip-design",
+    "utc": "2026-12-19T10:14:57+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B003",
+    "ok": true,
+    "sha256": "8cdea4e33a73ada70196e5cedced4949c2e2af86caf76935163ee5e750d326f3",
+    "title": "FrontierChip",
+    "url": "https://standardmachines.com/fc",
+    "utc": "2026-12-19T10:15:00+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B005",
+    "ok": true,
+    "sha256": "f9f88c72f95266a634042cacf65e1832e23905d915958f39ddae35127b1590ec",
+    "title": "FluxBench",
+    "url": "https://fluxbench.net/",
+    "utc": "2026-12-19T10:15:07+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B006",
+    "ok": true,
+    "sha256": "9c710720778885fb10bfc62f275247b73ed064ed1132b7b19edd4a89169de958",
+    "title": "[2607.16632] CLOSER-Bench: Evaluating Budgeted Cross-Stage Design Closure for Hardware Agents",
+    "url": "https://arxiv.org/abs/2607.16632",
+    "utc": "2026-12-19T10:14:57+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B007",
+    "ok": true,
+    "sha256": "6cfcc68cd6023dbbb6108853d6d9cfefd18cdc05064840e8c7cd745f0eb439fa",
+    "title": "[2606.17253] PDAGENT-BENCH: Characterizing, Grounding, and Architecting LLM/VLM Agents for VLSI Physical Design",
+    "url": "https://arxiv.org/abs/2606.17253",
+    "utc": "2026-12-19T10:15:01+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B008",
+    "ok": true,
+    "sha256": "e6b8462b969bb7de057a0570339a537c213a96415955cd3f0a47af7d134dd207",
+    "title": "[2612.04375] IC-Atlas: Benchmarking AI Agents for Chip Design from Specifications to Physical Layout",
+    "url": "https://arxiv.org/abs/2612.04375",
+    "utc": "2026-12-19T10:15:05+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B009",
+    "ok": true,
+    "sha256": "577a7493ff19a348a1cbdfb77c0b3e43f704b4041e7acbcb1d9cd3ee1fff9368",
+    "title": "HWE Bench · V2 results",
+    "url": "https://hwebench.com/",
+    "utc": "2026-12-19T10:15:10+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B010",
+    "ok": true,
+    "sha256": "adf76c3971adf034d266e73f8b0728065f311edfc9085a521c049bb5ec446943",
+    "title": "[2510.22087] QuArch: A Benchmark for Evaluating LLM Reasoning in Computer Architecture",
+    "url": "https://arxiv.org/abs/2510.22087",
+    "utc": "2026-12-19T10:15:09+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B011",
+    "ok": true,
+    "sha256": "d2d5d94f2c4eda7613dd91748f535c77630622861acf75107d78bf6cbd57d791",
+    "title": "[2601.01765] A New Benchmark for the Appropriate Evaluation of RTL Code Optimization",
+    "url": "https://arxiv.org/abs/2601.01765",
+    "utc": "2026-12-19T10:15:13+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B016",
+    "ok": true,
+    "sha256": "4a6a5c6bdc859b8f8cadb795ef2bfeae6618a88b05a129dfa263279c1322b92f",
+    "title": "[2611.32405] CPU-Eval: Evaluating Large Language Models for CPU Hardware Code Generation",
+    "url": "https://arxiv.org/abs/2611.32405",
+    "utc": "2026-12-19T10:15:19+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B017",
+    "ok": true,
+    "sha256": "d350cced451ad868f22041da68abe6a1a19f9cd293204dd1c4f0570014dc5728",
+    "title": "[2507.16200] RealBench: Benchmarking Verilog Generation Models with Real-World IP Designs",
+    "url": "https://arxiv.org/abs/2507.16200",
+    "utc": "2026-12-19T10:15:23+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B018",
+    "ok": true,
+    "sha256": "bdcbbcf7b19f6785094d26a210cb0e81c3b7e23c5ff56d897d1e1b81dde22a3f",
+    "title": "[2607.13079] ChipVerilog: A Large-Scale OpenCores-Derived Benchmark for LLM-Based Verilog RTL Generation",
+    "url": "https://arxiv.org/abs/2607.13079",
+    "utc": "2026-12-19T10:15:26+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B019",
+    "ok": true,
+    "sha256": "9eadef1023c46b05f2bd09aa4f206ce0252475de3e4ce357ee7878f877562b4f",
+    "title": "GitHub - hkust-zhiyao/RTL-BenchLS · GitHub",
+    "url": "https://github.com/hkust-zhiyao/RTL-BenchLS",
+    "utc": "2026-12-19T10:15:12+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B021",
+    "ok": true,
+    "sha256": "b1164e1f6f566e002f03bbce4b0b003676e9ea180aa4e1d88d5f3df5794a424f",
+    "title": "[2504.01986] TuRTLe: A Unified Evaluation of LLMs for RTL Generation",
+    "url": "https://arxiv.org/abs/2504.01986",
+    "utc": "2026-12-19T10:15:30+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B022",
+    "ok": true,
+    "sha256": "87f1f43c7873afb68ba0253cdee84ea1cd0caf81acd9ee1166757d76752c23b3",
+    "title": "[2612.01356] VeriScope: Measuring Verification-Ready Verilog Artifacts",
+    "url": "https://arxiv.org/abs/2612.01356",
+    "utc": "2026-12-19T10:15:34+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B023",
+    "ok": true,
+    "sha256": "035e5c9357195bc1862ed2c48870999be8b672325819a1e4cd3e6de01b4c9889",
+    "title": "[2603.08718] CktEvo: Repository-Level RTL Code Benchmark for Design Evolution",
+    "url": "https://arxiv.org/abs/2603.08718",
+    "utc": "2026-12-19T10:15:38+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B025",
+    "ok": true,
+    "sha256": "2b05d0521da6f91bc12ed48168a053468cd3449ff441be411b7a3af8ec6cd931",
+    "title": "[2311.16543] RTLFixer: Automatically Fixing RTL Syntax Errors with Large Language Models",
+    "url": "https://arxiv.org/abs/2311.16543",
+    "utc": "2026-12-19T10:15:42+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B026",
+    "ok": true,
+    "sha256": "bda783797a2bafd9f11f747f613d7e66244f7b4e4f18bcd5d1746835af6ca533",
+    "title": "[2609.18022] VeriBugBench: An Empirically Grounded Framework for Constructing Verilog RTL Debugging Benchmarks",
+    "url": "https://arxiv.org/abs/2609.18022",
+    "utc": "2026-12-19T10:15:46+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B027",
+    "ok": true,
+    "sha256": "5ac8c0d4e1232dc33082c70010eb9ff3211b047ee74d16e10e4184a93c098f2d",
+    "title": "Fixbench-RTL: A Comprehensive Benchmark for Evaluating LLMs on RTL Debugging Shijie Li∗, Weimin Fu†, Yifang Zhao∗, Xiaolong G",
+    "url": "https://ece.k-state.edu/research/hardware-security/papers/AsianHOST2025_Fixbench_RTL.pdf",
+    "utc": "2026-12-19T10:15:13+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B028",
+    "ok": true,
+    "sha256": "4fb562295da8874c41b48539929bdf0ca55ddd7e2f8f4cacd69235706ad4c01f",
+    "title": "GitHub - NVlabs/FVEval: LLM Evaluation Benchmark on Hardware Formal Verification · GitHub",
+    "url": "https://github.com/NVlabs/FVEval",
+    "utc": "2026-12-19T10:15:20+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B029",
+    "ok": true,
+    "sha256": "a81d8bbdb4b5a434dadbb9e86d1e4e86b11deb1b67e0700fc68299a160d3d2a7",
+    "title": "[2605.27472] AssertLLM2: A Comprehensive LLM Benchmark for Assertion Generation from Design Specifications",
+    "url": "https://arxiv.org/abs/2605.27472",
+    "utc": "2026-12-19T10:15:49+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B030",
+    "ok": true,
+    "sha256": "765812eab223bd858c04363d99e820f5eddb39cd40658c5749b18c9e8b4f5a06",
+    "title": "[2606.13706] HierSVA: A Data Synthesis Pipeline, Dataset, and Benchmark for LLM-Driven Hierarchical Hardware Formal Verification",
+    "url": "https://arxiv.org/abs/2606.13706",
+    "utc": "2026-12-19T10:15:53+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B031",
+    "ok": true,
+    "sha256": "f65f67d456878aab7c2c539cb010b0415852a80f3698b28d31cf19db5b415026",
+    "title": "[2604.11044] Automated SVA Generation with LLMs",
+    "url": "https://arxiv.org/abs/2604.11044",
+    "utc": "2026-12-19T10:15:57+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B033",
+    "ok": true,
+    "sha256": "27cf0d2906367bc314ce88a1e67a07a7d774a55af87ec8604d68f3b740975694",
+    "title": "[2604.27643] HAVEN: Hybrid Automated Verification ENgine for UVM Testbench Synthesis with LLMs",
+    "url": "https://arxiv.org/abs/2604.27643",
+    "utc": "2026-12-19T10:16:01+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B034",
+    "ok": true,
+    "sha256": "b84eada021c9640e15b2855a2cb2ccdc53387ab187f37f60633f69b2acb54eaa",
+    "title": "[2507.15664] VeriRAG: A Retrieval-Augmented Framework for Automated RTL Testability Repair",
+    "url": "https://arxiv.org/abs/2507.15664",
+    "utc": "2026-12-19T10:16:05+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B035",
+    "ok": true,
+    "sha256": "ed9d09d18aaa5372afb1cfb1d7c760a25b59b0641c1e6305de8705edc6cd4879",
+    "title": "[2611.21666] Testyard Benchmarks: a Dynamic RISC-V-based Benchmark Framework including DfT insertion, Structural and Functional Test Flows",
+    "url": "https://arxiv.org/abs/2611.21666",
+    "utc": "2026-12-19T10:16:09+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B036",
+    "ok": true,
+    "sha256": "6f524aaa8ef5d8fb6fbca6ade27c2190aa495859d1542259cc625a9dd4748bb7",
+    "title": "[2406.04379] VHDL-Eval: A Framework for Evaluating Large Language Models in VHDL Code Generation",
+    "url": "https://arxiv.org/abs/2406.04379",
+    "utc": "2026-12-19T10:16:13+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B037",
+    "ok": true,
+    "sha256": "a497912d8a57fb424dd577575f3f16296961edcc723a553f24fce5617ecd5f4e",
+    "title": "[2606.13735] VHDLSuite: Unified Pipeline for LLM VHDL Generation with Data Synthesis and Evaluation",
+    "url": "https://arxiv.org/abs/2606.13735",
+    "utc": "2026-12-19T10:16:17+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B038",
+    "ok": true,
+    "sha256": "dd224ebb77aa173ae4bb97559d0f89106cb4400f5da095535a1855ddcafc64a8",
+    "title": "[2610.05380] VHDL-REPOBENCH: A Repository-Level Benchmark for Evaluating Large Language Models on VHDL Design Generation",
+    "url": "https://arxiv.org/abs/2610.05380",
+    "utc": "2026-12-19T10:16:22+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B039",
+    "ok": true,
+    "sha256": "c8f84129e0c37d99861891986e99f20490ed8a31b99c924caa6dbd263bf3b8af",
+    "title": "[2508.06047] ArchXBench: A Complex Digital Systems Benchmark Suite for LLM Driven RTL Synthesis",
+    "url": "https://arxiv.org/abs/2508.06047",
+    "utc": "2026-12-19T10:16:26+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B040",
+    "ok": true,
+    "sha256": "74fa7abf37ef5869ebcb0021340ca0b9adf35651859930345041cdbdc46a729f",
+    "title": "[2510.14756] Pluto: A Benchmark for Evaluating Efficiency of LLM-generated Hardware Code",
+    "url": "https://arxiv.org/abs/2510.14756",
+    "utc": "2026-12-19T10:16:29+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B041",
+    "ok": true,
+    "sha256": "55edaeef708201a0d8d2ef6f59fd8d4e76e0c844055c1ab09c0426dc0509dc7a",
+    "title": "[2512.20823] NotSoTiny: A Large, Living Benchmark for RTL Code Generation",
+    "url": "https://arxiv.org/abs/2512.20823",
+    "utc": "2026-12-19T10:16:33+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B042",
+    "ok": true,
+    "sha256": "26b5cb07b3dffca263840dae4bbaba4fac1071b225fdddf760d05bdc50c988d0",
+    "title": "GitHub - cornell-brg/pyhdl-eval: LLM Evaluation Framework for Hardware Design Using Python-Embedded DSLs · GitHub",
+    "url": "https://github.com/cornell-brg/pyhdl-eval",
+    "utc": "2026-12-19T10:15:22+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B043",
+    "ok": true,
+    "sha256": "bdc18ab3f3c0696b826435ce25aeb23f6abcc7f8bb36eb8878400dbdc67392c0",
+    "title": "[2404.08806] CreativEval: Evaluating Creativity of LLM-Based Hardware Code Generation",
+    "url": "https://arxiv.org/abs/2404.08806",
+    "utc": "2026-12-19T10:16:37+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B044",
+    "ok": true,
+    "sha256": "17f72c9fcda7a5afed11a8e87d4d7c25dae5718c0cf474d9e8a0170728b4e89b",
+    "title": "[2504.12268] HLS-Eval: A Benchmark and Framework for Evaluating LLMs on High-Level Synthesis Design Tasks",
+    "url": "https://arxiv.org/abs/2504.12268",
+    "utc": "2026-12-19T10:16:41+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B045",
+    "ok": true,
+    "sha256": "4c8cc916e41439a735c35e7f73ddddb4ab69e5e9c122637b72baf001b0959520",
+    "title": "[2601.19941] Bench4HLS: End-to-End Evaluation of LLMs in High-Level Synthesis Code Generation",
+    "url": "https://arxiv.org/abs/2601.19941",
+    "utc": "2026-12-19T10:16:45+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B046",
+    "ok": true,
+    "sha256": "527b7470b5161871b6f35353c652114b4ec249dafb66d340765e10bfd0c91c75",
+    "title": "[2507.06376] SLDB: An End-To-End Heterogeneous System-on-Chip Benchmark Suite for LLM-Aided Design",
+    "url": "https://arxiv.org/abs/2507.06376",
+    "utc": "2026-12-19T10:16:49+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B047",
+    "ok": true,
+    "sha256": "c631087dfa1d41c68328c96f505b34157827bea98ce939b07fc5e381428076d4",
+    "title": "[2504.19959] From Concept to Practice: an Automated LLM-aided UVM Machine for RTL Verification",
+    "url": "https://arxiv.org/abs/2504.19959",
+    "utc": "2026-12-19T10:16:53+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B048",
+    "ok": true,
+    "sha256": "e40b839fa247773156811c85c9852f36bfb4cded36f67a13de9562e215388a88",
+    "title": "HWFixBench: Benchmarking Tools for Hardware Understanding and Fault Repair",
+    "url": "https://ece.k-state.edu/research/hardware-security/papers/GLSVLSI25_HWFixBench.pdf",
+    "utc": "2026-12-19T10:15:24+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B049",
+    "ok": true,
+    "sha256": "2bd8160c130dcc85f8cb5252996695a094ba0e408046f07b082dcdf70d1c1e1d",
+    "title": "[2609.04476] PerfReasoning: How Well Do LLMs Reason on Hardware Performance?",
+    "url": "https://arxiv.org/abs/2609.04476",
+    "utc": "2026-12-19T10:16:57+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B050",
+    "ok": true,
+    "sha256": "2dbdfc1dad2f585ab4d90f4b2b2865922935640ec66f0ec87d5d226d584e74cc",
+    "title": "[2406.18627] AssertionBench: A Benchmark to Evaluate Large-Language Models for Assertion Generation",
+    "url": "https://arxiv.org/abs/2406.18627",
+    "utc": "2026-12-19T10:17:01+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B051",
+    "ok": true,
+    "sha256": "4318ca93f90225239e166984569cd32374dfb84dce60cc7d2e12b7ab99d7bcca",
+    "title": "[2607.20638] WaveformQA: Benchmarking LLM Temporal Reasoning on Digital Waveforms",
+    "url": "https://arxiv.org/abs/2607.20638",
+    "utc": "2026-12-19T10:17:04+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B052",
+    "ok": true,
+    "sha256": "7db99e20bedf86b82b09fb27e9d5d5a812a3dc0549faa09233e7b55c6ab20f30",
+    "title": "[2609.19387] Do AI Agents Understand Computer Architecture?",
+    "url": "https://arxiv.org/abs/2609.19387",
+    "utc": "2026-12-19T10:17:09+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B053",
+    "ok": true,
+    "sha256": "daf021d7f873caa5e4b1101d0954e8eb9c08c9a2e220b2f8127b40819afb0111",
+    "title": "[2605.15669] Rule2DRC: Benchmarking LLM Agents for DRC Script Synthesis with Execution-Guided Test Generation",
+    "url": "https://arxiv.org/abs/2605.15669",
+    "utc": "2026-12-19T10:17:13+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B055",
+    "ok": true,
+    "sha256": "93e2b34ca9e81a76671f3dd47fe7ee4a22dff82275918ed1faeea8f4403cb1dd",
+    "title": "[2603.04476] iScript: A Domain-Adapted Large Language Model and Benchmark for Physical Design Tcl Script Generation",
+    "url": "https://arxiv.org/abs/2603.04476",
+    "utc": "2026-12-19T10:17:16+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B056",
+    "ok": true,
+    "sha256": "59dc912fe7a749965c0f656e676a07bcaf04e31a7a80ac614c0101f65ca48364",
+    "title": "[2605.06936] Bridging the Last Mile of Circuit Design: PostEDA-Bench, a Hierarchical Benchmark for PPA Convergence and DRC Fixing",
+    "url": "https://arxiv.org/abs/2605.06936",
+    "utc": "2026-12-19T10:17:21+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B057",
+    "ok": true,
+    "sha256": "cda9d3298179d8d5dfb6f2c3fec50794a8834ac0141af5fe4374ccc7a0991b06",
+    "title": "[2609.21263] PlaceReasoner-Beta: Reasoning-Driven Macro Placement and Benchmarking",
+    "url": "https://arxiv.org/abs/2609.21263",
+    "utc": "2026-12-19T10:17:24+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B059",
+    "ok": true,
+    "sha256": "e11639cae0a04128fe45bb7d1e6a383522830ed79489466e41250f1a5cdb4f4f",
+    "title": "[2611.18517] OpenLayout: An Open and Agentic-Driven Platform for Holistic VLSI Physical Design and Benchmarking",
+    "url": "https://arxiv.org/abs/2611.18517",
+    "utc": "2026-12-19T10:17:28+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B060",
+    "ok": true,
+    "sha256": "1ee39a47bce6aa66ec9104d14c978040122fd695208cbc7f37afd9f1ce9c2a34",
+    "title": "[2611.39330] SDCoder: LLM-Based Timing Constraint Generation via RL and Type-Routed Reference Injection",
+    "url": "https://arxiv.org/abs/2611.39330",
+    "utc": "2026-12-19T10:17:32+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B061",
+    "ok": true,
+    "sha256": "1ee39a47bce6aa66ec9104d14c978040122fd695208cbc7f37afd9f1ce9c2a34",
+    "title": "[2611.39330] SDCoder: LLM-Based Timing Constraint Generation via RL and Type-Routed Reference Injection",
+    "url": "https://arxiv.org/abs/2611.39330",
+    "utc": "2026-12-19T10:17:32+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B062",
+    "ok": true,
+    "sha256": "e5cad69ad29bc92d42350d193f4322f1712e3fc98ee3086e8593ea96cab56fb5",
+    "title": "[2609.23363] TicTacBench: Benchmarking Timing Closure Capabilities of Coding Agents",
+    "url": "https://arxiv.org/abs/2609.23363",
+    "utc": "2026-12-19T10:17:36+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B063",
+    "ok": true,
+    "sha256": "3996f4114f044958a28d0419ecec65839583b5e5bc2c97fea481ad791c92d674",
+    "title": "[2612.17479] The Reach and Ceiling of Rebuilding the Chip Design Toolchain with LLM Agents",
+    "url": "https://arxiv.org/abs/2612.17479",
+    "utc": "2026-12-19T10:17:40+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B066",
+    "ok": true,
+    "sha256": "69a418c5662cd3093d37bba3189b783f70d65fa2f6b1e04446e027062ffd3a8b",
+    "title": "[2602.12422] CacheMind: From Miss Rates to Why -- Natural-Language, Trace-Grounded Reasoning for Cache Replacement",
+    "url": "https://arxiv.org/abs/2602.12422",
+    "utc": "2026-12-19T10:17:43+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B067",
+    "ok": true,
+    "sha256": "2f21b6afad55c5efb42f125d45975fea351389f29b47860d3471e31f19a7fd7a",
+    "title": "[2611.38375] Synthesizing Fast and Accurate Immediate-Response DRAM Latency Models with Agents",
+    "url": "https://arxiv.org/abs/2611.38375",
+    "utc": "2026-12-19T10:17:47+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B068",
+    "ok": true,
+    "sha256": "f1020016d4e235b904095f203930429c0a2b46d97f7025d7004e641e445378e3",
+    "title": "dram-controller | DMI",
+    "url": "https://trydmi.com/docs/challenge-dram-controller",
+    "utc": "2026-12-19T10:15:27+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B069",
+    "ok": true,
+    "sha256": "32d2b27c43246853a2e65336559f73f57c5f0e9744b6580e5227c2823358183d",
+    "title": "[2610.07668] CACHEFORGE: LLM-Guided End-to-End Generative Cache Replacement Policy for Performance and Hardware Efficiency",
+    "url": "https://arxiv.org/abs/2610.07668",
+    "utc": "2026-12-19T10:17:52+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B078",
+    "ok": true,
+    "sha256": "6f817202630663d5bade76f548b91c3318489385de24f18947837fca880efcc7",
+    "title": "MCXplore: Automating the Validation Process of DRAM Memory Controller Designs",
+    "url": "https://www.ece.mcmaster.ca/faculty/hassan/assets/publications/hassan_17_mcxplore_tcad.pdf",
+    "utc": "2026-12-19T10:15:28+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B079",
+    "ok": true,
+    "sha256": "dd1963755e3866d7b64a408536e17864ec3525df0429a58473a952432ef10ee3",
+    "title": "GitHub - tukl-msd/DRAMSpec: A High-Level DRAM Timing, Power and Area Exploration Tool · GitHub",
+    "url": "https://github.com/tukl-msd/DRAMSpec",
+    "utc": "2026-12-19T10:15:39+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B080",
+    "ok": true,
+    "sha256": "41e091a2a1999917c47f6122269cbeb8a63fe653f3f4686bde1eba8139d648f1",
+    "title": "GitHub - VLSIDA/OpenRAM: An open-source static random access memory (SRAM) compiler. · GitHub",
+    "url": "https://github.com/VLSIDA/OpenRAM",
+    "utc": "2026-12-19T10:15:40+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B081",
+    "ok": true,
+    "sha256": "292e088d355d0505eb51e74c67184f5ee7a75d9583994c45225f328033f49148",
+    "title": "Methodology — EEBench",
+    "url": "https://eebench.org/methodology.html",
+    "utc": "2026-12-19T10:15:42+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B082",
+    "ok": true,
+    "sha256": "9527d1285d8a5f8bd70a7262526b06a0110d7a4f4068d848619e6396602e0dfa",
+    "title": "[2609.33356] Long-Horizon Analog Design Bench: Benchmarking Agents on Hours-Long Analog and Mixed-Signal Circuit Design Tasks",
+    "url": "https://arxiv.org/abs/2609.33356",
+    "utc": "2026-12-19T10:17:55+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B083",
+    "ok": true,
+    "sha256": "69b559d4831f3e8d83cc2f7fe58e0bfa999e376bb8651cec99c7bc921cc47361",
+    "title": "[2612.24915] AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout",
+    "url": "https://arxiv.org/abs/2612.24915",
+    "utc": "2026-12-19T10:18:00+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B084",
+    "ok": true,
+    "sha256": "b46b9b7fc81f449dbccd93779118bf6c7519076e7d6fe8c4781c36655d200f70",
+    "title": "Introducing GenAlpha AnalogBench — GenAlpha",
+    "url": "https://gen-alpha.io/pages/analogbench",
+    "utc": "2026-12-19T10:15:46+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B085",
+    "ok": true,
+    "sha256": "057c80fd858d09c8bac1aca3a69a2c2a82ef827f1eaca4f8e4905d376c7d2a56",
+    "title": "[2611.16991] AnalogLayoutWorld: An Open Benchmark for Agentic Analog Layout Design",
+    "url": "https://arxiv.org/abs/2611.16991",
+    "utc": "2026-12-19T10:18:03+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B086",
+    "ok": true,
+    "sha256": "cb5ca00438ffeb0e29a4a6061039237a85c18c93a7d74b1697ec83814a4880aa",
+    "title": "[2610.33088] AnalogPortBench: Benchmarking LLMs on Analog Circuit Porting",
+    "url": "https://arxiv.org/abs/2610.33088",
+    "utc": "2026-12-19T10:18:07+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B088",
+    "ok": true,
+    "sha256": "a7177b618a0167ac66409e0630327ed6a5e80b120a1dbc8d2598efe5fa7ad518",
+    "title": "[2608.12197] NetlistBench: Evaluating LLM Reliability in SPICE Netlist Recognition and Manipulation",
+    "url": "https://arxiv.org/abs/2608.12197",
+    "utc": "2026-12-19T10:18:11+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B089",
+    "ok": true,
+    "sha256": "a969d9617c8562fbb1dd4e6e6f3a26266cdbc68fb3e4537b8c6db084e68436b3",
+    "title": "[2502.07980] CIRCUIT: A Benchmark for Circuit Interpretation and Reasoning Capabilities of LLMs",
+    "url": "https://arxiv.org/abs/2502.07980",
+    "utc": "2026-12-19T10:18:15+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B090",
+    "ok": true,
+    "sha256": "68d82b7870ace328f686ab8d876ed84f0273b1df7c9032886a154ac97fbf330e",
+    "title": "[2505.24138] AMSbench: A Comprehensive Benchmark for Evaluating MLLM Capabilities in AMS Circuits",
+    "url": "https://arxiv.org/abs/2505.24138",
+    "utc": "2026-12-19T10:18:19+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B091",
+    "ok": true,
+    "sha256": "81ce3d2dfd80ef46a20623ee6bb7e25095ef5f08b5ae926f244832744eb45bae",
+    "title": "[2507.19525] MMCircuitEval: A Comprehensive Multimodal Circuit-Focused Benchmark for Evaluating LLMs",
+    "url": "https://arxiv.org/abs/2507.19525",
+    "utc": "2026-12-19T10:18:23+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B092",
+    "ok": true,
+    "sha256": "35aa2e912b170b47e085624e90d1c371b126dabb5ee6641a0b05d9695cf5a710",
+    "title": "[2411.01492] EEE-Bench: A Comprehensive Multimodal Electrical And Electronics Engineering Benchmark",
+    "url": "https://arxiv.org/abs/2411.01492",
+    "utc": "2026-12-19T10:18:27+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B093",
+    "ok": true,
+    "sha256": "0853f7d67356869b99f19b35cb7cb8ee1924d42f8e8dd57f7216184a4338d020",
+    "title": "anonymous-submission042/RFSchemBench · Datasets at Hugging Face",
+    "url": "https://huggingface.co/datasets/anonymous-submission042/RFSchemBench",
+    "utc": "2026-12-19T10:15:49+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B094",
+    "ok": true,
+    "sha256": "3362ef6f339497e5030aa524f38e739fe5307122c71aa7ddd2f5015dd997b8f6",
+    "title": "CircuitSense: Benchmarking Visual Circuit Understanding Through Symbolic Equation Derivation",
+    "url": "https://circuitsense-benchmark.github.io/",
+    "utc": "2026-12-19T10:15:51+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B095",
+    "ok": true,
+    "sha256": "95bc82291be3e1210ab05b0b9cbfc150666e21ceecbd89b6a13d5c544e5d6b9b",
+    "title": "GitHub - rahcode7/Circuit-VQA: A Visual Question Answering Dataset for Electrical Circuit Images · GitHub",
+    "url": "https://github.com/rahcode7/Circuit-VQA",
+    "utc": "2026-12-19T10:15:52+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B096",
+    "ok": true,
+    "sha256": "a24dceb0331df775b59f91b4d53874683f6beb491d8559fb2a1fff132b5888d9",
+    "title": "ConstraintBench · Results preview",
+    "url": "https://constraintbench.com/",
+    "utc": "2026-12-19T10:15:54+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B097",
+    "ok": true,
+    "sha256": "43de9c0de370b3d1f8ef89aa5b631c968d827e073d815a23940ddab66b3903ac",
+    "title": "[2612.22897] DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+    "url": "https://arxiv.org/abs/2612.22897",
+    "utc": "2026-12-19T10:18:31+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B098",
+    "ok": true,
+    "sha256": "3477f49f34bdcd410bec5176e129a7e4a93137e75ef67652ad05c2175343567c",
+    "title": "[2607.05915] PCBWorld: A Benchmark Environment for Engine-Grounded PCB Routing Automation",
+    "url": "https://arxiv.org/abs/2607.05915",
+    "utc": "2026-12-19T10:18:35+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B099",
+    "ok": true,
+    "sha256": "70f3bd2b96870c99b0a5ef927f8d5080d4877f0948c6657442aa7da63c992aa8",
+    "title": "[2608.04434] OmniRouting: A Semantic-Coupled Multimodal Benchmark for Constraint-Aware Spatial Reasoning in PCB Routing",
+    "url": "https://arxiv.org/abs/2608.04434",
+    "utc": "2026-12-19T10:18:39+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B100",
+    "ok": true,
+    "sha256": "55b60232854aed83512e89fba80648d598d892ea3b2d652332296446c7ec7cad",
+    "title": "[2607.03261] OmniLayout: A Schematic-Coupled Multimodal Benchmark for Constraint-Aware Geometric Reasoning in PCB Layout",
+    "url": "https://arxiv.org/abs/2607.03261",
+    "utc": "2026-12-19T10:18:43+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B101",
+    "ok": true,
+    "sha256": "54a98cec7916ca347e31a04a4e348c89d0fa1986008cdad97427fd199f421cb1",
+    "title": "[2604.00270] OmniSch: A Multimodal PCB Schematic Benchmark For Structured Diagram Visual Reasoning",
+    "url": "https://arxiv.org/abs/2604.00270",
+    "utc": "2026-12-19T10:18:47+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B102",
+    "ok": true,
+    "sha256": "222b006eba13fb0adbc271599a70a5f69a8ba8ddc9b2c6d21fbfe1cbafa361f4",
+    "title": "[2612.19037] SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+    "url": "https://arxiv.org/abs/2612.19037",
+    "utc": "2026-12-19T10:18:50+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B103",
+    "ok": true,
+    "sha256": "395a35127a896ee9b2059ff955253bfb06439559d8796f8e889217e38162a51f",
+    "title": "[2606.23704] PCB-QA: Evaluating LLMs over the First Printed Circuit Board Design Question-Answer Dataset",
+    "url": "https://arxiv.org/abs/2606.23704",
+    "utc": "2026-12-19T10:18:54+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B104",
+    "ok": true,
+    "sha256": "4d489efbe6e66cc02e48b24098c236c6ffa445596efc44bbaefad21f5dd3a578",
+    "title": "GitHub - digailab/PCB-Bench: Official implementation of PCB-Bench (ICLR 2026): A benchmark for evaluating LLMs on printed circuit board placement and routing reasoning. · GitHub",
+    "url": "https://github.com/digailab/PCB-Bench",
+    "utc": "2026-12-19T10:15:59+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B107",
+    "ok": true,
+    "sha256": "c997215b8ddf2c6bf2fa8f88e407707c76687f9b90e469a7f87d625f507a1ca4",
+    "title": "[2605.26476] FAB-Bench: A Framework for Adaptive RAG Benchmarking in Semiconductor Manufacturing",
+    "url": "https://arxiv.org/abs/2605.26476",
+    "utc": "2026-12-19T10:18:58+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B108",
+    "ok": true,
+    "sha256": "c0a35eeb59193973dbab97b002ded7587a45b17d4a6c8b8b934ccd1d8e65f5a3",
+    "title": "[2411.13802] SemiKong: Curating, Training, and Evaluating A Semiconductor Industry-Specific Large Language Model",
+    "url": "https://arxiv.org/abs/2411.13802",
+    "utc": "2026-12-19T10:19:03+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B109",
+    "ok": true,
+    "sha256": "9360f8cd2ce49024811fdb2b5fa02401b9479030c6f85e5a9a5bfdf25d4667f8",
+    "title": "[2612.19555] A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
+    "url": "https://arxiv.org/abs/2612.19555",
+    "utc": "2026-12-19T10:19:06+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B110",
+    "ok": true,
+    "sha256": "8b53d8b891d142f9e9f39bacf6e9f0f7bdb7a23448068c26baf8956a8c381651",
+    "title": "[2604.27629] WaferSAGE: Large Language Model-Powered Wafer Defect Analysis via Synthetic Data Generation and Rubric-Guided Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2604.27629",
+    "utc": "2026-12-19T10:19:10+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B111",
+    "ok": true,
+    "sha256": "f56c07c40c04b25e672dca06cad0e2ffe2bf1da169ba512475bb651b51f591d1",
+    "title": "wafervqaanon/MixedWM38-VQA · Datasets at Hugging Face",
+    "url": "https://huggingface.co/datasets/wafervqaanon/MixedWM38-VQA",
+    "utc": "2026-12-19T10:16:01+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B112",
+    "ok": true,
+    "sha256": "10a2da2e7f57881137a64b9ff81ff17cb041ecdfc25397154c8335d782807d00",
+    "title": "GitHub - ZihaoLei/WamGLM: WamGLM: A multimodal large-scale language model for wafer map defect information in-depth query through multi-turn dialogue based on prototypical supervis",
+    "url": "https://github.com/ZihaoLei/WamGLM",
+    "utc": "2026-12-19T10:16:03+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B113",
+    "ok": true,
+    "sha256": "13f3b6b0cf44acc761fbafd13927b285a0524518b3697ccff91d9c7286e6daca",
+    "title": "Zero-Shot Multi-Class Wafer Map Classification with Rule-Ordered Prompts for Large Multimodal Models",
+    "url": "https://borowiecki.dev/pdf/2610.35080",
+    "utc": "2026-12-19T10:16:05+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B114",
+    "ok": true,
+    "sha256": "9004ddd033075155e2e3b620a43dae26aba623b79b06ec6fb3bd673a6ead492d",
+    "title": "[2601.10128] A Generalizable Framework for Building Executable Domain-Specific LLMs under Data Scarcity: Demonstration on Semiconductor TCAD Simulation",
+    "url": "https://arxiv.org/abs/2601.10128",
+    "utc": "2026-12-19T10:19:14+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B115",
+    "ok": true,
+    "sha256": "6d10e0a39cddce26cc48a074980da54d60ae2c3408c4b7099c759a9bb662aed0",
+    "title": "[2612.25247] Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+    "url": "https://arxiv.org/abs/2612.25247",
+    "utc": "2026-12-19T10:19:19+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B116",
+    "ok": true,
+    "sha256": "d800078487c8cea908157a0a3645b1cd02a4d75a8385abc9eb7f2351f825bb77",
+    "title": "[2612.26161] Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modeling, and Analysis",
+    "url": "https://arxiv.org/abs/2612.26161",
+    "utc": "2026-12-19T10:19:22+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B118",
+    "ok": true,
+    "sha256": "19cfd4619326ad4f416581c3673959cc49289fe7b0a5d652187592a3ebefe0c0",
+    "title": "Data The following databases are available for download: Wafer Database The",
+    "url": "https://www.cs.cmu.edu/~bobski/data/data.html",
+    "utc": "2026-12-19T10:16:15+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B120",
+    "ok": true,
+    "sha256": "9b7b6e89ad047d2e26aab9a06d15a530ce57f64298924b72e5941c61ab3e1314",
+    "title": "Microsoft Word - 2016 PHM Data Challenge Announcement - Data Link.html",
+    "url": "https://phmsociety.org/wp-content/uploads/2016/05/PHM16DataChallengeCFP.pdf",
+    "utc": "2026-12-19T10:16:18+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B121",
+    "ok": true,
+    "sha256": "55ab1d88202f3b6cf42bde18795eb17100d39a89af4f4892b98fe53cb32304ff",
+    "title": "Z Annual Conference of the Prognostics and Health Management Society – PHM Data Challenge 2018 PHM DATA CHALLENGE 2018",
+    "url": "https://phmsociety.org/wp-content/uploads/2018/05/PHM-Data-Challenge-2018-vFinal-v2_0.pdf",
+    "utc": "2026-12-19T10:16:21+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B122",
+    "ok": true,
+    "sha256": "157bf5e9b72108c3e3fa00fbc602d47bc2ab1b8e17564d715c68405441fdf33a",
+    "title": "[2408.00804] ChipExpert: The Open-Source Integrated-Circuit-Design-Specific Large Language Model",
+    "url": "https://arxiv.org/abs/2408.00804",
+    "utc": "2026-12-19T10:19:26+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B124",
+    "ok": true,
+    "sha256": "521bad218adca4521c185115c30fc65976924ab94132c14f514330b47792ef7e",
+    "title": "[2510.12171] MatSciBench: Benchmarking the Reasoning Ability of Large Language Models in Materials Science",
+    "url": "https://arxiv.org/abs/2510.12171",
+    "utc": "2026-12-19T10:19:30+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B125",
+    "ok": true,
+    "sha256": "2d190b6b711e9074fa464213af11fb9e327c7054514de4ca035829bc31023efe",
+    "title": "[2505.23982] MSQA: Benchmarking LLMs on Graduate-Level Materials Science Reasoning and Knowledge",
+    "url": "https://arxiv.org/abs/2505.23982",
+    "utc": "2026-12-19T10:19:34+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B126",
+    "ok": true,
+    "sha256": "70d55725b2520ddc03acb5c90126a432d51c43c784a737f541be6bec9faeafcb",
+    "title": "[2411.00177] LLM4Mat-Bench: Benchmarking Large Language Models for Materials Property Prediction",
+    "url": "https://arxiv.org/abs/2411.00177",
+    "utc": "2026-12-19T10:19:38+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B127",
+    "ok": true,
+    "sha256": "ab2aba2204645f6b13dfa4695e401a2fa69a5ab922e38492c62d8ad828c12f45",
+    "title": "[2406.17295] Less can be more for predicting properties with large language models",
+    "url": "https://arxiv.org/abs/2406.17295",
+    "utc": "2026-12-19T10:19:42+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B128",
+    "ok": true,
+    "sha256": "60c89e0ad8b73f49582ccf7df9372621435d106aab21f3162cf1e41d1339d349",
+    "title": "[2611.10015] Micius-Flash: Lightweight Agentic Intelligence for Engineering",
+    "url": "https://arxiv.org/abs/2611.10015",
+    "utc": "2026-12-19T10:19:46+00:00"
+  },
+  {
+    "http": 200,
+    "id": "B129",
+    "ok": true,
+    "sha256": "5e7e98988e101e8a0bebc57e45cb8b92439f446d85079e83605309c4ad456041",
+    "title": "GitHub - Shef-AIRE/bandgap-benchmark: Benchmarking bandgap prediction in semiconductors under experimental and realistic evaluation settings · GitHub",
+    "url": "https://github.com/Shef-AIRE/bandgap-benchmark",
+    "utc": "2026-12-19T10:16:24+00:00"
+  }
+]

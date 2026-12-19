@@ -22,7 +22,7 @@ GUIDE = Path("docs/handbook.zh.md")
 CSV = Path("docs/handbook-sources.csv")
 STATS = Path("docs/handbook-evidence.json")
 WEB = Path("web/handbook.html")
-PDF = Path("docs/DRAM-Bench-Handbook-v0.8.zh.pdf")
+PDF = Path("docs/DRAM-Bench-Handbook-v0.9.zh.pdf")
 REFS = Path("data/v7/catalog.csv")
 BASE = "68a19b6adae06ac79bc9004c8e12af32bad665f6"
 EXAMPLES = {
@@ -92,6 +92,8 @@ X22|CP／FT 受控工单与现场验证|待核|custody|v7/v8|具备导入、封�
 
 
 def inventory():
+    with Path("data/v9/review.csv").open(encoding="utf-8-sig") as fh:
+        update = {r["id"]: r for r in csv.DictReader(fh)}
     with REFS.open(encoding="utf-8-sig") as source:
         rows = list(csv.DictReader(source))
     for i, r in enumerate(rows, 1):
@@ -102,6 +104,20 @@ def inventory():
             raise ValueError("unreviewed mapping: " + r["id"])
         mode, unit, rev, evidence = LINKS.get(i, ("未见接入", "", "", str(REFS)))
         r.update(mode=mode, unit=unit, version=rev, evidence=evidence)
+        if not mapped:
+            r.update(
+                {
+                    k: update[r["id"]][k]
+                    for k in (
+                        "priority",
+                        "area",
+                        "mode09",
+                        "value",
+                        "limit_or_next",
+                        "evidence09",
+                    )
+                }
+            )
     for row in EXTRA.splitlines():
         code, name, mode, unit, rev, what, limit, proof = row.split("|")
         rows.append(
@@ -122,7 +138,7 @@ def inventory():
 
 def ledger():
     out = io.StringIO()
-    fields = "id name type mode unit version execution boundary evidence page v06 v07 result url"
+    fields = "id name type mode unit version execution boundary evidence page v06 v07 result url priority area mode09 value limit_or_next evidence09"
     w = csv.DictWriter(out, fields.split(), lineterminator="\n")
     w.writeheader()
     w.writerows(inventory())
@@ -224,6 +240,19 @@ def snapshot():
     r = load("v8/resample")["replay"].values()
     return {
         "baseline": BASE,
+        "v09": {
+            "by_priority": dict(
+                Counter(x["priority"] for x in rows if x.get("priority"))
+            ),
+            "by_status": dict(Counter(x["mode09"] for x in rows if x.get("mode09"))),
+            "calibration": {
+                k: r.get("metrics", r["status"])
+                for k, r in load("v9/pilot")["providers"]["OpenAI"].items()
+            },
+            "stress": load("v9/stress")["providers"]["OpenAI"]["metrics"],
+            "new_reserve": json.loads(Path("data/v9/reserve.json").read_bytes())["n"],
+            "intervals": load("v9/intervals"),
+        },
         "references": len(rows),
         "extra": len(src) - len(rows),
         "by_type": dict(Counter(x["type"] for x in rows)),
@@ -253,7 +282,7 @@ def check():
         if path.read_text(encoding="utf-8") != expected:
             raise ValueError(f"stale {path}")
     for r in inventory():
-        for field in ("evidence", "result"):
+        for field in ("evidence", "result", "evidence09"):
             value = r.get(field)
             if value and not Path(value).exists():
                 raise ValueError(value)
@@ -261,7 +290,7 @@ def check():
     for label, count in current["by_use"].items():
         if f"| {label} | {count} |" not in text:
             raise ValueError("review counts in source table: " + label)
-    if len(text.split("<!-- page -->")) != 22:
+    if len(text.split("<!-- page -->")) != 28:
         raise ValueError("review pagination and contents")
 
     anchors = re.findall(r'<a id="(s\d+)"></a>', text)
@@ -288,7 +317,14 @@ def check():
 
 def fingerprint():
     h = hashlib.sha256()
-    for path in [GUIDE, CSV, STATS, Path("tools/render_handbook.py")]:
+    for path in [
+        GUIDE,
+        CSV,
+        STATS,
+        Path("tools/render_handbook.py"),
+        Path("data/v9/review.csv"),
+        Path("results/v9/manifest.json"),
+    ]:
         h.update(path.read_bytes())
     return h.hexdigest()
 

@@ -1,0 +1,8 @@
+# Offline aggregate checks need only Python 3.12. Full historical replay including local controls follows.
+-r requirements-v8.txt
+cmake==3.31.6
+Pillow==13.0.0
+scikit-learn==1.10.0
+requests==2.34.2
+beautifulsoup4==4.15.0
+pypdf==7.4.2

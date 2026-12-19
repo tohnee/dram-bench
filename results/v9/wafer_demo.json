@@ -1,0 +1,8 @@
+{
+  "constant_correct": 4,
+  "generalization": null,
+  "images": 9,
+  "lookup_correct": 36,
+  "rotated_cases": 36,
+  "turn_pairs": 18
+}

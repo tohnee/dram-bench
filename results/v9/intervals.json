@@ -1,0 +1,28 @@
+{
+  "cmp": {
+    "control": "stage_median",
+    "delta": -17.526995240158598,
+    "diagnostic_only": false,
+    "draws": 2000,
+    "groups": 268,
+    "hi": -14.260167928053015,
+    "lo": -21.269289737563298,
+    "n": 277,
+    "post_hoc": true,
+    "seed": 910730,
+    "valid": 2000
+  },
+  "etch": {
+    "control": "knn5",
+    "delta": 0.04496748668080419,
+    "diagnostic_only": true,
+    "draws": 2000,
+    "groups": 34,
+    "hi": 0.11253733106608776,
+    "lo": 0.012912067470429278,
+    "n": 325,
+    "post_hoc": true,
+    "seed": 910730,
+    "valid": 2000
+  }
+}

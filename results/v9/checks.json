@@ -1,0 +1,61 @@
+{
+  "fv": {
+    "reference": {
+      "conservative": 0,
+      "exact": 10,
+      "items": 10,
+      "passed": true,
+      "points": 376,
+      "unsafe": 0
+    },
+    "vacuous": {
+      "conservative": 0,
+      "exact": 0,
+      "items": 10,
+      "passed": false,
+      "points": 376,
+      "unsafe": 48
+    }
+  },
+  "rtl": {
+    "all": {
+      "cost": 4,
+      "killed": 4,
+      "minimum": 1,
+      "mutants": 4,
+      "passed": false
+    },
+    "masks_only": {
+      "cost": 1,
+      "killed": 3,
+      "minimum": 1,
+      "mutants": 4,
+      "passed": false
+    },
+    "minimal": {
+      "cost": 1,
+      "killed": 4,
+      "minimum": 1,
+      "mutants": 4,
+      "passed": true
+    }
+  },
+  "spec": {
+    "minimum": {
+      "conservative": 0,
+      "exact": 30,
+      "items": 30,
+      "passed": true,
+      "points": 30,
+      "unsafe": 0
+    },
+    "one_early": {
+      "conservative": 0,
+      "exact": 0,
+      "items": 30,
+      "passed": false,
+      "points": 30,
+      "unsafe": 30
+    }
+  }
+}

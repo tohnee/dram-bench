@@ -1,0 +1,146 @@
+{
+  "wafer.tar.gz": {
+    "sha256": "314ab40c136ba65dd4ee8a23cf428711d063abe265cf517b5befa4619e68dd88",
+    "size": 2162606,
+    "url": "https://www.cs.cmu.edu/~bobski/data/wafer.tar.gz",
+    "dest": null
+  },
+  "mcx.tgz": {
+    "sha256": "44f21067d17473f3c92f635b0d16496feddcc93591ce5f6952a8b5a58a5ad89a",
+    "size": 744300510,
+    "url": "https://gitlab.com/api/v4/projects/17292658/repository/archive.tar.gz?sha=fe45048aea563bece1178ec515bff8a82fe086b9",
+    "dest": "mcx"
+  },
+  "boost.tar.bz2": {
+    "sha256": "6478edfe2f3305127cffe8caf73ea0176c53769f4bf1585be237eb30798c3b8e",
+    "size": 122892751,
+    "url": "https://archives.boost.io/release/1.83.0/source/boost_1_83_0.tar.bz2",
+    "dest": "boost_1_83_0"
+  },
+  "cmp.tgz": {
+    "sha256": "c89c931788a9354e06f33f8919eb5eff158dce31e7b11d155700d920fcd8621f",
+    "size": 17273302,
+    "url": "https://codeload.github.com/akangel0307/PHM-Data-Challenge/tar.gz/00d443e3f57379e3ad3d12c15a0738282b8210e5",
+    "dest": "cmp"
+  },
+  "wam.tgz": {
+    "sha256": "cfacfa30e80b1afe064b998f49352c0666f6f5846d0047a0b69a9bdf9d9d8650",
+    "size": 59777328,
+    "url": "https://codeload.github.com/ZihaoLei/WamGLM/tar.gz/fbb8957162e709f5c2603755f15a6c047c58d505",
+    "dest": "wam"
+  },
+  "oram.tgz": {
+    "sha256": "c0c8529f8cad9c920a2f1c8d7194eed8560e0072d9d75b50ffc574080658520f",
+    "size": 20773043,
+    "url": "https://codeload.github.com/VLSIDA/OpenRAM/tar.gz/2f7b3866418ac1ce17ad959207a1489033d8c577",
+    "dest": "oram"
+  },
+  "FVEval.tgz": {
+    "sha256": "4d13f87e0bc7e06fe35d91860bdacc89fbc35832328bbc03532c314f7029e2e4",
+    "size": 160737,
+    "url": "https://codeload.github.com/NVlabs/FVEval/tar.gz/141afe7dcf03a0b86547b94657d9d610b6087724",
+    "dest": "FVEval"
+  },
+  "rtl.tgz": {
+    "sha256": "7fcedb68d0fe0f6f249ac9d7cb40811406c5112a30114859c4ffdeae9d65ec01",
+    "size": 3578895,
+    "url": "https://codeload.github.com/hkust-zhiyao/RTL-BenchLS/tar.gz/f5027536cc2633a0e4d5fc950df244bd23b05635",
+    "dest": "rtl"
+  },
+  "DRAMSpec.tgz": {
+    "sha256": "6488e13603703fb37188b77b4943cb4b093d84dc8fd38cedbeef22c5fefffd7c",
+    "size": 86306,
+    "url": "https://codeload.github.com/tukl-msd/DRAMSpec/tar.gz/6ed3a1098b3a83955883c8ccd813127cf6315c56",
+    "dest": "DRAMSpec"
+  },
+  "rapidjson.tgz": {
+    "sha256": "bf7ced29704a1e696fbccf2a2b4ea068e7774fa37f6d7dd4039d0787f8bed98e",
+    "size": 1019402,
+    "url": "https://codeload.github.com/Tencent/rapidjson/tar.gz/v1.1.0",
+    "dest": "DRAMSpec/parser/rapidjson"
+  },
+  "ramulator2.tgz": {
+    "sha256": "e55fba24ce868062dc0e5b0a0018cb78fe711f33311ed0fd681d0c2408cc756c",
+    "size": 249582,
+    "url": "https://codeload.github.com/CMU-SAFARI/ramulator2/tar.gz/5e58d25f1a6efbbe6a4dceb42025d4af43fc75c6",
+    "dest": "ramulator2"
+  },
+  "yaml.tgz": {
+    "sha256": "43e6a9fcb146ad871515f0d0873947e5d497a1c9c60c58cb102a97b47208b7c3",
+    "size": 1033237,
+    "url": "https://codeload.github.com/jbeder/yaml-cpp/tar.gz/yaml-cpp-0.7.0",
+    "dest": "yaml"
+  },
+  "spdlog.tgz": {
+    "sha256": "ca5cae8d6cac15dae0ec63b21d6ad3530070650f68076f3a4a862ca293a858bb",
+    "size": 373033,
+    "url": "https://codeload.github.com/gabime/spdlog/tar.gz/v1.11.0",
+    "dest": "spdlog"
+  },
+  "argparse.tgz": {
+    "sha256": "cd563293580b9dc592254df35b49cf8a19b4870ff5f611c7584cf967d9e6031e",
+    "size": 103147,
+    "url": "https://codeload.github.com/p-ranav/argparse/tar.gz/v2.9",
+    "dest": "argparse"
+  },
+  "shards/task-payloads/001-c20c57c500540aca436b7dc19de25a40ab7ad6eeb94dd5a4efe7ad5ff2758f16.tar.gz": {
+    "sha256": "c20c57c500540aca436b7dc19de25a40ab7ad6eeb94dd5a4efe7ad5ff2758f16",
+    "size": 3198350,
+    "url": "https://huggingface.co/datasets/sebsastianWJ007/RTL-BenchLS/resolve/f179ed288c66e8acfe9e9e732820d395fac45b94/shards/task-payloads/001-c20c57c500540aca436b7dc19de25a40ab7ad6eeb94dd5a4efe7ad5ff2758f16.tar.gz",
+    "dest": null
+  },
+  "shards/assets/000-14df5c7ad5a37562e3abde560cc3ede2a2902ddf839075fe8f1a30712431bdf6.tar.gz": {
+    "sha256": "14df5c7ad5a37562e3abde560cc3ede2a2902ddf839075fe8f1a30712431bdf6",
+    "size": 25373075,
+    "url": "https://huggingface.co/datasets/sebsastianWJ007/RTL-BenchLS/resolve/f179ed288c66e8acfe9e9e732820d395fac45b94/shards/assets/000-14df5c7ad5a37562e3abde560cc3ede2a2902ddf839075fe8f1a30712431bdf6.tar.gz",
+    "dest": null
+  },
+  "shards/assets/001-f46af1fa3696ee4d706551d92d178d89b7e18bd8c97b8f0c4c9a5eda1fdec2b9.tar.gz": {
+    "sha256": "f46af1fa3696ee4d706551d92d178d89b7e18bd8c97b8f0c4c9a5eda1fdec2b9",
+    "size": 24925258,
+    "url": "https://huggingface.co/datasets/sebsastianWJ007/RTL-BenchLS/resolve/f179ed288c66e8acfe9e9e732820d395fac45b94/shards/assets/001-f46af1fa3696ee4d706551d92d178d89b7e18bd8c97b8f0c4c9a5eda1fdec2b9.tar.gz",
+    "dest": null
+  },
+  "shards/assets/002-615be98f38c60b3d2ecdaf1c63763476c3b19575730b71d7c7f4c043b712b06b.tar.gz": {
+    "sha256": "615be98f38c60b3d2ecdaf1c63763476c3b19575730b71d7c7f4c043b712b06b",
+    "size": 27234843,
+    "url": "https://huggingface.co/datasets/sebsastianWJ007/RTL-BenchLS/resolve/f179ed288c66e8acfe9e9e732820d395fac45b94/shards/assets/002-615be98f38c60b3d2ecdaf1c63763476c3b19575730b71d7c7f4c043b712b06b.tar.gz",
+    "dest": null
+  },
+  "shards/assets/003-c165dfbaf2f35226789813c0983097f3d593df4e28ae07cefa621bb5a768f4ee.tar.gz": {
+    "sha256": "c165dfbaf2f35226789813c0983097f3d593df4e28ae07cefa621bb5a768f4ee",
+    "size": 58329722,
+    "url": "https://huggingface.co/datasets/sebsastianWJ007/RTL-BenchLS/resolve/f179ed288c66e8acfe9e9e732820d395fac45b94/shards/assets/003-c165dfbaf2f35226789813c0983097f3d593df4e28ae07cefa621bb5a768f4ee.tar.gz",
+    "dest": null
+  },
+  "shards/assets/004-057e7b6ac77fcb6bf0ca01242438e42c842daf2c4554d10b9b0725e38114653f.tar.gz": {
+    "sha256": "057e7b6ac77fcb6bf0ca01242438e42c842daf2c4554d10b9b0725e38114653f",
+    "size": 30843407,
+    "url": "https://huggingface.co/datasets/sebsastianWJ007/RTL-BenchLS/resolve/f179ed288c66e8acfe9e9e732820d395fac45b94/shards/assets/004-057e7b6ac77fcb6bf0ca01242438e42c842daf2c4554d10b9b0725e38114653f.tar.gz",
+    "dest": null
+  },
+  "shards/assets/005-c2e6d92588a13dda88423e7176c9dc7294fc29ab80815b0acd393d8b2499dc03.tar.gz": {
+    "sha256": "c2e6d92588a13dda88423e7176c9dc7294fc29ab80815b0acd393d8b2499dc03",
+    "size": 38772586,
+    "url": "https://huggingface.co/datasets/sebsastianWJ007/RTL-BenchLS/resolve/f179ed288c66e8acfe9e9e732820d395fac45b94/shards/assets/005-c2e6d92588a13dda88423e7176c9dc7294fc29ab80815b0acd393d8b2499dc03.tar.gz",
+    "dest": null
+  },
+  "shards/assets/006-0ada323a3d72ef59b2515611f4ccf00fddd90913ae833b8f2095299059b941d5.tar.gz": {
+    "sha256": "0ada323a3d72ef59b2515611f4ccf00fddd90913ae833b8f2095299059b941d5",
+    "size": 25536371,
+    "url": "https://huggingface.co/datasets/sebsastianWJ007/RTL-BenchLS/resolve/f179ed288c66e8acfe9e9e732820d395fac45b94/shards/assets/006-0ada323a3d72ef59b2515611f4ccf00fddd90913ae833b8f2095299059b941d5.tar.gz",
+    "dest": null
+  },
+  "shards/assets/007-9bd0a6914355dfd9e0e47e131f4855a6f80058ffefc33de6c8bf814b564bd2ed.tar.gz": {
+    "sha256": "9bd0a6914355dfd9e0e47e131f4855a6f80058ffefc33de6c8bf814b564bd2ed",
+    "size": 28686490,
+    "url": "https://huggingface.co/datasets/sebsastianWJ007/RTL-BenchLS/resolve/f179ed288c66e8acfe9e9e732820d395fac45b94/shards/assets/007-9bd0a6914355dfd9e0e47e131f4855a6f80058ffefc33de6c8bf814b564bd2ed.tar.gz",
+    "dest": null
+  },
+  "shards/assets/008-ee176c5627a9b7f6c25bce47179b0390b30be1d70c5b630a89401086b666e5ac.tar.gz": {
+    "sha256": "ee176c5627a9b7f6c25bce47179b0390b30be1d70c5b630a89401086b666e5ac",
+    "size": 8369645,
+    "url": "https://huggingface.co/datasets/sebsastianWJ007/RTL-BenchLS/resolve/f179ed288c66e8acfe9e9e732820d395fac45b94/shards/assets/008-ee176c5627a9b7f6c25bce47179b0390b30be1d70c5b630a89401086b666e5ac.tar.gz",
+    "dest": null
+  }
+}

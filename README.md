@@ -1,8 +1,22 @@
 # DRAM Bench
 
+## 当前版本 v0.9.0　·　2026-12-19
+
+[102 项复审与实测](docs/review-v9.zh.md) · [逐条审查表](data/v9/review.csv) · [复现与提交](docs/reproduce-v9.zh.md) · [评分代码](tools/v9) · [可复算结果](results/v9)
+
+**6 个优先来源已接入**。RTL-BenchLS、FVEval、MCXplore、DRAMSpec、CMU Wafer 和 PHM 2016 分别按实际材料验收。另有 OpenRAM 与 WamGLM 两项相邻对照，读延迟和 DMI 两项方法参照，92 项保留逐项理由及下一步条件。复用范围见[手册第 23 章](docs/handbook.zh.md#s23)。
+
+| 主要发现 | 本轮证据 | 使用建议 |
+|---|---|---|
+| 可行不等于最优 | 四 bank 修复 24/24 可行、20/24 最优，最难档 4/8。加权收益 99.16% | 看[逐例损失](results/v9/case-loss.csv)，分开报告每一档 |
+| 固定策略也可能满分 | 跨映射选择 10/12，最强固定策略已达 9/12。另两组固定策略即可满分 | [自动识别满分和低分](results/v9/discrimination.json)，保留有效对照 |
+| 数据隔离改变难度 | CMP 测试与训练重叠 113 个晶圆 ID。剔除训练及验证重叠后剩 268 片、277 个阶段 | 按晶圆聚类。刻蚀任务原预算未完成，放宽预算诊断单列 |
+
+本轮订阅测量仅有 GPT-6.3 Astra medium。三个本地量化模型仅做位置偏差对照。**暂无跨厂商排名，企业验收待核**。v0.8 的 12 个保留任务未动。另存同一四 bank 机制的 24 个未发输入，公开包仅含[摘要](data/v9/reserve.json)。
+
 ## 先读评测手册
 
-[**评测操作与判读手册**](docs/handbook.zh.md) · [22 页打印版](docs/DRAM-Bench-Handbook-v0.8.zh.pdf) · [离线检索页](web/handbook.html) · [来源 CSV](docs/handbook-sources.csv) · [复算 JSON](docs/handbook-evidence.json)
+[**评测操作与判读手册**](docs/handbook.zh.md) · [28 页打印版](docs/DRAM-Bench-Handbook-v0.9.zh.pdf) · [离线检索页](web/handbook.html) · [来源 CSV](docs/handbook-sources.csv) · [复算 JSON](docs/handbook-evidence.json)
 
 - [来源与构成](docs/handbook.zh.md#s03)按主要用途区分 129 个报告条目，另附 22 条历史、自建与受控流程索引。来源条目数、题量与独立工单数分别统计。
 - [实操与打分](docs/handbook.zh.md#s05)从一条公开 DDR5 命令历史开始，逐步计算整题通过、误放、误拒和缺答。六个例子均可离线复跑。
@@ -11,7 +25,8 @@
 使用 Python 3.12 从根目录运行。以下流程无需模型、联网或第三方包。每次练习指定新目录。克隆后直接用浏览器打开 `web/handbook.html`，可搜索章节与来源。
 
 ```bash
-make verify7 verify8 handbook-check PYTHON=python3
+make verify7 verify8 verify9 handbook-check PYTHON=python3
+PYTHONPATH=tools python3 -m v9.checks demo
 python3 tools/handbook.py demo runs/lesson-01
 python3 tools/bench7.py grade ddr runs/lesson-01/ddr_allow.json
 ```
@@ -32,7 +47,7 @@ make handbook handbook-check PYTHON=.venv/bin/python
 
 </details>
 
-## 当前试点 v0.8
+## 历史试点 v0.8
 
 **v0.8.0　｜　2026-12-19　｜　封存工程任务试点**
 

@@ -1,0 +1,11 @@
+{
+  "netlist_only": true,
+  "physical_signoff": null,
+  "test_pass": {
+    "00_read_config": 11,
+    "05_bitcell_array": 1,
+    "06_hierarchical_decoder_16row": 1,
+    "19_single_bank_2mux": 1,
+    "19_single_bank_4mux": 1
+  }
+}

@@ -176,6 +176,127 @@
       "subject": 0.4701
     }
   },
+  "v09": {
+    "by_priority": {
+      "P0": 6,
+      "P1": 27,
+      "P2": 45,
+      "P3": 24
+    },
+    "by_status": {
+      "上游子集回放": 1,
+      "上游子集改判": 1,
+      "上游工具": 2,
+      "待接入": 92,
+      "数据派生": 3,
+      "方法参照": 2,
+      "示例审查": 1
+    },
+    "calibration": {
+      "cmp": {
+        "mae": 7.0299991641735335,
+        "mse": 149.716849333339,
+        "p95": 31.475612416845266
+      },
+      "controller": {
+        "decode": {
+          "exact": 2,
+          "geomean": 1.0,
+          "n": 2,
+          "worst": 1.0
+        },
+        "fixed_map": {
+          "exact": 12,
+          "geomean": 1.0,
+          "n": 12,
+          "worst": 1.0
+        },
+        "mcx": {
+          "exact": 10,
+          "geomean": 1.010792853275061,
+          "n": 12,
+          "worst": 1.0853559497994827
+        }
+      },
+      "etch": "invalid_or_unstable",
+      "repair": {
+        "by_tier": [
+          16,
+          16,
+          16
+        ],
+        "exact": 48,
+        "feasible": 48,
+        "n": 48,
+        "weight_score": 1.0
+      }
+    },
+    "intervals": {
+      "cmp": {
+        "control": "stage_median",
+        "delta": -17.526995240158598,
+        "diagnostic_only": false,
+        "draws": 2000,
+        "groups": 268,
+        "hi": -14.260167928053015,
+        "lo": -21.269289737563298,
+        "n": 277,
+        "post_hoc": true,
+        "seed": 910730,
+        "valid": 2000
+      },
+      "etch": {
+        "control": "knn5",
+        "delta": 0.04496748668080419,
+        "diagnostic_only": true,
+        "draws": 2000,
+        "groups": 34,
+        "hi": 0.11253733106608776,
+        "lo": 0.012912067470429278,
+        "n": 325,
+        "post_hoc": true,
+        "seed": 910730,
+        "valid": 2000
+      }
+    },
+    "new_reserve": 24,
+    "stress": {
+      "overall": {
+        "earned": 3080,
+        "exact": 20,
+        "feasible": 24,
+        "n": 24,
+        "possible": 3106,
+        "weight_score": 0.9916291049581455
+      },
+      "tiers": [
+        {
+          "earned": 663,
+          "exact": 8,
+          "feasible": 8,
+          "n": 8,
+          "possible": 663,
+          "weight_score": 1.0
+        },
+        {
+          "earned": 1040,
+          "exact": 8,
+          "feasible": 8,
+          "n": 8,
+          "possible": 1040,
+          "weight_score": 1.0
+        },
+        {
+          "earned": 1377,
+          "exact": 4,
+          "feasible": 8,
+          "n": 8,
+          "possible": 1403,
+          "weight_score": 0.9814682822523164
+        }
+      ]
+    }
+  },
   "v7_updates": [
     "B014",
     "B024",

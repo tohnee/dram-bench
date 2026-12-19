@@ -30,3 +30,13 @@ handbook:
 	$(PYTHON) tools/handbook.py check
 handbook-check:
 	$(PYTHON) -m unittest discover -s tests -p 'test_handbook.py' -v
+
+.PHONY: verify9 test9 replay9
+verify9:
+	PYTHONPATH=tools $(PYTHON) -m v9.evidence
+test9:
+	$(PYTHON) -m unittest discover -s tests -p 'test_*v9.py' -v
+replay9:
+	PYTHONPATH=tools $(PYTHON) -m v9.pilot replay
+	PYTHONPATH=tools $(PYTHON) -m v9.stress replay
+	PYTHONPATH=tools $(PYTHON) -m v9.statistics9 | diff - results/v9/intervals.json

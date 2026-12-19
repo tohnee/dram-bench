@@ -1,0 +1,102 @@
+{
+  "advanced": [
+    "observed_ceiling",
+    "observed_ceiling",
+    "variation_within_submission"
+  ],
+  "between_model_discrimination": null,
+  "cmp": "continuous",
+  "decode": {
+    "baseline": {
+      "exact": 2,
+      "geomean": 1.0,
+      "n": 2,
+      "worst": 1.0
+    },
+    "best_observed_constant": 3,
+    "candidate": {
+      "exact": 2,
+      "geomean": 1.0,
+      "n": 2,
+      "worst": 1.0
+    },
+    "cycle_delta": [
+      0,
+      0
+    ],
+    "flag": "constant_reaches_ceiling",
+    "loss": 0,
+    "tie": 2,
+    "win": 0
+  },
+  "etch": "incomplete",
+  "exploratory": true,
+  "fixed_map": {
+    "baseline": {
+      "exact": 12,
+      "geomean": 1.0,
+      "n": 12,
+      "worst": 1.0
+    },
+    "best_observed_constant": 1,
+    "candidate": {
+      "exact": 12,
+      "geomean": 1.0,
+      "n": 12,
+      "worst": 1.0
+    },
+    "cycle_delta": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "flag": "constant_reaches_ceiling",
+    "loss": 0,
+    "tie": 12,
+    "win": 0
+  },
+  "independent_frontier_pairs": 0,
+  "mcx": {
+    "baseline": {
+      "exact": 9,
+      "geomean": 1.0145895156034557,
+      "n": 12,
+      "worst": 1.0853559497994827
+    },
+    "best_observed_constant": 3,
+    "candidate": {
+      "exact": 10,
+      "geomean": 1.010792853275061,
+      "n": 12,
+      "worst": 1.0853559497994827
+    },
+    "cycle_delta": [
+      0,
+      0,
+      0,
+      -4862,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "flag": "variation_within_submission",
+    "loss": 0,
+    "tie": 11,
+    "win": 1
+  },
+  "repair": "observed_ceiling"
+}
