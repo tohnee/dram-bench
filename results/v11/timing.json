@@ -1,0 +1,183 @@
+{
+  "bounded": 7,
+  "improved": 0,
+  "liberty": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "rows": {
+    "accu": {
+      "depth": 6,
+      "extended": "pass",
+      "extended_control": "counterexample",
+      "formal": "pass",
+      "guard_control": "counterexample",
+      "optimized": {
+        "slack_ns": 3.985,
+        "tns_ns": 0.0,
+        "warnings": [
+          "Warning: There is 1 input port missing set_input_delay."
+        ]
+      },
+      "period_ns": 4.5,
+      "sdc": "46efda074deaa13e6f4faa6e8c0fc2d6a6ebb9e1f774a6c0b2910416216e6320",
+      "suboptimal": {
+        "slack_ns": 3.985,
+        "tns_ns": 0.0,
+        "warnings": [
+          "Warning: There is 1 input port missing set_input_delay."
+        ]
+      }
+    },
+    "adder_pipe_64bit": {
+      "depth": 8,
+      "extended": "pass",
+      "extended_control": "counterexample",
+      "formal": "pass",
+      "guard_control": "counterexample",
+      "optimized": {
+        "slack_ns": 4.69147,
+        "tns_ns": 0.0,
+        "warnings": [
+          "Warning: There is 1 input port missing set_input_delay."
+        ]
+      },
+      "period_ns": 5.5,
+      "sdc": "306bccd4f59467d9430143ecad19e10983a7cf0f8dc72046f80f17ec7f444220",
+      "suboptimal": {
+        "slack_ns": 4.69147,
+        "tns_ns": 0.0,
+        "warnings": [
+          "Warning: There is 1 input port missing set_input_delay."
+        ]
+      }
+    },
+    "addr_calcu": {
+      "depth": 5,
+      "extended": "pass",
+      "extended_control": "counterexample",
+      "formal": "pass",
+      "guard_control": "counterexample",
+      "optimized": {
+        "slack_ns": 5.52715,
+        "tns_ns": 0.0,
+        "warnings": []
+      },
+      "period_ns": 6.25,
+      "sdc": "814568393d0b161100b31d955e3c92bbc480c776a3440f0b878ba2bdad6551c5",
+      "suboptimal": {
+        "slack_ns": 5.52715,
+        "tns_ns": 0.0,
+        "warnings": []
+      }
+    },
+    "addr_calcu_pipe": {
+      "depth": 5,
+      "extended": "pass",
+      "extended_control": "counterexample",
+      "formal": "pass",
+      "guard_control": "pass",
+      "optimized": {
+        "slack_ns": 5.41492,
+        "tns_ns": 0.0,
+        "warnings": []
+      },
+      "period_ns": 6.1875,
+      "sdc": "803ed814f1a11476e4af8da8db7a140b22943f7d6afc1499a4f76303dd699fbd",
+      "suboptimal": {
+        "slack_ns": 5.46465,
+        "tns_ns": 0.0,
+        "warnings": []
+      }
+    },
+    "gray": {
+      "depth": 4,
+      "extended": "pass",
+      "extended_control": "counterexample",
+      "formal": "pass",
+      "guard_control": "counterexample",
+      "optimized": {
+        "slack_ns": 3.62688,
+        "tns_ns": 0.0,
+        "warnings": [
+          "Warning: There is 1 input port missing set_input_delay."
+        ]
+      },
+      "period_ns": 4,
+      "sdc": "10da67c1f6a6d0764cee15df4f22525e96c87f666ba8f2d2acca77cb36964ead",
+      "suboptimal": {
+        "slack_ns": 3.62688,
+        "tns_ns": 0.0,
+        "warnings": [
+          "Warning: There is 1 input port missing set_input_delay."
+        ]
+      }
+    },
+    "serial2parallel": {
+      "depth": 12,
+      "extended": "pass",
+      "extended_control": "counterexample",
+      "formal": "pass",
+      "guard_control": "counterexample",
+      "optimized": {
+        "slack_ns": 2.30121,
+        "tns_ns": 0.0,
+        "warnings": [
+          "Warning: There is 1 input port missing set_input_delay."
+        ]
+      },
+      "period_ns": 2.75,
+      "sdc": "4eeaa18f6a128b2ba7573fda0a285690bf87d11b9a0ca989ab1cd15ab2c90b49",
+      "suboptimal": {
+        "slack_ns": 2.30121,
+        "tns_ns": 0.0,
+        "warnings": [
+          "Warning: There is 1 input port missing set_input_delay."
+        ]
+      }
+    },
+    "traffic_light": {
+      "depth": 4,
+      "extended": "pass",
+      "extended_control": "counterexample",
+      "formal": "pass",
+      "guard_control": "counterexample",
+      "optimized": {
+        "slack_ns": 3.22431,
+        "tns_ns": 0.0,
+        "warnings": [
+          "Warning: There is 1 input port missing set_input_delay."
+        ]
+      },
+      "period_ns": 3.625,
+      "sdc": "f10cad698f1a2a86c27590466f49a352a1ec6d3ef3437eb584060854fd16cf73",
+      "suboptimal": {
+        "slack_ns": 3.22431,
+        "tns_ns": 0.0,
+        "warnings": [
+          "Warning: There is 1 input port missing set_input_delay."
+        ]
+      }
+    },
+    "width_8to16": {
+      "depth": 6,
+      "extended": "pass",
+      "extended_control": "counterexample",
+      "formal": "pass",
+      "guard_control": "counterexample",
+      "optimized": {
+        "slack_ns": 1.71333,
+        "tns_ns": 0.0,
+        "warnings": [
+          "Warning: There is 1 input port missing set_input_delay."
+        ]
+      },
+      "period_ns": 2,
+      "sdc": "48ac7a136a5c9a6b69c96fe114a284acdf6e8039f049cd86bb291acf11daec98",
+      "suboptimal": {
+        "slack_ns": 1.71333,
+        "tns_ns": 0.0,
+        "warnings": [
+          "Warning: There is 1 input port missing set_input_delay."
+        ]
+      }
+    }
+  }
+}

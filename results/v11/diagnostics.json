@@ -1,0 +1,77 @@
+{
+  "matched": {
+    "9462": {
+      "ddr_total": 1763,
+      "hbm_lower": 167,
+      "hbm_total": 1742,
+      "matched": 554,
+      "max_ddr_gbs": 254.7597312,
+      "mean_hbm_minus_ddr_ns": -7.730278682310469,
+      "median_hbm_minus_ddr_ns": 13.870175000000003
+    },
+    "9480": {
+      "ddr_total": 1365,
+      "hbm_lower": 83,
+      "hbm_total": 1544,
+      "matched": 234,
+      "max_ddr_gbs": 211.2387072,
+      "mean_hbm_minus_ddr_ns": -8.81040598290598,
+      "median_hbm_minus_ddr_ns": 20.319985000000003
+    }
+  },
+  "platforms": {
+    "DDR5": {
+      "delta_ns": {
+        "DDR5-6980P": 10.140280990056553,
+        "DDR5-8460Y+": 2.1381438968555955,
+        "DDR5-8568CXL": -14.65981164304391,
+        "DDR5-9462": -0.03324697623242656,
+        "DDR5-9480": -30.541884546207825
+      },
+      "drop_one_macro_ns": {
+        "DDR5-6980P": -10.774199817157141,
+        "DDR5-8460Y+": -8.773665543856902,
+        "DDR5-8568CXL": -4.574176658882026,
+        "DDR5-9462": -8.230817825584896,
+        "DDR5-9480": -0.6036584330910468
+      },
+      "sign_stable": true,
+      "wins": 3
+    },
+    "HBM2": {
+      "delta_ns": {
+        "HBM2-9462": 7.698241311057963,
+        "HBM2-9480": 13.380607193094095,
+        "HBM2-A64FX": 5.980370625798287
+      },
+      "drop_one_macro_ns": {
+        "HBM2-9462": 9.68048890944619,
+        "HBM2-9480": 6.839305968428125,
+        "HBM2-A64FX": 10.539424252076028
+      },
+      "sign_stable": true,
+      "wins": 0
+    }
+  },
+  "post_hoc": true,
+  "wafer_vs_nearest": {
+    "conditional_on": "selected unique lots and fixed training examples",
+    "delta": 0.11586598963681372,
+    "draws": 4000,
+    "percentile95": [
+      0.06495835738545612,
+      0.17671009878890268
+    ],
+    "support": [
+      1257,
+      193,
+      226,
+      193,
+      161,
+      74,
+      42,
+      24,
+      4
+    ]
+  }
+}

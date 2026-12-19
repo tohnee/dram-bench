@@ -1,0 +1,43 @@
+{
+  "B029": {
+    "counts": {
+      "internal_error": 3,
+      "scoreboard_2": 1,
+      "scoreboard_3": 7,
+      "watchdog": 6
+    },
+    "excluded_nonbridge": 3,
+    "mutants": {
+      "M_0002": "internal_error",
+      "M_0003": "internal_error",
+      "M_0005": "watchdog",
+      "M_0006": "internal_error",
+      "M_0007": "scoreboard_3",
+      "M_0008": "watchdog",
+      "M_0009": "watchdog",
+      "M_0010": "scoreboard_3",
+      "M_0011": "watchdog",
+      "M_0012": "scoreboard_3",
+      "M_0013": "scoreboard_3",
+      "M_0014": "watchdog",
+      "M_0015": "watchdog",
+      "M_0016": "scoreboard_2",
+      "M_0017": "scoreboard_3",
+      "M_0018": "scoreboard_3",
+      "M_0019": "scoreboard_3"
+    },
+    "reference": "pass",
+    "transactions": 64
+  },
+  "B033": {
+    "converter_sha256": "93aa1e64352b58c5ed67db84669144c2b49615a3f8c124e3562895c4d8b8682b",
+    "shared_bridge": "pass",
+    "widths": {
+      "16": "pass",
+      "32": "pass",
+      "8": "pass"
+    },
+    "words_per_width": 128
+  },
+  "lineage": "OpenCores sdr_ctrl, shared design family including B019"
+}

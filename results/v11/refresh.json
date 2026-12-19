@@ -1,0 +1,7069 @@
+{
+  "model_hashes": {
+    "ddr5": "4ebcbbccf64f328c6b648103f88cac3025d6eb5a54168da8c83186de0a4e39a6",
+    "hbm2": "be0565014ea97e7801dd48256ffbec60d053e7a29d55fc2b015b9df7715608a6"
+  },
+  "rows": [
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFC+1": "detected",
+        "nRFC-1": "detected"
+      },
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_8Gb_x8",
+      "speed": "DDR5_4800B",
+      "ticks": [
+        466,
+        467,
+        468
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFCsb+1": "detected",
+        "nRFCsb-1": "detected"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_8Gb_x8",
+      "speed": "DDR5_4800B",
+      "ticks": [
+        274,
+        275,
+        276
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "same_index_other_group",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFCsb+1": "detected",
+        "nRFCsb-1": "detected"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_8Gb_x8",
+      "speed": "DDR5_4800B",
+      "ticks": [
+        274,
+        275,
+        276
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "other_index",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "detected",
+        "nREFSBRD-1": "detected",
+        "nRFCsb+1": "unchanged",
+        "nRFCsb-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_8Gb_x8",
+      "speed": "DDR5_4800B",
+      "ticks": [
+        70,
+        71,
+        72
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "management_all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFM+1": "detected",
+        "nRFM-1": "detected"
+      },
+      "history": [
+        [
+          "RFMab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_8Gb_x8",
+      "speed": "DDR5_4800B",
+      "ticks": [
+        466,
+        467,
+        468
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "management_same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFMsb+1": "detected",
+        "nRFMsb-1": "detected"
+      },
+      "history": [
+        [
+          "RFMsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_8Gb_x8",
+      "speed": "DDR5_4800B",
+      "ticks": [
+        274,
+        275,
+        276
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "management_other",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "detected",
+        "nREFSBRD-1": "detected",
+        "nRFMsb+1": "unchanged",
+        "nRFMsb-1": "unchanged"
+      },
+      "history": [
+        [
+          "RFMsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_8Gb_x8",
+      "speed": "DDR5_4800B",
+      "ticks": [
+        70,
+        71,
+        72
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFC+1": "detected",
+        "nRFC-1": "detected"
+      },
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_8Gb_x8",
+      "speed": "DDR5_5600B",
+      "ticks": [
+        543,
+        544,
+        545
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFCsb+1": "detected",
+        "nRFCsb-1": "detected"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_8Gb_x8",
+      "speed": "DDR5_5600B",
+      "ticks": [
+        320,
+        321,
+        322
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "same_index_other_group",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFCsb+1": "detected",
+        "nRFCsb-1": "detected"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_8Gb_x8",
+      "speed": "DDR5_5600B",
+      "ticks": [
+        320,
+        321,
+        322
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "other_index",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "detected",
+        "nREFSBRD-1": "detected",
+        "nRFCsb+1": "unchanged",
+        "nRFCsb-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_8Gb_x8",
+      "speed": "DDR5_5600B",
+      "ticks": [
+        82,
+        83,
+        84
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "management_all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFM+1": "detected",
+        "nRFM-1": "detected"
+      },
+      "history": [
+        [
+          "RFMab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_8Gb_x8",
+      "speed": "DDR5_5600B",
+      "ticks": [
+        543,
+        544,
+        545
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "management_same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFMsb+1": "detected",
+        "nRFMsb-1": "detected"
+      },
+      "history": [
+        [
+          "RFMsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_8Gb_x8",
+      "speed": "DDR5_5600B",
+      "ticks": [
+        320,
+        321,
+        322
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "management_other",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "detected",
+        "nREFSBRD-1": "detected",
+        "nRFMsb+1": "unchanged",
+        "nRFMsb-1": "unchanged"
+      },
+      "history": [
+        [
+          "RFMsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_8Gb_x8",
+      "speed": "DDR5_5600B",
+      "ticks": [
+        82,
+        83,
+        84
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFC+1": "detected",
+        "nRFC-1": "detected"
+      },
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_8Gb_x8",
+      "speed": "DDR5_6400B",
+      "ticks": [
+        622,
+        623,
+        624
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFCsb+1": "detected",
+        "nRFCsb-1": "detected"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_8Gb_x8",
+      "speed": "DDR5_6400B",
+      "ticks": [
+        366,
+        367,
+        368
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "same_index_other_group",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFCsb+1": "detected",
+        "nRFCsb-1": "detected"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_8Gb_x8",
+      "speed": "DDR5_6400B",
+      "ticks": [
+        366,
+        367,
+        368
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "other_index",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "detected",
+        "nREFSBRD-1": "detected",
+        "nRFCsb+1": "unchanged",
+        "nRFCsb-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_8Gb_x8",
+      "speed": "DDR5_6400B",
+      "ticks": [
+        94,
+        95,
+        96
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "management_all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFM+1": "detected",
+        "nRFM-1": "detected"
+      },
+      "history": [
+        [
+          "RFMab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_8Gb_x8",
+      "speed": "DDR5_6400B",
+      "ticks": [
+        622,
+        623,
+        624
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "management_same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFMsb+1": "detected",
+        "nRFMsb-1": "detected"
+      },
+      "history": [
+        [
+          "RFMsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_8Gb_x8",
+      "speed": "DDR5_6400B",
+      "ticks": [
+        366,
+        367,
+        368
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "management_other",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "detected",
+        "nREFSBRD-1": "detected",
+        "nRFMsb+1": "unchanged",
+        "nRFMsb-1": "unchanged"
+      },
+      "history": [
+        [
+          "RFMsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_8Gb_x8",
+      "speed": "DDR5_6400B",
+      "ticks": [
+        94,
+        95,
+        96
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFC+1": "detected",
+        "nRFC-1": "detected"
+      },
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_16Gb_x8",
+      "speed": "DDR5_4800B",
+      "ticks": [
+        706,
+        707,
+        708
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFCsb+1": "detected",
+        "nRFCsb-1": "detected"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_16Gb_x8",
+      "speed": "DDR5_4800B",
+      "ticks": [
+        310,
+        311,
+        312
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "same_index_other_group",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFCsb+1": "detected",
+        "nRFCsb-1": "detected"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_16Gb_x8",
+      "speed": "DDR5_4800B",
+      "ticks": [
+        310,
+        311,
+        312
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "other_index",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "detected",
+        "nREFSBRD-1": "detected",
+        "nRFCsb+1": "unchanged",
+        "nRFCsb-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_16Gb_x8",
+      "speed": "DDR5_4800B",
+      "ticks": [
+        70,
+        71,
+        72
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "management_all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFM+1": "detected",
+        "nRFM-1": "detected"
+      },
+      "history": [
+        [
+          "RFMab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_16Gb_x8",
+      "speed": "DDR5_4800B",
+      "ticks": [
+        706,
+        707,
+        708
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "management_same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFMsb+1": "detected",
+        "nRFMsb-1": "detected"
+      },
+      "history": [
+        [
+          "RFMsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_16Gb_x8",
+      "speed": "DDR5_4800B",
+      "ticks": [
+        310,
+        311,
+        312
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "management_other",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "detected",
+        "nREFSBRD-1": "detected",
+        "nRFMsb+1": "unchanged",
+        "nRFMsb-1": "unchanged"
+      },
+      "history": [
+        [
+          "RFMsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_16Gb_x8",
+      "speed": "DDR5_4800B",
+      "ticks": [
+        70,
+        71,
+        72
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFC+1": "detected",
+        "nRFC-1": "detected"
+      },
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_16Gb_x8",
+      "speed": "DDR5_5600B",
+      "ticks": [
+        822,
+        823,
+        824
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFCsb+1": "detected",
+        "nRFCsb-1": "detected"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_16Gb_x8",
+      "speed": "DDR5_5600B",
+      "ticks": [
+        362,
+        363,
+        364
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "same_index_other_group",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFCsb+1": "detected",
+        "nRFCsb-1": "detected"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_16Gb_x8",
+      "speed": "DDR5_5600B",
+      "ticks": [
+        362,
+        363,
+        364
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "other_index",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "detected",
+        "nREFSBRD-1": "detected",
+        "nRFCsb+1": "unchanged",
+        "nRFCsb-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_16Gb_x8",
+      "speed": "DDR5_5600B",
+      "ticks": [
+        82,
+        83,
+        84
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "management_all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFM+1": "detected",
+        "nRFM-1": "detected"
+      },
+      "history": [
+        [
+          "RFMab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_16Gb_x8",
+      "speed": "DDR5_5600B",
+      "ticks": [
+        822,
+        823,
+        824
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "management_same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFMsb+1": "detected",
+        "nRFMsb-1": "detected"
+      },
+      "history": [
+        [
+          "RFMsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_16Gb_x8",
+      "speed": "DDR5_5600B",
+      "ticks": [
+        362,
+        363,
+        364
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "management_other",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "detected",
+        "nREFSBRD-1": "detected",
+        "nRFMsb+1": "unchanged",
+        "nRFMsb-1": "unchanged"
+      },
+      "history": [
+        [
+          "RFMsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_16Gb_x8",
+      "speed": "DDR5_5600B",
+      "ticks": [
+        82,
+        83,
+        84
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFC+1": "detected",
+        "nRFC-1": "detected"
+      },
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_16Gb_x8",
+      "speed": "DDR5_6400B",
+      "ticks": [
+        941,
+        942,
+        943
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFCsb+1": "detected",
+        "nRFCsb-1": "detected"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_16Gb_x8",
+      "speed": "DDR5_6400B",
+      "ticks": [
+        414,
+        415,
+        416
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "same_index_other_group",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFCsb+1": "detected",
+        "nRFCsb-1": "detected"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_16Gb_x8",
+      "speed": "DDR5_6400B",
+      "ticks": [
+        414,
+        415,
+        416
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "other_index",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "detected",
+        "nREFSBRD-1": "detected",
+        "nRFCsb+1": "unchanged",
+        "nRFCsb-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_16Gb_x8",
+      "speed": "DDR5_6400B",
+      "ticks": [
+        94,
+        95,
+        96
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "management_all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFM+1": "detected",
+        "nRFM-1": "detected"
+      },
+      "history": [
+        [
+          "RFMab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_16Gb_x8",
+      "speed": "DDR5_6400B",
+      "ticks": [
+        941,
+        942,
+        943
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "management_same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFMsb+1": "detected",
+        "nRFMsb-1": "detected"
+      },
+      "history": [
+        [
+          "RFMsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_16Gb_x8",
+      "speed": "DDR5_6400B",
+      "ticks": [
+        414,
+        415,
+        416
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "management_other",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "detected",
+        "nREFSBRD-1": "detected",
+        "nRFMsb+1": "unchanged",
+        "nRFMsb-1": "unchanged"
+      },
+      "history": [
+        [
+          "RFMsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_16Gb_x8",
+      "speed": "DDR5_6400B",
+      "ticks": [
+        94,
+        95,
+        96
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFC+1": "detected",
+        "nRFC-1": "detected"
+      },
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_32Gb_x8",
+      "speed": "DDR5_4800B",
+      "ticks": [
+        981,
+        982,
+        983
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFCsb+1": "detected",
+        "nRFCsb-1": "detected"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_32Gb_x8",
+      "speed": "DDR5_4800B",
+      "ticks": [
+        454,
+        455,
+        456
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "same_index_other_group",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFCsb+1": "detected",
+        "nRFCsb-1": "detected"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_32Gb_x8",
+      "speed": "DDR5_4800B",
+      "ticks": [
+        454,
+        455,
+        456
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "other_index",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "detected",
+        "nREFSBRD-1": "detected",
+        "nRFCsb+1": "unchanged",
+        "nRFCsb-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_32Gb_x8",
+      "speed": "DDR5_4800B",
+      "ticks": [
+        70,
+        71,
+        72
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "management_all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFM+1": "detected",
+        "nRFM-1": "detected"
+      },
+      "history": [
+        [
+          "RFMab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_32Gb_x8",
+      "speed": "DDR5_4800B",
+      "ticks": [
+        981,
+        982,
+        983
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "management_same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFMsb+1": "detected",
+        "nRFMsb-1": "detected"
+      },
+      "history": [
+        [
+          "RFMsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_32Gb_x8",
+      "speed": "DDR5_4800B",
+      "ticks": [
+        454,
+        455,
+        456
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "management_other",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "detected",
+        "nREFSBRD-1": "detected",
+        "nRFMsb+1": "unchanged",
+        "nRFMsb-1": "unchanged"
+      },
+      "history": [
+        [
+          "RFMsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_32Gb_x8",
+      "speed": "DDR5_4800B",
+      "ticks": [
+        70,
+        71,
+        72
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFC+1": "detected",
+        "nRFC-1": "detected"
+      },
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_32Gb_x8",
+      "speed": "DDR5_5600B",
+      "ticks": [
+        1144,
+        1145,
+        1146
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFCsb+1": "detected",
+        "nRFCsb-1": "detected"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_32Gb_x8",
+      "speed": "DDR5_5600B",
+      "ticks": [
+        529,
+        530,
+        531
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "same_index_other_group",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFCsb+1": "detected",
+        "nRFCsb-1": "detected"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_32Gb_x8",
+      "speed": "DDR5_5600B",
+      "ticks": [
+        529,
+        530,
+        531
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "other_index",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "detected",
+        "nREFSBRD-1": "detected",
+        "nRFCsb+1": "unchanged",
+        "nRFCsb-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_32Gb_x8",
+      "speed": "DDR5_5600B",
+      "ticks": [
+        82,
+        83,
+        84
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "management_all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFM+1": "detected",
+        "nRFM-1": "detected"
+      },
+      "history": [
+        [
+          "RFMab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_32Gb_x8",
+      "speed": "DDR5_5600B",
+      "ticks": [
+        1144,
+        1145,
+        1146
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "management_same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFMsb+1": "detected",
+        "nRFMsb-1": "detected"
+      },
+      "history": [
+        [
+          "RFMsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_32Gb_x8",
+      "speed": "DDR5_5600B",
+      "ticks": [
+        529,
+        530,
+        531
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "management_other",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "detected",
+        "nREFSBRD-1": "detected",
+        "nRFMsb+1": "unchanged",
+        "nRFMsb-1": "unchanged"
+      },
+      "history": [
+        [
+          "RFMsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_32Gb_x8",
+      "speed": "DDR5_5600B",
+      "ticks": [
+        82,
+        83,
+        84
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFC+1": "detected",
+        "nRFC-1": "detected"
+      },
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_32Gb_x8",
+      "speed": "DDR5_6400B",
+      "ticks": [
+        1309,
+        1310,
+        1311
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFCsb+1": "detected",
+        "nRFCsb-1": "detected"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_32Gb_x8",
+      "speed": "DDR5_6400B",
+      "ticks": [
+        606,
+        607,
+        608
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "same_index_other_group",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFCsb+1": "detected",
+        "nRFCsb-1": "detected"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_32Gb_x8",
+      "speed": "DDR5_6400B",
+      "ticks": [
+        606,
+        607,
+        608
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "other_index",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "detected",
+        "nREFSBRD-1": "detected",
+        "nRFCsb+1": "unchanged",
+        "nRFCsb-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_32Gb_x8",
+      "speed": "DDR5_6400B",
+      "ticks": [
+        94,
+        95,
+        96
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "management_all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFM+1": "detected",
+        "nRFM-1": "detected"
+      },
+      "history": [
+        [
+          "RFMab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_32Gb_x8",
+      "speed": "DDR5_6400B",
+      "ticks": [
+        1309,
+        1310,
+        1311
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "management_same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "unchanged",
+        "nREFSBRD-1": "unchanged",
+        "nRFMsb+1": "detected",
+        "nRFMsb-1": "detected"
+      },
+      "history": [
+        [
+          "RFMsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_32Gb_x8",
+      "speed": "DDR5_6400B",
+      "ticks": [
+        606,
+        607,
+        608
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "management_other",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nREFSBRD+1": "detected",
+        "nREFSBRD-1": "detected",
+        "nRFMsb+1": "unchanged",
+        "nRFMsb-1": "unchanged"
+      },
+      "history": [
+        [
+          "RFMsb",
+          -1,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "DDR5_32Gb_x8",
+      "speed": "DDR5_6400B",
+      "ticks": [
+        94,
+        95,
+        96
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFC+1": "detected",
+        "nRFC-1": "detected"
+      },
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        126,
+        127,
+        128
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "unchanged",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        126,
+        127,
+        128
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "same_index_other_group",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        5,
+        6,
+        7
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "other_index",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        5,
+        6,
+        7
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "two_refresh_first_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          7
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        126,
+        127,
+        128
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "two_refresh_second_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          7
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        133,
+        134,
+        135
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "two_refresh_third_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          7
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        12,
+        13,
+        14
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        1
+      ],
+      "case": "other_pc",
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "faults": {},
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        true,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        1,
+        2,
+        3
+      ],
+      "unshifted": null
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFC+1": "detected",
+        "nRFC-1": "detected"
+      },
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        158,
+        159,
+        160
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "unchanged",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        158,
+        159,
+        160
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "same_index_other_group",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        6,
+        7,
+        8
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "other_index",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        6,
+        7,
+        8
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "two_refresh_first_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          8
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        158,
+        159,
+        160
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "two_refresh_second_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          8
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        166,
+        167,
+        168
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "two_refresh_third_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          8
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        14,
+        15,
+        16
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        1
+      ],
+      "case": "other_pc",
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "faults": {},
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        true,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        1,
+        2,
+        3
+      ],
+      "unshifted": null
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFC+1": "detected",
+        "nRFC-1": "detected"
+      },
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        191,
+        192,
+        193
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "unchanged",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        191,
+        192,
+        193
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "same_index_other_group",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        8,
+        9,
+        10
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "other_index",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        8,
+        9,
+        10
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "two_refresh_first_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          10
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        191,
+        192,
+        193
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "two_refresh_second_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          10
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        201,
+        202,
+        203
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "two_refresh_third_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          10
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        18,
+        19,
+        20
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        1
+      ],
+      "case": "other_pc",
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "faults": {},
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        true,
+        true,
+        true
+      ],
+      "org": "HBM2_1Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        1,
+        2,
+        3
+      ],
+      "unshifted": null
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFC+1": "detected",
+        "nRFC-1": "detected"
+      },
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        206,
+        207,
+        208
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "unchanged",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        126,
+        127,
+        128
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "same_index_other_group",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        5,
+        6,
+        7
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "other_index",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        5,
+        6,
+        7
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "two_refresh_first_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          7
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        126,
+        127,
+        128
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "two_refresh_second_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          7
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        133,
+        134,
+        135
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "two_refresh_third_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          7
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        12,
+        13,
+        14
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        1
+      ],
+      "case": "other_pc",
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "faults": {},
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        true,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        1,
+        2,
+        3
+      ],
+      "unshifted": null
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFC+1": "detected",
+        "nRFC-1": "detected"
+      },
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        258,
+        259,
+        260
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "unchanged",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        158,
+        159,
+        160
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "same_index_other_group",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        6,
+        7,
+        8
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "other_index",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        6,
+        7,
+        8
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "two_refresh_first_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          8
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        158,
+        159,
+        160
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "two_refresh_second_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          8
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        166,
+        167,
+        168
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "two_refresh_third_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          8
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        14,
+        15,
+        16
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        1
+      ],
+      "case": "other_pc",
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "faults": {},
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        true,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        1,
+        2,
+        3
+      ],
+      "unshifted": null
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFC+1": "detected",
+        "nRFC-1": "detected"
+      },
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        311,
+        312,
+        313
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "unchanged",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        191,
+        192,
+        193
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "same_index_other_group",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        8,
+        9,
+        10
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "other_index",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        8,
+        9,
+        10
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "two_refresh_first_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          10
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        191,
+        192,
+        193
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "two_refresh_second_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          10
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        201,
+        202,
+        203
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "two_refresh_third_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          10
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        18,
+        19,
+        20
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        1
+      ],
+      "case": "other_pc",
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "faults": {},
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        true,
+        true,
+        true
+      ],
+      "org": "HBM2_2Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        1,
+        2,
+        3
+      ],
+      "unshifted": null
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFC+1": "detected",
+        "nRFC-1": "detected"
+      },
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        278,
+        279,
+        280
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "unchanged",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        158,
+        159,
+        160
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "same_index_other_group",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        5,
+        6,
+        7
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "other_index",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        5,
+        6,
+        7
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "two_refresh_first_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          7
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        158,
+        159,
+        160
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "two_refresh_second_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          7
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        165,
+        166,
+        167
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "two_refresh_third_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          7
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        12,
+        13,
+        14
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        1
+      ],
+      "case": "other_pc",
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "faults": {},
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        true,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        1,
+        2,
+        3
+      ],
+      "unshifted": null
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFC+1": "detected",
+        "nRFC-1": "detected"
+      },
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        348,
+        349,
+        350
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "unchanged",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        198,
+        199,
+        200
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "same_index_other_group",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        6,
+        7,
+        8
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "other_index",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        6,
+        7,
+        8
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "two_refresh_first_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          8
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        198,
+        199,
+        200
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "two_refresh_second_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          8
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        206,
+        207,
+        208
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "two_refresh_third_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          8
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        14,
+        15,
+        16
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        1
+      ],
+      "case": "other_pc",
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "faults": {},
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        true,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        1,
+        2,
+        3
+      ],
+      "unshifted": null
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFC+1": "detected",
+        "nRFC-1": "detected"
+      },
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        419,
+        420,
+        421
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "unchanged",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        239,
+        240,
+        241
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "same_index_other_group",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        8,
+        9,
+        10
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "other_index",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        8,
+        9,
+        10
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "two_refresh_first_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          10
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        239,
+        240,
+        241
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "two_refresh_second_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          10
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        249,
+        250,
+        251
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "two_refresh_third_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          10
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        18,
+        19,
+        20
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        1
+      ],
+      "case": "other_pc",
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "faults": {},
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        true,
+        true,
+        true
+      ],
+      "org": "HBM2_4Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        1,
+        2,
+        3
+      ],
+      "unshifted": null
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFC+1": "detected",
+        "nRFC-1": "detected"
+      },
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        358,
+        359,
+        360
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "unchanged",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        158,
+        159,
+        160
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "same_index_other_group",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        5,
+        6,
+        7
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "other_index",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        5,
+        6,
+        7
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "two_refresh_first_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          7
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        158,
+        159,
+        160
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "two_refresh_second_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          7
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        165,
+        166,
+        167
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "two_refresh_third_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          7
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        12,
+        13,
+        14
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        1
+      ],
+      "case": "other_pc",
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "faults": {},
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        true,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_1600Mbps",
+      "ticks": [
+        1,
+        2,
+        3
+      ],
+      "unshifted": null
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFC+1": "detected",
+        "nRFC-1": "detected"
+      },
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        448,
+        449,
+        450
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "unchanged",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        198,
+        199,
+        200
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "same_index_other_group",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        6,
+        7,
+        8
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "other_index",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        6,
+        7,
+        8
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "two_refresh_first_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          8
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        198,
+        199,
+        200
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "two_refresh_second_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          8
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        206,
+        207,
+        208
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "two_refresh_third_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          8
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        14,
+        15,
+        16
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        1
+      ],
+      "case": "other_pc",
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "faults": {},
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        true,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_2000Mbps",
+      "ticks": [
+        1,
+        2,
+        3
+      ],
+      "unshifted": null
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "all",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFC+1": "detected",
+        "nRFC-1": "detected"
+      },
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        539,
+        540,
+        541
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "same",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "unchanged",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        239,
+        240,
+        241
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        0,
+        0
+      ],
+      "case": "same_index_other_group",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        8,
+        9,
+        10
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "other_index",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "detected",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        8,
+        9,
+        10
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        0
+      ],
+      "case": "two_refresh_first_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          10
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        239,
+        240,
+        241
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        1,
+        1,
+        0
+      ],
+      "case": "two_refresh_second_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "detected",
+        "nRFCpb-1": "detected",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "unchanged"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          10
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        249,
+        250,
+        251
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        1,
+        0
+      ],
+      "case": "two_refresh_third_bank",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "faults": {
+        "nRFCpb+1": "unchanged",
+        "nRFCpb-1": "unchanged",
+        "nRREFD+1": "prefix_blocked",
+        "nRREFD-1": "detected"
+      },
+      "history": [
+        [
+          "REFpb",
+          0,
+          0,
+          0
+        ],
+        [
+          "REFpb",
+          1,
+          1,
+          10
+        ]
+      ],
+      "native": [
+        false,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        18,
+        19,
+        20
+      ],
+      "unshifted": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "act": [
+        0,
+        0,
+        1
+      ],
+      "case": "other_pc",
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "faults": {},
+      "history": [
+        [
+          "REFab",
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "native": [
+        true,
+        true,
+        true
+      ],
+      "org": "HBM2_8Gb",
+      "speed": "HBM2_2400Mbps",
+      "ticks": [
+        1,
+        2,
+        3
+      ],
+      "unshifted": null
+    }
+  ],
+  "summary": {
+    "always_ready": 0.6918238993710691,
+    "complete_histories": 159,
+    "distinct_detected": 162,
+    "edge_histories": 147,
+    "histories": 159,
+    "mismatches": 0,
+    "mutation_observations": {
+      "detected": 282,
+      "prefix_blocked": 36,
+      "unchanged": 210
+    },
+    "naive_disagreements": 147,
+    "probes": 477,
+    "scope_controls": 12,
+    "unique_faults": 162
+  }
+}

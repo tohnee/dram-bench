@@ -22,6 +22,7 @@ GROUPS = {
     19: "验收与维护",
     23: "v0.9 新增评测",
     29: "v0.10 失效与迁移",
+    37: "v0.11 实测与判分",
 }
 CSS = """
 :root{--ink:#162e42;--mid:#476379;--green:#006a62;--warm:#ad521a;--rule:#d5e1e4;--paper:#fff;--bg:#eef3f5;--side:279px}
@@ -129,7 +130,7 @@ const $ = s => document.querySelector(s), all = s => [...document.querySelectorA
 let articles=all('article'), links=all('nav a'), sources=all('#index tbody tr');
 all('article table').forEach(t=>{
   const labels=[...t.tHead.rows[0].cells].map(c=>c.textContent);
-  if(labels.length>4&&!t.closest('#s27')){ t.classList.add('matrix'); return; }
+  if(labels.length>4&&!t.closest('#s27,#s41')){ t.classList.add('matrix'); return; }
   for(const row of t.tBodies[0].rows) for(const c of row.cells){
     c.dataset.label=labels[c.cellIndex];
     let value=document.createElement('span'); value.append(...c.childNodes); c.append(value);
@@ -201,7 +202,7 @@ def source_finder():
     data = h.inventory()
     options = "".join(
         f"<option>{esc(k)}</option>"
-        for k in sorted({r.get("mode10", r["mode"]) for r in data})
+        for k in sorted({r.get("mode11", r["mode"]) for r in data})
     )
     lines = []
     for r in data:
@@ -211,10 +212,10 @@ def source_finder():
             if urlsplit(url).scheme == "https"
             else ""
         )
-        proof = r.get("evidence10") or (
+        proof = r.get("evidence11") or (
             "data/v9/review.csv" if r.get("priority") else r["evidence"]
         )
-        mode = r.get("mode10", r["mode"])
+        mode = r.get("mode11", r["mode"])
         level = r.get("priority", "")
         detail = level + " " + r["area"] if level else r["unit"] + " " + r["version"]
         pointer = f'<a href="../{esc(proof)}">证据</a>'
@@ -227,13 +228,13 @@ def source_finder():
             f"""<tr data-pool="{ref}" data-mode="{esc(mode)}" data-priority="{level}">
         <td><small>{esc(label)}</small><b>{esc(r["name"])}</b></td>
         <td>{esc(mode)}<small>{esc(detail)}</small></td>
-        <td>{esc(r.get("value10", r["execution"]))}<div class="limit">{esc(r.get("limit10", r["boundary"]))}</div></td>
+        <td>{esc(r.get("value11", r["execution"]))}<div class="limit">{esc(r.get("limit11", r["boundary"]))}</div></td>
         <td>{pointer}{review}</td></tr>"""
         )
     return f"""<section id="index" hidden>
-    <div class="top"><span>DRAM BENCH　/　来源检索</span><span>v0.10.0</span></div>
+    <div class="top"><span>DRAM BENCH　/　来源检索</span><span>v0.11.0</span></div>
     <h2>按来源和复用方式查找</h2>
-    <p>原报告 B001–B129 与补充索引 X01–X27 分开编号。新增复审 102 项可按优先级筛选。<a href="../data/v9/review.csv" download>下载 v0.9 原表</a>。浏览内容已内嵌，打开证据文件需要完整仓库。<a href="../docs/handbook-sources.csv" download>导出完整 CSV</a></p>
+    <p>原报告 B001–B129 与补充索引 X01–X30 分开编号。<a href="../data/v11/review.csv" download>18 项 P1 复审</a>。<a href="../data/v9/review.csv" download>下载 v0.9 原表</a>。浏览内容已内嵌，打开证据文件需要完整仓库。<a href="../docs/handbook-sources.csv" download>导出完整 CSV</a></p>
     <div class="filters">
       <input id="q" type="search" placeholder="搜索名称、编号、版本或能力" aria-label="搜索来源">
       <select id="pool" aria-label="范围"><option value="">全部范围</option><option value="B">原报告</option><option value="X">补充索引</option></select>
@@ -265,13 +266,13 @@ def render():
             "</table>", "</table></div>"
         )
         content.append(f"""<article id="{key}">
-        <div class="top"><span>DRAM BENCH　/　{group}</span><span>评测手册　·　v0.10.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　{group}</span><span>评测手册　·　v0.11.0</span></div>
         <div class="body">{body}</div>
         <div class="bottom"><span>2026-12-19　 · 　历史基线 68a19b6</span><b>{n:02d} / {len(chapters)}</b></div>
         </article>""")
     return f"""<!DOCTYPE html><html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="handbook-input" content="{h.fingerprint()}"><title>DRAM Bench v0.10.0 · 评测操作与判读手册</title>
+<meta name="handbook-input" content="{h.fingerprint()}"><title>DRAM Bench v0.11.0 · 评测操作与判读手册</title>
 <style>{CSS}</style></head><body>
 <aside><div class="logo"><svg viewBox="0 0 40 40" fill="none" stroke="#72d3c3" stroke-width="2" aria-hidden="true">
 <rect x="6" y="6" width="28" height="28" rx="3"/><path d="M1 12h5M1 20h5M1 28h5M34 12h5M34 20h5M34 28h5M12 1v5M20 1v5M28 1v5M12 34v5M20 34v5M28 34v5M12 14h16M12 20h16M12 26h10"/></svg>
@@ -310,10 +311,10 @@ def test_web(page):
     page.locator("#clear").click()
     page.locator("#priority").select_option("P1")
     page.locator("#mode").select_option("待接入")
-    assert page.locator("#index tbody tr:visible").count() == 18
+    assert page.locator("#index tbody tr:visible").count() == 11
     page.locator("#clear").click()
     page.locator("#mode").select_option("待接入")
-    assert page.locator("#index tbody tr:visible").count() == 85
+    assert page.locator("#index tbody tr:visible").count() == 78
     page.locator("#clear").click()
     page.locator("#pool").select_option("B")
     page.locator("#mode").select_option("原题子集")
@@ -349,6 +350,7 @@ def publish_links(page):
             "main"
             if "v9" in path.as_posix()
             or "v10" in path.as_posix()
+            or "v11" in path.as_posix()
             or path
             in (
                 h.WEB,

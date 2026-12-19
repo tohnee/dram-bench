@@ -1,8 +1,23 @@
 # DRAM Bench
 
-## 当前版本 v0.10.0　·　2026-12-19
+## 当前版本 v0.11.0　·　2026-12-19
 
-[36 页手册](docs/DRAM-Bench-Handbook-v0.10.zh.pdf) · [本轮评审与复现](docs/review-v10.zh.md) · [全部 156 条来源](docs/handbook-sources.csv) · [代码](tools/v10) · [结果与校验清单](results/v10)
+[44 页手册](docs/DRAM-Bench-Handbook-v0.11.zh.pdf) · [技术评审与复跑步骤](docs/review-v11.zh.md) · [18 项 P1 逐条复审](data/v11/review.csv) · [159 条来源](docs/handbook-sources.csv) · [判分代码](tools/v11) · [结果与校验清单](results/v11)
+
+**已复审上版剩余 18 项 P1，其中 7 项已用上游材料执行局部验证。** B029、B033、B057、B062 运行了 RTL、布局与时序检查，B082、B086、B114 复判了历史输出或输入文件。另有 B109 按论文重建制造机制，原始数据仍待接入。P1 保留 11 项待接入，全目录各优先级合计 78 项待接入。
+
+| 工程问题 | 实际复验 | 解释边界 |
+|---|---|---|
+| 跨平台延迟能否预测 | [Mess 公开实测](results/v11/curves.json)共 6 款处理器、8 个配置。DDR5 上 Astra 与近邻 MAE 为 45.34 和 51.93 ns，HBM2 为 74.30 和 65.28 ns | HBM2 三个平台均落后于近邻。未测器件错误或 HBM3/4 |
+| 刷新约束是否真的能判错 | [原生模拟器](results/v11/refresh.json)核对 159 组历史、477 点，162 种变异均可检出。另做 [72 组器件手册检查](results/v11/vendor.json) | 约束按命令完成拍计算。无完整 JEDEC 条款分母 |
+| 晶圆缺陷是否具有区分度 | [WM-811K](results/v11/wafer.json)重建 811,457 张图。留出 2,174 个批次测形貌，Astra 宏召回 68.03%，最近邻 56.45% | 形貌标签不能代替物理根因。批次未标明 DRAM 产品 |
+| 通过率会不会虚高 | [TicTacBench](results/v11/timing.json)在原深度 8 组全过，其中 1 组也放过必错断言 | 报告守卫可达性、负对照、约束警告和完整交付 |
+
+本轮只对 GPT-6.3 Astra medium 做了两次首答。[冻结协议](data/v11/protocol.json)、[数值预测](results/v11/pilot.json)与[事后敏感性分析](results/v11/diagnostics.json)分别保存。其他五家留空，**不能据此排名，企业验收待核**。先用 `make verify11 test11 PYTHON=python3` 离线核查，再按[第 44 章](docs/handbook.zh.md#s44)复跑或接入新候选。
+
+## 上一版 v0.10.0　·　2026-12-19
+
+[36 页手册](docs/DRAM-Bench-Handbook-v0.10.zh.pdf) · [本轮评审与复现](docs/review-v10.zh.md) · [当时的 156 条来源](https://github.com/tohnee/dram-bench/blob/8ec42a55382a97cef4c10f3747aaddab38bd627d/docs/handbook-sources.csv) · [代码](tools/v10) · [结果与校验清单](results/v10)
 
 从上版待接入的 25 个 P1 中接入 **7 项**。包括 PHM 2018、WaferSAGE、FAB-Bench、VeriBugBench、VeriDFT、Rule2DRC 与 NetlistBench。复用范围从原始数据改编到上游判分器回放不等。[逐项说明](docs/handbook.zh.md#s29)列出每项的适用范围。P1 仍待接入 18 项，所有优先级合计 85 项。
 
@@ -15,7 +30,7 @@
 
 **本版只测了 GPT-6.3 Astra medium 一个配置**。三项首答中两项有效交付。另五家保留空位，尚无跨厂商模型排名、完整 JEDEC 覆盖率或生产资格。先用 `make verify10 test10 PYTHON=python3` 做离线校验，再按[提交与复跑说明](docs/review-v10.zh.md)准备上游数据。公开仓库不含私有题库、密钥和企业原始资料。
 
-## 上一版 v0.9.0　·　2026-12-19
+## 历史版本 v0.9.0　·　2026-12-19
 
 [102 项复审与实测](docs/review-v9.zh.md) · [逐条审查表](data/v9/review.csv) · [复现与提交](docs/reproduce-v9.zh.md) · [评分代码](tools/v9) · [可复算结果](results/v9)
 
@@ -31,16 +46,16 @@
 
 ## 先读评测手册
 
-[**评测操作与判读手册**](docs/handbook.zh.md) · [36 页打印版](docs/DRAM-Bench-Handbook-v0.10.zh.pdf) · [离线检索页](web/handbook.html) · [来源 CSV](docs/handbook-sources.csv) · [复算 JSON](docs/handbook-evidence.json)
+[**评测操作与判读手册**](docs/handbook.zh.md) · [44 页打印版](docs/DRAM-Bench-Handbook-v0.11.zh.pdf) · [离线检索页](web/handbook.html) · [来源 CSV](docs/handbook-sources.csv) · [复算 JSON](docs/handbook-evidence.json)
 
-- [来源与构成](docs/handbook.zh.md#s03)按主要用途区分 129 个报告条目，另附 27 条历史、自建与受控流程索引。来源条目数、题量与独立工单数分别统计。
+- [来源与构成](docs/handbook.zh.md#s03)按主要用途区分 129 个报告条目，另附 30 条历史、自建与受控流程索引。来源条目数、题量与独立工单数分别统计。
 - [实操与打分](docs/handbook.zh.md#s05)从一条公开 DDR5 命令历史开始，逐步计算整题通过、误放、误拒和缺答。六个例子均可离线复跑。
 - [盲测和统计](docs/handbook.zh.md#s15)说明首交、缺测、簇配对、Holm 校正和风险上界。[评审模板](docs/handbook.zh.md#s22)可复用于下一轮选型。
 
 使用 Python 3.12 从根目录运行。以下流程无需模型、联网或第三方包。每次练习指定新目录。克隆后直接用浏览器打开 `web/handbook.html`，可搜索章节与来源。
 
 ```bash
-make verify7 verify8 verify9 verify10 handbook-check PYTHON=python3
+make verify7 verify8 verify9 verify10 verify11 handbook-check PYTHON=python3
 PYTHONPATH=tools python3 -m v9.checks demo
 python3 tools/handbook.py demo runs/lesson-01
 python3 tools/bench7.py grade ddr runs/lesson-01/ddr_allow.json

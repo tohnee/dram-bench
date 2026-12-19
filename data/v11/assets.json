@@ -1,0 +1,143 @@
+[
+  {
+    "id": "B029",
+    "url": "https://codeload.github.com/hkust-zhiyao/AssertLLM2/tar.gz/9c481ca98fa0a78f248fcf2022127ab80f1e02df",
+    "file": "B029.tgz",
+    "sha256": "7a65b40c894936ed0e7e7c9afd53a3e5d8f15648810999bcbe9b47ed89857c7a",
+    "size": 116620058,
+    "tree": "c1c88a996038456d2072a1c86689ea056d291eaac8997d90e7fd68e8aee43958"
+  },
+  {
+    "id": "B033",
+    "url": "https://codeload.github.com/mcc311/haven/tar.gz/b2beffbdeb940cbc84637f3425eee4b0e2fbe142",
+    "file": "haven.tgz",
+    "sha256": "cb50c2c28662a7f3f0687956bc6d1275ac0777366ad55fb01e8955370281d407",
+    "size": 1879664,
+    "tree": "5b17886ebefe10314e11beb3ca6a4cd1291c92d7b257ea42293981ca9a1d9ecd"
+  },
+  {
+    "id": "B057",
+    "url": "https://codeload.github.com/fenggev56/PlaceReasoner-Beta/tar.gz/5a0c65b88f1931a4c3efb4d9c28f81251f296449",
+    "file": "B057.tgz",
+    "sha256": "92c43ff9d3d5dbe652e83a74d2e88bb0423a4d5b749f00700e50293543540245",
+    "size": 12767657,
+    "tree": "557b0672f4fb0044234204fae61980a8ee086a4cfe4421c819a51579190cb356"
+  },
+  {
+    "id": "B062",
+    "url": "https://codeload.github.com/observerw/TicTacBench/tar.gz/2379fd5e7351fa122b46adcd943049938e280e4e",
+    "file": "B062.tgz",
+    "sha256": "db43e81e38cb7482ac1aa8815df637f63bddfed4510346d8cfa55f476dbbbfcb",
+    "size": 1791105,
+    "tree": "63f2cfeccebceaffb0a20d218729c72ebdf9287ab33a5661a4c9a0d8e22fa71e"
+  },
+  {
+    "id": "B082",
+    "url": "https://codeload.github.com/Arcadia-1/analog-design-bench/tar.gz/972f7cd7c95381134387b250edf18f3bd23bdd25",
+    "file": "B082.tgz",
+    "sha256": "b660fdbb1fcf47a10c86e0c168112d07712fe3f94cd9cf1fed2624d0838b09a4",
+    "size": 777163,
+    "tree": "ad507039efe9c49ef84460088f4e83662eedc58e92a2224674f8d58520f7aed3"
+  },
+  {
+    "id": "B086",
+    "url": "https://codeload.github.com/saeidrajabii/AnalogPortBench/tar.gz/5dc16f1c01858664f1912a84abfc06fd4c69f6de",
+    "file": "B086.tgz",
+    "sha256": "757ed9db4867c142bc55a397597fa12bcd940bb2ab2561b2c0f1c75dbfcef5d8",
+    "size": 2607464,
+    "tree": "347163d73f82da280fcd8b2dda548c89d998c38b4cb3c98495babb502aba75ec"
+  },
+  {
+    "id": "B114",
+    "url": "https://codeload.github.com/wddddds1/TcadGPT/tar.gz/68026387da36d33a74de6ad4d2cc12d16970b141",
+    "file": "B114.tgz",
+    "sha256": "0c6ff302bc774c8edfc30bf318b3442953f4fc217a78377078c62f08afdf6001",
+    "size": 1058066,
+    "tree": "b723211ebd7dafafef28308a892aee83166f61aba58915ebb3fb6c81828cdc06"
+  },
+  {
+    "id": "X28",
+    "url": "https://codeload.github.com/bsc-mem/Mess-Results/tar.gz/7542a00cbe8216a07a2615dc42050650f0aa4044",
+    "file": "mess.tgz",
+    "sha256": "998338b7d2a7c62eabf840a5e61d81459ecf5dbe42a1160f988c5bd404956a05",
+    "size": 25408903,
+    "tree": "c3289e9f9915a56d71eb51fcdda67ff867bfd8cc1ea9053f98e3bf08ccb6c34b"
+  },
+  {
+    "id": "B057",
+    "url": "https://huggingface.co/datasets/fenggev566/PlaceReasoner-Bench/resolve/10492f7ceb75857ccfaa7a919ed60b25916d3fcc/VeriGPU/def/1_1_u60_floorplan.def",
+    "file": "place/VeriGPU/def/1_1_u60_floorplan.def",
+    "sha256": "57b8b269a30d543a7273155af4b4c76a4e3edd01cc6c4d0e36f5791143e2bcd1",
+    "size": 12735499
+  },
+  {
+    "id": "B057",
+    "url": "https://huggingface.co/datasets/fenggev566/PlaceReasoner-Bench/resolve/10492f7ceb75857ccfaa7a919ed60b25916d3fcc/VeriGPU/def/2_1_floorplan.def",
+    "file": "place/VeriGPU/def/2_1_floorplan.def",
+    "sha256": "204198fa9234b0c7f3a698aabb80633b2318feed366eb72684701582e644a7bb",
+    "size": 12752879
+  },
+  {
+    "id": "B057",
+    "url": "https://huggingface.co/datasets/fenggev566/PlaceReasoner-Bench/resolve/10492f7ceb75857ccfaa7a919ed60b25916d3fcc/VeriGPU/lef/core.lef",
+    "file": "place/VeriGPU/lef/core.lef",
+    "sha256": "683cd1eba20d6c9f3ebb37bcb69f4af028c914eebd6a1d45e29421424041eda7",
+    "size": 34331
+  },
+  {
+    "id": "B057",
+    "url": "https://huggingface.co/datasets/fenggev566/PlaceReasoner-Bench/resolve/10492f7ceb75857ccfaa7a919ed60b25916d3fcc/VeriGPU/lef/small_mem.lef",
+    "file": "place/VeriGPU/lef/small_mem.lef",
+    "sha256": "17b705cf8a07099378fb25a1f0229d942c6337949a37215c2fd23391ad1a50b7",
+    "size": 19779
+  },
+  {
+    "id": "B057",
+    "url": "https://huggingface.co/datasets/fenggev566/PlaceReasoner-Bench/resolve/10492f7ceb75857ccfaa7a919ed60b25916d3fcc/vga_lcd/def/1_1_u60_floorplan.def",
+    "file": "place/vga_lcd/def/1_1_u60_floorplan.def",
+    "sha256": "ed0dc8677c3baebb8f8036561889dea6296f155450b227966f7a00b065e51148",
+    "size": 22630822
+  },
+  {
+    "id": "B057",
+    "url": "https://huggingface.co/datasets/fenggev566/PlaceReasoner-Bench/resolve/10492f7ceb75857ccfaa7a919ed60b25916d3fcc/vga_lcd/def/2_1_floorplan.def",
+    "file": "place/vga_lcd/def/2_1_floorplan.def",
+    "sha256": "3f574a1aa3c370630e2f3cff4f159e12df55d1c201ddefc9f3885ece25492b2e",
+    "size": 22656398
+  },
+  {
+    "id": "B057",
+    "url": "https://huggingface.co/datasets/fenggev566/PlaceReasoner-Bench/resolve/10492f7ceb75857ccfaa7a919ed60b25916d3fcc/vga_lcd/lef/memory_block_128x8.lef",
+    "file": "place/vga_lcd/lef/memory_block_128x8.lef",
+    "sha256": "5f41a50f086938f484aa4e12ac2bbc469f8e46d1ade19ce863c091bb271b8cce",
+    "size": 11582
+  },
+  {
+    "id": "B057",
+    "url": "https://huggingface.co/datasets/fenggev566/PlaceReasoner-Bench/resolve/10492f7ceb75857ccfaa7a919ed60b25916d3fcc/vga_lcd/lef/memory_block_64x24.lef",
+    "file": "place/vga_lcd/lef/memory_block_64x24.lef",
+    "sha256": "ccda98fea7f3bf4d38d64c7ca98b87f365cc6658a01f6df81cff6853d366e460",
+    "size": 15418
+  },
+  {
+    "id": "B057",
+    "url": "https://huggingface.co/datasets/fenggev566/PlaceReasoner-Bench/resolve/10492f7ceb75857ccfaa7a919ed60b25916d3fcc/vga_lcd/lef/memory_block_64x8.lef",
+    "file": "place/vga_lcd/lef/memory_block_64x8.lef",
+    "sha256": "926875abdbdd72b5c27f71c74b5b7bceb45c8c02b449c7296939ae9108d283cd",
+    "size": 9469
+  },
+  {
+    "id": "X29",
+    "url": "https://www.kaggle.com/api/v1/datasets/download/qingyi/wm811k-wafer-map",
+    "file": "wm.zip",
+    "sha256": "0e4bd4316a110a04e475a88071f5e1c7fe4303b12ee53c851d2cae4d995a93e2",
+    "size": 156686283
+  },
+  {
+    "id": "X08",
+    "url": "https://uttc.com.tw/wp-content/uploads/2025/12/Consumer_CP16GD5_H5CG448%EF%BC%866AGBDJXxxx_Rev.1.1_1anm.pdf",
+    "file": "hynix.pdf",
+    "sha256": "e0d4974c15bfdc4f3b6be3e7fdbe6f1309576d2d954e205e7e550030dca14bcb",
+    "size": 11949089
+  }
+]

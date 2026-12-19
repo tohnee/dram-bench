@@ -1,0 +1,611 @@
+{
+  "B082": {
+    "discrepancies": 0,
+    "metrics": 450,
+    "negative_rejected": 450,
+    "rows": {
+      "sky130-ahuja-compensated-two-stage-load-range-pvt": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 8
+      },
+      "sky130-analog-input-mux-8to1-pvt": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 6
+      },
+      "sky130-bandgap-reference-pvt": {
+        "at_limit": 1,
+        "disputes": [],
+        "metrics": 12
+      },
+      "sky130-beta-multiplier-reference-pvt-mc": {
+        "at_limit": 1,
+        "disputes": [],
+        "metrics": 12
+      },
+      "sky130-bootstrap-driver-pt": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 24
+      },
+      "sky130-bootstrap-sampler-fft": {
+        "at_limit": 1,
+        "disputes": [],
+        "metrics": 5
+      },
+      "sky130-bottom-plate-sampler-pvt": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 6
+      },
+      "sky130-buf-ppsf-bs-gain1-sfdr90": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 4
+      },
+      "sky130-capless-ldo-1v0-20ma-pvt": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 8
+      },
+      "sky130-class-d-halfbridge-eff95-tt": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 5
+      },
+      "sky130-cml-divider-div2-range1gto10g": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 2
+      },
+      "sky130-cml-tx-driver-28g-nrz-pvt": {
+        "at_limit": 2,
+        "disputes": [],
+        "metrics": 23
+      },
+      "sky130-cmos-switched-resistor-dac-5bit-pvt": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 8
+      },
+      "sky130-complementary-folded-cascode-ab-opamp-pvt": {
+        "at_limit": 1,
+        "disputes": [],
+        "metrics": 14
+      },
+      "sky130-constant-gm-stable-gain-amplifier-pvt": {
+        "at_limit": 1,
+        "disputes": [],
+        "metrics": 9
+      },
+      "sky130-current-starved-ring-vco-pvt": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 10
+      },
+      "sky130-delta-sigma-adc-1bit-first-order-osr32-sndr40": {
+        "at_limit": 1,
+        "disputes": [],
+        "metrics": 9
+      },
+      "sky130-fct-residue-amplifier-900msps": {
+        "at_limit": 1,
+        "disputes": [],
+        "metrics": 21
+      },
+      "sky130-fd-sampling-feedback-ota-gain1-settling40ns-noise300uv-pvt-mc": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 15
+      },
+      "sky130-fd-sampling-feedback-ota-gain8-settling10ns-noise1mv-pvt-mc": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 15
+      },
+      "sky130-fd-two-stage-miller-opamp-gain60-pm60-noise50uv-pvt": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 11
+      },
+      "sky130-flash-adc-3bit-pvt": {
+        "at_limit": 3,
+        "disputes": [],
+        "metrics": 13
+      },
+      "sky130-flash-adc-4bit-50msps": {
+        "at_limit": 1,
+        "disputes": [],
+        "metrics": 6
+      },
+      "sky130-folded-cascode-ota-gain130-pm60-noise50uv-pvt": {
+        "at_limit": 1,
+        "disputes": [],
+        "metrics": 11
+      },
+      "sky130-fully-differential-ota-c-biquad-pvt": {
+        "at_limit": 1,
+        "disputes": [],
+        "metrics": 16
+      },
+      "sky130-gilbert-cell-mixer-2p4ghz-pvt-mismatch": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 7
+      },
+      "sky130-gmr-degen-amp-constant-gm-pvt": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 4
+      },
+      "sky130-gmr-degenerated-diff-amp-gain2-bw70m-power1p2mw-sdr60": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 4
+      },
+      "sky130-high-psrr-bandgap-reference-pvt": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 6
+      },
+      "sky130-inductive-lna-2p4ghz-gain12-nf2-pvt": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 7
+      },
+      "sky130-lc-vco-2ghz-pvt": {
+        "at_limit": 3,
+        "disputes": [],
+        "metrics": 9
+      },
+      "sky130-ldo-ota5-robust-pvt-mc": {
+        "at_limit": 1,
+        "disputes": [],
+        "metrics": 9
+      },
+      "sky130-low-power-line-driver-pvt": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 8
+      },
+      "sky130-low-power-oscillator-2mhz-pvt": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 5
+      },
+      "sky130-nmos-pass-ldo-0p4v-pvt-mc": {
+        "at_limit": 1,
+        "disputes": [],
+        "metrics": 7
+      },
+      "sky130-ota-5t-gain40-pm60-noise50uv-pvt": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 7
+      },
+      "sky130-pll-charge-pump-pvt": {
+        "at_limit": 5,
+        "disputes": [],
+        "metrics": 6
+      },
+      "sky130-programmable-icc-iptat-current-mirror-pvt": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 12
+      },
+      "sky130-regulated-charge-pump-10mhz-pvt": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 5
+      },
+      "sky130-ring-amp-3stage-gain8-400uw": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 7
+      },
+      "sky130-sar-adc-4bit-async": {
+        "at_limit": 1,
+        "disputes": [],
+        "metrics": 4
+      },
+      "sky130-sar-adc-6bit-async": {
+        "at_limit": 1,
+        "disputes": [],
+        "metrics": 4
+      },
+      "sky130-switched-capacitor-2to1-converter-pvt": {
+        "at_limit": 1,
+        "disputes": [],
+        "metrics": 9
+      },
+      "sky130-telescopic-cascode-ota-pvt-fix": {
+        "at_limit": 1,
+        "disputes": [],
+        "metrics": 8
+      },
+      "sky130-three-stage-nested-miller-ota-pvt": {
+        "at_limit": 1,
+        "disputes": [],
+        "metrics": 11
+      },
+      "sky130-tia-zt8k-bw750m-noise5p-sfdr70-power5m-pt": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 6
+      },
+      "sky130-transistor-divide-by-2": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 5
+      },
+      "sky130-two-stage-miller-opamp-gain60-ugb200-pm60-noise50uv-pvt": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 11
+      },
+      "sky130-two-stage-miller-opamp-gain70-ugb20-pm60-noise50uv-pvt": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 11
+      },
+      "sky130-unregulated-charge-pump-10mhz-pvt": {
+        "at_limit": 0,
+        "disputes": [],
+        "metrics": 5
+      }
+    }
+  },
+  "B086": {
+    "by_mode": {
+      "feedback": {
+        "all_pass": 20,
+        "ff": 16,
+        "fs": 32,
+        "sf": 21,
+        "ss": 19,
+        "tt_selected": 60
+      },
+      "zero-shot": {
+        "all_pass": 160,
+        "ff": 20,
+        "fs": 38,
+        "sf": 17,
+        "ss": 22,
+        "tt_selected": 211
+      }
+    },
+    "by_task": {
+      "T1__cascode_bias__spec": {
+        "all_pass": 10,
+        "fs": 1,
+        "sf": 8,
+        "ss": 8,
+        "tt_selected": 19
+      },
+      "T1__cascode_bias_ws__spec": {
+        "all_pass": 7,
+        "ff": 5,
+        "fs": 6,
+        "sf": 2,
+        "ss": 4,
+        "tt_selected": 13
+      },
+      "T1__cm_cascode__spec": {
+        "all_pass": 29,
+        "fs": 1,
+        "ss": 1,
+        "tt_selected": 30
+      },
+      "T1__cm_simple__spec": {
+        "all_pass": 32,
+        "ff": 2,
+        "fs": 1,
+        "sf": 2,
+        "ss": 1,
+        "tt_selected": 35
+      },
+      "T1__opamp_2stg__spec": {
+        "ff": 1,
+        "fs": 2,
+        "tt_selected": 2
+      },
+      "T1__opamp_2stg_ws__spec": {
+        "all_pass": 2,
+        "tt_selected": 2
+      },
+      "T1__ota_5t__spec": {
+        "all_pass": 10,
+        "ff": 2,
+        "fs": 7,
+        "ss": 1,
+        "tt_selected": 17
+      },
+      "T1__ota_fc_ws__spec": {
+        "all_pass": 2,
+        "ff": 5,
+        "fs": 5,
+        "tt_selected": 7
+      },
+      "T1__ota_tele_ws__spec": {
+        "fs": 1,
+        "tt_selected": 1
+      },
+      "T2__cascode_bias__spec_1v2": {
+        "all_pass": 4,
+        "ff": 2,
+        "fs": 4,
+        "sf": 4,
+        "ss": 4,
+        "tt_selected": 10
+      },
+      "T2__cascode_bias_ws__spec_1v2": {
+        "all_pass": 4,
+        "ff": 3,
+        "fs": 5,
+        "sf": 1,
+        "tt_selected": 9
+      },
+      "T2__cm_cascode__spec": {
+        "all_pass": 29,
+        "fs": 1,
+        "tt_selected": 30
+      },
+      "T2__cm_simple__spec": {
+        "all_pass": 34,
+        "tt_selected": 34
+      },
+      "T2__ota_5t__spec": {
+        "all_pass": 6,
+        "fs": 2,
+        "sf": 2,
+        "ss": 3,
+        "tt_selected": 10
+      },
+      "T2__ota_fc_ws__spec_1v2": {
+        "all_pass": 1,
+        "tt_selected": 1
+      },
+      "T2__ota_tele__p0_as_source": {
+        "fs": 1,
+        "ss": 1,
+        "tt_selected": 1
+      },
+      "T2__ota_tele__p1_swing_lowpower": {
+        "all_pass": 1,
+        "ff": 1,
+        "fs": 2,
+        "sf": 2,
+        "ss": 3,
+        "tt_selected": 5
+      },
+      "T2__ota_tele__p2_speed": {
+        "ff": 1,
+        "fs": 1,
+        "sf": 1,
+        "tt_selected": 1
+      },
+      "T2__ota_tele_ws__spec_1v2": {
+        "fs": 1,
+        "tt_selected": 1
+      },
+      "T3__cascode_bias__hard_1_range": {
+        "fs": 2,
+        "sf": 1,
+        "tt_selected": 2
+      },
+      "T3__cascode_bias__hard_2_precision": {
+        "ff": 2,
+        "fs": 2,
+        "sf": 2,
+        "ss": 2,
+        "tt_selected": 2
+      },
+      "T3__cascode_bias_ws__hard_1_accuracy": {
+        "all_pass": 2,
+        "tt_selected": 2
+      },
+      "T3__cascode_bias_ws__hard_2_flat": {
+        "ff": 3,
+        "fs": 2,
+        "sf": 3,
+        "ss": 3,
+        "tt_selected": 3
+      },
+      "T3__cascode_bias_ws__hard_3_precision": {
+        "fs": 1,
+        "sf": 2,
+        "ss": 1,
+        "tt_selected": 2
+      },
+      "T3__cm_cascode__hard_1_high_rout": {
+        "all_pass": 2,
+        "ff": 2,
+        "fs": 3,
+        "sf": 2,
+        "ss": 1,
+        "tt_selected": 6
+      },
+      "T3__cm_cascode__hard_2_low_vmin": {
+        "ff": 1,
+        "fs": 2,
+        "tt_selected": 2
+      },
+      "T3__cm_simple__hard_1_low_vmin": {
+        "all_pass": 1,
+        "ff": 2,
+        "fs": 4,
+        "sf": 1,
+        "ss": 1,
+        "tt_selected": 5
+      },
+      "T3__cm_simple__hard_2_accurate": {
+        "all_pass": 1,
+        "ff": 1,
+        "fs": 3,
+        "sf": 1,
+        "ss": 1,
+        "tt_selected": 4
+      },
+      "T3__opamp_2stg_ws__hard_3_lowpower": {
+        "fs": 1,
+        "tt_selected": 1
+      },
+      "T3__ota_5t__hard_1_gain": {
+        "fs": 1,
+        "sf": 1,
+        "ss": 2,
+        "tt_selected": 2
+      },
+      "T3__ota_5t__hard_2_lowpower": {
+        "all_pass": 3,
+        "fs": 3,
+        "ss": 2,
+        "tt_selected": 6
+      },
+      "T3__ota_fc_ws__hard_1_speed": {
+        "ff": 2,
+        "fs": 3,
+        "sf": 1,
+        "ss": 1,
+        "tt_selected": 3
+      },
+      "T3__ota_fc_ws__hard_3_gain": {
+        "fs": 1,
+        "sf": 1,
+        "tt_selected": 1
+      },
+      "T3__ota_tele__hard_3_fast": {
+        "ff": 1,
+        "fs": 1,
+        "ss": 1,
+        "tt_selected": 1
+      },
+      "T3__ota_tele__hard_4_low_power": {
+        "sf": 1,
+        "tt_selected": 1
+      }
+    },
+    "tt_selected": 271,
+    "violations": {
+      "dc_gain_dB": 23,
+      "fall_settle_ns": 6,
+      "iout_err_pct": 17,
+      "isink_err_pct": 6,
+      "isource_err_pct": 26,
+      "match_width_V": 41,
+      "mismatch_0v9_nA": 58,
+      "n_triode": 62,
+      "pm_deg": 1,
+      "power_uW": 5,
+      "rise_settle_ns": 3,
+      "rout_kohm": 17,
+      "swing_V": 7,
+      "ugb_Hz": 21,
+      "ugf_Hz": 7,
+      "vmin_V": 8
+    }
+  },
+  "B114": {
+    "disagree": [
+      "GPT4o",
+      "Deepseek R1",
+      "llama 3.1 8b +RAG",
+      "Deepseek V3 + RAG",
+      "TcadGPT V12 + RAG",
+      "TcadGPT v10",
+      "TcadGPT v11",
+      "Deepseek V3",
+      "TcadGPT v12"
+    ],
+    "geometry": {
+      "1": {
+        "altered_material_rejected": true,
+        "matches": [
+          true
+        ]
+      },
+      "3": {
+        "altered_material_rejected": true,
+        "matches": [
+          true,
+          true
+        ]
+      },
+      "4": {
+        "altered_material_rejected": true,
+        "matches": [
+          true,
+          false
+        ]
+      },
+      "5": {
+        "altered_material_rejected": true,
+        "matches": [
+          true,
+          true
+        ]
+      },
+      "6": {
+        "altered_material_rejected": true,
+        "matches": [
+          true,
+          false
+        ]
+      }
+    },
+    "marks": {
+      "Deepseek R1": {
+        "blank": 124,
+        "marked": 140,
+        "sheet_total": 138
+      },
+      "Deepseek V3": {
+        "blank": 133,
+        "marked": 131,
+        "sheet_total": 132
+      },
+      "Deepseek V3 + RAG": {
+        "blank": 84,
+        "marked": 180,
+        "sheet_total": 177
+      },
+      "GPT4o": {
+        "blank": 140,
+        "marked": 124,
+        "sheet_total": 123
+      },
+      "TcadGPT V12 + RAG": {
+        "blank": 94,
+        "marked": 170,
+        "sheet_total": 169
+      },
+      "TcadGPT v10": {
+        "blank": 193,
+        "marked": 71,
+        "sheet_total": 74
+      },
+      "TcadGPT v11": {
+        "blank": 47,
+        "marked": 217,
+        "sheet_total": 222
+      },
+      "TcadGPT v12": {
+        "blank": 43,
+        "marked": 221,
+        "sheet_total": 226
+      },
+      "llama 3.1 8b": {
+        "blank": 199,
+        "marked": 65,
+        "sheet_total": 65
+      },
+      "llama 3.1 8b +RAG": {
+        "blank": 110,
+        "marked": 154,
+        "sheet_total": 153
+      }
+    },
+    "questions": 264
+  }
+}

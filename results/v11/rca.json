@@ -1,0 +1,124 @@
+{
+  "controls": {
+    "abstain": {
+      "by_truth": {
+        "cvd": [
+          0,
+          12
+        ],
+        "cvd_cmp": [
+          0,
+          12
+        ],
+        "etch": [
+          0,
+          12
+        ],
+        "etch3": [
+          0,
+          12
+        ],
+        "etch3_cvdB": [
+          0,
+          12
+        ],
+        "insufficient": [
+          36,
+          36
+        ],
+        "litho": [
+          0,
+          12
+        ],
+        "none": [
+          0,
+          36
+        ]
+      },
+      "false_attribution": 0,
+      "hits": 36,
+      "total": 144
+    },
+    "contrasts": {
+      "by_truth": {
+        "cvd": [
+          10,
+          12
+        ],
+        "cvd_cmp": [
+          7,
+          12
+        ],
+        "etch": [
+          12,
+          12
+        ],
+        "etch3": [
+          12,
+          12
+        ],
+        "etch3_cvdB": [
+          12,
+          12
+        ],
+        "insufficient": [
+          36,
+          36
+        ],
+        "litho": [
+          12,
+          12
+        ],
+        "none": [
+          36,
+          36
+        ]
+      },
+      "false_attribution": 0,
+      "hits": 137,
+      "total": 144
+    },
+    "single_stage": {
+      "by_truth": {
+        "cvd": [
+          12,
+          12
+        ],
+        "cvd_cmp": [
+          0,
+          12
+        ],
+        "etch": [
+          0,
+          12
+        ],
+        "etch3": [
+          12,
+          12
+        ],
+        "etch3_cvdB": [
+          0,
+          12
+        ],
+        "insufficient": [
+          0,
+          36
+        ],
+        "litho": [
+          12,
+          12
+        ],
+        "none": [
+          0,
+          36
+        ]
+      },
+      "false_attribution": 72,
+      "hits": 36,
+      "total": 144
+    }
+  },
+  "events_digest": "43955d18245e3582081abf253436348036d03f1c4a872bba7e20d32132bf62f4",
+  "mechanisms": 3,
+  "synthetic": true
+}

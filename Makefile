@@ -53,3 +53,17 @@ replay10: verify10
 		PYTHONPATH=tools $(PYTHON) -m v10.$$module | diff - results/v10/$$module.json; \
 	done
 	PYTHONPATH=tools $(PYTHON) -m v10.pilot replay
+
+.PHONY: verify11 test11 replay11
+verify11:
+	PYTHONPATH=tools $(PYTHON) -m v11.evidence
+test11:
+	$(PYTHON) -m unittest discover -s tests -p 'test_*v11.py' -v
+replay11: verify11
+	PYTHONPATH=tools $(PYTHON) -m v11.assets
+	PYTHONPATH=tools $(PYTHON) -m v11.wafer_source
+	@set -e; for module in curves wafer refresh vendor rtl timing placement archive rca diagnostics; do \
+		echo "Replaying $$module"; \
+		PYTHONPATH=tools $(PYTHON) -m v11.$$module | diff - results/v11/$$module.json; \
+	done
+	PYTHONPATH=tools $(PYTHON) -m v11.pilot replay

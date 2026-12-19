@@ -1,0 +1,98 @@
+{
+  "VeriGPU/1_1_u60_floorplan.def": {
+    "collapsed": {
+      "macro_center_hpwl_um": null,
+      "outside": 0,
+      "overlap_pairs": 66
+    },
+    "core_dbu": [
+      1334180,
+      1330000
+    ],
+    "dbu_per_um": 2000,
+    "macros": 12,
+    "shared_nets": 2,
+    "x": {
+      "macro_center_hpwl_um": 1356.09,
+      "outside": 0,
+      "overlap_pairs": 0
+    },
+    "y": {
+      "macro_center_hpwl_um": 1196.99,
+      "outside": 0,
+      "overlap_pairs": 0
+    }
+  },
+  "VeriGPU/2_1_floorplan.def": {
+    "collapsed": {
+      "macro_center_hpwl_um": null,
+      "outside": 0,
+      "overlap_pairs": 66
+    },
+    "core_dbu": [
+      943160,
+      1884400
+    ],
+    "dbu_per_um": 2000,
+    "macros": 12,
+    "shared_nets": 2,
+    "x": {
+      "macro_center_hpwl_um": 1053.85,
+      "outside": 0,
+      "overlap_pairs": 0
+    },
+    "y": {
+      "macro_center_hpwl_um": 1642.37,
+      "outside": 0,
+      "overlap_pairs": 0
+    }
+  },
+  "vga_lcd/1_1_u60_floorplan.def": {
+    "collapsed": {
+      "macro_center_hpwl_um": null,
+      "outside": 0,
+      "overlap_pairs": 1891
+    },
+    "core_dbu": [
+      2052000,
+      2049600
+    ],
+    "dbu_per_um": 2000,
+    "macros": 62,
+    "shared_nets": 65,
+    "x": {
+      "macro_center_hpwl_um": 53521.817500000034,
+      "outside": 0,
+      "overlap_pairs": 0
+    },
+    "y": {
+      "macro_center_hpwl_um": 61042.00000000008,
+      "outside": 0,
+      "overlap_pairs": 0
+    }
+  },
+  "vga_lcd/2_1_floorplan.def": {
+    "collapsed": {
+      "macro_center_hpwl_um": null,
+      "outside": 0,
+      "overlap_pairs": 1891
+    },
+    "core_dbu": [
+      1450840,
+      2898000
+    ],
+    "dbu_per_um": 2000,
+    "macros": 62,
+    "shared_nets": 65,
+    "x": {
+      "macro_center_hpwl_um": 43097.78249999998,
+      "outside": 0,
+      "overlap_pairs": 0
+    },
+    "y": {
+      "macro_center_hpwl_um": 63633.39000000001,
+      "outside": 0,
+      "overlap_pairs": 0
+    }
+  }
+}
