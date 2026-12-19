@@ -1,0 +1,22 @@
+{
+ "hbm2": {
+  "completed": 2000,
+  "bytes": 64000,
+  "mean_ps": 178902,
+  "p95_ps": 477000,
+  "trace_sha256": "1ce741f2e92259130fac03c18cbd79f941069fcb85a306150884d3751febcf39",
+  "ticks_ps": 2704000,
+  "reported_GBs": 23.67,
+  "computed_GBs": 23.668639053254438
+ },
+ "ddr4": {
+  "completed": 1876,
+  "bytes": 120064,
+  "mean_ps": 112729.71428571429,
+  "p95_ps": 233696,
+  "trace_sha256": "983ccbe2da4ef0d06f80c031cab53e7039809eba2f8de4bdb84f93b93cf04c3b",
+  "ticks_ps": 13250992,
+  "reported_GBs": 9.06,
+  "computed_GBs": 9.060755602297549
+ }
+}

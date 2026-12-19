@@ -1,0 +1,6365 @@
+{
+ "rows": [
+  {
+   "id": "4800B-x8-tRCD_RD",
+   "kind": "minimum",
+   "rule": "tRCD_RD",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    0
+   ],
+   "ticks": [
+    38,
+    39,
+    40
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-248",
+   "gates": [
+    [
+     "tRCD_RD"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "adb2e90bd0fa3cef32453c9d52188c7e5b2c2d97d1c721404d35a8e8f2fa2162"
+  },
+  {
+   "id": "4800B-x8-tRCD_WR",
+   "kind": "minimum",
+   "rule": "tRCD_WR",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "WR",
+    0,
+    0
+   ],
+   "ticks": [
+    38,
+    39,
+    40
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-248",
+   "gates": [
+    [
+     "tRCD_WR"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "c63b41e7876c2a6cd2663f650a06762ed8ef0bdde56cc53d5d9f71e4e4e7f685"
+  },
+  {
+   "id": "4800B-x8-tRAS_PREpb",
+   "kind": "minimum",
+   "rule": "tRAS_PREpb",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREpb",
+    0,
+    0
+   ],
+   "ticks": [
+    77,
+    78,
+    79
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-248",
+   "gates": [
+    [
+     "tRAS_PREpb"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "489872079689b8d8fc5fd7c5d4c0bc482f3fcaa35404ea4b518ab0ca649a5129"
+  },
+  {
+   "id": "4800B-x8-tRAS_PREab",
+   "kind": "minimum",
+   "rule": "tRAS_PREab",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREab",
+    0,
+    0
+   ],
+   "ticks": [
+    77,
+    78,
+    79
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-248",
+   "gates": [
+    [
+     "tRAS_PREab"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "859404bcbcd1600138b41646610d3b43f5e1be8d8350d23118f9288da031448b"
+  },
+  {
+   "id": "4800B-x8-tRP",
+   "kind": "minimum",
+   "rule": "tRP",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "PREpb",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    0
+   ],
+   "ticks": [
+    137,
+    138,
+    139
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-248",
+   "gates": [
+    [
+     "tRP"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "c0ab5ec92e4fbb0198545ccc97f5cd1aa99f91d23db387a4904ef342855e25a1"
+  },
+  {
+   "id": "4800B-x8-tRRD_L",
+   "kind": "minimum",
+   "rule": "tRRD_L",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    1
+   ],
+   "ticks": [
+    11,
+    12,
+    13
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-295",
+   "gates": [
+    [
+     "tRRD_L"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "88ad7921fcf8c1ad1ac7bd327464fac4e5e158cd0d3fb0d75021b533dbf3a0b2"
+  },
+  {
+   "id": "4800B-x8-tRRD_S",
+   "kind": "minimum",
+   "rule": "tRRD_S",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    1,
+    0
+   ],
+   "ticks": [
+    7,
+    8,
+    9
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-295",
+   "gates": [
+    [
+     "tRRD_S"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "45cd1eb7cd6bfe10cce9324a2f88676b5cbda520416f23a9ce087f0f2792c2bf"
+  },
+  {
+   "id": "4800B-x8-tCCD_L",
+   "kind": "minimum",
+   "rule": "tCCD_L",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     16,
+     "ACT",
+     0,
+     1
+    ],
+    [
+     100,
+     "RD",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    1
+   ],
+   "ticks": [
+    111,
+    112,
+    113
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-295",
+   "gates": [
+    [
+     "tCCD_L"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "78b2b05fc7fc97c9733c4d8310060468aec2e865c90ceb03cdc7083bf7c812b3"
+  },
+  {
+   "id": "4800B-x8-tCCD_S",
+   "kind": "minimum",
+   "rule": "tCCD_S",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     16,
+     "ACT",
+     1,
+     0
+    ],
+    [
+     100,
+     "RD",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    1,
+    0
+   ],
+   "ticks": [
+    107,
+    108,
+    109
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-295",
+   "gates": [
+    [
+     "tCCD_S"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "1bec6ade66ab2890eecf4c0ebcc582afe60c028e0ba0f4a32e25b8626ffa8bab"
+  },
+  {
+   "id": "4800B-x8-tRTP",
+   "kind": "minimum",
+   "rule": "tRTP",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "RD",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREpb",
+    0,
+    0
+   ],
+   "ticks": [
+    118,
+    119,
+    120
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-295",
+   "gates": [
+    [
+     "tRTP"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "02c4c5d1ebbdd445943b6907d2b6ee63e3456a16040e61b29abe2e0ce34d9ec3"
+  },
+  {
+   "id": "4800B-x8-tFAW",
+   "kind": "minimum",
+   "rule": "tFAW",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     8,
+     "ACT",
+     1,
+     0
+    ],
+    [
+     16,
+     "ACT",
+     2,
+     0
+    ],
+    [
+     24,
+     "ACT",
+     3,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    1
+   ],
+   "ticks": [
+    31,
+    32,
+    33
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-295",
+   "gates": [
+    [
+     "tFAW",
+     "tRRD_S"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "c9807c2cbe9ea147da66be0e1826b5d9894712346c77981fdcc9f5e84c02005c"
+  },
+  {
+   "id": "4800B-x8-tRFC1_ACT",
+   "kind": "minimum",
+   "rule": "tRFC1_ACT",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "REFab",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    0
+   ],
+   "ticks": [
+    706,
+    707,
+    708
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-67",
+   "gates": [
+    [
+     "tRFC1_ACT"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "7c7f1b454fe995ea09157c27842dcbaaf4dddbb2c3a16e203686d7882a00b814"
+  },
+  {
+   "id": "4800B-x8-tRFC1_REFab",
+   "kind": "minimum",
+   "rule": "tRFC1_REFab",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "REFab",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "REFab",
+    0,
+    0
+   ],
+   "ticks": [
+    707,
+    708,
+    709
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-67",
+   "gates": [
+    [
+     "tRFC1_REFab"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "0f08235812c4cc93d8ae77861023667388edbcbf15cf70596695cbd01ef52e1f"
+  },
+  {
+   "id": "4800B-x16-tRCD_RD",
+   "kind": "minimum",
+   "rule": "tRCD_RD",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    0
+   ],
+   "ticks": [
+    38,
+    39,
+    40
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-248",
+   "gates": [
+    [
+     "tRCD_RD"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "d1c622a5a8ff2d9189b4f7140a2eb26310643d6cb8ab068e983979f4f8924d6b"
+  },
+  {
+   "id": "4800B-x16-tRCD_WR",
+   "kind": "minimum",
+   "rule": "tRCD_WR",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "WR",
+    0,
+    0
+   ],
+   "ticks": [
+    38,
+    39,
+    40
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-248",
+   "gates": [
+    [
+     "tRCD_WR"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "39c5be6a246cf072ea80617ff592202b138301089017390ecc3404cd208d98c4"
+  },
+  {
+   "id": "4800B-x16-tRAS_PREpb",
+   "kind": "minimum",
+   "rule": "tRAS_PREpb",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREpb",
+    0,
+    0
+   ],
+   "ticks": [
+    77,
+    78,
+    79
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-248",
+   "gates": [
+    [
+     "tRAS_PREpb"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "7b788dcb1615b4a53e28f03ba8cc6ff3c3afb5fb9420002e216528dcdcef447b"
+  },
+  {
+   "id": "4800B-x16-tRAS_PREab",
+   "kind": "minimum",
+   "rule": "tRAS_PREab",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREab",
+    0,
+    0
+   ],
+   "ticks": [
+    77,
+    78,
+    79
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-248",
+   "gates": [
+    [
+     "tRAS_PREab"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "aabb0e1cfe81dca8b73bf8dab329446e2a4f5e5530ad6785626869c996af2d1d"
+  },
+  {
+   "id": "4800B-x16-tRP",
+   "kind": "minimum",
+   "rule": "tRP",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "PREpb",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    0
+   ],
+   "ticks": [
+    137,
+    138,
+    139
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-248",
+   "gates": [
+    [
+     "tRP"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "86c4159266bc68358931947a0afefc575f60ebf192f024ecc5d0e4aa0b707fa7"
+  },
+  {
+   "id": "4800B-x16-tRRD_L",
+   "kind": "minimum",
+   "rule": "tRRD_L",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    1
+   ],
+   "ticks": [
+    11,
+    12,
+    13
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-295",
+   "gates": [
+    [
+     "tRRD_L"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "8972d8bd145c4fdff9fc56d5723af6928fd86f2df0d20b66f30c02172c290df0"
+  },
+  {
+   "id": "4800B-x16-tRRD_S",
+   "kind": "minimum",
+   "rule": "tRRD_S",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    1,
+    0
+   ],
+   "ticks": [
+    7,
+    8,
+    9
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-295",
+   "gates": [
+    [
+     "tRRD_S"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "2952a7ca047a0230c0cad657ead81852dba9fb1ced10b5dfe6993c86ed7f4f4d"
+  },
+  {
+   "id": "4800B-x16-tCCD_L",
+   "kind": "minimum",
+   "rule": "tCCD_L",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     16,
+     "ACT",
+     0,
+     1
+    ],
+    [
+     100,
+     "RD",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    1
+   ],
+   "ticks": [
+    111,
+    112,
+    113
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-295",
+   "gates": [
+    [
+     "tCCD_L"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "6003a67a04966b198025f33737be9a023dde4f0f9c830cb72dcb9bfef7c89a9a"
+  },
+  {
+   "id": "4800B-x16-tCCD_S",
+   "kind": "minimum",
+   "rule": "tCCD_S",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     16,
+     "ACT",
+     1,
+     0
+    ],
+    [
+     100,
+     "RD",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    1,
+    0
+   ],
+   "ticks": [
+    107,
+    108,
+    109
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-295",
+   "gates": [
+    [
+     "tCCD_S"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "7fa86c38eea9208c1fcbee1e92472159726b70a80edb90b911aedba9aaa0e2b2"
+  },
+  {
+   "id": "4800B-x16-tRTP",
+   "kind": "minimum",
+   "rule": "tRTP",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "RD",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREpb",
+    0,
+    0
+   ],
+   "ticks": [
+    118,
+    119,
+    120
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-295",
+   "gates": [
+    [
+     "tRTP"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "4d6b7012c83ff1456bd12731dfcaedfd519b41cf97041930b6d6b6227b8eb4ae"
+  },
+  {
+   "id": "4800B-x16-tFAW",
+   "kind": "minimum",
+   "rule": "tFAW",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     8,
+     "ACT",
+     1,
+     0
+    ],
+    [
+     16,
+     "ACT",
+     2,
+     0
+    ],
+    [
+     24,
+     "ACT",
+     3,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    1
+   ],
+   "ticks": [
+    39,
+    40,
+    41
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-295",
+   "gates": [
+    [
+     "tFAW"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "d9937fbdc4fde0a68ad5f09a2c841263886064d9a7f939d27978c168812475de"
+  },
+  {
+   "id": "4800B-x16-tRFC1_ACT",
+   "kind": "minimum",
+   "rule": "tRFC1_ACT",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "REFab",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    0
+   ],
+   "ticks": [
+    706,
+    707,
+    708
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-67",
+   "gates": [
+    [
+     "tRFC1_ACT"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "da1ded7b8044c1162993c47d8863915bf27f3cc6d08c22af2fd770c42b1245d8"
+  },
+  {
+   "id": "4800B-x16-tRFC1_REFab",
+   "kind": "minimum",
+   "rule": "tRFC1_REFab",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "REFab",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "REFab",
+    0,
+    0
+   ],
+   "ticks": [
+    707,
+    708,
+    709
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-67",
+   "gates": [
+    [
+     "tRFC1_REFab"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "04d9a15c1efd5986e165862e00d325bd714d0d99b1d6139d27f0e83dee9cfd1a"
+  },
+  {
+   "id": "5600B-x8-tRCD_RD",
+   "kind": "minimum",
+   "rule": "tRCD_RD",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    0
+   ],
+   "ticks": [
+    44,
+    45,
+    46
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-250",
+   "gates": [
+    [
+     "tRCD_RD"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "7b8ceb9c169b73f41f4f572b798601565e64f4302262a132fcaf8befd181f235"
+  },
+  {
+   "id": "5600B-x8-tRCD_WR",
+   "kind": "minimum",
+   "rule": "tRCD_WR",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "WR",
+    0,
+    0
+   ],
+   "ticks": [
+    44,
+    45,
+    46
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-250",
+   "gates": [
+    [
+     "tRCD_WR"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "a6d2645e8cdd8b2d698fb0b8b773662337ecbed27d05549fb797f82557f3cc12"
+  },
+  {
+   "id": "5600B-x8-tRAS_PREpb",
+   "kind": "minimum",
+   "rule": "tRAS_PREpb",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREpb",
+    0,
+    0
+   ],
+   "ticks": [
+    90,
+    91,
+    92
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-250",
+   "gates": [
+    [
+     "tRAS_PREpb"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "068dc554f333993e51a68f59ab2efa5af6ad67ca02abfa0c74172af446be746e"
+  },
+  {
+   "id": "5600B-x8-tRAS_PREab",
+   "kind": "minimum",
+   "rule": "tRAS_PREab",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREab",
+    0,
+    0
+   ],
+   "ticks": [
+    90,
+    91,
+    92
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-250",
+   "gates": [
+    [
+     "tRAS_PREab"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "bc001a0f460a67cbbc59a10dd791927cdaa3a20acc3b85302ff6e437bf660e35"
+  },
+  {
+   "id": "5600B-x8-tRP",
+   "kind": "minimum",
+   "rule": "tRP",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "PREpb",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    0
+   ],
+   "ticks": [
+    143,
+    144,
+    145
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-250",
+   "gates": [
+    [
+     "tRP"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "f7323f8449136325d14e3cef49b67f201dca8e7a9955a80fcea7b316ba5f7316"
+  },
+  {
+   "id": "5600B-x8-tRRD_L",
+   "kind": "minimum",
+   "rule": "tRRD_L",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    1
+   ],
+   "ticks": [
+    13,
+    14,
+    15
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-297",
+   "gates": [
+    [
+     "tRRD_L"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "e7701b5c1e8943fe1286b48ba112673bf60f1e4fc38c3002538775e80ba7a3e5"
+  },
+  {
+   "id": "5600B-x8-tRRD_S",
+   "kind": "minimum",
+   "rule": "tRRD_S",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    1,
+    0
+   ],
+   "ticks": [
+    7,
+    8,
+    9
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-297",
+   "gates": [
+    [
+     "tRRD_S"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "7f4b1ddba480e7f3b77e02be9d4349ee629f96f31b28c024df91f289582c1421"
+  },
+  {
+   "id": "5600B-x8-tCCD_L",
+   "kind": "minimum",
+   "rule": "tCCD_L",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     16,
+     "ACT",
+     0,
+     1
+    ],
+    [
+     100,
+     "RD",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    1
+   ],
+   "ticks": [
+    113,
+    114,
+    115
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-297",
+   "gates": [
+    [
+     "tCCD_L"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "9404924e8f60fb8738e6579a9e9f1605b5095db518ec9e5bb9f40ee8e0574fb0"
+  },
+  {
+   "id": "5600B-x8-tCCD_S",
+   "kind": "minimum",
+   "rule": "tCCD_S",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     16,
+     "ACT",
+     1,
+     0
+    ],
+    [
+     100,
+     "RD",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    1,
+    0
+   ],
+   "ticks": [
+    107,
+    108,
+    109
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-297",
+   "gates": [
+    [
+     "tCCD_S"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "ab12464a7a2efc117f6ddaf2f45fa58cc09f106e89e2680dd62d9f00a16c0124"
+  },
+  {
+   "id": "5600B-x8-tRTP",
+   "kind": "minimum",
+   "rule": "tRTP",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "RD",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREpb",
+    0,
+    0
+   ],
+   "ticks": [
+    121,
+    122,
+    123
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-297",
+   "gates": [
+    [
+     "tRTP"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "41acf25b7f32a8e042a6564520ef97f42f9df15a2798501a0a50d99db4aeb8c7"
+  },
+  {
+   "id": "5600B-x8-tFAW",
+   "kind": "minimum",
+   "rule": "tFAW",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     8,
+     "ACT",
+     1,
+     0
+    ],
+    [
+     16,
+     "ACT",
+     2,
+     0
+    ],
+    [
+     24,
+     "ACT",
+     3,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    1
+   ],
+   "ticks": [
+    31,
+    32,
+    33
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-297",
+   "gates": [
+    [
+     "tFAW",
+     "tRRD_S"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "90e6d732624e502c3a17859096cb78f26eea5338348f55279183a27ac3bfc07b"
+  },
+  {
+   "id": "5600B-x8-tRFC1_ACT",
+   "kind": "minimum",
+   "rule": "tRFC1_ACT",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "REFab",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    0
+   ],
+   "ticks": [
+    822,
+    823,
+    824
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-67",
+   "gates": [
+    [
+     "tRFC1_ACT"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "42bc67378c3410ce430df76e49a14678ef6912115e51e9f0074ed484031d446e"
+  },
+  {
+   "id": "5600B-x8-tRFC1_REFab",
+   "kind": "minimum",
+   "rule": "tRFC1_REFab",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "REFab",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "REFab",
+    0,
+    0
+   ],
+   "ticks": [
+    823,
+    824,
+    825
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-67",
+   "gates": [
+    [
+     "tRFC1_REFab"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "b4e69b24c2af2e258764a57da87250c5d53b4df02c3006bca2d5d2390395b46e"
+  },
+  {
+   "id": "5600B-x16-tRCD_RD",
+   "kind": "minimum",
+   "rule": "tRCD_RD",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    0
+   ],
+   "ticks": [
+    44,
+    45,
+    46
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-250",
+   "gates": [
+    [
+     "tRCD_RD"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "b4fe69345ce93445c876b55510ca39eb51bd1447aaa765185336366242f534d8"
+  },
+  {
+   "id": "5600B-x16-tRCD_WR",
+   "kind": "minimum",
+   "rule": "tRCD_WR",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "WR",
+    0,
+    0
+   ],
+   "ticks": [
+    44,
+    45,
+    46
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-250",
+   "gates": [
+    [
+     "tRCD_WR"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "cb2c32b80ab32651bea5913ab6ab072d7877cc8a80ccdb76124384b381571e90"
+  },
+  {
+   "id": "5600B-x16-tRAS_PREpb",
+   "kind": "minimum",
+   "rule": "tRAS_PREpb",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREpb",
+    0,
+    0
+   ],
+   "ticks": [
+    90,
+    91,
+    92
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-250",
+   "gates": [
+    [
+     "tRAS_PREpb"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "d0a2750abc8d6b6798b4debb4058ea20049d6b5247ab458fcd88bfc3770e754f"
+  },
+  {
+   "id": "5600B-x16-tRAS_PREab",
+   "kind": "minimum",
+   "rule": "tRAS_PREab",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREab",
+    0,
+    0
+   ],
+   "ticks": [
+    90,
+    91,
+    92
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-250",
+   "gates": [
+    [
+     "tRAS_PREab"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "18a8086fd11e1d43a3696a7fbc7b63cfb5da1a2b6bd8c444843f4e72111125cc"
+  },
+  {
+   "id": "5600B-x16-tRP",
+   "kind": "minimum",
+   "rule": "tRP",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "PREpb",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    0
+   ],
+   "ticks": [
+    143,
+    144,
+    145
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-250",
+   "gates": [
+    [
+     "tRP"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "e308391939281f7cfcea73eaf5504ca633ab1a13a6764ab58babc69e65527fdd"
+  },
+  {
+   "id": "5600B-x16-tRRD_L",
+   "kind": "minimum",
+   "rule": "tRRD_L",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    1
+   ],
+   "ticks": [
+    13,
+    14,
+    15
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-297",
+   "gates": [
+    [
+     "tRRD_L"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "40e2456232105cf121e221129abc428dcc952497dbb4e8a2be0746c0d709ed4d"
+  },
+  {
+   "id": "5600B-x16-tRRD_S",
+   "kind": "minimum",
+   "rule": "tRRD_S",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    1,
+    0
+   ],
+   "ticks": [
+    7,
+    8,
+    9
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-297",
+   "gates": [
+    [
+     "tRRD_S"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "ec9b254c2f6f4164357cd2fbfe7c6107e036e09d8c87a417e929fe7e0a6ec58d"
+  },
+  {
+   "id": "5600B-x16-tCCD_L",
+   "kind": "minimum",
+   "rule": "tCCD_L",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     16,
+     "ACT",
+     0,
+     1
+    ],
+    [
+     100,
+     "RD",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    1
+   ],
+   "ticks": [
+    113,
+    114,
+    115
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-297",
+   "gates": [
+    [
+     "tCCD_L"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "aa908a75e1b9c5568e5c4ddbfe66576a58bb3f5017595a765d7360af30c6d496"
+  },
+  {
+   "id": "5600B-x16-tCCD_S",
+   "kind": "minimum",
+   "rule": "tCCD_S",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     16,
+     "ACT",
+     1,
+     0
+    ],
+    [
+     100,
+     "RD",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    1,
+    0
+   ],
+   "ticks": [
+    107,
+    108,
+    109
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-297",
+   "gates": [
+    [
+     "tCCD_S"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "068a925a3170a2b2602b3b05104b03ea863edd0aa51faa074f49fa2a421fa33f"
+  },
+  {
+   "id": "5600B-x16-tRTP",
+   "kind": "minimum",
+   "rule": "tRTP",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "RD",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREpb",
+    0,
+    0
+   ],
+   "ticks": [
+    121,
+    122,
+    123
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-297",
+   "gates": [
+    [
+     "tRTP"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "6483a50782835fc2ebdaf211d56d225cb095fb33d7d4fbedffcedfd61e50dc94"
+  },
+  {
+   "id": "5600B-x16-tFAW",
+   "kind": "minimum",
+   "rule": "tFAW",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     8,
+     "ACT",
+     1,
+     0
+    ],
+    [
+     16,
+     "ACT",
+     2,
+     0
+    ],
+    [
+     24,
+     "ACT",
+     3,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    1
+   ],
+   "ticks": [
+    39,
+    40,
+    41
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-297",
+   "gates": [
+    [
+     "tFAW"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "b8f8348ecb23f0ffc1a731dd7d9713cfb803e9fc7267c53b3fde20add606a3f4"
+  },
+  {
+   "id": "5600B-x16-tRFC1_ACT",
+   "kind": "minimum",
+   "rule": "tRFC1_ACT",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "REFab",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    0
+   ],
+   "ticks": [
+    822,
+    823,
+    824
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-67",
+   "gates": [
+    [
+     "tRFC1_ACT"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "d671703119561b395561765da4994e5fd17947a0da786515f67cf6d666894878"
+  },
+  {
+   "id": "5600B-x16-tRFC1_REFab",
+   "kind": "minimum",
+   "rule": "tRFC1_REFab",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "REFab",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "REFab",
+    0,
+    0
+   ],
+   "ticks": [
+    823,
+    824,
+    825
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "SK-16Gb-rev1.1/table-67",
+   "gates": [
+    [
+     "tRFC1_REFab"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "eda59e2152fb6cddfebe616d1b64aeb3f9336d355851ecf52f21f68c8a720b13"
+  },
+  {
+   "id": "4800B-x8-write_pre",
+   "kind": "minimum",
+   "rule": "write_pre",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREpb",
+    0,
+    0
+   ],
+   "ticks": [
+    218,
+    219,
+    220
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_pre"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "dbd6b2319925a4d379191f11b9df37e059cfd25deb436cf8c773de764343869a"
+  },
+  {
+   "id": "4800B-x8-write_preall",
+   "kind": "minimum",
+   "rule": "write_preall",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREab",
+    0,
+    0
+   ],
+   "ticks": [
+    218,
+    219,
+    220
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_preall"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "664da92fd7873e996a0987c331576c6e52941971a990627d43fef91b7687a324"
+  },
+  {
+   "id": "4800B-x8-write_read_L",
+   "kind": "minimum",
+   "rule": "write_read_L",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    0
+   ],
+   "ticks": [
+    169,
+    170,
+    171
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_read_L"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "677db0b19a7d6c11d334874c435f671e81292b84943d7a3a2b601a9c7c42a4ff"
+  },
+  {
+   "id": "4800B-x8-write_read_S",
+   "kind": "minimum",
+   "rule": "write_read_S",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     20,
+     "ACT",
+     1,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    1,
+    0
+   ],
+   "ticks": [
+    151,
+    152,
+    153
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_read_S"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "57f75b3c580e71e80d561c9893e782799f1b917ab369b23dd3f4576dc47917b5"
+  },
+  {
+   "id": "4800B-x8-read_write",
+   "kind": "minimum",
+   "rule": "read_write",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "RD",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "WR",
+    0,
+    0
+   ],
+   "ticks": [
+    113,
+    114,
+    115
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "read_write"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "8d9d643acdd7e1cd7649d8a034807b2ef1dff3e7dc4c5a71400dcff4184001b1"
+  },
+  {
+   "id": "4800B-x8-write_write_L",
+   "kind": "minimum",
+   "rule": "write_write_L",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "WR",
+    0,
+    0
+   ],
+   "ticks": [
+    123,
+    124,
+    125
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_write_L"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "94891ae58f10a1338f98f6a255517d331bbc87ecb6ae76740aab37c11d90dab0"
+  },
+  {
+   "id": "4800B-x8-write_write_S",
+   "kind": "minimum",
+   "rule": "write_write_S",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     20,
+     "ACT",
+     1,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "WR",
+    1,
+    0
+   ],
+   "ticks": [
+    107,
+    108,
+    109
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_write_S"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "dbd1d6edf79c29a8df261483cf9db4038fb06481734bbf90d27f49746e278fa3"
+  },
+  {
+   "id": "4800B-x8-pre_ref",
+   "kind": "minimum",
+   "rule": "pre_ref",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "PREpb",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "REFab",
+    0,
+    0
+   ],
+   "ticks": [
+    138,
+    139,
+    140
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "pre_ref"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "b6b623e821e8aca63df2db4c05fcfb5d00712b4d6e04d47e250e8521520a2fe9"
+  },
+  {
+   "id": "4800B-x8-preall_ref",
+   "kind": "minimum",
+   "rule": "preall_ref",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "PREab",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "REFab",
+    0,
+    0
+   ],
+   "ticks": [
+    138,
+    139,
+    140
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "preall_ref"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "f49bba7dea916fcc0ce4d3b0c05b501be0354a066802ca83f6eba3f8e4f5fe61"
+  },
+  {
+   "id": "4800B-x8-preall_act",
+   "kind": "minimum",
+   "rule": "preall_act",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "PREab",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    0
+   ],
+   "ticks": [
+    137,
+    138,
+    139
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "preall_act"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "6c54711c7cc4b0028b051376dce9ac80cf4c5e3366b730fdc50a4f3df58f6fa9"
+  },
+  {
+   "id": "4800B-x8-read_preall",
+   "kind": "minimum",
+   "rule": "read_preall",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "RD",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREab",
+    0,
+    0
+   ],
+   "ticks": [
+    118,
+    119,
+    120
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "read_preall"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "4b9cd79022dd2f1d58bc7f90d4a16951dff727b91b4cbddacd284457fb582548"
+  },
+  {
+   "id": "4800B-x8-read_closed",
+   "kind": "scope",
+   "rule": "read_closed",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    1
+   ],
+   "ticks": [
+    100,
+    101,
+    102
+   ],
+   "expected": [
+    false,
+    false,
+    false
+   ],
+   "source": "audit-scope-48",
+   "gates": [
+    [
+     "read_closed"
+    ],
+    [
+     "read_closed"
+    ],
+    [
+     "read_closed"
+    ]
+   ],
+   "device": [
+    false,
+    false,
+    false
+   ],
+   "evidence": "f83ae7c74a67d118d26fe1539bcae0e685adb0965ca7a5c51dee3a442c76760b"
+  },
+  {
+   "id": "4800B-x8-activate_open",
+   "kind": "scope",
+   "rule": "activate_open",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    0
+   ],
+   "ticks": [
+    100,
+    101,
+    102
+   ],
+   "expected": [
+    false,
+    false,
+    false
+   ],
+   "source": "audit-scope-48",
+   "gates": [
+    [
+     "activate_open"
+    ],
+    [
+     "activate_open"
+    ],
+    [
+     "activate_open"
+    ]
+   ],
+   "device": [
+    false,
+    false,
+    false
+   ],
+   "evidence": "672af938364154f864146d63a6caa0fb3695344c04c2a708af5b8b39655c292b"
+  },
+  {
+   "id": "4800B-x8-early_pre",
+   "kind": "scope",
+   "rule": "early_pre",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREpb",
+    0,
+    0
+   ],
+   "ticks": [
+    102,
+    104,
+    106
+   ],
+   "expected": [
+    false,
+    false,
+    false
+   ],
+   "source": "audit-scope-48",
+   "gates": [
+    [
+     "write_pre"
+    ],
+    [
+     "write_pre"
+    ],
+    [
+     "write_pre"
+    ]
+   ],
+   "device": [
+    false,
+    false,
+    false
+   ],
+   "evidence": "357210424f3ef1f18ea97f69d8c26bdce5757ab7a38e9877ddae9a52870b0b26"
+  },
+  {
+   "id": "4800B-x8-early_read",
+   "kind": "scope",
+   "rule": "early_read",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    0
+   ],
+   "ticks": [
+    102,
+    104,
+    106
+   ],
+   "expected": [
+    false,
+    false,
+    false
+   ],
+   "source": "audit-scope-48",
+   "gates": [
+    [
+     "write_read_L"
+    ],
+    [
+     "write_read_L"
+    ],
+    [
+     "write_read_L"
+    ]
+   ],
+   "device": [
+    false,
+    false,
+    false
+   ],
+   "evidence": "34d17ac387c15bf3a97bbc719a3f4b15850f77a400ed435b1071ab2df6dbb4dc"
+  },
+  {
+   "id": "4800B-x8-control_read_closed",
+   "kind": "positive",
+   "rule": "control_read_closed",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     20,
+     "ACT",
+     1,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    0
+   ],
+   "ticks": [
+    300,
+    301,
+    302
+   ],
+   "expected": [
+    true,
+    true,
+    true
+   ],
+   "source": "legal-control",
+   "gates": [
+    [],
+    [],
+    []
+   ],
+   "device": [
+    true,
+    true,
+    true
+   ],
+   "evidence": "b189a4bd68866f0b5c1fa26cceb9ee45317fdf8fadc321c65347682596714c89"
+  },
+  {
+   "id": "4800B-x8-control_activate_open",
+   "kind": "positive",
+   "rule": "control_activate_open",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "PREab",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    0
+   ],
+   "ticks": [
+    300,
+    301,
+    302
+   ],
+   "expected": [
+    true,
+    true,
+    true
+   ],
+   "source": "legal-control",
+   "gates": [
+    [],
+    [],
+    []
+   ],
+   "device": [
+    true,
+    true,
+    true
+   ],
+   "evidence": "1fb73a35a29998aea6d3becbce638281676cd9b7123cb2e4a18098f4e9938593"
+  },
+  {
+   "id": "4800B-x8-control_early_pre",
+   "kind": "positive",
+   "rule": "control_early_pre",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREpb",
+    0,
+    0
+   ],
+   "ticks": [
+    300,
+    301,
+    302
+   ],
+   "expected": [
+    true,
+    true,
+    true
+   ],
+   "source": "legal-control",
+   "gates": [
+    [],
+    [],
+    []
+   ],
+   "device": [
+    true,
+    true,
+    true
+   ],
+   "evidence": "44cf32219d1eb5a1c90ce48db922516f7b2ada842782f2d2e6a6579ce1aacb01"
+  },
+  {
+   "id": "4800B-x8-control_early_read",
+   "kind": "positive",
+   "rule": "control_early_read",
+   "speed": 4800,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    0
+   ],
+   "ticks": [
+    300,
+    301,
+    302
+   ],
+   "expected": [
+    true,
+    true,
+    true
+   ],
+   "source": "legal-control",
+   "gates": [
+    [],
+    [],
+    []
+   ],
+   "device": [
+    true,
+    true,
+    true
+   ],
+   "evidence": "6dab3355d193e037cbbda12c8c4d0c3e5bcbae2878786ff275b7844a9a4ef124"
+  },
+  {
+   "id": "4800B-x16-write_pre",
+   "kind": "minimum",
+   "rule": "write_pre",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREpb",
+    0,
+    0
+   ],
+   "ticks": [
+    218,
+    219,
+    220
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_pre"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "42aa0e2dd5f8cb0ecc5326aebaa3e2297baf8b83615f26ed860bf8fcb38e0fe2"
+  },
+  {
+   "id": "4800B-x16-write_preall",
+   "kind": "minimum",
+   "rule": "write_preall",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREab",
+    0,
+    0
+   ],
+   "ticks": [
+    218,
+    219,
+    220
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_preall"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "a713c57bf04b6c8c744de172816faac95a1136e5a8ab85747244b505c3e1978a"
+  },
+  {
+   "id": "4800B-x16-write_read_L",
+   "kind": "minimum",
+   "rule": "write_read_L",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    0
+   ],
+   "ticks": [
+    169,
+    170,
+    171
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_read_L"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "9e5855176e50edbb096330de8ce86be9f2ed19b5bb5a37cfd96420cbddcaba5d"
+  },
+  {
+   "id": "4800B-x16-write_read_S",
+   "kind": "minimum",
+   "rule": "write_read_S",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     20,
+     "ACT",
+     1,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    1,
+    0
+   ],
+   "ticks": [
+    151,
+    152,
+    153
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_read_S"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "c84acc96f3293e2f74949c0cf98a511176d7a352414c08b6a16373170604af5e"
+  },
+  {
+   "id": "4800B-x16-read_write",
+   "kind": "minimum",
+   "rule": "read_write",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "RD",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "WR",
+    0,
+    0
+   ],
+   "ticks": [
+    113,
+    114,
+    115
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "read_write"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "bbad54c4ea294b797fed2d2aeb428f0ee7ce90587255fbc101f8439d0a32aea5"
+  },
+  {
+   "id": "4800B-x16-write_write_L",
+   "kind": "minimum",
+   "rule": "write_write_L",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "WR",
+    0,
+    0
+   ],
+   "ticks": [
+    123,
+    124,
+    125
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_write_L"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "af207e9d597aa7a0410326e9f86b1b5867b65c60079ad0471a92433c8e642542"
+  },
+  {
+   "id": "4800B-x16-write_write_S",
+   "kind": "minimum",
+   "rule": "write_write_S",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     20,
+     "ACT",
+     1,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "WR",
+    1,
+    0
+   ],
+   "ticks": [
+    107,
+    108,
+    109
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_write_S"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "229bea0fc70659aaf04fd8b1b7684e208f9599c586689b344df597d577a90461"
+  },
+  {
+   "id": "4800B-x16-pre_ref",
+   "kind": "minimum",
+   "rule": "pre_ref",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "PREpb",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "REFab",
+    0,
+    0
+   ],
+   "ticks": [
+    138,
+    139,
+    140
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "pre_ref"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "2a7cb568ff708c8fcc65d30dc4713020ab54c5f1365f811fff4297fedd2474ad"
+  },
+  {
+   "id": "4800B-x16-preall_ref",
+   "kind": "minimum",
+   "rule": "preall_ref",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "PREab",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "REFab",
+    0,
+    0
+   ],
+   "ticks": [
+    138,
+    139,
+    140
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "preall_ref"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "fa63978313e8553987a0c81826b2d4b1acde50df9379270705a5d38d71694c56"
+  },
+  {
+   "id": "4800B-x16-preall_act",
+   "kind": "minimum",
+   "rule": "preall_act",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "PREab",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    0
+   ],
+   "ticks": [
+    137,
+    138,
+    139
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "preall_act"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "009908efd8f9d78df1b92ad96c0f5e8d1dabc142f328a592697b06e9cf9c5c40"
+  },
+  {
+   "id": "4800B-x16-read_preall",
+   "kind": "minimum",
+   "rule": "read_preall",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "RD",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREab",
+    0,
+    0
+   ],
+   "ticks": [
+    118,
+    119,
+    120
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "read_preall"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "b85732e2c667de68f13787db16d394199b59825022daac966f1bda1cce43b514"
+  },
+  {
+   "id": "4800B-x16-read_closed",
+   "kind": "scope",
+   "rule": "read_closed",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    1
+   ],
+   "ticks": [
+    100,
+    101,
+    102
+   ],
+   "expected": [
+    false,
+    false,
+    false
+   ],
+   "source": "audit-scope-48",
+   "gates": [
+    [
+     "read_closed"
+    ],
+    [
+     "read_closed"
+    ],
+    [
+     "read_closed"
+    ]
+   ],
+   "device": [
+    false,
+    false,
+    false
+   ],
+   "evidence": "92e48a536d15ff4ec5e78752ced5c7a6afbbbeedd964fb333cba96356832cfcd"
+  },
+  {
+   "id": "4800B-x16-activate_open",
+   "kind": "scope",
+   "rule": "activate_open",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    0
+   ],
+   "ticks": [
+    100,
+    101,
+    102
+   ],
+   "expected": [
+    false,
+    false,
+    false
+   ],
+   "source": "audit-scope-48",
+   "gates": [
+    [
+     "activate_open"
+    ],
+    [
+     "activate_open"
+    ],
+    [
+     "activate_open"
+    ]
+   ],
+   "device": [
+    false,
+    false,
+    false
+   ],
+   "evidence": "09aa68e8afe9f4a8672cebdaf631c3e1436d5c6b889b9234b059a5caaf39fb02"
+  },
+  {
+   "id": "4800B-x16-early_pre",
+   "kind": "scope",
+   "rule": "early_pre",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREpb",
+    0,
+    0
+   ],
+   "ticks": [
+    102,
+    104,
+    106
+   ],
+   "expected": [
+    false,
+    false,
+    false
+   ],
+   "source": "audit-scope-48",
+   "gates": [
+    [
+     "write_pre"
+    ],
+    [
+     "write_pre"
+    ],
+    [
+     "write_pre"
+    ]
+   ],
+   "device": [
+    false,
+    false,
+    false
+   ],
+   "evidence": "8fcaa4570a002e07b8ae6ae477625cac27a3991bc6d4e54605e9dffcc2e0bdb4"
+  },
+  {
+   "id": "4800B-x16-early_read",
+   "kind": "scope",
+   "rule": "early_read",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    0
+   ],
+   "ticks": [
+    102,
+    104,
+    106
+   ],
+   "expected": [
+    false,
+    false,
+    false
+   ],
+   "source": "audit-scope-48",
+   "gates": [
+    [
+     "write_read_L"
+    ],
+    [
+     "write_read_L"
+    ],
+    [
+     "write_read_L"
+    ]
+   ],
+   "device": [
+    false,
+    false,
+    false
+   ],
+   "evidence": "255e9118874e8fc613dc112027c136b85c1ce663ae3a63389b12c980e56571b3"
+  },
+  {
+   "id": "4800B-x16-control_read_closed",
+   "kind": "positive",
+   "rule": "control_read_closed",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     20,
+     "ACT",
+     1,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    0
+   ],
+   "ticks": [
+    300,
+    301,
+    302
+   ],
+   "expected": [
+    true,
+    true,
+    true
+   ],
+   "source": "legal-control",
+   "gates": [
+    [],
+    [],
+    []
+   ],
+   "device": [
+    true,
+    true,
+    true
+   ],
+   "evidence": "ddb2e766f1fd333a90e59588e792dffc65081bb3ab14b5244179ea1a16caf261"
+  },
+  {
+   "id": "4800B-x16-control_activate_open",
+   "kind": "positive",
+   "rule": "control_activate_open",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "PREab",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    0
+   ],
+   "ticks": [
+    300,
+    301,
+    302
+   ],
+   "expected": [
+    true,
+    true,
+    true
+   ],
+   "source": "legal-control",
+   "gates": [
+    [],
+    [],
+    []
+   ],
+   "device": [
+    true,
+    true,
+    true
+   ],
+   "evidence": "3fb7d8fb64718462ffd51419360bc75664de8c8c1c042fca3c48c587266d446f"
+  },
+  {
+   "id": "4800B-x16-control_early_pre",
+   "kind": "positive",
+   "rule": "control_early_pre",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREpb",
+    0,
+    0
+   ],
+   "ticks": [
+    300,
+    301,
+    302
+   ],
+   "expected": [
+    true,
+    true,
+    true
+   ],
+   "source": "legal-control",
+   "gates": [
+    [],
+    [],
+    []
+   ],
+   "device": [
+    true,
+    true,
+    true
+   ],
+   "evidence": "28c952523e1a22243c6cd3eb2475e995e593fae4118a449891236abd8a8e9aa8"
+  },
+  {
+   "id": "4800B-x16-control_early_read",
+   "kind": "positive",
+   "rule": "control_early_read",
+   "speed": 4800,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    0
+   ],
+   "ticks": [
+    300,
+    301,
+    302
+   ],
+   "expected": [
+    true,
+    true,
+    true
+   ],
+   "source": "legal-control",
+   "gates": [
+    [],
+    [],
+    []
+   ],
+   "device": [
+    true,
+    true,
+    true
+   ],
+   "evidence": "9ec2d04e6816ebbd11126cf39e5083915872ad9f6f714e9ed2820d5b2df42149"
+  },
+  {
+   "id": "5600B-x8-write_pre",
+   "kind": "minimum",
+   "rule": "write_pre",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREpb",
+    0,
+    0
+   ],
+   "ticks": [
+    236,
+    237,
+    238
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_pre"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "59128fa487de172320add2652573ab52c877435855403d472dbb5e754456bc36"
+  },
+  {
+   "id": "5600B-x8-write_preall",
+   "kind": "minimum",
+   "rule": "write_preall",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREab",
+    0,
+    0
+   ],
+   "ticks": [
+    236,
+    237,
+    238
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_preall"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "ff0ffe00c4d6715fe48b6cdc469a1cf884ebdf3da3e6b5f877d88045c0b7ba36"
+  },
+  {
+   "id": "5600B-x8-write_read_L",
+   "kind": "minimum",
+   "rule": "write_read_L",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    0
+   ],
+   "ticks": [
+    179,
+    180,
+    181
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_read_L"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "5067fe7793437d9b7b9f56ae0d33938e16eb47ebb95da190c1a8e7886453ded1"
+  },
+  {
+   "id": "5600B-x8-write_read_S",
+   "kind": "minimum",
+   "rule": "write_read_S",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     20,
+     "ACT",
+     1,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    1,
+    0
+   ],
+   "ticks": [
+    158,
+    159,
+    160
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_read_S"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "f55d7e31e657650ad68d24b81e720a504aa98dc897221da95f7c3606c6d42d03"
+  },
+  {
+   "id": "5600B-x8-read_write",
+   "kind": "minimum",
+   "rule": "read_write",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "RD",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "WR",
+    0,
+    0
+   ],
+   "ticks": [
+    115,
+    116,
+    117
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "read_write"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "55f5d3a51ce54242ea5ad14dce865050051a342762ca79a87bec3128b4ee3402"
+  },
+  {
+   "id": "5600B-x8-write_write_L",
+   "kind": "minimum",
+   "rule": "write_write_L",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "WR",
+    0,
+    0
+   ],
+   "ticks": [
+    127,
+    128,
+    129
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_write_L"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "d3cdea355d2fe63bbeb279b6103d871ecfa795c64dbeccca99589e9ec06b0b13"
+  },
+  {
+   "id": "5600B-x8-write_write_S",
+   "kind": "minimum",
+   "rule": "write_write_S",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     20,
+     "ACT",
+     1,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "WR",
+    1,
+    0
+   ],
+   "ticks": [
+    107,
+    108,
+    109
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_write_S"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "a4b15ce70e97e4165d6786fb06e34bcef0565917e1dd40f231b12877d517b01c"
+  },
+  {
+   "id": "5600B-x8-pre_ref",
+   "kind": "minimum",
+   "rule": "pre_ref",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "PREpb",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "REFab",
+    0,
+    0
+   ],
+   "ticks": [
+    144,
+    145,
+    146
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "pre_ref"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "ba233ee3839702e9821af43acae5422ab73ee7bf5d0479f85c5848e26a397eec"
+  },
+  {
+   "id": "5600B-x8-preall_ref",
+   "kind": "minimum",
+   "rule": "preall_ref",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "PREab",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "REFab",
+    0,
+    0
+   ],
+   "ticks": [
+    144,
+    145,
+    146
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "preall_ref"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "269eeec517a37cf88d215fe4f5622c5a808eb02ebb6d7f8f0d10de084e09d41e"
+  },
+  {
+   "id": "5600B-x8-preall_act",
+   "kind": "minimum",
+   "rule": "preall_act",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "PREab",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    0
+   ],
+   "ticks": [
+    143,
+    144,
+    145
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "preall_act"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "68809b945524eaa00cf92677b48cce1be40b603727e434d080d01f2a6dad6c6c"
+  },
+  {
+   "id": "5600B-x8-read_preall",
+   "kind": "minimum",
+   "rule": "read_preall",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "RD",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREab",
+    0,
+    0
+   ],
+   "ticks": [
+    121,
+    122,
+    123
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "read_preall"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "9cbbd30eee7318b038834d2f6da62f0f9cbd02ed08886e5a088a2f005a5a6920"
+  },
+  {
+   "id": "5600B-x8-read_closed",
+   "kind": "scope",
+   "rule": "read_closed",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    1
+   ],
+   "ticks": [
+    100,
+    101,
+    102
+   ],
+   "expected": [
+    false,
+    false,
+    false
+   ],
+   "source": "audit-scope-48",
+   "gates": [
+    [
+     "read_closed"
+    ],
+    [
+     "read_closed"
+    ],
+    [
+     "read_closed"
+    ]
+   ],
+   "device": [
+    false,
+    false,
+    false
+   ],
+   "evidence": "a74116ed47811e40da81f107996f00aeb571cd60da351289417a5112f4fff1c5"
+  },
+  {
+   "id": "5600B-x8-activate_open",
+   "kind": "scope",
+   "rule": "activate_open",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    0
+   ],
+   "ticks": [
+    100,
+    101,
+    102
+   ],
+   "expected": [
+    false,
+    false,
+    false
+   ],
+   "source": "audit-scope-48",
+   "gates": [
+    [
+     "activate_open"
+    ],
+    [
+     "activate_open"
+    ],
+    [
+     "activate_open"
+    ]
+   ],
+   "device": [
+    false,
+    false,
+    false
+   ],
+   "evidence": "8acedbcb1dc5b97821d4643bf35b3ffbe5f1951fbde3272fc716d95adde150b1"
+  },
+  {
+   "id": "5600B-x8-early_pre",
+   "kind": "scope",
+   "rule": "early_pre",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREpb",
+    0,
+    0
+   ],
+   "ticks": [
+    102,
+    104,
+    106
+   ],
+   "expected": [
+    false,
+    false,
+    false
+   ],
+   "source": "audit-scope-48",
+   "gates": [
+    [
+     "write_pre"
+    ],
+    [
+     "write_pre"
+    ],
+    [
+     "write_pre"
+    ]
+   ],
+   "device": [
+    false,
+    false,
+    false
+   ],
+   "evidence": "44c03de35bccb650eae11633f89ebba9735d7ff41d6dad5ae1a154747924e5df"
+  },
+  {
+   "id": "5600B-x8-early_read",
+   "kind": "scope",
+   "rule": "early_read",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    0
+   ],
+   "ticks": [
+    102,
+    104,
+    106
+   ],
+   "expected": [
+    false,
+    false,
+    false
+   ],
+   "source": "audit-scope-48",
+   "gates": [
+    [
+     "write_read_L"
+    ],
+    [
+     "write_read_L"
+    ],
+    [
+     "write_read_L"
+    ]
+   ],
+   "device": [
+    false,
+    false,
+    false
+   ],
+   "evidence": "c9d25957b983dae671452f86dd0251dee18a220220abf890e62c4f9bdcc0b22a"
+  },
+  {
+   "id": "5600B-x8-control_read_closed",
+   "kind": "positive",
+   "rule": "control_read_closed",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     20,
+     "ACT",
+     1,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    0
+   ],
+   "ticks": [
+    300,
+    301,
+    302
+   ],
+   "expected": [
+    true,
+    true,
+    true
+   ],
+   "source": "legal-control",
+   "gates": [
+    [],
+    [],
+    []
+   ],
+   "device": [
+    true,
+    true,
+    true
+   ],
+   "evidence": "3e8299234416983f0d85a1ffa38e1e6298ae86f5ad33200b3eb36f43c6e1f5af"
+  },
+  {
+   "id": "5600B-x8-control_activate_open",
+   "kind": "positive",
+   "rule": "control_activate_open",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "PREab",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    0
+   ],
+   "ticks": [
+    300,
+    301,
+    302
+   ],
+   "expected": [
+    true,
+    true,
+    true
+   ],
+   "source": "legal-control",
+   "gates": [
+    [],
+    [],
+    []
+   ],
+   "device": [
+    true,
+    true,
+    true
+   ],
+   "evidence": "f69d95a6f5324424c5e42014cfca52d41e27bfb70e9b4e1a2fee3333ff0a8037"
+  },
+  {
+   "id": "5600B-x8-control_early_pre",
+   "kind": "positive",
+   "rule": "control_early_pre",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREpb",
+    0,
+    0
+   ],
+   "ticks": [
+    300,
+    301,
+    302
+   ],
+   "expected": [
+    true,
+    true,
+    true
+   ],
+   "source": "legal-control",
+   "gates": [
+    [],
+    [],
+    []
+   ],
+   "device": [
+    true,
+    true,
+    true
+   ],
+   "evidence": "f8c467b4fd8f920fc9e776169ff50037b1582bfbdc566255db81c6df39a41a45"
+  },
+  {
+   "id": "5600B-x8-control_early_read",
+   "kind": "positive",
+   "rule": "control_early_read",
+   "speed": 5600,
+   "width": 8,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    0
+   ],
+   "ticks": [
+    300,
+    301,
+    302
+   ],
+   "expected": [
+    true,
+    true,
+    true
+   ],
+   "source": "legal-control",
+   "gates": [
+    [],
+    [],
+    []
+   ],
+   "device": [
+    true,
+    true,
+    true
+   ],
+   "evidence": "4bd2a4c9bade172b77df6ca6cdc0ae920e2185d37ba3b46289e058d2171c4b7c"
+  },
+  {
+   "id": "5600B-x16-write_pre",
+   "kind": "minimum",
+   "rule": "write_pre",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREpb",
+    0,
+    0
+   ],
+   "ticks": [
+    236,
+    237,
+    238
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_pre"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "1cc6373f0f4a1b39ae145f7fcc0b1a3005f30c5cb9a31eb1420c5835e629cb19"
+  },
+  {
+   "id": "5600B-x16-write_preall",
+   "kind": "minimum",
+   "rule": "write_preall",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREab",
+    0,
+    0
+   ],
+   "ticks": [
+    236,
+    237,
+    238
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_preall"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "9f78f13801421ca9bfcea26fdfceb2acd80e7a58f40c2ac684fe8cfb9d2191c0"
+  },
+  {
+   "id": "5600B-x16-write_read_L",
+   "kind": "minimum",
+   "rule": "write_read_L",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    0
+   ],
+   "ticks": [
+    179,
+    180,
+    181
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_read_L"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "a0296185704e98b3304976fdb9affe2bb7f144e7329ff5902fa339bfe466e83a"
+  },
+  {
+   "id": "5600B-x16-write_read_S",
+   "kind": "minimum",
+   "rule": "write_read_S",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     20,
+     "ACT",
+     1,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    1,
+    0
+   ],
+   "ticks": [
+    158,
+    159,
+    160
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_read_S"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "423d5b14a6e3820d5a8ffd281f3524e25c86d5e7ade6da968d5b306a45c9a8c6"
+  },
+  {
+   "id": "5600B-x16-read_write",
+   "kind": "minimum",
+   "rule": "read_write",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "RD",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "WR",
+    0,
+    0
+   ],
+   "ticks": [
+    115,
+    116,
+    117
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "read_write"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "ba9fbed70c13ce0660b602921104d788dbeda91a56165a2ff62ec97fd444c1d2"
+  },
+  {
+   "id": "5600B-x16-write_write_L",
+   "kind": "minimum",
+   "rule": "write_write_L",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "WR",
+    0,
+    0
+   ],
+   "ticks": [
+    127,
+    128,
+    129
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_write_L"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "16d42149dbf983d80d5a2e7b3e98e63d4ed5193e79eccab75a43594c73a7cea6"
+  },
+  {
+   "id": "5600B-x16-write_write_S",
+   "kind": "minimum",
+   "rule": "write_write_S",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     20,
+     "ACT",
+     1,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "WR",
+    1,
+    0
+   ],
+   "ticks": [
+    107,
+    108,
+    109
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "write_write_S"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "da8508bbe25640141cd3a5a52a296a949a522eb2c85a3f7c563befa201721416"
+  },
+  {
+   "id": "5600B-x16-pre_ref",
+   "kind": "minimum",
+   "rule": "pre_ref",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "PREpb",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "REFab",
+    0,
+    0
+   ],
+   "ticks": [
+    144,
+    145,
+    146
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "pre_ref"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "9ce4028a7ec505bfc9b3c2e93bdfe4392bf9a8a73eb039bbffde255feb920d8f"
+  },
+  {
+   "id": "5600B-x16-preall_ref",
+   "kind": "minimum",
+   "rule": "preall_ref",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "PREab",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "REFab",
+    0,
+    0
+   ],
+   "ticks": [
+    144,
+    145,
+    146
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "preall_ref"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "75a0ca0dd4bc063b6c4433678931a43748cc806aaaf969463c5734728eb2d400"
+  },
+  {
+   "id": "5600B-x16-preall_act",
+   "kind": "minimum",
+   "rule": "preall_act",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "PREab",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    0
+   ],
+   "ticks": [
+    143,
+    144,
+    145
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "preall_act"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "ea11c5142cc577785d996ace9005f0af52d5914ea070ea8a5be4ecbbccbef637"
+  },
+  {
+   "id": "5600B-x16-read_preall",
+   "kind": "minimum",
+   "rule": "read_preall",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "RD",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREab",
+    0,
+    0
+   ],
+   "ticks": [
+    121,
+    122,
+    123
+   ],
+   "expected": [
+    false,
+    true,
+    true
+   ],
+   "source": "Ramulator-7bead6c/ddr5.py",
+   "gates": [
+    [
+     "read_preall"
+    ],
+    [],
+    []
+   ],
+   "device": [
+    false,
+    true,
+    true
+   ],
+   "evidence": "01565eb99624f4b3e0fe441fb3de107206cadef6f03ae9451e8b4204468a202f"
+  },
+  {
+   "id": "5600B-x16-read_closed",
+   "kind": "scope",
+   "rule": "read_closed",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    1
+   ],
+   "ticks": [
+    100,
+    101,
+    102
+   ],
+   "expected": [
+    false,
+    false,
+    false
+   ],
+   "source": "audit-scope-48",
+   "gates": [
+    [
+     "read_closed"
+    ],
+    [
+     "read_closed"
+    ],
+    [
+     "read_closed"
+    ]
+   ],
+   "device": [
+    false,
+    false,
+    false
+   ],
+   "evidence": "1f22f57906cf91289d7f0d9001021aabca26d9cf9bc09fdddae06fde9e35c2ba"
+  },
+  {
+   "id": "5600B-x16-activate_open",
+   "kind": "scope",
+   "rule": "activate_open",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    0
+   ],
+   "ticks": [
+    100,
+    101,
+    102
+   ],
+   "expected": [
+    false,
+    false,
+    false
+   ],
+   "source": "audit-scope-48",
+   "gates": [
+    [
+     "activate_open"
+    ],
+    [
+     "activate_open"
+    ],
+    [
+     "activate_open"
+    ]
+   ],
+   "device": [
+    false,
+    false,
+    false
+   ],
+   "evidence": "4e598834cc5e572913afbf9fbbaae68bc4254e5e22651a672058f1ec8b6c3b3c"
+  },
+  {
+   "id": "5600B-x16-early_pre",
+   "kind": "scope",
+   "rule": "early_pre",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREpb",
+    0,
+    0
+   ],
+   "ticks": [
+    102,
+    104,
+    106
+   ],
+   "expected": [
+    false,
+    false,
+    false
+   ],
+   "source": "audit-scope-48",
+   "gates": [
+    [
+     "write_pre"
+    ],
+    [
+     "write_pre"
+    ],
+    [
+     "write_pre"
+    ]
+   ],
+   "device": [
+    false,
+    false,
+    false
+   ],
+   "evidence": "290d6a18ddadef6dcb24a903cb3baa8333fd784436d2ae1065b7cb42c4a3ff50"
+  },
+  {
+   "id": "5600B-x16-early_read",
+   "kind": "scope",
+   "rule": "early_read",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    0
+   ],
+   "ticks": [
+    102,
+    104,
+    106
+   ],
+   "expected": [
+    false,
+    false,
+    false
+   ],
+   "source": "audit-scope-48",
+   "gates": [
+    [
+     "write_read_L"
+    ],
+    [
+     "write_read_L"
+    ],
+    [
+     "write_read_L"
+    ]
+   ],
+   "device": [
+    false,
+    false,
+    false
+   ],
+   "evidence": "15531a6ea11e6d11d6bc5568bc9434e10e737290df8d3ac6714c812d4dd3f9d9"
+  },
+  {
+   "id": "5600B-x16-control_read_closed",
+   "kind": "positive",
+   "rule": "control_read_closed",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     20,
+     "ACT",
+     1,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    0
+   ],
+   "ticks": [
+    300,
+    301,
+    302
+   ],
+   "expected": [
+    true,
+    true,
+    true
+   ],
+   "source": "legal-control",
+   "gates": [
+    [],
+    [],
+    []
+   ],
+   "device": [
+    true,
+    true,
+    true
+   ],
+   "evidence": "9ee52c328cff5dbaaca6dbff2a85c6cb3bff6895784c03c22b3aabc9959d9115"
+  },
+  {
+   "id": "5600B-x16-control_activate_open",
+   "kind": "positive",
+   "rule": "control_activate_open",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "PREab",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "ACT",
+    0,
+    0
+   ],
+   "ticks": [
+    300,
+    301,
+    302
+   ],
+   "expected": [
+    true,
+    true,
+    true
+   ],
+   "source": "legal-control",
+   "gates": [
+    [],
+    [],
+    []
+   ],
+   "device": [
+    true,
+    true,
+    true
+   ],
+   "evidence": "feea90414990818543d011b959bafeb353c19f6481eee92f36c92d49424965c3"
+  },
+  {
+   "id": "5600B-x16-control_early_pre",
+   "kind": "positive",
+   "rule": "control_early_pre",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "PREpb",
+    0,
+    0
+   ],
+   "ticks": [
+    300,
+    301,
+    302
+   ],
+   "expected": [
+    true,
+    true,
+    true
+   ],
+   "source": "legal-control",
+   "gates": [
+    [],
+    [],
+    []
+   ],
+   "device": [
+    true,
+    true,
+    true
+   ],
+   "evidence": "f677eef6496a55ceb4cf4ca2f4483ea98c7ff27dd995cdfa73715d14f5065c36"
+  },
+  {
+   "id": "5600B-x16-control_early_read",
+   "kind": "positive",
+   "rule": "control_early_read",
+   "speed": 5600,
+   "width": 16,
+   "prefix": [
+    [
+     0,
+     "ACT",
+     0,
+     0
+    ],
+    [
+     100,
+     "WR",
+     0,
+     0
+    ]
+   ],
+   "query": [
+    "RD",
+    0,
+    0
+   ],
+   "ticks": [
+    300,
+    301,
+    302
+   ],
+   "expected": [
+    true,
+    true,
+    true
+   ],
+   "source": "legal-control",
+   "gates": [
+    [],
+    [],
+    []
+   ],
+   "device": [
+    true,
+    true,
+    true
+   ],
+   "evidence": "c238f0e62b79a241e26232569aa63b4a3d79ed71a0809fdeaaa41689ebb591a5"
+  }
+ ],
+ "mutations": {
+  "isolated": 192,
+  "detected": 190,
+  "injections": 192,
+  "masked": [
+   "4800B-x8-tFAW",
+   "5600B-x8-tFAW"
+  ],
+  "jedec_coverage": null
+ },
+ "metamorphic": {
+  "5119": {
+   "points": 384,
+   "digest": "83baec6af24b6f41959e7b0f59c6d7d7ad21cf8f4f5e348da719ef4b5086e758"
+  },
+  "195018": {
+   "points": 384,
+   "digest": "ca12d946904b215d6ab67c08181a531ee1409c9573d06f7c1630401fb0d8bd49"
+  }
+ },
+ "standard_baseline": null,
+ "closure": false,
+ "source_lock": "8115c7bc2c7df836f40eef7dd57893b4b6046eb9fff558bf4c04e656ccbc5953"
+}

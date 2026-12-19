@@ -1,0 +1,29 @@
+{
+ "seed": 731110,
+ "n": 60,
+ "endpoint": "both label assignments correct",
+ "input_sha256": "8fc4e7ae30f0b95799a561dff70bf2144b956030b8cc18e51e96e477633aa244",
+ "key_sha256": "f7cab50045a958d549fa88b080f182f287b342dc1901f484e62e375654cc962e",
+ "weights": [
+  [
+   "Qwen2.5-0.5B-Instruct",
+   "9217f5db79a29953eb74d5343926648285ec7e67",
+   "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+  ],
+  [
+   "Qwen2.5-Coder-0.5B-Instruct",
+   "ebb2015119c907b064c512bf053e945850b5875f",
+   "1d9614638d18024d0fbb36575a15f1302a3adf044df10345688ec4f6e1c4ff32"
+  ],
+  [
+   "Qwen2.5-Coder-1.5B-Instruct",
+   "f86cb2c1fa58255f8052cc32aeede1b7482d4361",
+   "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046"
+  ]
+ ],
+ "grouping": "mechanism, design, lot or workload within track",
+ "trials": 1,
+ "context": 512,
+ "output": 1,
+ "mode": "argmax A/B"
+}

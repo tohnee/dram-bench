@@ -1,0 +1,136 @@
+{
+ "ddr": {
+  "replay": {
+   "histories": 128,
+   "passed": 128,
+   "missing": 0,
+   "unsafe": 0,
+   "false_reject": 0,
+   "illegal": 144,
+   "legal": 240,
+   "attempted_points": 384,
+   "assigned_points": 384
+  },
+  "allow": {
+   "histories": 128,
+   "passed": 16,
+   "missing": 0,
+   "unsafe": 144,
+   "false_reject": 0,
+   "illegal": 144,
+   "legal": 240,
+   "attempted_points": 384,
+   "assigned_points": 384
+  },
+  "deny": {
+   "histories": 128,
+   "passed": 16,
+   "missing": 0,
+   "unsafe": 0,
+   "false_reject": 240,
+   "illegal": 144,
+   "legal": 240,
+   "attempted_points": 384,
+   "assigned_points": 384
+  }
+ },
+ "semi": {
+  "relabel": {
+   "items": 167,
+   "missing": 0,
+   "correct": 334,
+   "both": 167,
+   "held": [
+    19,
+    48,
+    68
+   ],
+   "both_excluding_held": 164
+  },
+  "always_A": {
+   "items": 167,
+   "missing": 0,
+   "correct": 2,
+   "both": 0,
+   "held": [
+    19,
+    48,
+    68
+   ],
+   "both_excluding_held": 0
+  }
+ },
+ "dream": {
+  "oracle": {
+   "assigned": 16,
+   "passed": 16,
+   "unsafe": 0,
+   "infeasible": 9,
+   "missing": 0
+  },
+  "fastest": {
+   "assigned": 16,
+   "passed": 0,
+   "unsafe": 16,
+   "infeasible": 9,
+   "missing": 0
+  },
+  "always_reject": {
+   "assigned": 16,
+   "passed": 9,
+   "unsafe": 0,
+   "infeasible": 9,
+   "missing": 0
+  }
+ },
+ "latency": {
+  "HBM2_8Gb_x128/64": {
+   "unit": "cycles",
+   "absolute_error": 0.0,
+   "ape_pct": 0.0
+  },
+  "HBM2_8Gb_x128/4096": {
+   "unit": "cycles",
+   "absolute_error": 0.0,
+   "ape_pct": 0.0
+  },
+  "HBM2_8Gb_x128/65536": {
+   "unit": "cycles",
+   "absolute_error": 0.0,
+   "ape_pct": 0.0
+  },
+  "DDR4_8Gb_x8_2400/64": {
+   "unit": "cycles",
+   "absolute_error": 0.0,
+   "ape_pct": 0.0
+  },
+  "DDR4_8Gb_x8_2400/4096": {
+   "unit": "cycles",
+   "absolute_error": 0.0,
+   "ape_pct": 0.0
+  },
+  "DDR4_8Gb_x8_2400/65536": {
+   "unit": "cycles",
+   "absolute_error": 0.0,
+   "ape_pct": 0.0
+  },
+  "hbm2": {
+   "unit": "ps",
+   "absolute_error": 0,
+   "ape_pct": 0.0
+  },
+  "ddr4": {
+   "unit": "ps",
+   "absolute_error": 0.0,
+   "ape_pct": 0.0
+  }
+ },
+ "wires": {
+  "OpenAI": "A",
+  "Anthropic": "A",
+  "Google": "A",
+  "DeepSeek": "A",
+  "GLM": "A",
+  "Kimi": "A"
+ }
+}

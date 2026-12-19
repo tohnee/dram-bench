@@ -1,0 +1,681 @@
+{
+ "html_sha256": "f57d99a4cb6c06a6ed565bdcb641071414cf7dc2cad47da5c9862b6849173f11",
+ "source": "historical report, original labels",
+ "answers": {
+  "v2_039abbabd23a192b4ecf4c05": [
+   "ADEF",
+   "ADEF"
+  ],
+  "v2_0c22371e373d6254cdd75fd4": [
+   "ABDJ",
+   "ABDJ"
+  ],
+  "v2_0d3df8f8abe2eecbd9515021": [
+   "ACDEFI",
+   "ACDEFI"
+  ],
+  "v2_10c620a6239edb82bb125f13": [
+   "ADFIJ",
+   "ADFIJ"
+  ],
+  "v2_137f55230ed3673f40730b8b": [
+   "BCDHIJ",
+   "BCDHIJ"
+  ],
+  "v2_14b119e99cff37aa8905f292": [
+   "BEFIJ",
+   "BEFIJ"
+  ],
+  "v2_18752f1606a24becb9939645": [
+   "ABCDEG",
+   "ABCDEG"
+  ],
+  "v2_1adb0cd25570d59c263a9123": [
+   "ADEFHJ",
+   "ADEFHJ"
+  ],
+  "v2_1be7ec3a7da08117365866c1": [
+   "E",
+   "E"
+  ],
+  "v2_20efd681a97920b3c492deab": [
+   "ACEGH",
+   "ACEGH"
+  ],
+  "v2_22b01a5d35497d3036d58f5e": [
+   "ACDFJ",
+   "ACDFJ"
+  ],
+  "v2_268fe12db472d07d5b2e76a3": [
+   "BCDEGH",
+   "BCDEGH"
+  ],
+  "v2_2b82525a0d1abf076eb0761e": [
+   "BGHI",
+   "BGHI"
+  ],
+  "v2_2cd64e32295572549e563cfb": [
+   "BCDFH",
+   "BCDFH"
+  ],
+  "v2_2e4311c04caca2d8383c2205": [
+   "BCGHI",
+   "BCGHI"
+  ],
+  "v2_3285957728e6b61fdce6d3b9": [
+   "CDEG",
+   "CDEG"
+  ],
+  "v2_32f0e093a9c8c446a9d251b2": [
+   "AEHIJ",
+   "AEHIJ"
+  ],
+  "v2_34143a294c64728f3bc803aa": [
+   "ABCDEG",
+   "ABCDEG"
+  ],
+  "v2_358415aad8fd2ec38a8657f2": [
+   "BCHIJ",
+   "ABCHIJ"
+  ],
+  "v2_3830b5eec35791fc178dfca6": [
+   "ADEFGH",
+   "ADEFGH"
+  ],
+  "v2_3b9beed825435d03cc579e00": [
+   "BDEFHJ",
+   "BDEFHJ"
+  ],
+  "v2_3e19682e71cbcacaba1fa7db": [
+   "ACDEGI",
+   "ACDEGI"
+  ],
+  "v2_42012349521ef004deb63fd3": [
+   "CDEHJ",
+   "CDEHJ"
+  ],
+  "v2_4654b7c04bf5bdd2e0c1a880": [
+   "BCDHI",
+   "BCDHI"
+  ],
+  "v2_4c2b7add64040167dcd7665e": [
+   "ADEFI",
+   "ADEFI"
+  ],
+  "v2_4d2bd41d207b96173b3a6fe3": [
+   "ACGHI",
+   "ACGHI"
+  ],
+  "v2_552d5d26a177c46793206c84": [
+   "ADEIJ",
+   "ADEIJ"
+  ],
+  "v2_57f5d436d0dcbb4c926fe981": [
+   "C",
+   "C"
+  ],
+  "v2_5a5df6bc9da4228373fb6882": [
+   "ADEHJ",
+   "ADEHJ"
+  ],
+  "v2_5e597a49bd4ad5572d2bc3f5": [
+   "BCDFHJ",
+   "BCDFHJ"
+  ],
+  "v2_717380c06be43404b559535d": [
+   "EFHIJ",
+   "EFHIJ"
+  ],
+  "v2_725bde78f548489d2fb7f275": [
+   "ABDGHJ",
+   "ABDGHJ"
+  ],
+  "v2_73993752217dd82d525ef195": [
+   "BDFH",
+   "BDFH"
+  ],
+  "v2_7487e7001b0b612bbd995485": [
+   "CFGHIJ",
+   "CFGHIJ"
+  ],
+  "v2_7bca74257dc6f854ebaada39": [
+   "ADEGI",
+   "ADEGI"
+  ],
+  "v2_855577d7a1d40327f7ddeb6b": [
+   "AEG",
+   "AEG"
+  ],
+  "v2_858ee014416a9813a0fb6737": [
+   "BCEGH",
+   "BCEGH"
+  ],
+  "v2_881e9b295d4781daabd9f3ec": [
+   "ABDFI",
+   "ABDFI"
+  ],
+  "v2_88a9dce2c14b34969ced82f1": [
+   "ACDFHJ",
+   "ACDFHJ"
+  ],
+  "v2_97da94882d212280405f0ab5": [
+   "ABFGHIJ",
+   "ABFGHIJ"
+  ],
+  "v2_9ec20f9a3b8365f391fd503d": [
+   "ACEFG",
+   "ACEFG"
+  ],
+  "v2_a3369a920c61bfc752cd19fc": [
+   "BHJ",
+   "BHJ"
+  ],
+  "v2_a40f05785704bd540ede1fff": [
+   "FHIJ",
+   "FHIJ"
+  ],
+  "v2_a6fe36ff219ed1cf3b88a6f6": [
+   "CDGIJ",
+   "CDGIJ"
+  ],
+  "v2_a9d696ff9cedb7eb1c9a2b1d": [
+   "BCDFJ",
+   "BCDFJ"
+  ],
+  "v2_add6e95cedd3593ff829bd33": [
+   "CDGIJ",
+   "CDGIJ"
+  ],
+  "v2_b16c988d67c7a541564f1c9a": [
+   "AEFGJ",
+   "AEFGJ"
+  ],
+  "v2_b1f598b64c94a581193d53f6": [
+   "ABHI",
+   "ABHI"
+  ],
+  "v2_bccba1a31a0832902f86ccc0": [
+   "ACDEG",
+   "ACDEG"
+  ],
+  "v2_be406ae876e34b633846c9a5": [
+   "BFHIJ",
+   "BFHIJ"
+  ],
+  "v2_c00474ee6945c55236af2270": [
+   "BEFGHI",
+   "BEFGHI"
+  ],
+  "v2_cc74935dce641b44be7f2a79": [
+   "DEFGHJ",
+   "DEFGHJ"
+  ],
+  "v2_d32c42e00e53763a77078baa": [
+   "ACFGHI",
+   "ACFGHI"
+  ],
+  "v2_d34babf5b9a4747477ec7608": [
+   "FGHIJ",
+   "FGHIJ"
+  ],
+  "v2_d38d0f3679bf569e7d5466b8": [
+   "BDHI",
+   "BDHI"
+  ],
+  "v2_d5a7c1040eaabe86965fe644": [
+   "ADEFIJ",
+   "ADEFIJ"
+  ],
+  "v2_d7298b03019c90ad5439d83c": [
+   "BCFGHI",
+   "BCFGHI"
+  ],
+  "v2_db27c06fc29b6fde9c993c7c": [
+   "BCEFHI",
+   "BCEFHI"
+  ],
+  "v2_dc59353b882e08760fba4e13": [
+   "EGHI",
+   "EGHI"
+  ],
+  "v2_dea8dac53a6b51da6a537e37": [
+   "BCFGH",
+   "BCFGH"
+  ],
+  "v2_defac4c253e77f8b8c5951f7": [
+   "CFGJ",
+   "CFGJ"
+  ],
+  "v2_e2063583d328c8d0a30f63f4": [
+   "BCDEHJ",
+   "BCDEHJ"
+  ],
+  "v2_e21faa43bfade041f6353357": [
+   "CE",
+   "CE"
+  ],
+  "v2_e423da1f0d96cd91cc747e98": [
+   "CDG",
+   "CDG"
+  ],
+  "v2_e4ab02add41d6875dcabdf00": [
+   "BCDFHJ",
+   "BCDFHJ"
+  ],
+  "v2_ebfa6b3190cad6152c73824e": [
+   "CDGIJ",
+   "CDGIJ"
+  ],
+  "v2_ec4fc32470752f621981a012": [
+   "BGHIJ",
+   "BGHIJ"
+  ],
+  "v2_ef9c05259659df8f1339e737": [
+   "ABCD",
+   "ABCD"
+  ],
+  "v2_f154caaf57ed8fee76f3898f": [
+   "CDEFJ",
+   "CDEFJ"
+  ],
+  "v2_f23def7689e780fe12bcdb85": [
+   "ABEFIJ",
+   "ABEFIJ"
+  ],
+  "v2_f266e75893766c606bf212f8": [
+   "BGJ",
+   "BG"
+  ],
+  "v2_f68d3e5343e8d9785997ac23": [
+   "ABCGHI",
+   "ABCGHI"
+  ],
+  "v2_f7139d46bea037395985f6a3": [
+   "ABDEG",
+   "ABDEG"
+  ],
+  "v2_fb295cdb26381c736bcae22e": [
+   "FGJ",
+   "FGJ"
+  ],
+  "v9_01aa46c34ec00f9315510ead": [
+   "ADFGHJ",
+   "ADFGHJ"
+  ],
+  "v9_04edd64a461b0c826c22dbb8": [
+   "DFGIJ",
+   "DFGIJ"
+  ],
+  "v9_0921ddadd6af5f126c67fcda": [
+   "ACEGIJ",
+   "ACEGIJ"
+  ],
+  "v9_0d5090f2f1ea5b7ba0c00a8f": [
+   "BDEGHJ",
+   "BDEGHJ"
+  ],
+  "v9_0d7480bdf9afa159efd3dc3b": [
+   "EFGI",
+   "EFGI"
+  ],
+  "v9_0fe2497eca12a7eb1e48c80b": [
+   "DEFGIJ",
+   "DEFGIJ"
+  ],
+  "v9_100b712b26564d840f5a3d3f": [
+   "BDFHIJ",
+   "BDFHIJ"
+  ],
+  "v9_152330466ab802098d9e213d": [
+   "AGIJ",
+   "AGIJ"
+  ],
+  "v9_153b0b54f9222293aa93574d": [
+   "ABCEGH",
+   "ABCEGH"
+  ],
+  "v9_15a480961c0f2155fea54005": [
+   "CFHIJ",
+   "CFHIJ"
+  ],
+  "v9_15d0a6771be7bfb2eea11f70": [
+   "ACDHIJ",
+   "ACDHIJ"
+  ],
+  "v9_162f1f5a76753f1e45bde37b": [
+   "ACFHIJ",
+   "ACFHIJ"
+  ],
+  "v9_190133bc3a217d28c2f261a7": [
+   "BCFHI",
+   "BCFHI"
+  ],
+  "v9_1dc258cdf2a909aba895a115": [
+   "AEFGH",
+   "AEFGH"
+  ],
+  "v9_2053b45b4f4a5d19d739ec72": [
+   "BCGIJ",
+   "BCGIJ"
+  ],
+  "v9_20912aae04ef54e37195f855": [
+   "BCDEF",
+   "BCDEF"
+  ],
+  "v9_21faac3b75f84824ed629f78": [
+   "ABGH",
+   "ABGH"
+  ],
+  "v9_28c90c413678fd69a213ebd0": [
+   "ABCGHI",
+   "ABCGHI"
+  ],
+  "v9_2a51364d7ae84c41de29d5a4": [
+   "ABDHI",
+   "ABDHI"
+  ],
+  "v9_2bf132e52c542ecafa6110f5": [
+   "BEGHIJ",
+   "BEGHIJ"
+  ],
+  "v9_2cdedeeccb2add01b4ef8462": [
+   "ABDFGI",
+   "ABDFGI"
+  ],
+  "v9_2d45cc008654c4b688baad24": [
+   "G",
+   "G"
+  ],
+  "v9_2dfc205c616803d317d00d97": [
+   "AEFHIJ",
+   "AEFHIJ"
+  ],
+  "v9_30ba909df168952cd0cf480c": [
+   "ABCDEFI",
+   "ABCDEFI"
+  ],
+  "v9_331c1a465fd39b9ef2b4ea4b": [
+   "AEFGH",
+   "AEFGH"
+  ],
+  "v9_3b28054048e42b6594c82eab": [
+   "E",
+   "E"
+  ],
+  "v9_3de25bd12019ec6dbc9f7174": [
+   "CEGHI",
+   "CEGHI"
+  ],
+  "v9_4344df7e18e8fb95ba15c137": [
+   "ABEIJ",
+   "ABEIJ"
+  ],
+  "v9_474ae23bf9e72f8a8076e6c0": [
+   "AGH",
+   "AGH"
+  ],
+  "v9_476bc8ad32eb5a16ddf47704": [
+   "ACEI",
+   "ACEI"
+  ],
+  "v9_525bb94fd9cba1bc052df90a": [
+   "ADEF",
+   "ADEF"
+  ],
+  "v9_527d9ea4eafa74541a5c849c": [
+   "ADFH",
+   "ADFH"
+  ],
+  "v9_55c107e262ea66d97b3ed10f": [
+   "BCDGI",
+   "BCDGI"
+  ],
+  "v9_56cd831df438456fa084c55c": [
+   "ABDEH",
+   "ABDEH"
+  ],
+  "v9_588613dbca035b782d6cd19f": [
+   "BDEGJ",
+   "BDEGJ"
+  ],
+  "v9_5da7078c9aeb0a5904a0831b": [
+   "BCEFGH",
+   "BCEFGH"
+  ],
+  "v9_6417fe1a5eb3a32b1195639e": [
+   "CDEIJ",
+   "CDEIJ"
+  ],
+  "v9_668431808bcc5f8f14596dc2": [
+   "DEFGH",
+   "DEFGH"
+  ],
+  "v9_6737b9cd033d311cdd4bb117": [
+   "AFHIJ",
+   "AFHIJ"
+  ],
+  "v9_69382396461ffdf711ad45c6": [
+   "BCFGI",
+   "BCFGI"
+  ],
+  "v9_697f96f47f0f3043328d8fb7": [
+   "DEFGHJ",
+   "DEFGHJ"
+  ],
+  "v9_6af1a7dd37671484eec286ed": [
+   "DEFG",
+   "DEFG"
+  ],
+  "v9_6dd2428459fa3d87720b75ab": [
+   "ABFGHI",
+   "ABFGHI"
+  ],
+  "v9_6de8f766fb220c20663a8cf5": [
+   "BEGHIJ",
+   "BEGHIJ"
+  ],
+  "v9_7346f3b53a979f2f7a995337": [
+   "BDFGI",
+   "BDFGI"
+  ],
+  "v9_75eb816d3d5c38ee8b1fa491": [
+   "ABDEHI",
+   "ABDEHI"
+  ],
+  "v9_768083dbf735b5c6d740529b": [
+   "BCDFIJ",
+   "BCDFIJ"
+  ],
+  "v9_76a56d8d23be47fd188e5fd5": [
+   "BDFGIJ",
+   "BDFGIJ"
+  ],
+  "v9_7cc6f34417149f53dee685f4": [
+   "CDFGHJ",
+   "CDFGHJ"
+  ],
+  "v9_7e70efe15ec4eed2333984a4": [
+   "ABDEHJ",
+   "ABDEHJ"
+  ],
+  "v9_82088f34b79b2112ee88e8e6": [
+   "ABFGHJ",
+   "ABFGHJ"
+  ],
+  "v9_8244a3caa895e7a65807b44e": [
+   "DEIJ",
+   "DEIJ"
+  ],
+  "v9_82eded431322212a2fb0b645": [
+   "ABDFIJ",
+   "ABDFIJ"
+  ],
+  "v9_88ee3ba15177d42cf2e16952": [
+   "AEHIJ",
+   "AEHIJ"
+  ],
+  "v9_8a50748646fc5f9441866f34": [
+   "ABCFHI",
+   "ABCFHI"
+  ],
+  "v9_8aa3e4cfd19710098f0ab5c2": [
+   "CEFIJ",
+   "CEFIJ"
+  ],
+  "v9_8abe0979b7e771b270cfe843": [
+   "BCFGH",
+   "BCFGH"
+  ],
+  "v9_8c10b8e4a8c9ecd005e8ca34": [
+   "ACDEFGJ",
+   "ACDEFGJ"
+  ],
+  "v9_96c36dc23631c7ab73b9e8eb": [
+   "ABFGHJ",
+   "ABFGHJ"
+  ],
+  "v9_9962bc4dc1f72b4e687b4b3d": [
+   "BCGIJ",
+   "BCGIJ"
+  ],
+  "v9_9c3390fb404b63602d399bd0": [
+   "BEHIJ",
+   "BEHIJ"
+  ],
+  "v9_9f03c52ad7853fe0c7f8438f": [
+   "ADEFHI",
+   "ADEFHI"
+  ],
+  "v9_a073bb076b14ed6ba69d8b50": [
+   "CDEHJ",
+   "CDEHJ"
+  ],
+  "v9_a130a022e074d1f3c8038ebd": [
+   "ACEFIJ",
+   "ACEFIJ"
+  ],
+  "v9_a69dca3fa85e927889948558": [
+   "CFGHI",
+   "CFGHI"
+  ],
+  "v9_a75718370a293b7604f6301e": [
+   "ABCHJ",
+   "ABCHJ"
+  ],
+  "v9_a90a7a42d5e923391e907ae0": [
+   "CDFHI",
+   "CDFHI"
+  ],
+  "v9_aef59e6d02fceef2b9687925": [
+   "ADEJ",
+   "ADEJ"
+  ],
+  "v9_b1d97e4e681fa6bce444493d": [
+   "CDGI",
+   "CDGI"
+  ],
+  "v9_b2d432b5f0d8097b8de5ac96": [
+   "BDFGIJ",
+   "BDFGIJ"
+  ],
+  "v9_b2d85f3aab79bf6ebb5ec2f6": [
+   "AFGHI",
+   "AFGHI"
+  ],
+  "v9_b3d836385d4ed58d9116d371": [
+   "ACDEI",
+   "ACDEI"
+  ],
+  "v9_b632cb424d9e75f31ca613e7": [
+   "ABCDEGH",
+   "ABCDEGH"
+  ],
+  "v9_b920e52ef7595188587591eb": [
+   "F",
+   "F"
+  ],
+  "v9_c0faa08eb6776449bea081f6": [
+   "ABCEI",
+   "ABCEI"
+  ],
+  "v9_c310d51a681a95145f61c7b4": [
+   "ABCEJ",
+   "ABCEJ"
+  ],
+  "v9_c48d0de5fd8645e5dd0ea53b": [
+   "ABCFGH",
+   "ABCFGH"
+  ],
+  "v9_c5d1c9f72d16da0080c18a28": [
+   "AGHIJ",
+   "AGHIJ"
+  ],
+  "v9_c99ac9826de89395f53e6a17": [
+   "BCFH",
+   "BCFH"
+  ],
+  "v9_cb6c42fe47ec2c8001812bdf": [
+   "BCDFG",
+   "BCDFG"
+  ],
+  "v9_ce800b0ef329f54ab3d6e2d2": [
+   "ABCDFJ",
+   "ABCDFJ"
+  ],
+  "v9_d1c9c291a16b6147b92f6f48": [
+   "ABFGI",
+   "ABFGI"
+  ],
+  "v9_d6169a53ae5022348aef7a7b": [
+   "ABCFGI",
+   "ABCFGI"
+  ],
+  "v9_d65099662069e55e677c2e08": [
+   "BCDGHJ",
+   "BCDGHJ"
+  ],
+  "v9_dbe03fca7b00ea9c7f91d045": [
+   "BCDHJ",
+   "BCDHJ"
+  ],
+  "v9_e39630645054936c286fda3a": [
+   "BCEFGH",
+   "BCEFGH"
+  ],
+  "v9_ed786909d007dd1c5dd1647b": [
+   "CEGHJ",
+   "CEGHJ"
+  ],
+  "v9_f35bad59a84d834f81cf66e5": [
+   "BDFGJ",
+   "BDFGJ"
+  ],
+  "v9_fc79eb48103650e697acbafe": [
+   "BEGHI",
+   "BEGHI"
+  ],
+  "v9_fd1fda9806cde5146d631154": [
+   "ACDEGJ",
+   "ACDEGJ"
+  ],
+  "v9_fef4abc0e7ba99945e015626": [
+   "ADFGH",
+   "ADFGH"
+  ],
+  "v9_ffaee9dfde0f507bbfb235bc": [
+   "ABDFJ",
+   "ABDFJ"
+  ],
+  "v9_ffd7bfd7889d94c6e7c66fd0": [
+   "CDEHJ",
+   "CDEHJ"
+  ]
+ },
+ "summary": {
+  "n": 167,
+  "normal": 156,
+  "reversed": 156,
+  "both": 155,
+  "same": 165
+ }
+}

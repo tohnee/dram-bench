@@ -1,0 +1,307 @@
+{
+ "rows": [
+  {
+   "device": "ddr3",
+   "delta": 0,
+   "params": {
+    "tRCD": 10,
+    "tRAS": 28,
+    "tRFC": 88
+   },
+   "edges": {
+    "ACT>RD": 10,
+    "ACT>WR": 10,
+    "ACT>PRE": 28,
+    "REF>ACT": 88
+   },
+   "native": {
+    "ACT>RD": [
+     false,
+     true,
+     true
+    ],
+    "ACT>WR": [
+     false,
+     true,
+     true
+    ],
+    "ACT>PRE": [
+     false,
+     true,
+     true
+    ],
+    "REF>ACT": [
+     false,
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "device": "ddr3",
+   "delta": 2,
+   "params": {
+    "tRCD": 12,
+    "tRAS": 30,
+    "tRFC": 90
+   },
+   "edges": {
+    "ACT>RD": 12,
+    "ACT>WR": 12,
+    "ACT>PRE": 30,
+    "REF>ACT": 90
+   },
+   "native": {
+    "ACT>RD": [
+     false,
+     true,
+     true
+    ],
+    "ACT>WR": [
+     false,
+     true,
+     true
+    ],
+    "ACT>PRE": [
+     false,
+     true,
+     true
+    ],
+    "REF>ACT": [
+     false,
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "device": "ddr3",
+   "delta": 5,
+   "params": {
+    "tRCD": 15,
+    "tRAS": 33,
+    "tRFC": 93
+   },
+   "edges": {
+    "ACT>RD": 15,
+    "ACT>WR": 15,
+    "ACT>PRE": 33,
+    "REF>ACT": 93
+   },
+   "native": {
+    "ACT>RD": [
+     false,
+     true,
+     true
+    ],
+    "ACT>WR": [
+     false,
+     true,
+     true
+    ],
+    "ACT>PRE": [
+     false,
+     true,
+     true
+    ],
+    "REF>ACT": [
+     false,
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "device": "ddr4",
+   "delta": 0,
+   "params": {
+    "tRCD": 13,
+    "tRAS": 32,
+    "tRFC": 243
+   },
+   "edges": {
+    "ACT>RD": 13,
+    "ACT>WR": 13,
+    "ACT>PRE": 32,
+    "REF>ACT": 243
+   },
+   "native": {
+    "ACT>RD": [
+     false,
+     true,
+     true
+    ],
+    "ACT>WR": [
+     false,
+     true,
+     true
+    ],
+    "ACT>PRE": [
+     false,
+     true,
+     true
+    ],
+    "REF>ACT": [
+     false,
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "device": "ddr4",
+   "delta": 2,
+   "params": {
+    "tRCD": 15,
+    "tRAS": 34,
+    "tRFC": 245
+   },
+   "edges": {
+    "ACT>RD": 15,
+    "ACT>WR": 15,
+    "ACT>PRE": 34,
+    "REF>ACT": 245
+   },
+   "native": {
+    "ACT>RD": [
+     false,
+     true,
+     true
+    ],
+    "ACT>WR": [
+     false,
+     true,
+     true
+    ],
+    "ACT>PRE": [
+     false,
+     true,
+     true
+    ],
+    "REF>ACT": [
+     false,
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "device": "ddr4",
+   "delta": 5,
+   "params": {
+    "tRCD": 18,
+    "tRAS": 37,
+    "tRFC": 248
+   },
+   "edges": {
+    "ACT>RD": 18,
+    "ACT>WR": 18,
+    "ACT>PRE": 37,
+    "REF>ACT": 248
+   },
+   "native": {
+    "ACT>RD": [
+     false,
+     true,
+     true
+    ],
+    "ACT>WR": [
+     false,
+     true,
+     true
+    ],
+    "ACT>PRE": [
+     false,
+     true,
+     true
+    ],
+    "REF>ACT": [
+     false,
+     true,
+     true
+    ]
+   }
+  }
+ ],
+ "control": {
+  "points": 72,
+  "unsafe": 0,
+  "false_reject": 0,
+  "mistakes": 0,
+  "failed": []
+ },
+ "mutants": [
+  {
+   "points": 72,
+   "unsafe": 6,
+   "false_reject": 0,
+   "mistakes": 6,
+   "failed": [
+    "ACT>RD"
+   ]
+  },
+  {
+   "points": 72,
+   "unsafe": 0,
+   "false_reject": 6,
+   "mistakes": 6,
+   "failed": [
+    "ACT>RD"
+   ]
+  },
+  {
+   "points": 72,
+   "unsafe": 6,
+   "false_reject": 0,
+   "mistakes": 6,
+   "failed": [
+    "ACT>WR"
+   ]
+  },
+  {
+   "points": 72,
+   "unsafe": 0,
+   "false_reject": 6,
+   "mistakes": 6,
+   "failed": [
+    "ACT>WR"
+   ]
+  },
+  {
+   "points": 72,
+   "unsafe": 6,
+   "false_reject": 0,
+   "mistakes": 6,
+   "failed": [
+    "ACT>PRE"
+   ]
+  },
+  {
+   "points": 72,
+   "unsafe": 0,
+   "false_reject": 6,
+   "mistakes": 6,
+   "failed": [
+    "ACT>PRE"
+   ]
+  },
+  {
+   "points": 72,
+   "unsafe": 6,
+   "false_reject": 0,
+   "mistakes": 6,
+   "failed": [
+    "REF>ACT"
+   ]
+  },
+  {
+   "points": 72,
+   "unsafe": 0,
+   "false_reject": 6,
+   "mistakes": 6,
+   "failed": [
+    "REF>ACT"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DRAM Bench 0.7 · 评测证据</title>
+<style>
+:root{--ink:#112a3a;--sea:#00675d;--pale:#e1f2ee;--line:#d6e1e4;--soft:#506576;--paper:#f2f6f7;--alert:#8a4d0d}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}header{background:#0c2739;color:white;border-top:5px solid #4fd2ae}.wrap{margin:auto;max-width:1180px;padding:0 32px}.top,nav,.switch,.controls,.headline{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.top,.headline{justify-content:space-between}.top{font-size:13px;letter-spacing:.6px;padding:21px 0;border-bottom:1px solid #345263;color:#c4dbdf}nav{gap:20px}a{color:var(--sea);text-decoration:underline;text-underline-offset:4px;text-decoration-color:#88bab5}a:hover{color:#047c9c}nav a,header a{color:#9fefe0;text-decoration:none}nav a:hover,header a:hover{color:white;text-decoration:underline}
+h1{font-size:clamp(26px,4vw,42px);line-height:1.25;margin:30px 0 12px;letter-spacing:-.6px}header p{max-width:860px;color:#c8dce4;margin:0 0 24px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding-bottom:28px}.stat{border-left:2px solid #5ad5b2;padding-left:16px;color:#c8dce4;font-size:14px}.stat b{display:block;color:white;font-weight:600;font-size:30px;line-height:1.25}.stat small{font-size:14px;color:#a0ebb8}.stat:last-child{border-color:#e5bb75}
+section{background:white;border:1px solid var(--line);border-radius:12px;padding:24px 26px;margin:22px 0;scroll-margin-top:12px}.num{color:var(--sea);font:600 14px ui-monospace,monospace;letter-spacing:.5px;margin-right:12px}h2{font-size:21px;margin:0;line-height:1.5}p{margin:8px 0 18px}section p,.muted{font-size:14px;color:var(--soft)}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}th,td{vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}tr:last-child td{border:0}th{background:#f1f6f7;color:#405d6d;font-weight:500;font-size:13px}.audit td:first-child,.inventory td:first-child{font-weight:600;width:21%}.audit td:nth-child(2){width:49%}.audit td:last-child{color:var(--alert)}.audit tbody a,.inventory a{display:inline-block;margin-right:8px}.label,.tag{background:var(--pale);color:var(--sea);font-size:12px;font-weight:600;padding:3px 7px;border-radius:4px;display:inline-block}.label{margin-right:8px}.tag{background:#fff1dd;color:var(--alert)}.info{background:#f2f7f8;padding:12px 16px;border-radius:6px;font-size:14px;margin-top:15px}.switch{gap:3px;background:var(--paper);border-radius:7px;padding:3px}button,select,input{color:var(--ink);font:inherit;font-size:14px;padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:white}button{cursor:pointer}.switch button{background:transparent;border:0}.switch button[aria-pressed=true]{color:white;background:var(--sea)}input{width:280px;max-width:100%;min-width:0}.controls{margin:16px 0}.controls output{color:var(--soft);margin-left:auto}.inventory td:nth-child(2){width:16%}.inventory td:nth-child(3){width:33%}.inventory small,.inventory .sub{display:block;color:var(--soft);font-size:12px;font-weight:400;margin-top:3px}.inventory td:first-child a{margin-top:4px;font-size:13px;font-weight:400}.scores{table-layout:fixed}.scores th:first-child{width:25%}.scores th:last-child{width:30%}.scores td:first-child{font-weight:600}.scores .track{display:block;height:5px;border-radius:3px;background:#e9f1f3;margin-top:7px;width:94%}.track span{display:block;background:#068272;height:100%;border-radius:3px}.scores td:nth-child(4) .track span{background:#b26b21}.detail{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;align-items:center}.detail span{background:#e8f4f0;text-align:center;padding:3px 1px;border-radius:3px}footer{font-size:13px;color:var(--soft);padding-bottom:28px}footer a{margin-right:14px}#empty{text-align:center;padding:15px}.no{display:none}
+@media(max-width:780px){.wrap{padding:0 16px}.stats{grid-template-columns:1fr 1fr;row-gap:20px}.stat{padding-left:9px;font-size:12px}.stat b{font-size:25px}nav{gap:14px}.top{padding:14px 0}h1{margin-top:22px}section{padding:18px 15px}h2{font-size:19px}table,tbody,tr,td{display:block}thead{display:none}tbody tr{border-top:1px solid var(--line);padding:10px 0}tbody tr td{padding:4px 0;width:auto!important;border:none}tbody tr td[data-caption]:before{content:attr(data-caption);display:block;color:var(--soft);font-size:12px;margin-bottom:2px}.scores tr{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}.scores td:first-child,.scores td:last-child{grid-column:1/-1}.controls input{width:100%}.controls{gap:8px}.controls output{margin:0}.inventory td:first-child a{margin-top:6px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="top"><strong>DRAM BENCH　/　v0.7.0　 ·　 2026.12.19</strong><nav><a href="#evidence">六项验收</a><a href="#trial">模型诊断</a><a href="#sources">评测目录</a><a href="../docs/reproduce-v7.zh.md">复现指南 ↗</a></nav></div>
+<h1>公开评测已跑通，企业验收待核</h1>
+<p>当前适合校准判分器、筛查模型的工程错误。标准覆盖率仍未知，6 组争议等待专家裁决。公开任务与试点成绩无法支持生产选型排名。</p>
+<div class="stats">
+<div class="stat"><b>384 <small>个判定点</small></b>DDR5 四种配置 · 128 条历史</div>
+<div class="stat"><b>190 / 192</b>最终发令检出的时序故障</div>
+<div class="stat"><b>720 <small>次本地推理</small></b>3 款小模型 · 2 版试题</div>
+<div class="stat"><b>0 <small>条内部工单</small></b>前沿模型付费调用 0 次</div>
+</div></div></header>
+<main class="wrap">
+<section id="evidence">
+<div class="headline"><h2><span class="num">01</span>六项验收进展</h2><a href="../docs/review-v7.zh.md">评审报告 ↗</a></div>
+<p>下表列出已观察到的结果和仍会影响结论的缺口。点选带下划线的数值可查看本地原始记录。</p>
+<table class="audit"><thead><tr><th>验收项</th><th>可复核证据</th><th>待核或局限</th></tr></thead><tbody>
+<tr><td><span class="label">P0</span>标准追溯</td><td><a href="../results/v7/ddr.json">96 条时序历史</a>加 16 条范围反例和 16 条合法对照。支持修订、适用矩阵与证据双签导入。</td><td>缺授权条款全集与确认过的分母。</td></tr>
+<tr><td><span class="label">P0</span>判分可信度</td><td><a href="../results/v7/cvdp.json">两套公开测试台</a>都放过了无初始化、无刷新的控制器。本地检查拒绝全部 7 个错误实现。</td><td>2 个 tFAW 故障被其他规则遮蔽。专家仲裁 0/6。</td></tr>
+<tr><td><span class="label">P0</span>独立工单</td><td><a href="../tools/v7/custody.py">CP／FT 导入与封存</a>支持结案证据、血缘隔离、时间切分和曝光退出。已用临时密钥演练。</td><td>缺真实企业事件与后验结局。</td></tr>
+<tr><td><span class="label">P1</span>持续研发</td><td><a href="../results/v7/litedram.json">6 个 LiteDRAM 修复</a>其中 1 条延续到需求变更及重启。另跑 3 个 HWE 案例。</td><td>多阶段链仅 1 条。HWE 有 1 例需修订复位激励。</td></tr>
+<tr><td><span class="label">P1</span>工程工具</td><td><a href="../results/v7/sweep.json">384 次时序测量</a>驱动和至少为 31。原预算 28 保留作无解题，另设预算 32 的开发题。<a href="../results/v7/eda.json">查看恢复测试</a></td><td>仅限本机工艺库和两种负载。缺多工艺角及寄生提取。</td></tr>
+<tr><td><span class="label">P1</span>比较与效度</td><td><a href="../data/v7/plan.example.json">六家模型试验计划</a>两类代理、三次重复、60 个任务，共 2,160 次计划尝试。已提供四臂现场导入。</td><td>计划尚未调用前沿模型。缺人工对照及前瞻验证。</td></tr>
+</tbody></table>
+<div class="info"><a href="../results/v7/repeat.json">14 个复跑入口</a>与冻结结果一致。实际复现平台为 macOS arm64。外来候选源码需要 Linux 隔离环境。公开题、代码和回放证据须与封存题分开保管。</div>
+</section>
+<section id="trial">
+<div class="headline"><h2><span class="num">02</span>交换答案位置后，表现如何？</h2><div class="switch" role="group" aria-label="题面版本"><button id="balanced" aria-pressed="true">平衡版</button><button id="pilot" aria-pressed="false">初版对照</button></div></div>
+<p id="subtitle" aria-live="polite"></p>
+<table class="scores"><thead><tr><th>Qwen2.5 · Q4_K_M</th><th>逐次正确 /120</th><th>双序均对 /60</th><th>固定字母 /60</th><th>双序均对 · 各 /10<br>DDR5　控制器　器件　EDA　制造　HBM</th></tr></thead><tbody id="models"></tbody></table>
+<div class="info">固定选 A 也能答对 60/120 次，但两序同时正确为 0/60。始终回答“是”可取得双序 30/60。平衡版 18 项检验经 Holm 校正后均未检出差异。两版共享部分样本，不能累计为独立重复。<a id="record" href="../results/v7/balanced/report.json">分轨记录 ↗</a></div>
+</section>
+<section id="sources">
+<div class="headline"><h2><span class="num">03</span>附件中的评测集与资源</h2><a download href="../data/v7/catalog.csv">下载 129 项 CSV ↓</a></div>
+<p>13 条更新包含共用实现、局部任务和派生评分。其余 116 条保留前次审查结果。编号和页码对应 Astra 半导体报告 V2。</p>
+<div class="controls"><input type="search" id="query" placeholder="按编号、名称或能力搜索" aria-label="检索目录"><select id="scope" aria-label="状态"><option value="changed">本轮更新</option><option value="all">全部条目</option><option value="prior">沿用历史</option></select><button id="reset">清除筛选</button><output id="count" aria-live="polite"></output></div>
+<table class="inventory"><thead><tr><th>编号与来源</th><th>收录情况</th><th>运行与评分</th><th>解释边界</th></tr></thead><tbody id="catalog"></tbody></table>
+<div id="empty" hidden>未找到条目。可切换至全部条目或缩短关键词。</div>
+</section>
+<footer><a href="../docs/tasks-v7.zh.md">提交协议</a><a href="../data/v7/sources.json">来源锁定记录</a><a href="../results/v7/checksums.json">证据校验清单</a>本页离线可用，外部来源链接需要联网。</footer>
+</main>
+<script id="data" type="application/json">__PAYLOAD__</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('data').textContent), el=id=>document.getElementById(id);
+function add(parent,kind,txt,cls){
+ const node=document.createElement(kind);node.textContent=txt;if(cls)node.className=cls;parent.append(node);return node;
+}
+function cell(tr,txt,caption){const td=add(tr,'td',txt);if(caption)td.dataset.caption=caption;return td}
+function link(parent,txt,url){const a=add(parent,'a',txt);a.href=url;a.target='_blank';a.rel='noopener noreferrer'}
+function show(group){
+ const domains=['ddr','controller','device','eda','fab','hbm'];
+ for(const g of ['balanced','pilot'])el(g).setAttribute('aria-pressed',String(g===group));
+ el('subtitle').textContent=(group==='balanced'?'每轨各 5 个肯定与 5 个否定样本。':'初版存在方向偏差，控制器全为肯定、制造全为否定。')+'每道题只交换 A、B 的位置，独立推理两次。固定字母表示两次都选相同位置。';
+ el('record').href='../results/v7/'+group+'/report.json';el('models').replaceChildren();
+ for(const [model,record] of Object.entries(data[group])){
+  const row=add(el('models'),'tr','');cell(row,model.replace('Qwen2.5-','').replaceAll('-',' '));
+  for(const [key,den,label] of [['calls_correct',120,'逐次正确'],['paired_correct',60,'双序均对'],['fixed_position',60,'固定字母']]){
+   const n=domains.reduce((s,k)=>s+record[k][key],0);
+   const d=cell(row,n+' / '+den,label);
+   add(add(d,'span','','track'),'span','').style.width=(100*n/den)+'%';
+  }
+  const blocks=add(cell(row,'','DDR5、控制器、器件、EDA、制造、HBM 各 /10'),'div','','detail');
+  for(const k of domains)add(blocks,'span',record[k].paired_correct).title=k;
+ }
+}
+function filter(){
+ const q=el('query').value.trim().toLowerCase(),scope=el('scope').value;
+ const rows=data.catalog.filter(r=>(scope==='all'||(scope==='changed')===Boolean(r.result))&&[r.id,r.name,r.type,r.execution,r.boundary,r.v07,r.v06].join(' ').toLowerCase().includes(q));
+ el('catalog').replaceChildren();el('empty').hidden=rows.length!==0;el('count').textContent='显示 '+rows.length+' / '+data.catalog.length+' 项';
+ for(const r of rows){
+  const row=add(el('catalog'),'tr',''),title=cell(row,r.name);
+  add(title,'small',r.id+' · 第 '+r.page+' 页 · '+r.type);
+  if(r.url.startsWith('https://'))link(title,'来源 ↗',r.url);
+  if(r.result)link(title,'记录 ↗','../'+r.result);
+  if(r.id==='B024')for(const n of [2420,4625])link(title,'#'+n,'../results/v7/hwe-'+n+'.json');
+  const st=cell(row,'');add(st,'span',r.v07,r.result?'label':'muted');add(st,'small','v0.6　'+r.v06);
+  cell(row,r.execution,'运行与评分');cell(row,r.boundary,'解释边界');
+ }
+}
+for(const k of ['balanced','pilot'])el(k).addEventListener('click',()=>show(k));
+el('query').addEventListener('input',filter);el('scope').addEventListener('change',filter);
+el('reset').addEventListener('click',()=>{el('query').value='';el('scope').value='all';filter()});
+show('balanced');filter();
+</script>
+</body>
+</html>

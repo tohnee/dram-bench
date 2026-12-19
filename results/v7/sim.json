@@ -1,0 +1,44 @@
+{
+ "HBM2_8Gb_x128/64": {
+  "reads": 2048,
+  "mean_cycles": 46.5,
+  "bandwidth_GBs": 1.4563555555555556,
+  "cycles": 90000,
+  "hist_sha256": "9d9fa7b9fe809df7b67e9ed5e37634860cf668b6c86ae992c335f8c3b8f0ca21"
+ },
+ "HBM2_8Gb_x128/4096": {
+  "reads": 2048,
+  "mean_cycles": 821.3671875,
+  "bandwidth_GBs": 1.4563555555555556,
+  "cycles": 90000,
+  "hist_sha256": "a2a878581232ce9f8d93695e35ded477615bf745b2d478c4bcfcb700a96f1985"
+ },
+ "HBM2_8Gb_x128/65536": {
+  "reads": 2048,
+  "mean_cycles": 824.88525390625,
+  "bandwidth_GBs": 1.4563555555555556,
+  "cycles": 90000,
+  "hist_sha256": "8bd9ae42a2c1fcf3bf47d579c5fe522ceb3f98d63e6b6b8f81160a6837f8a1e0"
+ },
+ "DDR4_8Gb_x8_2400/64": {
+  "reads": 2048,
+  "mean_cycles": 239.73876953125,
+  "bandwidth_GBs": 1.7546452476572958,
+  "cycles": 90000,
+  "hist_sha256": "0cd0baa4d3663f70297e65e203b0153d829087072aeaeabd1999e41f9a9ee678"
+ },
+ "DDR4_8Gb_x8_2400/4096": {
+  "reads": 2048,
+  "mean_cycles": 667.85791015625,
+  "bandwidth_GBs": 1.7546452476572958,
+  "cycles": 90000,
+  "hist_sha256": "c81749e6141778b00f671d96fca67dd327bc4dc4ad1fb797c7146e0799518c16"
+ },
+ "DDR4_8Gb_x8_2400/65536": {
+  "reads": 2048,
+  "mean_cycles": 943.27001953125,
+  "bandwidth_GBs": 1.7546452476572958,
+  "cycles": 90000,
+  "hist_sha256": "9945028411a8427b8a09b3cc5c1c672dc15c61c77d307e281607c5d568a01f85"
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "inputs": "2126af513dba9f657e6b6b954189a9390e9820249eddc428ff1ab685dad2f0b4",
+ "measurements": "11d2e0648fb28bcb69a1a585c624d8b3d553b1b7a7afbbf251f04c64eb0d36af",
+ "results": {
+  "DRAMSim3": {
+   "predictions_mw": {
+    "allzeros/act_hammer": 1404.535,
+    "allzeros/interleaved": 1569.282,
+    "allzeros/streaming_all_banks": 1695.109,
+    "allzeros/streaming_reads": 1692.548,
+    "allzeros/wr_rd_turnaround": 1781.903,
+    "allzeros/ws_bg0_bg2": 2219.992,
+    "allzeros/bs1_ctx1024": 2234.225,
+    "allzeros/bs2_ctx1024": 2234.111,
+    "allzeros/bs4_ctx1024": 2234.106,
+    "allzeros/bs8_ctx1024": 2234.837,
+    "allzeros/bs16_ctx1024": 2235.804,
+    "allzeros/bs32_ctx1024": 2237.32,
+    "allzeros/bs64_ctx1024": 2238.517,
+    "allzeros/bs128_ctx1024": 2240.702,
+    "random/act_hammer": 1404.535,
+    "random/interleaved": 1569.282,
+    "random/streaming_all_banks": 1695.109,
+    "random/streaming_reads": 1692.548,
+    "random/wr_rd_turnaround": 1781.903,
+    "random/ws_bg0_bg2": 2219.992,
+    "random/bs1_ctx1024": 2234.225,
+    "random/bs2_ctx1024": 2234.111,
+    "random/bs4_ctx1024": 2234.106,
+    "random/bs8_ctx1024": 2234.837,
+    "random/bs16_ctx1024": 2235.804,
+    "random/bs32_ctx1024": 2237.32,
+    "random/bs64_ctx1024": 2238.517,
+    "random/bs128_ctx1024": 2240.702
+   },
+   "score": {
+    "allzeros": {
+     "workloads": 14,
+     "measurements": 346,
+     "macro_mape_pct": 21.63187497270141,
+     "mape_pct": {
+      "allzeros/act_hammer": 16.078126994898426,
+      "allzeros/interleaved": 20.569825263579464,
+      "allzeros/streaming_all_banks": 22.867182876708124,
+      "allzeros/streaming_reads": 20.645420069535593,
+      "allzeros/wr_rd_turnaround": 10.98122849319456,
+      "allzeros/ws_bg0_bg2": 23.250426930544617,
+      "allzeros/bs1_ctx1024": 23.78024417516139,
+      "allzeros/bs2_ctx1024": 23.60447063143899,
+      "allzeros/bs4_ctx1024": 23.389161035531046,
+      "allzeros/bs8_ctx1024": 23.521543817412336,
+      "allzeros/bs16_ctx1024": 23.575662554394423,
+      "allzeros/bs32_ctx1024": 23.620792350190396,
+      "allzeros/bs64_ctx1024": 23.429199117628073,
+      "allzeros/bs128_ctx1024": 23.532965307602304
+     }
+    },
+    "random": {
+     "workloads": 14,
+     "measurements": 244,
+     "macro_mape_pct": 41.6291419321567,
+     "mape_pct": {
+      "random/act_hammer": 21.844767864727245,
+      "random/interleaved": 34.56118236491705,
+      "random/streaming_all_banks": 41.032967252575304,
+      "random/streaming_reads": 42.7575553583509,
+      "random/wr_rd_turnaround": 23.762502025201766,
+      "random/ws_bg0_bg2": 48.92048424447925,
+      "random/bs1_ctx1024": 45.42884505992017,
+      "random/bs2_ctx1024": 46.50180480180696,
+      "random/bs4_ctx1024": 46.86598360538365,
+      "random/bs8_ctx1024": 46.62711827485616,
+      "random/bs16_ctx1024": 46.586499491232885,
+      "random/bs32_ctx1024": 46.46911803001862,
+      "random/bs64_ctx1024": 45.947678869551936,
+      "random/bs128_ctx1024": 45.50147980717186
+     }
+    }
+   }
+  },
+  "FGDRAM HBM2": {
+   "predictions_mw": {
+    "allzeros/act_hammer": 1677.153,
+    "allzeros/interleaved": 1786.383,
+    "allzeros/streaming_all_banks": 1678.706,
+    "allzeros/streaming_reads": 1671.921,
+    "allzeros/wr_rd_turnaround": 1662.674,
+    "allzeros/ws_bg0_bg2": 2120.826,
+    "allzeros/bs1_ctx1024": 2168.425,
+    "allzeros/bs2_ctx1024": 2168.534,
+    "allzeros/bs4_ctx1024": 2168.518,
+    "allzeros/bs8_ctx1024": 2168.742,
+    "allzeros/bs16_ctx1024": 2168.776,
+    "allzeros/bs32_ctx1024": 2168.796,
+    "allzeros/bs64_ctx1024": 2169.02,
+    "allzeros/bs128_ctx1024": 2169.089,
+    "random/act_hammer": 1677.153,
+    "random/interleaved": 2006.453,
+    "random/streaming_all_banks": 2137.08,
+    "random/streaming_reads": 2127.586,
+    "random/wr_rd_turnaround": 2165.68,
+    "random/ws_bg0_bg2": 3247.592,
+    "random/bs1_ctx1024": 3300.718,
+    "random/bs2_ctx1024": 3300.436,
+    "random/bs4_ctx1024": 3300.107,
+    "random/bs8_ctx1024": 3300.837,
+    "random/bs16_ctx1024": 3301.378,
+    "random/bs32_ctx1024": 3302.171,
+    "random/bs64_ctx1024": 3301.934,
+    "random/bs128_ctx1024": 3302.927
+   },
+   "score": {
+    "allzeros": {
+     "workloads": 14,
+     "measurements": 346,
+     "macro_mape_pct": 22.599461116841823,
+     "mape_pct": {
+      "allzeros/act_hammer": 11.274516632217736,
+      "allzeros/interleaved": 10.879796809573186,
+      "allzeros/streaming_all_banks": 23.61357122062781,
+      "allzeros/streaming_reads": 21.612510468286878,
+      "allzeros/wr_rd_turnaround": 15.429542032335043,
+      "allzeros/ws_bg0_bg2": 26.678794313402587,
+      "allzeros/bs1_ctx1024": 26.024986729413698,
+      "allzeros/bs2_ctx1024": 25.84687919099673,
+      "allzeros/bs4_ctx1024": 25.638271733949836,
+      "allzeros/bs8_ctx1024": 25.783383746404077,
+      "allzeros/bs16_ctx1024": 25.8668162021668,
+      "allzeros/bs32_ctx1024": 25.960112977099186,
+      "allzeros/bs64_ctx1024": 25.806416243485142,
+      "allzeros/bs128_ctx1024": 25.976857335826807
+     }
+    },
+    "random": {
+     "workloads": 14,
+     "measurements": 244,
+     "macro_mape_pct": 20.075727259282395,
+     "mape_pct": {
+      "random/act_hammer": 11.355130607408972,
+      "random/interleaved": 16.33121901585242,
+      "random/streaming_all_banks": 25.65831085560493,
+      "random/streaming_reads": 28.044449064163835,
+      "random/wr_rd_turnaround": 9.30867525274571,
+      "random/ws_bg0_bg2": 25.27656553199149,
+      "random/bs1_ctx1024": 19.379653619706872,
+      "random/bs2_ctx1024": 20.96750368842754,
+      "random/bs4_ctx1024": 21.51315137151587,
+      "random/bs8_ctx1024": 21.168665636474323,
+      "random/bs16_ctx1024": 21.129868502501758,
+      "random/bs32_ctx1024": 20.99112954530628,
+      "random/bs64_ctx1024": 20.269894345432743,
+      "random/bs128_ctx1024": 19.6659645928208
+     }
+    }
+   }
+  },
+  "Ayna": {
+   "predictions_mw": {
+    "allzeros/act_hammer": 1696.935,
+    "allzeros/interleaved": 1967.091,
+    "allzeros/streaming_all_banks": 2023.958,
+    "allzeros/streaming_reads": 2015.132,
+    "allzeros/wr_rd_turnaround": 1908.713,
+    "allzeros/ws_bg0_bg2": 2959.95,
+    "allzeros/bs1_ctx1024": 3012.855,
+    "allzeros/bs2_ctx1024": 3012.475,
+    "allzeros/bs4_ctx1024": 3011.818,
+    "allzeros/bs8_ctx1024": 3011.611,
+    "allzeros/bs16_ctx1024": 3010.586,
+    "allzeros/bs32_ctx1024": 3008.884,
+    "allzeros/bs64_ctx1024": 3005.672,
+    "allzeros/bs128_ctx1024": 3002.894,
+    "random/act_hammer": 1696.935,
+    "random/interleaved": 2189.8,
+    "random/streaming_all_banks": 2487.831,
+    "random/streaming_reads": 2476.263,
+    "random/wr_rd_turnaround": 2343.743,
+    "random/ws_bg0_bg2": 4100.233,
+    "random/bs1_ctx1024": 4158.595,
+    "random/bs2_ctx1024": 4157.696,
+    "random/bs4_ctx1024": 4156.484,
+    "random/bs8_ctx1024": 4156.334,
+    "random/bs16_ctx1024": 4155.017,
+    "random/bs32_ctx1024": 4152.807,
+    "random/bs64_ctx1024": 4147.358,
+    "random/bs128_ctx1024": 4143.525
+   },
+   "score": {
+    "allzeros": {
+     "workloads": 14,
+     "measurements": 346,
+     "macro_mape_pct": 8.089600099824647,
+     "mape_pct": {
+      "allzeros/act_hammer": 11.309583505286398,
+      "allzeros/interleaved": 9.337766864174888,
+      "allzeros/streaming_all_banks": 9.577341235883514,
+      "allzeros/streaming_reads": 8.701035359934501,
+      "allzeros/wr_rd_turnaround": 9.671988179328077,
+      "allzeros/ws_bg0_bg2": 6.594441404347831,
+      "allzeros/bs1_ctx1024": 6.767884542594074,
+      "allzeros/bs2_ctx1024": 7.361028707862233,
+      "allzeros/bs4_ctx1024": 7.132565411917832,
+      "allzeros/bs8_ctx1024": 7.602157601349526,
+      "allzeros/bs16_ctx1024": 7.65617718008344,
+      "allzeros/bs32_ctx1024": 7.203441301583357,
+      "allzeros/bs64_ctx1024": 7.237424903703843,
+      "allzeros/bs128_ctx1024": 7.101565199495553
+     }
+    },
+    "random": {
+     "workloads": 14,
+     "measurements": 244,
+     "macro_mape_pct": 7.602450650351144,
+     "mape_pct": {
+      "random/act_hammer": 11.190160090856143,
+      "random/interleaved": 9.679975600934773,
+      "random/streaming_all_banks": 13.456885635638564,
+      "random/streaming_reads": 16.25209583677159,
+      "random/wr_rd_turnaround": 8.393306153726025,
+      "random/ws_bg0_bg2": 6.225725398583804,
+      "random/bs1_ctx1024": 5.302056117603031,
+      "random/bs2_ctx1024": 4.85894495989205,
+      "random/bs4_ctx1024": 4.799856333133923,
+      "random/bs8_ctx1024": 5.141831598671449,
+      "random/bs16_ctx1024": 5.255355104547745,
+      "random/bs32_ctx1024": 5.316917978567507,
+      "random/bs64_ctx1024": 5.591493478717986,
+      "random/bs128_ctx1024": 4.969704817271419
+     }
+    }
+   }
+  }
+ }
+}

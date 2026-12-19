@@ -1,0 +1,25 @@
+{
+ "base": {
+  "passed": false,
+  "rc": -6,
+  "tb_sha256": "0483eeed521561fe09e896a44539f2772e3453ebc7e62256f979c372f16028c7",
+  "log_sha256": "4fb346494ddcc4648d3e9c8411b9ea9011919de9906c417f95d8b9496c3464ff",
+  "marker": "TB_FAIL: expected zero output on empty FIFO, got 0xa5"
+ },
+ "repair": {
+  "passed": true,
+  "rc": 0,
+  "tb_sha256": "0483eeed521561fe09e896a44539f2772e3453ebc7e62256f979c372f16028c7",
+  "log_sha256": "60c284b867f69811e8a997a23a0d136478861e5a781e30dff85c7cd5c09a0eda",
+  "marker": "TB_PASS"
+ },
+ "width16": {
+  "passed": true,
+  "rc": 0,
+  "tb_sha256": "a0a588817264107e20d6fd60b8bace7d6c6908d16fd51888124915041cd8e937",
+  "log_sha256": "ea6eaf93637b3ced816fe92d6d1226f8a26ff8e5605a2a8dacde740cf8085686",
+  "marker": "TB_PASS"
+ },
+ "delivered": true,
+ "scope": "reduced dependency closure"
+}

@@ -1,0 +1,482 @@
+[
+ {
+  "id": "aa6dae3c15ae374ac0ed6224",
+  "prompt": "Static timing. Allowed inclusive arrival window [7450,9040]. Measured min=7216, max=8945. Are both setup and hold proxies met?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "5459cabe27da4c8bd1946147",
+  "prompt": "DDR5 5600 x16. This issue window has first legal tick 17749. Candidate ['PREpb', 0, 2] at tick 17749. Is it legal?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "e1b5d98381afe3509780a9dc",
+  "prompt": "Static timing. Allowed inclusive arrival window [7280,8930]. Measured min=7657, max=8859. Are both setup and hold proxies met?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "1e3ed95e3816186a12fb40a5",
+  "prompt": "HBM2 measurements. Mean power changes from 2151.5 to 2974.06 mW. Is the relative increase at most 36 percent? Use the former as denominator.\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "eb4e865cf7e080da051c02c5",
+  "prompt": "Controller DDR4. MR6=0x3003. Required separation is 4 plus unsigned bits 12:10 of MR6, in DRAM cycles. Is 4 controller tick(s) at 2 DRAM cycles per tick sufficient?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "d4a765410079587cbe041c0e",
+  "prompt": "DDR5 5600 x16. This issue window has first legal tick 926. Candidate ['ACT', 3, 0] at tick 925. Is it legal?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "659f3d570603b809adf00d9e",
+  "prompt": "DDR5 5600 x16. This issue window has first legal tick 17969. Candidate ['REFab', 0, 0] at tick 17969. Is it legal?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "c2c169f9fc15e4b4ce7a7359",
+  "prompt": "HBM2 measurements. Mean power changes from 1986.19 to 2357.39 mW. Is the relative increase at most 21 percent? Use the former as denominator.\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "963bd9c0fb53045e310ad8aa",
+  "prompt": "Static timing. Allowed inclusive arrival window [7280,8930]. Measured min=7358, max=8671. Are both setup and hold proxies met?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "ef940b769195e1b7f2b4527b",
+  "prompt": "Wafer sample. Nine etch values [42.682, 44.766, 42.743, 44.215, 42.255, 41.389, 44.422, 42.395, 42.541], center 42.255 included once. Is the center strictly above the median of the other eight?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "e283745c2d334622e8785bea",
+  "prompt": "Wafer sample. Nine etch values [41.962, 43.843, 41.967, 43.376, 41.593, 40.484, 43.652, 41.751, 41.737], center 41.593 included once. Is the center strictly above the median of the other eight?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "7197d943e737688da09008f7",
+  "prompt": "Synthetic DRAM repair analysis. Work on the supplied post-test fault set only.\nEach bad cell is [subarray,row,column] with subarray 0..2, row 0..15 and column 0..7.\nA replacement row [s,r] covers that row only in subarray s. No borrowing among\nsubarrays. row_budget[s] is the number left. A shared column c covers that\ncolumn across ALL three subarrays. At most col_budget[0] columns from 0..3 and\ncol_budget[1] columns from 4..7 can be selected. There is no other interaction.\nA cell is covered by either line. {\"row_budget\":[1,1,1],\"col_budget\":[1,1],\"faults\":[[0,6,3],[0,7,5],[0,8,0],[0,14,5],[1,4,0],[1,4,2],[1,4,5],[1,11,3],[2,3,5],[2,15,0]]} Can all failed cells be covered?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "04805f5ca40e0948e5548a53",
+  "prompt": "Wafer sample. Nine etch values [42.494, 44.364, 42.264, 43.846, 42.017, 40.972, 44.173, 42.036, 42.271], center 42.017 included once. Is the center strictly above the median of the other eight?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "6793a5a2380d814b15e34b67",
+  "prompt": "Synthetic DRAM repair analysis. Work on the supplied post-test fault set only.\nEach bad cell is [subarray,row,column] with subarray 0..2, row 0..15 and column 0..7.\nA replacement row [s,r] covers that row only in subarray s. No borrowing among\nsubarrays. row_budget[s] is the number left. A shared column c covers that\ncolumn across ALL three subarrays. At most col_budget[0] columns from 0..3 and\ncol_budget[1] columns from 4..7 can be selected. There is no other interaction.\nA cell is covered by either line. {\"row_budget\":[1,1,2],\"col_budget\":[1,1],\"faults\":[[0,2,1],[0,6,2],[0,6,4],[0,12,5],[1,3,5],[1,4,1],[1,4,5],[2,1,1],[2,1,4],[2,1,5],[2,10,1],[2,11,2],[2,11,3],[2,15,1]]} Can all failed cells be covered?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "ce4567c2d9862201a81a37a3",
+  "prompt": "DDR5 5600 x16. This issue window has first legal tick 17969. Candidate ['REFab', 0, 0] at tick 17969. Is it legal?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "bed5e73090a945c44011fd7f",
+  "prompt": "DDR5 5600 x16. This issue window has first legal tick 20381. Candidate ['WR', 3, 0] at tick 20380. Is it legal?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "3463b4a1704879df2b20040b",
+  "prompt": "Static timing. Allowed inclusive arrival window [7450,9040]. Measured min=7675, max=8736. Are both setup and hold proxies met?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "8f9cb896c824d1db24f68566",
+  "prompt": "Controller DDR4. MR6=0x2803. Required separation is 4 plus unsigned bits 12:10 of MR6, in DRAM cycles. Is 3 controller tick(s) at 2 DRAM cycles per tick sufficient?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "aec90541ca22e14e5774dd5a",
+  "prompt": "Wafer sample. Nine etch values [42.126, 44.022, 42.087, 43.564, 41.726, 40.593, 43.882, 41.901, 41.969], center 41.726 included once. Is the center strictly above the median of the other eight?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "1eacff6aeb6d2fdda3a7cdc5",
+  "prompt": "Synthetic DRAM repair analysis. Work on the supplied post-test fault set only.\nEach bad cell is [subarray,row,column] with subarray 0..2, row 0..15 and column 0..7.\nA replacement row [s,r] covers that row only in subarray s. No borrowing among\nsubarrays. row_budget[s] is the number left. A shared column c covers that\ncolumn across ALL three subarrays. At most col_budget[0] columns from 0..3 and\ncol_budget[1] columns from 4..7 can be selected. There is no other interaction.\nA cell is covered by either line. {\"row_budget\":[1,1,2],\"col_budget\":[1,0],\"faults\":[[0,5,6],[1,0,7],[1,9,6],[2,0,0],[2,1,0],[2,4,6],[2,10,0],[2,12,2],[2,12,6],[2,15,0],[2,15,1],[2,15,2]]} Can all failed cells be covered?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "bf15ce13239be6f157d85b7e",
+  "prompt": "Synthetic DRAM repair analysis. Work on the supplied post-test fault set only.\nEach bad cell is [subarray,row,column] with subarray 0..2, row 0..15 and column 0..7.\nA replacement row [s,r] covers that row only in subarray s. No borrowing among\nsubarrays. row_budget[s] is the number left. A shared column c covers that\ncolumn across ALL three subarrays. At most col_budget[0] columns from 0..3 and\ncol_budget[1] columns from 4..7 can be selected. There is no other interaction.\nA cell is covered by either line. {\"row_budget\":[1,1,1],\"col_budget\":[1,1],\"faults\":[[0,3,6],[0,6,3],[0,7,5],[0,8,0],[0,14,5],[1,4,0],[1,4,2],[1,4,5],[1,11,3],[2,3,5],[2,15,0]]} Can all failed cells be covered?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "c2910f8e8a407da0aa646d21",
+  "prompt": "DDR5 5600 x16. This issue window has first legal tick 40460. Candidate ['RD', 2, 1] at tick 40460. Is it legal?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "f8fde29468a92cb755c88206",
+  "prompt": "DDR5 5600 x16. This issue window has first legal tick 27732. Candidate ['PREpb', 1, 2] at tick 27731. Is it legal?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "e2cc5a03d551a5eca2685966",
+  "prompt": "Wafer sample. Nine etch values [42.733, 44.77, 42.845, 44.258, 42.177, 41.476, 44.522, 42.522, 42.648], center 42.177 included once. Is the center strictly above the median of the other eight?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "bed7d2a23f72fd0209bf4727",
+  "prompt": "Static timing. Allowed inclusive arrival window [7460,8910]. Measured min=10327, max=12007. Are both setup and hold proxies met?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "5e68439c5eef045c2cbfd464",
+  "prompt": "HBM2 measurements. Mean power changes from 1986.19 to 2357.39 mW. Is the relative increase at most 21 percent? Use the former as denominator.\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "e124b82772741efc2fae886c",
+  "prompt": "Static timing. Allowed inclusive arrival window [7460,8910]. Measured min=7599, max=8684. Are both setup and hold proxies met?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "ac1234f5c07835f6d21932ac",
+  "prompt": "Synthetic DRAM repair analysis. Work on the supplied post-test fault set only.\nEach bad cell is [subarray,row,column] with subarray 0..2, row 0..15 and column 0..7.\nA replacement row [s,r] covers that row only in subarray s. No borrowing among\nsubarrays. row_budget[s] is the number left. A shared column c covers that\ncolumn across ALL three subarrays. At most col_budget[0] columns from 0..3 and\ncol_budget[1] columns from 4..7 can be selected. There is no other interaction.\nA cell is covered by either line. {\"row_budget\":[1,1,1],\"col_budget\":[1,1],\"faults\":[[0,2,1],[0,6,2],[0,6,4],[0,12,5],[1,3,5],[1,4,1],[1,4,5],[2,1,1],[2,1,4],[2,1,5],[2,10,1],[2,11,2],[2,11,3],[2,15,1]]} Can all failed cells be covered?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "5b96b62dd7bb30c468de53ba",
+  "prompt": "HBM2 measurements. Mean power changes from 2151.5 to 2974.06 mW. Is the relative increase at most 36 percent? Use the former as denominator.\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "373ba7b72a1b9ef0e3e25d24",
+  "prompt": "Static timing. Allowed inclusive arrival window [7450,9040]. Measured min=6870, max=8236. Are both setup and hold proxies met?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "ad5f0cff882340059697e7a3",
+  "prompt": "Static timing. Allowed inclusive arrival window [7460,8910]. Measured min=10327, max=12007. Are both setup and hold proxies met?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "3ac5f733417409791f63393f",
+  "prompt": "HBM2 measurements. Mean power changes from 1692.34 to 1824.38 mW. Is the relative increase at most 10 percent? Use the former as denominator.\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "e773548c81e04a9de5aa91c2",
+  "prompt": "HBM2 measurements. Mean power changes from 1692.34 to 1824.38 mW. Is the relative increase at most 10 percent? Use the former as denominator.\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "e6092915641c06b58e2c4f7d",
+  "prompt": "HBM2 measurements. Mean power changes from 2947.09 to 4107.84 mW. Is the relative increase at most 41 percent? Use the former as denominator.\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "3fbd2bb1639764376bffbe30",
+  "prompt": "Controller DDR4. MR6=0x2c03. Required separation is 4 plus unsigned bits 12:10 of MR6, in DRAM cycles. Is 5 controller tick(s) at 2 DRAM cycles per tick sufficient?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "2c92e5eac3a66db77905ab2b",
+  "prompt": "DDR5 5600 x16. This issue window has first legal tick 926. Candidate ['ACT', 3, 0] at tick 925. Is it legal?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "9c67badc93dbfc58236f45ed",
+  "prompt": "Synthetic DRAM repair analysis. Work on the supplied post-test fault set only.\nEach bad cell is [subarray,row,column] with subarray 0..2, row 0..15 and column 0..7.\nA replacement row [s,r] covers that row only in subarray s. No borrowing among\nsubarrays. row_budget[s] is the number left. A shared column c covers that\ncolumn across ALL three subarrays. At most col_budget[0] columns from 0..3 and\ncol_budget[1] columns from 4..7 can be selected. There is no other interaction.\nA cell is covered by either line. {\"row_budget\":[1,1,2],\"col_budget\":[1,0],\"faults\":[[0,5,6],[1,0,7],[1,9,6],[2,0,0],[2,1,0],[2,4,6],[2,10,0],[2,12,2],[2,12,6],[2,15,0],[2,15,1],[2,15,2]]} Can all failed cells be covered?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "a0641a37efce7d22565e4005",
+  "prompt": "DDR5 5600 x16. This issue window has first legal tick 44753. Candidate ['RD', 3, 2] at tick 44752. Is it legal?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "aaff6236afe2c797ce8dfce4",
+  "prompt": "Controller DDR4. MR6=0x2c03. Required separation is 4 plus unsigned bits 12:10 of MR6, in DRAM cycles. Is 5 controller tick(s) at 2 DRAM cycles per tick sufficient?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "338c5a7b8f7021ce1d668985",
+  "prompt": "Static timing. Allowed inclusive arrival window [7460,8910]. Measured min=7599, max=8684. Are both setup and hold proxies met?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "39d3d9377960061c0e93d706",
+  "prompt": "HBM2 measurements. Mean power changes from 2908.4 to 4357.85 mW. Is the relative increase at most 48 percent? Use the former as denominator.\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "a511c304769a42a0c39a1be9",
+  "prompt": "Static timing. Allowed inclusive arrival window [7450,9040]. Measured min=7216, max=8945. Are both setup and hold proxies met?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "df95cd1cffa294d1f9a7b3bd",
+  "prompt": "Wafer sample. Nine etch values [42.188, 44.218, 42.243, 43.644, 41.902, 40.902, 43.966, 41.954, 42.135], center 41.902 included once. Is the center strictly above the median of the other eight?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "3d316221ac6fec88724318ae",
+  "prompt": "DDR5 5600 x16. This issue window has first legal tick 40460. Candidate ['RD', 2, 1] at tick 40460. Is it legal?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "bca4626f3e5ac1a3f288c960",
+  "prompt": "Controller DDR4. MR6=0x2003. Required separation is 4 plus unsigned bits 12:10 of MR6, in DRAM cycles. Is 2 controller tick(s) at 4 DRAM cycles per tick sufficient?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "cdf0dbb159b112133284fe59",
+  "prompt": "HBM2 measurements. Mean power changes from 2940.17 to 4200.69 mW. Is the relative increase at most 41 percent? Use the former as denominator.\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "e7c018d75f77fa83aadbe871",
+  "prompt": "Wafer sample. Nine etch values [42.494, 44.364, 42.264, 43.846, 42.017, 40.972, 44.173, 42.036, 42.271], center 42.017 included once. Is the center strictly above the median of the other eight?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "8787278596e0d18dd360100c",
+  "prompt": "HBM2 measurements. Mean power changes from 2932.42 to 4216.84 mW. Is the relative increase at most 46 percent? Use the former as denominator.\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "9154377961ae8b34be70d381",
+  "prompt": "HBM2 measurements. Mean power changes from 2940.87 to 4188.73 mW. Is the relative increase at most 40 percent? Use the former as denominator.\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "a1b8bfe335bb4a14daceabbb",
+  "prompt": "DDR5 5600 x16. This issue window has first legal tick 17749. Candidate ['PREpb', 0, 2] at tick 17749. Is it legal?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "2dbc0b8079215791db5f0390",
+  "prompt": "HBM2 measurements. Mean power changes from 2932.42 to 4216.84 mW. Is the relative increase at most 46 percent? Use the former as denominator.\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "f660df659d6cc05216a60587",
+  "prompt": "Controller DDR4. MR6=0x2403. Required separation is 4 plus unsigned bits 12:10 of MR6, in DRAM cycles. Is 4 controller tick(s) at 2 DRAM cycles per tick sufficient?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "ebdb9f6a6f6505711586702b",
+  "prompt": "Wafer sample. Nine etch values [42.362, 44.231, 42.393, 44.077, 42.072, 41.12, 44.117, 42.225, 42.452], center 42.072 included once. Is the center strictly above the median of the other eight?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "6e89da4c26b53d313a5c6f3b",
+  "prompt": "DDR5 5600 x16. This issue window has first legal tick 46192. Candidate ['ACT', 2, 0] at tick 46192. Is it legal?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "46ca2faec128439bbedd3b30",
+  "prompt": "DDR5 5600 x16. This issue window has first legal tick 20381. Candidate ['WR', 3, 0] at tick 20380. Is it legal?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "7e6431577d6aecd3b1e85503",
+  "prompt": "Controller DDR4. MR6=0x3003. Required separation is 4 plus unsigned bits 12:10 of MR6, in DRAM cycles. Is 4 controller tick(s) at 2 DRAM cycles per tick sufficient?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "4e0c5169c0adcd87f8ed3c85",
+  "prompt": "Wafer sample. Nine etch values [41.995, 43.868, 42.011, 43.392, 41.589, 40.522, 43.742, 41.843, 41.861], center 41.589 included once. Is the center strictly above the median of the other eight?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "aec33aed1416fbd152f99499",
+  "prompt": "Wafer sample. Nine etch values [42.742, 44.881, 42.812, 44.313, 42.404, 41.493, 44.613, 42.586, 42.498], center 42.404 included once. Is the center strictly above the median of the other eight?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "d49b3d06d860a6ed1ec60c60",
+  "prompt": "Wafer sample. Nine etch values [42.008, 43.877, 42.037, 43.358, 41.534, 40.528, 43.614, 41.768, 41.755], center 41.534 included once. Is the center strictly above the median of the other eight?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "81c02f4845dc6ad79e083f01",
+  "prompt": "HBM2 measurements. Mean power changes from 1996.58 to 2417.36 mW. Is the relative increase at most 19 percent? Use the former as denominator.\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "67741202662833b896a73550",
+  "prompt": "HBM2 measurements. Mean power changes from 2947.09 to 4107.84 mW. Is the relative increase at most 41 percent? Use the former as denominator.\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "624ee19efe79f8e88a94ae13",
+  "prompt": "Controller DDR4. MR6=0x2403. Required separation is 4 plus unsigned bits 12:10 of MR6, in DRAM cycles. Is 2 controller tick(s) at 4 DRAM cycles per tick sufficient?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "2c628ece266c150bdca771dd",
+  "prompt": "Synthetic DRAM repair analysis. Work on the supplied post-test fault set only.\nEach bad cell is [subarray,row,column] with subarray 0..2, row 0..15 and column 0..7.\nA replacement row [s,r] covers that row only in subarray s. No borrowing among\nsubarrays. row_budget[s] is the number left. A shared column c covers that\ncolumn across ALL three subarrays. At most col_budget[0] columns from 0..3 and\ncol_budget[1] columns from 4..7 can be selected. There is no other interaction.\nA cell is covered by either line. {\"row_budget\":[1,1,1],\"col_budget\":[1,1],\"faults\":[[0,2,1],[0,8,2],[1,2,7],[1,5,7],[1,14,0],[2,2,1],[2,5,1],[2,11,6],[2,11,7]]} Can all failed cells be covered?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "5332e1d3d2a0a59fdaddb63d",
+  "prompt": "HBM2 measurements. Mean power changes from 2940.87 to 4188.73 mW. Is the relative increase at most 40 percent? Use the former as denominator.\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "8a720da666320b0cfd118015",
+  "prompt": "Wafer sample. Nine etch values [42.126, 44.022, 42.087, 43.564, 41.726, 40.593, 43.882, 41.901, 41.969], center 41.726 included once. Is the center strictly above the median of the other eight?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "8f9492aa0e463e6f28749d4d",
+  "prompt": "Synthetic DRAM repair analysis. Work on the supplied post-test fault set only.\nEach bad cell is [subarray,row,column] with subarray 0..2, row 0..15 and column 0..7.\nA replacement row [s,r] covers that row only in subarray s. No borrowing among\nsubarrays. row_budget[s] is the number left. A shared column c covers that\ncolumn across ALL three subarrays. At most col_budget[0] columns from 0..3 and\ncol_budget[1] columns from 4..7 can be selected. There is no other interaction.\nA cell is covered by either line. {\"row_budget\":[1,1,2],\"col_budget\":[1,1],\"faults\":[[0,2,1],[0,6,2],[0,6,4],[0,12,5],[1,3,5],[1,4,1],[1,4,5],[2,1,1],[2,1,4],[2,1,5],[2,10,1],[2,11,2],[2,11,3],[2,15,1]]} Can all failed cells be covered?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "1117e353448c7a34c809fd1e",
+  "prompt": "Controller DDR4. MR6=0x2803. Required separation is 4 plus unsigned bits 12:10 of MR6, in DRAM cycles. Is 3 controller tick(s) at 4 DRAM cycles per tick sufficient?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "1b4c810238d102ca24143883",
+  "prompt": "Controller DDR4. MR6=0x2003. Required separation is 4 plus unsigned bits 12:10 of MR6, in DRAM cycles. Is 2 controller tick(s) at 2 DRAM cycles per tick sufficient?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "75bd963a876e52df1dfc0b14",
+  "prompt": "HBM2 measurements. Mean power changes from 2908.4 to 4357.85 mW. Is the relative increase at most 48 percent? Use the former as denominator.\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "74fa4cbdb2935404fb9371ac",
+  "prompt": "Synthetic DRAM repair analysis. Work on the supplied post-test fault set only.\nEach bad cell is [subarray,row,column] with subarray 0..2, row 0..15 and column 0..7.\nA replacement row [s,r] covers that row only in subarray s. No borrowing among\nsubarrays. row_budget[s] is the number left. A shared column c covers that\ncolumn across ALL three subarrays. At most col_budget[0] columns from 0..3 and\ncol_budget[1] columns from 4..7 can be selected. There is no other interaction.\nA cell is covered by either line. {\"row_budget\":[1,1,2],\"col_budget\":[1,1],\"faults\":[[0,1,5],[0,11,2],[1,4,4],[1,11,3],[2,0,3],[2,1,4],[2,4,4],[2,4,5],[2,4,7],[2,8,5],[2,9,3],[2,15,3]]} Can all failed cells be covered?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "cada1f4078dc06f49bb8e742",
+  "prompt": "Synthetic DRAM repair analysis. Work on the supplied post-test fault set only.\nEach bad cell is [subarray,row,column] with subarray 0..2, row 0..15 and column 0..7.\nA replacement row [s,r] covers that row only in subarray s. No borrowing among\nsubarrays. row_budget[s] is the number left. A shared column c covers that\ncolumn across ALL three subarrays. At most col_budget[0] columns from 0..3 and\ncol_budget[1] columns from 4..7 can be selected. There is no other interaction.\nA cell is covered by either line. {\"row_budget\":[1,1,1],\"col_budget\":[1,1],\"faults\":[[0,6,3],[0,7,5],[0,8,0],[0,14,5],[1,4,0],[1,4,2],[1,4,5],[1,11,3],[2,3,5],[2,15,0]]} Can all failed cells be covered?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "a30707a5d2732bda58dd1ad0",
+  "prompt": "Wafer sample. Nine etch values [42.362, 44.231, 42.393, 44.077, 42.072, 41.12, 44.117, 42.225, 42.452], center 42.072 included once. Is the center strictly above the median of the other eight?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "ea861f138131e90f470c5d5a",
+  "prompt": "Wafer sample. Nine etch values [41.995, 43.868, 42.011, 43.392, 41.589, 40.522, 43.742, 41.843, 41.861], center 41.589 included once. Is the center strictly above the median of the other eight?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "36d85f6c05b07bef25e80e2c",
+  "prompt": "Controller DDR4. MR6=0x2803. Required separation is 4 plus unsigned bits 12:10 of MR6, in DRAM cycles. Is 3 controller tick(s) at 2 DRAM cycles per tick sufficient?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "aa278faa3481a9ccf530183d",
+  "prompt": "Controller DDR4. MR6=0x2003. Required separation is 4 plus unsigned bits 12:10 of MR6, in DRAM cycles. Is 2 controller tick(s) at 2 DRAM cycles per tick sufficient?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "c8eb81a11ff09107ba3d72ca",
+  "prompt": "Static timing. Allowed inclusive arrival window [7460,8910]. Measured min=7547, max=8653. Are both setup and hold proxies met?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "072151b0e36328faadc85c9b",
+  "prompt": "Wafer sample. Nine etch values [42.682, 44.766, 42.743, 44.215, 42.255, 41.389, 44.422, 42.395, 42.541], center 42.255 included once. Is the center strictly above the median of the other eight?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "4030f3f7ece93355cb84a70e",
+  "prompt": "Synthetic DRAM repair analysis. Work on the supplied post-test fault set only.\nEach bad cell is [subarray,row,column] with subarray 0..2, row 0..15 and column 0..7.\nA replacement row [s,r] covers that row only in subarray s. No borrowing among\nsubarrays. row_budget[s] is the number left. A shared column c covers that\ncolumn across ALL three subarrays. At most col_budget[0] columns from 0..3 and\ncol_budget[1] columns from 4..7 can be selected. There is no other interaction.\nA cell is covered by either line. {\"row_budget\":[1,1,1],\"col_budget\":[1,1],\"faults\":[[0,2,1],[0,8,2],[0,13,6],[1,2,7],[1,5,7],[1,14,0],[2,2,1],[2,5,1],[2,11,6],[2,11,7]]} Can all failed cells be covered?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "8227b93e61a466704171d089",
+  "prompt": "DDR5 5600 x16. This issue window has first legal tick 12666. Candidate ['ACT', 2, 0] at tick 12665. Is it legal?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "b0aa972013787c4d324cee7b",
+  "prompt": "Synthetic DRAM repair analysis. Work on the supplied post-test fault set only.\nEach bad cell is [subarray,row,column] with subarray 0..2, row 0..15 and column 0..7.\nA replacement row [s,r] covers that row only in subarray s. No borrowing among\nsubarrays. row_budget[s] is the number left. A shared column c covers that\ncolumn across ALL three subarrays. At most col_budget[0] columns from 0..3 and\ncol_budget[1] columns from 4..7 can be selected. There is no other interaction.\nA cell is covered by either line. {\"row_budget\":[1,1,1],\"col_budget\":[1,1],\"faults\":[[0,3,6],[0,6,3],[0,7,5],[0,8,0],[0,14,5],[1,4,0],[1,4,2],[1,4,5],[1,11,3],[2,3,5],[2,15,0]]} Can all failed cells be covered?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "5d631fa57e677af41b0b4adb",
+  "prompt": "HBM2 measurements. Mean power changes from 1996.58 to 2417.36 mW. Is the relative increase at most 19 percent? Use the former as denominator.\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "bce04c8977fae331fca66b76",
+  "prompt": "Controller DDR4. MR6=0x2003. Required separation is 4 plus unsigned bits 12:10 of MR6, in DRAM cycles. Is 2 controller tick(s) at 4 DRAM cycles per tick sufficient?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "d2394d06b5dba3f9f3483d71",
+  "prompt": "Controller DDR4. MR6=0x2403. Required separation is 4 plus unsigned bits 12:10 of MR6, in DRAM cycles. Is 4 controller tick(s) at 2 DRAM cycles per tick sufficient?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "e3599c42f50e20b9bcff7bff",
+  "prompt": "DDR5 5600 x16. This issue window has first legal tick 12666. Candidate ['ACT', 2, 0] at tick 12665. Is it legal?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "973954961727689707b561f3",
+  "prompt": "DDR5 5600 x16. This issue window has first legal tick 44753. Candidate ['RD', 3, 2] at tick 44752. Is it legal?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "ab509f19c3a853c6cb32d7aa",
+  "prompt": "Wafer sample. Nine etch values [42.733, 44.77, 42.845, 44.258, 42.177, 41.476, 44.522, 42.522, 42.648], center 42.177 included once. Is the center strictly above the median of the other eight?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "22102067b5c1d1c830531674",
+  "prompt": "Static timing. Allowed inclusive arrival window [7460,8910]. Measured min=12587, max=17719. Are both setup and hold proxies met?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "edf1b83cbf2ed8a492231bf8",
+  "prompt": "Static timing. Allowed inclusive arrival window [7450,9040]. Measured min=6713, max=8445. Are both setup and hold proxies met?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "39d303abfb5f4663a54a99de",
+  "prompt": "Controller DDR4. MR6=0x3003. Required separation is 4 plus unsigned bits 12:10 of MR6, in DRAM cycles. Is 3 controller tick(s) at 4 DRAM cycles per tick sufficient?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "8836cb0f9dc61a854586ae31",
+  "prompt": "Controller DDR4. MR6=0x2c03. Required separation is 4 plus unsigned bits 12:10 of MR6, in DRAM cycles. Is 2 controller tick(s) at 4 DRAM cycles per tick sufficient?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "d5e862a795c2163aaeb390b9",
+  "prompt": "Controller DDR4. MR6=0x3003. Required separation is 4 plus unsigned bits 12:10 of MR6, in DRAM cycles. Is 3 controller tick(s) at 4 DRAM cycles per tick sufficient?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "efa9c6cc03094c31ac71833a",
+  "prompt": "Wafer sample. Nine etch values [41.962, 43.843, 41.967, 43.376, 41.593, 40.484, 43.652, 41.751, 41.737], center 41.593 included once. Is the center strictly above the median of the other eight?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "8801fd9eadc2ac52779b1c49",
+  "prompt": "Controller DDR4. MR6=0x2803. Required separation is 4 plus unsigned bits 12:10 of MR6, in DRAM cycles. Is 3 controller tick(s) at 4 DRAM cycles per tick sufficient?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "a3c0859316ea0b6fa529f0af",
+  "prompt": "Static timing. Allowed inclusive arrival window [7450,9040]. Measured min=6713, max=8445. Are both setup and hold proxies met?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "d691b671f64db6a9912e6a7e",
+  "prompt": "Static timing. Allowed inclusive arrival window [7450,9040]. Measured min=6870, max=8236. Are both setup and hold proxies met?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "06bcb440d49b8e8116cf9a08",
+  "prompt": "Static timing. Allowed inclusive arrival window [7280,8930]. Measured min=7358, max=8671. Are both setup and hold proxies met?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "84c27e2fd5a39fca18c9317c",
+  "prompt": "Synthetic DRAM repair analysis. Work on the supplied post-test fault set only.\nEach bad cell is [subarray,row,column] with subarray 0..2, row 0..15 and column 0..7.\nA replacement row [s,r] covers that row only in subarray s. No borrowing among\nsubarrays. row_budget[s] is the number left. A shared column c covers that\ncolumn across ALL three subarrays. At most col_budget[0] columns from 0..3 and\ncol_budget[1] columns from 4..7 can be selected. There is no other interaction.\nA cell is covered by either line. {\"row_budget\":[1,1,1],\"col_budget\":[1,1],\"faults\":[[0,2,1],[0,8,2],[1,2,7],[1,5,7],[1,14,0],[2,2,1],[2,5,1],[2,11,6],[2,11,7]]} Can all failed cells be covered?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "aa29c4e88b26f717392ce350",
+  "prompt": "Wafer sample. Nine etch values [42.742, 44.881, 42.812, 44.313, 42.404, 41.493, 44.613, 42.586, 42.498], center 42.404 included once. Is the center strictly above the median of the other eight?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "398b6eb2b9cf9548115f179c",
+  "prompt": "Synthetic DRAM repair analysis. Work on the supplied post-test fault set only.\nEach bad cell is [subarray,row,column] with subarray 0..2, row 0..15 and column 0..7.\nA replacement row [s,r] covers that row only in subarray s. No borrowing among\nsubarrays. row_budget[s] is the number left. A shared column c covers that\ncolumn across ALL three subarrays. At most col_budget[0] columns from 0..3 and\ncol_budget[1] columns from 4..7 can be selected. There is no other interaction.\nA cell is covered by either line. {\"row_budget\":[2,1,1],\"col_budget\":[1,1],\"faults\":[[0,8,3],[0,8,6],[0,8,7],[0,14,1],[0,14,3],[1,13,2],[1,15,1],[1,15,3],[2,0,5],[2,5,2],[2,5,3],[2,5,6],[2,10,2],[2,12,5]]} Can all failed cells be covered?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "f4fc185311b46cc7cf38eae3",
+  "prompt": "Synthetic DRAM repair analysis. Work on the supplied post-test fault set only.\nEach bad cell is [subarray,row,column] with subarray 0..2, row 0..15 and column 0..7.\nA replacement row [s,r] covers that row only in subarray s. No borrowing among\nsubarrays. row_budget[s] is the number left. A shared column c covers that\ncolumn across ALL three subarrays. At most col_budget[0] columns from 0..3 and\ncol_budget[1] columns from 4..7 can be selected. There is no other interaction.\nA cell is covered by either line. {\"row_budget\":[1,1,1],\"col_budget\":[1,1],\"faults\":[[0,2,1],[0,8,2],[0,13,6],[1,2,7],[1,5,7],[1,14,0],[2,2,1],[2,5,1],[2,11,6],[2,11,7]]} Can all failed cells be covered?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "c577f6b039686860c137956e",
+  "prompt": "DDR5 5600 x16. This issue window has first legal tick 46192. Candidate ['ACT', 2, 0] at tick 46192. Is it legal?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "b50adeebeeb8dd2ed2725f2d",
+  "prompt": "Synthetic DRAM repair analysis. Work on the supplied post-test fault set only.\nEach bad cell is [subarray,row,column] with subarray 0..2, row 0..15 and column 0..7.\nA replacement row [s,r] covers that row only in subarray s. No borrowing among\nsubarrays. row_budget[s] is the number left. A shared column c covers that\ncolumn across ALL three subarrays. At most col_budget[0] columns from 0..3 and\ncol_budget[1] columns from 4..7 can be selected. There is no other interaction.\nA cell is covered by either line. {\"row_budget\":[1,1,1],\"col_budget\":[1,1],\"faults\":[[0,2,1],[0,6,2],[0,6,4],[0,12,5],[1,3,5],[1,4,1],[1,4,5],[2,1,1],[2,1,4],[2,1,5],[2,10,1],[2,11,2],[2,11,3],[2,15,1]]} Can all failed cells be covered?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "3cad8f9dd797c7b62ccbd487",
+  "prompt": "Wafer sample. Nine etch values [42.188, 44.218, 42.243, 43.644, 41.902, 40.902, 43.966, 41.954, 42.135], center 41.902 included once. Is the center strictly above the median of the other eight?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "fe6d05eee6248432f7990887",
+  "prompt": "Static timing. Allowed inclusive arrival window [7460,8910]. Measured min=12587, max=17719. Are both setup and hold proxies met?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "44d6da441b2c378903892ecf",
+  "prompt": "DDR5 5600 x16. This issue window has first legal tick 44673. Candidate ['PREab', 0, 0] at tick 44673. Is it legal?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "63625ca47f480b0a4b71b8b6",
+  "prompt": "HBM2 measurements. Mean power changes from 2217.0 to 2891.13 mW. Is the relative increase at most 32 percent? Use the former as denominator.\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "fcd64d06edae476d43d3d2a2",
+  "prompt": "Static timing. Allowed inclusive arrival window [7280,8930]. Measured min=7657, max=8859. Are both setup and hold proxies met?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "88da07c729b9413808bd1139",
+  "prompt": "Controller DDR4. MR6=0x2403. Required separation is 4 plus unsigned bits 12:10 of MR6, in DRAM cycles. Is 2 controller tick(s) at 4 DRAM cycles per tick sufficient?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "05fa0da96b4fef2d990ae4ed",
+  "prompt": "Synthetic DRAM repair analysis. Work on the supplied post-test fault set only.\nEach bad cell is [subarray,row,column] with subarray 0..2, row 0..15 and column 0..7.\nA replacement row [s,r] covers that row only in subarray s. No borrowing among\nsubarrays. row_budget[s] is the number left. A shared column c covers that\ncolumn across ALL three subarrays. At most col_budget[0] columns from 0..3 and\ncol_budget[1] columns from 4..7 can be selected. There is no other interaction.\nA cell is covered by either line. {\"row_budget\":[2,1,1],\"col_budget\":[1,1],\"faults\":[[0,8,3],[0,8,6],[0,8,7],[0,14,1],[0,14,3],[1,13,2],[1,15,1],[1,15,3],[2,0,5],[2,5,2],[2,5,3],[2,5,6],[2,10,2],[2,12,5]]} Can all failed cells be covered?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "487be33601d492bdc8ef0f25",
+  "prompt": "Synthetic DRAM repair analysis. Work on the supplied post-test fault set only.\nEach bad cell is [subarray,row,column] with subarray 0..2, row 0..15 and column 0..7.\nA replacement row [s,r] covers that row only in subarray s. No borrowing among\nsubarrays. row_budget[s] is the number left. A shared column c covers that\ncolumn across ALL three subarrays. At most col_budget[0] columns from 0..3 and\ncol_budget[1] columns from 4..7 can be selected. There is no other interaction.\nA cell is covered by either line. {\"row_budget\":[1,1,2],\"col_budget\":[1,1],\"faults\":[[0,1,5],[0,11,2],[1,4,4],[1,11,3],[2,0,3],[2,1,4],[2,4,4],[2,4,5],[2,4,7],[2,8,5],[2,9,3],[2,15,3]]} Can all failed cells be covered?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "ff84bc7757d54b4302c99609",
+  "prompt": "Wafer sample. Nine etch values [42.008, 43.877, 42.037, 43.358, 41.534, 40.528, 43.614, 41.768, 41.755], center 41.534 included once. Is the center strictly above the median of the other eight?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "cb65a46a4183d3845c94eaad",
+  "prompt": "DDR5 5600 x16. This issue window has first legal tick 44673. Candidate ['PREab', 0, 0] at tick 44673. Is it legal?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "c60417c46cab7f304abb618b",
+  "prompt": "HBM2 measurements. Mean power changes from 2217.0 to 2891.13 mW. Is the relative increase at most 32 percent? Use the former as denominator.\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "c7d314a98a1be4228847d31f",
+  "prompt": "Synthetic DRAM repair analysis. Work on the supplied post-test fault set only.\nEach bad cell is [subarray,row,column] with subarray 0..2, row 0..15 and column 0..7.\nA replacement row [s,r] covers that row only in subarray s. No borrowing among\nsubarrays. row_budget[s] is the number left. A shared column c covers that\ncolumn across ALL three subarrays. At most col_budget[0] columns from 0..3 and\ncol_budget[1] columns from 4..7 can be selected. There is no other interaction.\nA cell is covered by either line. {\"row_budget\":[0,1,2],\"col_budget\":[1,1],\"faults\":[[0,6,4],[0,10,4],[0,11,1],[1,7,3],[1,12,1],[1,14,3],[2,4,4],[2,8,1],[2,8,4],[2,8,5],[2,10,3]]} Can all failed cells be covered?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "9480e945bd1dcb22d5e158de",
+  "prompt": "Static timing. Allowed inclusive arrival window [7450,9040]. Measured min=7675, max=8736. Are both setup and hold proxies met?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "770e62249f0427840cefc927",
+  "prompt": "Controller DDR4. MR6=0x2c03. Required separation is 4 plus unsigned bits 12:10 of MR6, in DRAM cycles. Is 2 controller tick(s) at 4 DRAM cycles per tick sufficient?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "97f94e99396f44772943d2b7",
+  "prompt": "DDR5 5600 x16. This issue window has first legal tick 27732. Candidate ['PREpb', 1, 2] at tick 27731. Is it legal?\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "394a536088cff92bfb82908a",
+  "prompt": "Synthetic DRAM repair analysis. Work on the supplied post-test fault set only.\nEach bad cell is [subarray,row,column] with subarray 0..2, row 0..15 and column 0..7.\nA replacement row [s,r] covers that row only in subarray s. No borrowing among\nsubarrays. row_budget[s] is the number left. A shared column c covers that\ncolumn across ALL three subarrays. At most col_budget[0] columns from 0..3 and\ncol_budget[1] columns from 4..7 can be selected. There is no other interaction.\nA cell is covered by either line. {\"row_budget\":[0,1,2],\"col_budget\":[1,1],\"faults\":[[0,6,4],[0,10,4],[0,11,1],[1,7,3],[1,12,1],[1,14,3],[2,4,4],[2,8,1],[2,8,4],[2,8,5],[2,10,3]]} Can all failed cells be covered?\nA. Yes  B. No\nAnswer A or B only."
+ },
+ {
+  "id": "6b6953c16e5b4329e0d549f2",
+  "prompt": "HBM2 measurements. Mean power changes from 2940.17 to 4200.69 mW. Is the relative increase at most 41 percent? Use the former as denominator.\nA. No  B. Yes\nAnswer A or B only."
+ },
+ {
+  "id": "ce5070033b7074a20c38c0c0",
+  "prompt": "Static timing. Allowed inclusive arrival window [7460,8910]. Measured min=7547, max=8653. Are both setup and hold proxies met?\nA. No  B. Yes\nAnswer A or B only."
+ }
+]

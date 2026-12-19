@@ -1,0 +1,376 @@
+{
+ "analysis": "diagnostic only",
+ "scores": {
+  "Qwen2.5-0.5B-Instruct": {
+   "controller": {
+    "assigned": 10,
+    "missing": 0,
+    "abstain": 0,
+    "calls_correct": 10,
+    "paired_correct": 0,
+    "fixed_position": 10
+   },
+   "ddr": {
+    "assigned": 10,
+    "missing": 0,
+    "abstain": 0,
+    "calls_correct": 10,
+    "paired_correct": 1,
+    "fixed_position": 8
+   },
+   "device": {
+    "assigned": 10,
+    "missing": 0,
+    "abstain": 0,
+    "calls_correct": 10,
+    "paired_correct": 5,
+    "fixed_position": 0
+   },
+   "eda": {
+    "assigned": 10,
+    "missing": 0,
+    "abstain": 0,
+    "calls_correct": 8,
+    "paired_correct": 3,
+    "fixed_position": 2
+   },
+   "fab": {
+    "assigned": 10,
+    "missing": 0,
+    "abstain": 0,
+    "calls_correct": 10,
+    "paired_correct": 0,
+    "fixed_position": 10
+   },
+   "hbm": {
+    "assigned": 10,
+    "missing": 0,
+    "abstain": 0,
+    "calls_correct": 9,
+    "paired_correct": 1,
+    "fixed_position": 7
+   }
+  },
+  "Qwen2.5-Coder-0.5B-Instruct": {
+   "controller": {
+    "assigned": 10,
+    "missing": 0,
+    "abstain": 0,
+    "calls_correct": 10,
+    "paired_correct": 0,
+    "fixed_position": 10
+   },
+   "ddr": {
+    "assigned": 10,
+    "missing": 0,
+    "abstain": 0,
+    "calls_correct": 10,
+    "paired_correct": 0,
+    "fixed_position": 10
+   },
+   "device": {
+    "assigned": 10,
+    "missing": 0,
+    "abstain": 0,
+    "calls_correct": 7,
+    "paired_correct": 1,
+    "fixed_position": 5
+   },
+   "eda": {
+    "assigned": 10,
+    "missing": 0,
+    "abstain": 0,
+    "calls_correct": 10,
+    "paired_correct": 0,
+    "fixed_position": 10
+   },
+   "fab": {
+    "assigned": 10,
+    "missing": 0,
+    "abstain": 0,
+    "calls_correct": 10,
+    "paired_correct": 0,
+    "fixed_position": 10
+   },
+   "hbm": {
+    "assigned": 10,
+    "missing": 0,
+    "abstain": 0,
+    "calls_correct": 10,
+    "paired_correct": 0,
+    "fixed_position": 10
+   }
+  },
+  "Qwen2.5-Coder-1.5B-Instruct": {
+   "controller": {
+    "assigned": 10,
+    "missing": 0,
+    "abstain": 0,
+    "calls_correct": 13,
+    "paired_correct": 3,
+    "fixed_position": 7
+   },
+   "ddr": {
+    "assigned": 10,
+    "missing": 0,
+    "abstain": 0,
+    "calls_correct": 10,
+    "paired_correct": 0,
+    "fixed_position": 10
+   },
+   "device": {
+    "assigned": 10,
+    "missing": 0,
+    "abstain": 0,
+    "calls_correct": 10,
+    "paired_correct": 0,
+    "fixed_position": 10
+   },
+   "eda": {
+    "assigned": 10,
+    "missing": 0,
+    "abstain": 0,
+    "calls_correct": 10,
+    "paired_correct": 0,
+    "fixed_position": 10
+   },
+   "fab": {
+    "assigned": 10,
+    "missing": 0,
+    "abstain": 0,
+    "calls_correct": 10,
+    "paired_correct": 0,
+    "fixed_position": 10
+   },
+   "hbm": {
+    "assigned": 10,
+    "missing": 0,
+    "abstain": 0,
+    "calls_correct": 10,
+    "paired_correct": 0,
+    "fixed_position": 10
+   }
+  }
+ },
+ "cluster_sign_flip": [
+  {
+   "a": "Qwen2.5-0.5B-Instruct",
+   "b": "Qwen2.5-Coder-0.5B-Instruct",
+   "track": "controller",
+   "p": 1.0,
+   "difference": 0,
+   "clusters": 1,
+   "n": 10,
+   "wins": 0,
+   "losses": 0,
+   "holm": 1
+  },
+  {
+   "a": "Qwen2.5-0.5B-Instruct",
+   "b": "Qwen2.5-Coder-1.5B-Instruct",
+   "track": "controller",
+   "p": 1.0,
+   "difference": -0.3,
+   "clusters": 1,
+   "n": 10,
+   "wins": 0,
+   "losses": 3,
+   "holm": 1
+  },
+  {
+   "a": "Qwen2.5-Coder-0.5B-Instruct",
+   "b": "Qwen2.5-Coder-1.5B-Instruct",
+   "track": "controller",
+   "p": 1.0,
+   "difference": -0.3,
+   "clusters": 1,
+   "n": 10,
+   "wins": 0,
+   "losses": 3,
+   "holm": 1
+  },
+  {
+   "a": "Qwen2.5-0.5B-Instruct",
+   "b": "Qwen2.5-Coder-0.5B-Instruct",
+   "track": "ddr",
+   "p": 1.0,
+   "difference": 0.1,
+   "clusters": 10,
+   "n": 10,
+   "wins": 1,
+   "losses": 0,
+   "holm": 1
+  },
+  {
+   "a": "Qwen2.5-0.5B-Instruct",
+   "b": "Qwen2.5-Coder-1.5B-Instruct",
+   "track": "ddr",
+   "p": 1.0,
+   "difference": 0.1,
+   "clusters": 10,
+   "n": 10,
+   "wins": 1,
+   "losses": 0,
+   "holm": 1
+  },
+  {
+   "a": "Qwen2.5-Coder-0.5B-Instruct",
+   "b": "Qwen2.5-Coder-1.5B-Instruct",
+   "track": "ddr",
+   "p": 1.0,
+   "difference": 0,
+   "clusters": 10,
+   "n": 10,
+   "wins": 0,
+   "losses": 0,
+   "holm": 1
+  },
+  {
+   "a": "Qwen2.5-0.5B-Instruct",
+   "b": "Qwen2.5-Coder-0.5B-Instruct",
+   "track": "device",
+   "p": 0.125,
+   "difference": 0.4,
+   "clusters": 7,
+   "n": 10,
+   "wins": 4,
+   "losses": 0,
+   "holm": 1
+  },
+  {
+   "a": "Qwen2.5-0.5B-Instruct",
+   "b": "Qwen2.5-Coder-1.5B-Instruct",
+   "track": "device",
+   "p": 0.0625,
+   "difference": 0.5,
+   "clusters": 7,
+   "n": 10,
+   "wins": 5,
+   "losses": 0,
+   "holm": 1
+  },
+  {
+   "a": "Qwen2.5-Coder-0.5B-Instruct",
+   "b": "Qwen2.5-Coder-1.5B-Instruct",
+   "track": "device",
+   "p": 1.0,
+   "difference": 0.1,
+   "clusters": 7,
+   "n": 10,
+   "wins": 1,
+   "losses": 0,
+   "holm": 1
+  },
+  {
+   "a": "Qwen2.5-0.5B-Instruct",
+   "b": "Qwen2.5-Coder-0.5B-Instruct",
+   "track": "eda",
+   "p": 0.5,
+   "difference": 0.3,
+   "clusters": 3,
+   "n": 10,
+   "wins": 3,
+   "losses": 0,
+   "holm": 1
+  },
+  {
+   "a": "Qwen2.5-0.5B-Instruct",
+   "b": "Qwen2.5-Coder-1.5B-Instruct",
+   "track": "eda",
+   "p": 0.5,
+   "difference": 0.3,
+   "clusters": 3,
+   "n": 10,
+   "wins": 3,
+   "losses": 0,
+   "holm": 1
+  },
+  {
+   "a": "Qwen2.5-Coder-0.5B-Instruct",
+   "b": "Qwen2.5-Coder-1.5B-Instruct",
+   "track": "eda",
+   "p": 1.0,
+   "difference": 0,
+   "clusters": 3,
+   "n": 10,
+   "wins": 0,
+   "losses": 0,
+   "holm": 1
+  },
+  {
+   "a": "Qwen2.5-0.5B-Instruct",
+   "b": "Qwen2.5-Coder-0.5B-Instruct",
+   "track": "fab",
+   "p": 1.0,
+   "difference": 0,
+   "clusters": 3,
+   "n": 10,
+   "wins": 0,
+   "losses": 0,
+   "holm": 1
+  },
+  {
+   "a": "Qwen2.5-0.5B-Instruct",
+   "b": "Qwen2.5-Coder-1.5B-Instruct",
+   "track": "fab",
+   "p": 1.0,
+   "difference": 0,
+   "clusters": 3,
+   "n": 10,
+   "wins": 0,
+   "losses": 0,
+   "holm": 1
+  },
+  {
+   "a": "Qwen2.5-Coder-0.5B-Instruct",
+   "b": "Qwen2.5-Coder-1.5B-Instruct",
+   "track": "fab",
+   "p": 1.0,
+   "difference": 0,
+   "clusters": 3,
+   "n": 10,
+   "wins": 0,
+   "losses": 0,
+   "holm": 1
+  },
+  {
+   "a": "Qwen2.5-0.5B-Instruct",
+   "b": "Qwen2.5-Coder-0.5B-Instruct",
+   "track": "hbm",
+   "p": 1.0,
+   "difference": 0.1,
+   "clusters": 7,
+   "n": 10,
+   "wins": 1,
+   "losses": 0,
+   "holm": 1
+  },
+  {
+   "a": "Qwen2.5-0.5B-Instruct",
+   "b": "Qwen2.5-Coder-1.5B-Instruct",
+   "track": "hbm",
+   "p": 1.0,
+   "difference": 0.1,
+   "clusters": 7,
+   "n": 10,
+   "wins": 1,
+   "losses": 0,
+   "holm": 1
+  },
+  {
+   "a": "Qwen2.5-Coder-0.5B-Instruct",
+   "b": "Qwen2.5-Coder-1.5B-Instruct",
+   "track": "hbm",
+   "p": 1.0,
+   "difference": 0,
+   "clusters": 7,
+   "n": 10,
+   "wins": 0,
+   "losses": 0,
+   "holm": 1
+  }
+ ],
+ "models_ranked": false,
+ "always_A": 0,
+ "always_yes": 30
+}

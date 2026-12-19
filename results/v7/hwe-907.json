@@ -1,0 +1,18 @@
+{
+ "base": {
+  "passed": false,
+  "rc": 1,
+  "tb_sha256": "0c2fef885fe3ea6a32750278fed2f92bd7d821153c2b0315a249a8fdfc48c3f7",
+  "log_sha256": "dbdaf0a6676b61ad531f81de94baad3d72a79ef4d1520283f1762cf009dfdfd2",
+  "marker": "CHECK_FAIL expected immediate refill request for address 0x8"
+ },
+ "repair": {
+  "passed": true,
+  "rc": 0,
+  "tb_sha256": "0c2fef885fe3ea6a32750278fed2f92bd7d821153c2b0315a249a8fdfc48c3f7",
+  "log_sha256": "bc0161a9458e3626955487abd3e43319e324703c127dbed55a37e5e9b57e1203",
+  "marker": "TESTBENCH PASS"
+ },
+ "delivered": true,
+ "scope": "reduced dependency closure"
+}

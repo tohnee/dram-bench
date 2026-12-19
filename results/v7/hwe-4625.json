@@ -1,0 +1,39 @@
+{
+ "original_base": {
+  "passed": false,
+  "rc": -6,
+  "tb_sha256": "89e78185cb10b45385da37d6c1fd6b60f43736dba03e82c289c898b0e55eab62",
+  "log_sha256": "5b90003e6291d41491dd514341c4639738278e1543734abb2f6dc7903de7fab3",
+  "marker": "TB_CHECK_FAIL: wready_o should stay low during reset, got 1"
+ },
+ "base": {
+  "passed": false,
+  "rc": -6,
+  "tb_sha256": "4297240526ce7ee6d77f4e4beb968d5305e326028d5fb6bf5181b965706183f5",
+  "log_sha256": "5b90003e6291d41491dd514341c4639738278e1543734abb2f6dc7903de7fab3",
+  "marker": "TB_CHECK_FAIL: wready_o should stay low during reset, got 1"
+ },
+ "original_fixed": {
+  "passed": false,
+  "rc": -6,
+  "tb_sha256": "89e78185cb10b45385da37d6c1fd6b60f43736dba03e82c289c898b0e55eab62",
+  "log_sha256": "3f7cfe8f4ecd17b797ee63425f7a6400b1b2fa66ee6b571ac6568116ffa1e93f",
+  "marker": "TB_CHECK_FAIL: wready_o should stay low during reset, got 1"
+ },
+ "repair": {
+  "passed": true,
+  "rc": 0,
+  "tb_sha256": "4297240526ce7ee6d77f4e4beb968d5305e326028d5fb6bf5181b965706183f5",
+  "log_sha256": "fe50c2de840baaae47dfcd0463cc91720390387b6b3756273ea87c0c6ad3c9d0",
+  "marker": "TB_CHECK_PASS: prim_fifo_sync reset behavior matches expectation"
+ },
+ "width16": {
+  "passed": true,
+  "rc": 0,
+  "tb_sha256": "07a6ddfd9ebc93e6ad1e39c5e0ca87596582599d7759c5ff3abebc62a7592f9c",
+  "log_sha256": "b10214ea9af6fb1ce0a0bf0e36c5ef45df7cab223255dd23b735d826cd7ad63b",
+  "marker": "TB_CHECK_PASS: prim_fifo_sync reset behavior matches expectation"
+ },
+ "delivered": true,
+ "scope": "FIFO subset only"
+}

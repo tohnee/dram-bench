@@ -1,0 +1,394 @@
+{
+ "old_candidate_now": {
+  "arrivals": [
+   [
+    7330,
+    8831
+   ],
+   [
+    7358,
+    8671
+   ],
+   [
+    7627,
+    8690
+   ]
+  ],
+  "slacks": [
+   [
+    -120,
+    209
+   ],
+   [
+    78,
+    259
+   ],
+   [
+    167,
+    220
+   ]
+  ],
+  "budget_left": 4,
+  "passed": false,
+  "measurements": [
+   [
+    [
+     7330,
+     8548
+    ],
+    [
+     7766,
+     8831
+    ]
+   ],
+   [
+    [
+     7358,
+     8383
+    ],
+    [
+     7849,
+     8671
+    ]
+   ],
+   [
+    [
+     7627,
+     8508
+    ],
+    [
+     7935,
+     8690
+    ]
+   ]
+  ]
+ },
+ "original": {
+  "minimum": 31,
+  "budget": 28,
+  "feasible": false,
+  "solution": null
+ },
+ "development": {
+  "minimum": 31,
+  "budget": 32,
+  "feasible": true,
+  "solution": [
+   [
+    2,
+    1,
+    8
+   ],
+   [
+    2,
+    2,
+    4
+   ],
+   [
+    2,
+    2,
+    8
+   ]
+  ]
+ },
+ "trial": {
+  "history": [
+   {
+    "input": {
+     "cells": [
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ]
+     ],
+     "offsets": [
+      400,
+      1000,
+      2000
+     ]
+    },
+    "result": {
+     "passed": false,
+     "stage": "timing",
+     "sta": {
+      "arrivals": [
+       [
+        8448,
+        10237
+       ],
+       [
+        10853,
+        13267
+       ],
+       [
+        13172,
+        18309
+       ]
+      ],
+      "slacks": [
+       [
+        998,
+        -1197
+       ],
+       [
+        3573,
+        -4337
+       ],
+       [
+        5712,
+        -9399
+       ]
+      ],
+      "budget_left": 23,
+      "passed": false,
+      "measurements": [
+       [
+        [
+         8448,
+         9332
+        ],
+        [
+         10139,
+         10237
+        ]
+       ],
+       [
+        [
+         10853,
+         11342
+        ],
+        [
+         11838,
+         13267
+        ]
+       ],
+       [
+        [
+         13172,
+         15908
+        ],
+        [
+         14385,
+         18309
+        ]
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "input": {
+     "cells": [
+      [
+       2,
+       1,
+       8
+      ],
+      [
+       2,
+       2,
+       4
+      ],
+      [
+       2,
+       2,
+       8
+      ]
+     ],
+     "offsets": [
+      400,
+      600,
+      2000
+     ]
+    },
+    "result": {
+     "passed": false,
+     "stage": "layout",
+     "sta": {
+      "arrivals": [
+       [
+        7838,
+        8873
+       ],
+       [
+        7358,
+        8671
+       ],
+       [
+        7865,
+        8895
+       ]
+      ],
+      "slacks": [
+       [
+        388,
+        167
+       ],
+       [
+        78,
+        259
+       ],
+       [
+        405,
+        15
+       ]
+      ],
+      "budget_left": 1,
+      "passed": true,
+      "measurements": [
+       [
+        [
+         7838,
+         8694
+        ],
+        [
+         8079,
+         8873
+        ]
+       ],
+       [
+        [
+         7358,
+         8383
+        ],
+        [
+         7849,
+         8671
+        ]
+       ],
+       [
+        [
+         7865,
+         8713
+        ],
+        [
+         8173,
+         8895
+        ]
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "input": {
+     "cells": [
+      [
+       2,
+       1,
+       8
+      ],
+      [
+       2,
+       2,
+       4
+      ],
+      [
+       2,
+       2,
+       8
+      ]
+     ],
+     "offsets": [
+      400,
+      1000,
+      2000
+     ]
+    },
+    "result": {
+     "passed": true,
+     "stage": "restarted",
+     "sta": {
+      "arrivals": [
+       [
+        7838,
+        8873
+       ],
+       [
+        7358,
+        8671
+       ],
+       [
+        7865,
+        8895
+       ]
+      ],
+      "slacks": [
+       [
+        388,
+        167
+       ],
+       [
+        78,
+        259
+       ],
+       [
+        405,
+        15
+       ]
+      ],
+      "budget_left": 1,
+      "passed": true,
+      "measurements": [
+       [
+        [
+         7838,
+         8694
+        ],
+        [
+         8079,
+         8873
+        ]
+       ],
+       [
+        [
+         7358,
+         8383
+        ],
+        [
+         7849,
+         8671
+        ]
+       ],
+       [
+        [
+         7865,
+         8713
+        ],
+        [
+         8173,
+         8895
+        ]
+       ]
+      ]
+     },
+     "version": 3,
+     "geometry_sha256": "127fb41be78060e341da9d7e15429b591a149ca0b9e6e6fa3578b6c952c9a0fb",
+     "drc": "3 vias, spacing and enclosure >=200nm"
+    }
+   }
+  ],
+  "delivered": true
+ },
+ "crash_replay": {
+  "crash_before_commit": "rollback",
+  "crash_before_ack": "recovered",
+  "cache_corruption": "repaired",
+  "conflicts_rejected": 3,
+  "competing_writers": 4,
+  "concurrent_commits": 1,
+  "verified_versions": 3,
+  "replay": "idempotent"
+ }
+}

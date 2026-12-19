@@ -1,5 +1,13 @@
 # DRAM Bench
 
+**v0.7.0　｜　2026-12-19　｜　公开诊断与受控导入**
+
+[验收报告](docs/review-v7.zh.md) · [离线结果页](web/v7.html) · [复现、提交和受控导入](docs/reproduce-v7.zh.md) · [129 项对照表](data/v7/catalog.csv) · [逐题记录](results/v7)
+
+先运行 `python3 tools/bench7.py verify` 离线复核。使用 `python3 tools/bench7.py export ddr` 导出题面，使用 `python3 tools/bench7.py grade ddr answers.json` 判分。公开题用于校准。尚无获审的全量 JEDEC 分母、内部 CP／FT 工单或六家前沿模型排名。
+
+## 历史版本 v0.6
+
 **v0.6.0　｜　2026-12-17　｜　DDR5 边界、真实工单回溯与配对试验**
 
 [验收报告](docs/review-v6.zh.md) · [复现与内网封存](docs/reproduce-v6.zh.md) · [离线网页](web/v6.html) · [实测记录](results/v6)

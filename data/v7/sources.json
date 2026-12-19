@@ -1,0 +1,91 @@
+{
+ "HBM-Power.tgz": {
+  "url": "https://codeload.github.com/CMU-SAFARI/HBM-Power/tar.gz/61aada9a54ec349efde024b77f868b1a7ebeba0e",
+  "sha256": "669a51dbc10a6dc8a6e7013f2b23930b59e8c54c62575b9ea5230eb525149343"
+ },
+ "DRAMsim3.tgz": {
+  "url": "https://codeload.github.com/umd-memsys/DRAMsim3/tar.gz/29817593b3389f1337235d63cac515024ab8fd6e",
+  "sha256": "32110a7fcaa2026e1557acc9f29ca82b1871929baf4d004881899b94255627ac"
+ },
+ "DRAMSys.tgz": {
+  "url": "https://codeload.github.com/tukl-msd/DRAMSys/tar.gz/fddc5734eedb66a4b227d78125323b72cb4db7ae",
+  "sha256": "012ed6d27fe4eaeebe0ae8c6d3d18e81459a801847e4c6ce1b6cb48e233e3846"
+ },
+ "hwe.jsonl": {
+  "url": "https://huggingface.co/datasets/henryen/hwe-bench/resolve/ef3f000af6abdb4a8b4ba6292069694f4d17f14d/hwe_bench_full.jsonl",
+  "sha256": "89864f576c38eace67bf2f4b4279558621e12559b9fefc908ba8fc4be0164bf1"
+ },
+ "semi.jsonl": {
+  "url": "https://raw.githubusercontent.com/Zhiman-BJ/Micius-Flash/90568f69f806710642b71d3ec21f8588db814a4a/data/semibench/semibench.jsonl",
+  "sha256": "3797387741c9b9a2c0dde4b05420a09ceb2a9b82b4403dd8e0dd93a20ab11727"
+ },
+ "nangate.lib": {
+  "url": "https://raw.githubusercontent.com/hkust-zhiyao/SiliconBench/00013f96c553e33902b1dfb569c1933facf8bf05/environments/pdk/Nangate45/lib/NangateOpenCellLibrary_typical.lib",
+  "sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
+ },
+ "Si_Oxide_etch_89_points.csv": {
+  "url": "https://zenodo.org/api/records/17122442/files/Si_Oxide_etch_89_points.csv/content",
+  "sha256": "95def8cab01f5046cdce9b6186614431e716a644fc0bd33d6e098d3768c62ad4"
+ },
+ "907/rtl/ibex_fetch_fifo.sv": {
+  "url": "https://raw.githubusercontent.com/lowRISC/ibex/dd39ec0c91d13d6288e4f131a39d049ccfe32173/rtl/ibex_fetch_fifo.sv",
+  "sha256": "fd5547d03f609b3c3582a3e9daad89563d7926406589cd0ed5122265c33727fa"
+ },
+ "907/rtl/ibex_prefetch_buffer.sv": {
+  "url": "https://raw.githubusercontent.com/lowRISC/ibex/dd39ec0c91d13d6288e4f131a39d049ccfe32173/rtl/ibex_prefetch_buffer.sv",
+  "sha256": "84c98d8aa088b2940d049031def4c0cf988573f6b678e1b1f4e7c6d66c69646d"
+ },
+ "907/vendor/lowrisc_ip/prim/rtl/prim_assert.sv": {
+  "url": "https://raw.githubusercontent.com/lowRISC/ibex/dd39ec0c91d13d6288e4f131a39d049ccfe32173/vendor/lowrisc_ip/prim/rtl/prim_assert.sv",
+  "sha256": "d23977f98512165ea6377e37865a533270a1fcd13c1bb85a5679a82545edba5c"
+ },
+ "4625/hw/ip/prim/rtl/prim_assert.sv": {
+  "url": "https://raw.githubusercontent.com/lowRISC/opentitan/8d76c420d889d239d689266c08f7273a48d9dd73/hw/ip/prim/rtl/prim_assert.sv",
+  "sha256": "d23977f98512165ea6377e37865a533270a1fcd13c1bb85a5679a82545edba5c"
+ },
+ "4625/hw/ip/prim/rtl/prim_fifo_sync.sv": {
+  "url": "https://raw.githubusercontent.com/lowRISC/opentitan/8d76c420d889d239d689266c08f7273a48d9dd73/hw/ip/prim/rtl/prim_fifo_sync.sv",
+  "sha256": "db4b5ebc4e8e71384ada507781baef33d62f11c20b1a17cbfc594b82f9ad4995"
+ },
+ "4625/hw/ip/prim/rtl/prim_util_pkg.sv": {
+  "url": "https://raw.githubusercontent.com/lowRISC/opentitan/8d76c420d889d239d689266c08f7273a48d9dd73/hw/ip/prim/rtl/prim_util_pkg.sv",
+  "sha256": "3496e6a7064f01de78a522bd2202dfac26e750830aac3650c71e84b88c9e83ec"
+ },
+ "2420/hw/ip/prim/rtl/prim_assert.sv": {
+  "url": "https://raw.githubusercontent.com/lowRISC/opentitan/35cef980fb929790838a9d64fba98453ff658a6c/hw/ip/prim/rtl/prim_assert.sv",
+  "sha256": "e544625f1fc817d64cdc04f09fcd2b9c610516d0d823fda40e3fa5782850b820"
+ },
+ "2420/hw/ip/prim/rtl/prim_assert_dummy_macros.svh": {
+  "url": "https://raw.githubusercontent.com/lowRISC/opentitan/35cef980fb929790838a9d64fba98453ff658a6c/hw/ip/prim/rtl/prim_assert_dummy_macros.svh",
+  "sha256": "310e3d2b87105d1892310fa68c5b284e7a9c26c50dd7aa43d0f11c8044750fb5"
+ },
+ "2420/hw/ip/prim/rtl/prim_fifo_sync.sv": {
+  "url": "https://raw.githubusercontent.com/lowRISC/opentitan/35cef980fb929790838a9d64fba98453ff658a6c/hw/ip/prim/rtl/prim_fifo_sync.sv",
+  "sha256": "5d28bf1c565842c2126e2c460270cb4759e2a0f07b4d76dc09aa810ba3a01ff4"
+ },
+ "DreamRAM.tgz": {
+  "url": "https://codeload.github.com/harvard-acc/DreamRAM/tar.gz/5ba234cbe2c8b1460694917c7ae347d6c02a13ca",
+  "sha256": "4f144ba95044c37a3d41f5920830a1c13c95792bdf5249d434c34feee1c44c7e"
+ },
+ "nom/NMOS_VTG.inc": {
+  "url": "https://raw.githubusercontent.com/VLSIDA/OpenRAM/2f7b3866418ac1ce17ad959207a1489033d8c577/technology/freepdk45/models/tran_models/models_nom/NMOS_VTG.inc",
+  "sha256": "62b301162a0889e52fd0ce590b9e5b6393a507c96b7a4825e4721143bd9a8197"
+ },
+ "nom/PMOS_VTG.inc": {
+  "url": "https://raw.githubusercontent.com/VLSIDA/OpenRAM/2f7b3866418ac1ce17ad959207a1489033d8c577/technology/freepdk45/models/tran_models/models_nom/PMOS_VTG.inc",
+  "sha256": "c72fa9eff863aa40260e68c3226324e24ee9bbb4825c9ccfd63ee2c76aae44b1"
+ },
+ "nom/NMOS_VTL.inc": {
+  "url": "https://raw.githubusercontent.com/VLSIDA/OpenRAM/2f7b3866418ac1ce17ad959207a1489033d8c577/technology/freepdk45/models/tran_models/models_nom/NMOS_VTL.inc",
+  "sha256": "1c80d86657f3b37c6c5465691b5de68883ad08797ccd2dc25c591ff1d0682426"
+ },
+ "nom/PMOS_VTL.inc": {
+  "url": "https://raw.githubusercontent.com/VLSIDA/OpenRAM/2f7b3866418ac1ce17ad959207a1489033d8c577/technology/freepdk45/models/tran_models/models_nom/PMOS_VTL.inc",
+  "sha256": "9b5d6a5ffda16b8fb06f2a0b2824db8c8e1731275509e3bccedbe80994b1a430"
+ },
+ "miprefix.zst": {
+  "url": "https://huggingface.co/datasets/zhiman-ai/Micius-Flash-Bench/resolve/627d2d344240a39ea2520b6c7aa090718c248ded/semiconductor_agent/archives/environments.tar.zst.part-000",
+  "sha256": "0f4e024439a69d8d72c27db1027ba80f958879ffcdf380f4e6c2164804df11e0",
+  "end": 33554431
+ }
+}

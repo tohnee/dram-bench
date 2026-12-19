@@ -1,0 +1,130 @@
+﻿id,name,page,type,v06,v07,execution,boundary,result,url
+B001,GDPx · Chip Design,21,评测,未见接入,沿用审查状态,仅见附件转录的 GDPx 系统成绩。,只对冻结仓库负责。,,https://gdpx.semianalysis.com/?domain=chip-design
+B002,SiliconBench v1.0,21,评测,子集实测,沿用审查状态,本地 Max 仅 case_0013。外榜 high 94 题，另有 34 题起始解与参考解对照。,60 题未做本地正反对照，缺同预算全测。,,https://siliconbench.github.io/blog/siliconbench-v1/
+B003,FrontierChip,21,评测,未见接入,沿用审查状态,仅见附件横评，缺冻结任务和模型日志。,只对冻结仓库负责。,,https://standardmachines.com/fc
+B004,Build-A-Chip-Bench,21,评测,方法参照,沿用审查状态,审查官方协议，自建 RTL 到 GDS 对照。,官方题执行数为 0。,,https://fireworks.ai/specialized-intelligence-index/benchmarks/chip-design/build-a-chip-bench
+B005,FluxBench,21,评测,未见接入,沿用审查状态,不可与 Flux PCB 或 Codex 案例混同。,只对冻结仓库负责。,,https://fluxbench.net/
+B006,CLOSER-Bench,21,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2607.16632
+B007,PDAgent-Bench,21,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2606.17253
+B008,IC-Atlas,21,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2612.04375
+B009,HWE Bench V2,21,评测,未见接入,沿用审查状态,FPGA 优化，与 B024 的 417 项缺陷修复不同。,只对冻结仓库负责。,,https://hwebench.com/
+B010,QuArch v1.0,22,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2510.22087
+B011,RTL-OPT,22,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2601.01765
+B012,VerilogEval v2,22,评测,子集实测,沿用审查状态,已随仓库提供。156 题参考自检后留 155，Max 抽测 15/16。,不能外推到 156 题或协议正确性。,,https://github.com/NVlabs/verilog-eval
+B013,RTLLM 2.0,22,评测,子集实测,沿用审查状态,50 个测试台经对照保留 39，Max 37/39。另审 RTLLM v2.1 Verified。,11 项未入分，两个版本分别记录。,,https://github.com/hkust-zhiyao/RTLLM
+B014,CVDP,22,评测,适配或审计,双源控制器实跑,NVIDIA 和 ChipAgents 同一 SDRAM 控制器，9 个实现，独立引脚检查,候选分片各 302 条，未执行 Mercor 全集,results/v7/cvdp.json,https://arxiv.org/abs/2506.14074
+B015,ChipBench,22,评测,适配或审计,沿用审查状态,只核到 ChipAgents Verified 134 组三件套及 RAM 样例对照。另一个 ChiPBench 是布局项目。,原版生成、调试与参考模型三类未全量核对。,,https://arxiv.org/abs/2601.21448
+B016,CPU-Eval,22,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2611.32405
+B017,RealBench,22,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2507.16200
+B018,ChipVerilog,22,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2607.13079
+B019,RTL-BenchLS,22,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://github.com/hkust-zhiyao/RTL-BenchLS
+B020,RTL-Repo,23,评测,适配或审计,沿用审查状态,"锁定仓库和数据。测试 1,174 条，已有单行补全评分。",没有同预算候选成绩，补全不同于项目修复。,,https://github.com/AUCOHL/RTL-Repo
+B021,VeriGen (VGen),23,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2504.01986
+B022,VeriScope,23,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2612.01356
+B023,CktEvo,23,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2603.08718
+B024,HWE-bench v1.1,23,评测,未见接入,新增修复子集,417 条中选 3 条，2 库，原版与修复，FIFO 加宽,4625 的复位沿修正独立列示，未执行整个 OpenTitan,results/v7/hwe-907.json,https://pku-liang.github.io/hwe-bench/
+B025,RTLFixer,23,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2311.16543
+B026,VeriBugBench v1.0,23,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2609.18022
+B027,Fixbench-RTL,23,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://ece.k-state.edu/research/hardware-security/papers/AsianHOST2025_Fixbench_RTL.pdf
+B028,FVEval,23,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://github.com/NVlabs/FVEval
+B029,AssertLLM2,23,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2605.27472
+B030,HierSVA,24,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2606.13706
+B031,SVA Generator 分层测试集,24,评测,未见接入,沿用审查状态,存在局部监视器，未核到这套 SVA 评测。,只对冻结仓库负责。,,https://arxiv.org/abs/2604.11044
+B032,AutoBench 评测子集,24,评测,来源已锁定,沿用审查状态,gh/auto 和 gh/correct 指向测试台生成及修复项目。,没有证明论文 156 题子集逐条一致，缺独立变异验收。,,https://arxiv.org/abs/2407.03891
+B033,HAVEN UVM 测试集,24,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2604.27643
+B034,VeriDFT,24,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2507.15664
+B035,Testyard Benchmarks,24,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2611.21666
+B036,VHDL-Eval,24,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2406.04379
+B037,VHDLSuite / VHDLBench,24,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2606.13735
+B038,VHDL-REPOBENCH,24,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2610.05380
+B039,ArchXBench,24,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2508.06047
+B040,Pluto,25,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2510.14756
+B041,NotSoTiny,25,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2512.20823
+B042,PyHDL-Eval,25,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://github.com/cornell-brg/pyhdl-eval
+B043,CreativEval,25,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2404.08806
+B044,HLS-Eval,25,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2504.12268
+B045,Bench4HLS,25,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2601.19941
+B046,SLDB,25,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2507.06376
+B047,UVM² 评测集,25,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2504.19959
+B048,HWFixBench,25,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://ece.k-state.edu/research/hardware-security/papers/GLSVLSI25_HWFixBench.pdf
+B049,PerfReasoning,25,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2609.04476
+B050,AssertionBench,26,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2406.18627
+B051,WaveformQA,26,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2607.20638
+B052,AutoTuring,26,研究,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2609.19387
+B053,Rule2DRC,26,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2605.15669
+B054,EDA-Eval-PyAether,26,评测,方法参照,沿用审查状态,有开源 Layout158 代理，20 个家族、474 组执行输入。,原生 Aether 与官方题均无执行证据。,,https://arxiv.org/abs/2608.07925
+B055,iScript-Bench,26,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2603.04476
+B056,PostEDA-Bench,26,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2605.06936
+B057,PlaceReasoner-Bench,26,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2609.21263
+B058,ICLayout-Bench,26,评测,适配或审计,电路子集实跑,3 套 OpenRAM 电路和测试台，2 温度及 2 电压,ngspice 电路诊断，无完整布局、DRC、LVS 或专有 PDK 结论,results/v7/circuits.json,https://arxiv.org/abs/2611.12982
+B059,OpenLayout-Bench,26,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2611.18517
+B060,SDCBench · LLM4SDC,27,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2611.39330
+B061,SDCBench-X,27,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2611.39330
+B062,TicTacBench,27,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2609.23363
+B063,Rebuilding the Chip Design Toolchain,27,研究,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2612.17479
+B064,EDA Corpus,27,资源,来源已锁定,沿用审查状态,OpenROAD-Assistant/EDA-Corpus 语料来源锁定。,缺独立任务划分与实现验收。,,https://arxiv.org/abs/2405.06676
+B065,DRAMBench,27,评测,派生实测,新增参数化实现,DDR3/4 四类关系，6 个配置，72 个点,局部可执行关系，未复现从标准全文生成 Petri 网,results/v7/drampy.json,https://github.com/normal-computing-oss/DRAMBench
+B066,CacheMindBench,27,评测,未见接入,沿用审查状态,缓存管理与 DRAM 器件任务分开。,只对冻结仓库负责。,,https://arxiv.org/abs/2602.12422
+B067,Immediate-Response DRAM Latency Models,27,研究,未见接入,沿用审查状态,附件引用性能建模研究，仓库发令边界测试未复现该实验。,只对冻结仓库负责。,,https://arxiv.org/abs/2611.38375
+B068,DMI dram-controller,27,研究,未见接入,沿用审查状态,LiteDRAM 修复与 DMI 控制器挑战分列。,只对冻结仓库负责。,,https://trydmi.com/docs/challenge-dram-controller
+B069,CACHEFORGE,27,研究,未见接入,沿用审查状态,缓存策略与 DRAM 协议分列。,只对冻结仓库负责。,,https://arxiv.org/abs/2610.07668
+B070,DRAMPyML,28,资源,工具已运行,共用实现,与 B065 共用源码和六个配置,不可重复计数,results/v7/drampy.json,https://arxiv.org/abs/2602.10654
+B071,Ramulator 2.1,28,资源,工具已运行,扩大实跑,DDR5 四配置，128 条命令历史，384 个判定点,与判分器共享部分参数，非合规认证,results/v7/ddr.json,https://github.com/CMU-SAFARI/ramulator2
+B072,DRAMSys,28,资源,仅登记,新增原生仿真,HBM2 与 DDR4，SQLite 逐笔核对四阶段,与 DRAMsim3 的时钟、负载和事务口径不同,results/v7/dramsys.json,https://github.com/tukl-msd/DRAMSys
+B073,DRAMPower,28,资源,来源已锁定,沿用审查状态,随仓库附 DRAMPower 代码包及摘要。,未见有工作负载、实测对照的模型功耗分。,,https://github.com/tukl-msd/DRAMPower
+B074,HBM-Power / Ayna,28,资源,未见接入,新增原生实测对照,HBM2 三种模型，14 负载，2 数据模式,重放公开单芯片测量，未新测板卡,results/v7/power.json,https://github.com/CMU-SAFARI/HBM-Power
+B075,DRAM Bender,28,资源,仅登记,沿用审查状态,DRAM-ProBench 登记为手动硬件平台。,未见板卡运行记录。历史 SO-DIMM 数据是另一来源。,,https://github.com/CMU-SAFARI/DRAM-Bender
+B076,DreamRAM,28,资源,未见接入,新增设计空间,HBM3 扫描 162 个输入组合及 16 个约束任务,解析建模，未验证热、堆叠维修和 TSV 实物,results/v7/dream.json,https://github.com/harvard-acc/DreamRAM
+B077,DRAMsim3,28,资源,未见接入,新增原生仿真,HBM2 与 DDR4，各 3 个步长，每条 2048 次读,固定事务轨迹，非标称带宽与板级实测,results/v7/sim.json,https://github.com/umd-memsys/DRAMsim3
+B078,MCXplore,28,资源,未见接入,沿用审查状态,可借鉴控制器测试覆盖。,只对冻结仓库负责。,,https://www.ece.mcmaster.ca/faculty/hassan/assets/publications/hassan_17_mcxplore_tcad.pdf
+B079,DRAMSpec,28,资源,未见接入,沿用审查状态,可补器件参数化建模。,只对冻结仓库负责。,,https://github.com/tukl-msd/DRAMSpec
+B080,OpenRAM,29,资源,未见接入,沿用审查状态,ICLayout 中 3 个 OpenRAM 来源案例不构成生成器接入。,只对冻结仓库负责。,,https://github.com/VLSIDA/OpenRAM
+B081,EEBench v1 (atopile),29,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://eebench.org/methodology.html
+B082,Long-Horizon Analog Design Bench,29,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2609.33356
+B083,AMS-LayoutBench,29,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2612.24915
+B084,GenAlpha AnalogBench,29,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://gen-alpha.io/pages/analogbench
+B085,AnalogLayoutWorld,29,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2611.16991
+B086,AnalogPortBench,29,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2610.33088
+B087,SGAnalog,29,评测,来源已锁定,沿用审查状态,SGAnalog 外部下载版本与散列已锁定。,缺工艺模型与角点执行，未计分。,,https://arxiv.org/pdf/2610.03934
+B088,NetlistBench,29,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2608.12197
+B089,CIRCUIT,29,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2502.07980
+B090,AMSbench,30,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2505.24138
+B091,MMCircuitEval,30,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2507.19525
+B092,EEE-Bench,30,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2411.01492
+B093,RFSchemBench,30,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://huggingface.co/datasets/anonymous-submission042/RFSchemBench
+B094,CircuitSense,30,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://circuitsense-benchmark.github.io/
+B095,CircuitVQA,30,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://github.com/rahcode7/Circuit-VQA
+B096,ConstraintBench v1.3,30,评测,未见接入,沿用审查状态,仅见附件相邻工程榜，非 DRAM 专项。,只对冻结仓库负责。,,https://constraintbench.com/
+B097,DeepPCB,30,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2612.22897
+B098,PCBWorld-Bench,30,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2607.05915
+B099,OmniRouting,30,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2608.04434
+B100,OmniLayout,31,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2607.03261
+B101,OmniSch,31,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2604.00270
+B102,SCHetch,31,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2612.19037
+B103,PCB-QA,31,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2606.23704
+B104,PCB-Bench,31,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://github.com/digailab/PCB-Bench
+B105,PCB Agent (Micius),31,评测,随包可取,沿用审查状态,锁定的 Micius 源码包有 30 项 PCB Agent 输入清单。,未进入独立任务索引。与 Flux 案例不同。,,https://github.com/Zhiman-BJ/Micius-Flash
+B106,Semiconductor Agent (Micius),31,评测,适配或审计,真实归档派生判分,197 项中选择 0001，AiiDA 数据库 9 个工作流，结构与应力复算,只验收局部数值与证据声明，未执行原框架 Agent 或全文裁判,results/v7/micius.json,https://huggingface.co/datasets/zhiman-ai/Micius-Flash-Bench
+B107,FAB-Bench,31,评测,未见接入,沿用审查状态,可作晶圆厂文件检索对照。,只对冻结仓库负责。,,https://arxiv.org/pdf/2605.26476
+B108,SemiKong evaluation,31,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2411.13802
+B109,Prover–Verifier RCA,31,评测,未见接入,沿用审查状态,合成 RCA 只能测试指定故障机制。,只对冻结仓库负责。,,https://arxiv.org/pdf/2612.19555
+B110,WaferSAGE,32,评测,未见接入,沿用审查状态,晶圆图像描述不构成独立失效分析。,只对冻结仓库负责。,,https://arxiv.org/pdf/2604.27629
+B111,MixedWM38-VQA,32,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://huggingface.co/datasets/wafervqaanon/MixedWM38-VQA
+B112,WaferMapVMQA (WamGLM),32,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://github.com/ZihaoLei/WamGLM
+B113,Rule-Ordered Wafer Maps,32,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://borowiecki.dev/pdf/2610.35080
+B114,TcadGPT benchmark,32,评测,未见接入,沿用审查状态,需电学复测，不宜按语法通过计分。,只对冻结仓库负责。,,https://arxiv.org/pdf/2601.10128
+B115,Template-Guided TCAD,32,研究,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2612.25247
+B116,SHARP,32,研究,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2612.26161
+B117,UCI SECOM,32,资源,派生实测,沿用审查状态,随仓库有数据。v0.2 有 8 道 SQL，v0.6 有 22 对、8 个日期簇。,通用半导体数据，缺 DRAM 现场闭环。,,https://archive.ics.uci.edu/dataset/179/secom
+B118,CMU Wafer Database,32,资源,未见接入,沿用审查状态,CMU Wafer 与仓库的 CMU SO-DIMM 数据不同。,只对冻结仓库负责。,,https://www.cs.cmu.edu/~bobski/data/data.html
+B119,BOSCH Plasma-Etching (ZFM),32,资源,未见接入,新增空间量测,"88 片晶圆、7,832 个点。留出 3 批 23 片，9 点预测 80 点",公开 BOSCH 刻蚀数据，不能推断 DRAM 良率,results/v7/etch.json,https://zenodo.org/records/17122442
+B120,PHM Data Challenge 2016,33,资源,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://phmsociety.org/wp-content/uploads/2016/05/PHM16DataChallengeCFP.pdf
+B121,PHM Data Challenge 2018,33,资源,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://phmsociety.org/wp-content/uploads/2018/05/PHM-Data-Challenge-2018-vFinal-v2_0.pdf
+B122,ChatICD-Bench,33,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2408.00804
+B123,SemiBench (Micius),33,评测,随包可取,新增全量重判,167 个 ID 两轮历史答案，新增逐题换标和双序计分,19、48、68 号保留历史键并挂起，未新增前沿模型调用,results/v7/semi.json,https://github.com/Zhiman-BJ/Micius-Flash
+B124,MatSciBench,33,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2510.12171
+B125,MSQA,33,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2505.23982
+B126,LLM4Mat-Bench,33,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/pdf/2411.00177
+B127,MatText,33,评测,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://arxiv.org/abs/2406.17295
+B128,SuperGPQA · Micius 子集,33,评测,未见接入,沿用审查状态,同论文列示的 SuperGPQA 子集未见单独接入。,只对冻结仓库负责。,,https://arxiv.org/pdf/2611.10015
+B129,Shef-AIRE bandgap-benchmark,33,资源,未见接入,沿用审查状态,未找到与此条目身份吻合的任务、可执行对照或成绩。,只对冻结仓库负责。,,https://github.com/Shef-AIRE/bandgap-benchmark

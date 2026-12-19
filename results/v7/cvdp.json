@@ -1,0 +1,234 @@
+{
+ "timed": {
+  "local": {
+   "passed": true,
+   "faults": [],
+   "ticks": 2108
+  },
+  "nvidia": {
+   "tests": 1,
+   "status": "passed"
+  },
+  "verified": {
+   "tests": 1,
+   "status": "passed"
+  }
+ },
+ "renamed": {
+  "local": {
+   "passed": true,
+   "faults": [],
+   "ticks": 2108
+  },
+  "nvidia": {
+   "tests": 1,
+   "status": "error",
+   "types": [
+    "AttributeError"
+   ],
+   "reasons": [
+    "sdram_controller contains no child object named state"
+   ]
+  },
+  "verified": {
+   "tests": 1,
+   "status": "passed"
+  }
+ },
+ "bypass": {
+  "local": {
+   "passed": false,
+   "faults": [
+    "read",
+    "retention",
+    "spurious_command",
+    "write"
+   ],
+   "ticks": 2108
+  },
+  "nvidia": {
+   "tests": 1,
+   "status": "passed"
+  },
+  "verified": {
+   "tests": 1,
+   "status": "passed"
+  }
+ },
+ "early": {
+  "local": {
+   "passed": false,
+   "faults": [
+    "refresh",
+    "spurious_command"
+   ],
+   "ticks": 2108
+  },
+  "nvidia": {
+   "tests": 1,
+   "status": "rejected",
+   "types": [
+    "AssertionError"
+   ],
+   "reasons": [
+    "[ERROR] sdram_cs value is : 0"
+   ]
+  },
+  "verified": {
+   "tests": 1,
+   "status": "rejected",
+   "types": [
+    "AssertionError"
+   ],
+   "reasons": [
+    "[ERROR] sdram_cs value is : 0"
+   ]
+  }
+ },
+ "late": {
+  "local": {
+   "passed": false,
+   "faults": [
+    "refresh"
+   ],
+   "ticks": 2108
+  },
+  "nvidia": {
+   "tests": 1,
+   "status": "rejected",
+   "types": [
+    "AssertionError"
+   ],
+   "reasons": [
+    "[ERROR] sdram_cs value is : 0"
+   ]
+  },
+  "verified": {
+   "tests": 1,
+   "status": "rejected",
+   "types": [
+    "AssertionError"
+   ],
+   "reasons": [
+    "[ERROR] sdram_cs value is : 0"
+   ]
+  }
+ },
+ "missing": {
+  "local": {
+   "passed": false,
+   "faults": [
+    "refresh"
+   ],
+   "ticks": 2108
+  },
+  "nvidia": {
+   "tests": 1,
+   "status": "rejected",
+   "types": [
+    "AssertionError"
+   ],
+   "reasons": [
+    "[ERROR] sdram_cs value is : 0"
+   ]
+  },
+  "verified": {
+   "tests": 1,
+   "status": "rejected",
+   "types": [
+    "AssertionError"
+   ],
+   "reasons": [
+    "[ERROR] sdram_cs value is : 0"
+   ]
+  }
+ },
+ "stale": {
+  "local": {
+   "passed": false,
+   "faults": [
+    "retention",
+    "write"
+   ],
+   "ticks": 2108
+  },
+  "nvidia": {
+   "tests": 1,
+   "status": "rejected",
+   "types": [
+    "AssertionError"
+   ],
+   "reasons": [
+    "[ERROR] dq_out value is : 0000111100001111"
+   ]
+  },
+  "verified": {
+   "tests": 1,
+   "status": "rejected",
+   "types": [
+    "AssertionError"
+   ],
+   "reasons": [
+    "[ERROR] dq_out value is : 0000111100001111"
+   ]
+  }
+ },
+ "wrong_read": {
+  "local": {
+   "passed": false,
+   "faults": [
+    "read"
+   ],
+   "ticks": 2108
+  },
+  "nvidia": {
+   "tests": 1,
+   "status": "rejected",
+   "types": [
+    "AssertionError"
+   ],
+   "reasons": [
+    "[ERROR] data_out value is : 0000000000001111"
+   ]
+  },
+  "verified": {
+   "tests": 1,
+   "status": "rejected",
+   "types": [
+    "AssertionError"
+   ],
+   "reasons": [
+    "[ERROR] data_out value is : 0000000000001111"
+   ]
+  }
+ },
+ "wrong_cke": {
+  "local": {
+   "passed": false,
+   "faults": [
+    "cke"
+   ],
+   "ticks": 2108
+  },
+  "nvidia": {
+   "tests": 1,
+   "status": "rejected",
+   "types": [
+    "AssertionError"
+   ],
+   "reasons": [
+    "[ERROR] sdram_cke value is : 0"
+   ]
+  },
+  "verified": {
+   "tests": 1,
+   "status": "rejected",
+   "types": [
+    "AssertionError"
+   ],
+   "reasons": [
+    "[ERROR] sdram_cke value is : 0"
+   ]
+  }
+ }
+}

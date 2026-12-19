@@ -1,0 +1,14 @@
+# Versions exercised on Python 3.12, Darwin arm64. Native tools are separate.
+cryptography==50.0.0
+klayout==0.30.14
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+migen==0.9.2
+litex==2024.12
+cocotb==2.0.1
+frozendict==2.4.6
+rustworkx==0.17.1
+sympy==1.14.0
+nanobind==2.4.0
+llama-cpp-python==0.3.38
