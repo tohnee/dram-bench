@@ -16,3 +16,9 @@ test7:
 	$(PYTHON) -m unittest discover -s tests -p 'test_*v7.py' -v
 replay7:
 	PYTHON="$(PYTHON)" bash tools/v7/replay.sh
+
+.PHONY: verify8 test8
+verify8:
+	PYTHONPATH=tools $(PYTHON) -m v8.evidence
+test8:
+	$(PYTHON) -m unittest discover -s tests -p 'test_*v8.py' -v

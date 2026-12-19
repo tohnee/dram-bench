@@ -1,0 +1,169 @@
+{
+  "bank": "a05ee9924cf6852c32c9da997fec18373a07a4b485e43bbf83c07ffe3f90a74e",
+  "by_provider": {
+    "Anthropic": {
+      "attempted": 0,
+      "missing": 6,
+      "passed": null,
+      "planned": 6
+    },
+    "DeepSeek": {
+      "attempted": 0,
+      "missing": 6,
+      "passed": null,
+      "planned": 6
+    },
+    "GLM": {
+      "attempted": 0,
+      "missing": 6,
+      "passed": null,
+      "planned": 6
+    },
+    "Google": {
+      "attempted": 0,
+      "missing": 6,
+      "passed": null,
+      "planned": 6
+    },
+    "Kimi": {
+      "attempted": 0,
+      "missing": 6,
+      "passed": null,
+      "planned": 6
+    },
+    "OpenAI": {
+      "attempted": 6,
+      "missing": 0,
+      "passed": 6,
+      "planned": 6
+    }
+  },
+  "closure": "f5efa3e43afa86abcc968a1ca71560bdf50c68e432148a34ae1150f34b4e633a",
+  "enterprise_acceptance": "pending",
+  "model": "gpt-6.3-astra",
+  "pairs": [],
+  "plan": "0fc9e02b914b1ab0bc2790e3d6dfd5fc75434ce585284134d79e23ff9b0462b9",
+  "rankable": false,
+  "records": {
+    "339a0d72fbc0a4b020f27b0f7d2e617a": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "24925036678c0083dd9d877f429370ce0301e4558a589f913e71d621e6be149e",
+      "seconds": 19.642884875065647,
+      "status": "ok",
+      "track": "device",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 17203,
+        "output_tokens": 586,
+        "reasoning_output_tokens": 0
+      }
+    },
+    "7e1c76ace758be9d4e73856da741f880": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "abe12b4eb39ea67ae7ffe2fb4669043406fae0f93db3dd826d4e95cfa3739636",
+      "seconds": 15.676485999953002,
+      "status": "ok",
+      "track": "eda",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 8064,
+        "input_tokens": 17224,
+        "output_tokens": 405,
+        "reasoning_output_tokens": 0
+      }
+    },
+    "8f27dfb3d77a2f54b7b0c34d9ec6c97a": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "c8bf774d1c4889bb8aa9d1fd37fe91bce7c07934a9634b653ef1ba7ececa2971",
+      "seconds": 14.101729959016666,
+      "status": "ok",
+      "track": "controller",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 17554,
+        "output_tokens": 334,
+        "reasoning_output_tokens": 0
+      }
+    },
+    "9df88a64183489bb821a7401f46cd181": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "1bee7c1dd02b8476eacd3159886c96361ea54f29ac197359e3cc549c85a49490",
+      "seconds": 20.441119082970545,
+      "status": "ok",
+      "track": "protocol",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 8064,
+        "input_tokens": 17090,
+        "output_tokens": 576,
+        "reasoning_output_tokens": 32
+      }
+    },
+    "a14aa3ad4af537012475fcb3c882af55": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "5033a1a7d481d5bf4c8e81c1699cb6652a391ce5da4dc9dbcb316ace1685d8b8",
+      "seconds": 20.854857999947853,
+      "status": "ok",
+      "track": "hbm",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 8064,
+        "input_tokens": 17082,
+        "output_tokens": 518,
+        "reasoning_output_tokens": 0
+      }
+    },
+    "d3a6614f897458fc5ee54dccf50185b8": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "d49d86463deebb9936ed1ad0266b75fd833081f8ab9a05f6514765bc26d2e9cf",
+      "seconds": 17.535874500055797,
+      "status": "ok",
+      "track": "fab",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 8064,
+        "input_tokens": 17128,
+        "output_tokens": 467,
+        "reasoning_output_tokens": 0
+      }
+    }
+  }
+}

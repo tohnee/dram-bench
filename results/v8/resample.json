@@ -1,0 +1,180 @@
+{
+  "bank_sha256": "a90f1d100e8ea3787b9244a26c82920d328e7782474b836037b957881ef6e518",
+  "replay": {
+    "09141c02c60762c1033bbfa1f8269aba": {
+      "cohort": "pilot",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "5b736f082e24dee44a3a178d887e4e0b1db42bde0138817a38c6014f276d03cf"
+    },
+    "192bbaabd8221c28b3fecec481b13a7b": {
+      "cohort": "pilot",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "95f29064d7bdc1c6e19f166f41de8352d7c49d23ddd444af87b63f44831bb7bd"
+    },
+    "1b8df866fcbe5ddb9f766425f5599d3b": {
+      "cohort": "pilot",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "52c5a133834b8b0f4d3e32dc7b8368b3f62b8eed7de7939f6404316af44677ae"
+    },
+    "305e39219a7e5c55d28541457c6c4825": {
+      "cohort": "pilot",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "284371583f05f3a92c38389f41ffb4c0af313445f88ac6fcd0714c327604744e"
+    },
+    "339a0d72fbc0a4b020f27b0f7d2e617a": {
+      "cohort": "stress",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "0bf4fd94ccb8939847832d9e4901069357ee8cd2bf00141dc052b792c45db10e"
+    },
+    "39f10af1ca187e5ca09d3bb090eaf7d7": {
+      "cohort": "pilot",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "e9f93af698c39151d85a0b8032993314f735a2daa58262b10cc07d8e57b888b6"
+    },
+    "56c9cb18fb0ca4d8c69169970c5b1304": {
+      "cohort": "pilot",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "8feeb9cd10c61753593bf1c25b8aa7a87df5b8d143fa2a7f5b2ab2020cac96bb"
+    },
+    "64fa63e216fb7551547d233fc0a357ca": {
+      "cohort": "pilot",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "71e9a5243d2e86bd9e445ce80da373e0f0049059ab16967554be09d0a33245a1"
+    },
+    "657e9a85fc4800b21fbe8a3b135f3536": {
+      "cohort": "pilot",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "6c6ddb7fc22211d9e91cb0ea01683715a5c6aae10db5503c28c39aa605a7462a"
+    },
+    "75b10c6655f11f8fbc8e975adfa19a04": {
+      "cohort": "pilot",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "f9bc6931faa56ca3b44148cf95faf21c782afa5beda62277ebbfd0db6a5daf63"
+    },
+    "7dff909b1a14c056d71a8ee65f53bbfd": {
+      "cohort": "pilot",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "6e25d0e100012b57f6207850c6806b57d47e14d9600b65d451a1185a1b6de4a3"
+    },
+    "7e1c76ace758be9d4e73856da741f880": {
+      "cohort": "stress",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "0456555fef77ef485b172d04a5015af5aaf47fbf1e9fc05cba838552a729abf3"
+    },
+    "7f4578bc70b4a54acdc9b9c329788ca2": {
+      "cohort": "pilot",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "339261ee22ad11d93fef2fd63505573ef5fca96aca6df481d99982104d633c7d"
+    },
+    "84936322ea2706ce8258d24bffb1455e": {
+      "cohort": "pilot",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "6dd3e3f026fb90683ad14829301c1663200c75203496566bbce1e5505994b935"
+    },
+    "8a9b545d2f6a2b28fb6a421f3f830ed2": {
+      "cohort": "pilot",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "0a0d52c299e4854f8fd3e285fbc74d686c3398e70cbe4e346e73e2730993070a"
+    },
+    "8f27dfb3d77a2f54b7b0c34d9ec6c97a": {
+      "cohort": "stress",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "73d825df68673db83b9501431ae96fd347470f27c5c57d1e3d7e8f8ac99d66a5"
+    },
+    "8feba67a9e627e161f0ba86c2bc678a9": {
+      "cohort": "pilot",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "b9048c562cc685b9c13a5abf9ae791c820075e5baee5335bbaaf09ce278ccbe0"
+    },
+    "9613c67f5f0710e94a88746504401b26": {
+      "cohort": "pilot",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "7a7cdb6f4ca7e2de73dec34662029fc73927545ba44930607b449233d2e257b7"
+    },
+    "9df88a64183489bb821a7401f46cd181": {
+      "cohort": "stress",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "607db418c0a145185e346a9a49d2fb96a8a0eb0fc95e49c53f957d4f7b1a37e0"
+    },
+    "a14aa3ad4af537012475fcb3c882af55": {
+      "cohort": "stress",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "b38900802a2e38dc0887468463069ef34765dba8aa0c1d52f0a1f66e325abf93"
+    },
+    "b7ee07afc1d06339127665159b003ff0": {
+      "cohort": "pilot",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "f78bcf48f0a94d3ce8fc3db84f8fb5bd6019be258414022803e0898317dea090"
+    },
+    "d3a6614f897458fc5ee54dccf50185b8": {
+      "cohort": "stress",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "42cfa547efabe773fa3c919d9f21524e6423122c5212d7c51fd2b070148bd7d5"
+    },
+    "ea5beb14196e608c0df6aeddcefdd613": {
+      "cohort": "pilot",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "8dfc3340e8729f452b57a0376d89b7231fdab60a3d5624c4c426275225e53ee6"
+    },
+    "ec9db955520643594c69c0ddab01e52c": {
+      "cohort": "pilot",
+      "matched": 256,
+      "n": 256,
+      "oracle": 256,
+      "vectors": "f720c80d1770951c710d8c0b1f5895920aed88d1d80fcf46996068afdbe72170"
+    }
+  },
+  "spec": {
+    "analysis": "post-hoc same-contract resampling, original source only",
+    "author": "0bc35627eaa51f9c4989484aac4e73acf760f27338e8714b993314fd8d75e684",
+    "created": 1797666217375643000,
+    "n": 256,
+    "seed": "b735ff9260b8e79c9bb62d447912bd467d1c019106b10df89ff22a4a3e3bf4cd"
+  }
+}

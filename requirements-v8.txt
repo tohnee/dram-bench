@@ -1,0 +1,3 @@
+# Offline guest evaluation, in addition to historical reproduction dependencies.
+-r requirements-v7.txt
+quickjs==1.19.4

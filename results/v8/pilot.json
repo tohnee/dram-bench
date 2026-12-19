@@ -1,0 +1,409 @@
+{
+  "bank": "1c0689800bf60d7905c0f267bb1a9be4de632a687c3861d0922a8b7dca172617",
+  "by_provider": {
+    "Anthropic": {
+      "attempted": 0,
+      "missing": 18,
+      "passed": null,
+      "planned": 18
+    },
+    "DeepSeek": {
+      "attempted": 0,
+      "missing": 18,
+      "passed": null,
+      "planned": 18
+    },
+    "GLM": {
+      "attempted": 0,
+      "missing": 18,
+      "passed": null,
+      "planned": 18
+    },
+    "Google": {
+      "attempted": 0,
+      "missing": 18,
+      "passed": null,
+      "planned": 18
+    },
+    "Kimi": {
+      "attempted": 0,
+      "missing": 18,
+      "passed": null,
+      "planned": 18
+    },
+    "OpenAI": {
+      "attempted": 18,
+      "missing": 0,
+      "passed": 18,
+      "planned": 18
+    }
+  },
+  "closure": "78f7df9c1a9de7abc3ffb186ae7992ed79f2e8b5206e8bea78698a38847fdb81",
+  "enterprise_acceptance": "pending",
+  "model": "gpt-6.3-astra",
+  "pairs": [],
+  "plan": "a849b96163a004519a0fcb6bec8ae95723279190ecb565341d13dcf1b77fbef2",
+  "rankable": false,
+  "records": {
+    "09141c02c60762c1033bbfa1f8269aba": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "7f4d02241480a958ed9d82effd5433e81f051a706c7872692bae50ce2529347d",
+      "seconds": 13.23100366606377,
+      "status": "ok",
+      "track": "protocol",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 8064,
+        "input_tokens": 16881,
+        "output_tokens": 230,
+        "reasoning_output_tokens": 21
+      }
+    },
+    "192bbaabd8221c28b3fecec481b13a7b": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "11774e711b6fb40bf90434676435f180f927b0b1aab8164146e4c1720b6615f3",
+      "seconds": 10.605500082951039,
+      "status": "ok",
+      "track": "fab",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 16994,
+        "output_tokens": 134,
+        "reasoning_output_tokens": 0
+      }
+    },
+    "1b8df866fcbe5ddb9f766425f5599d3b": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "1f8a7e7796ab27925a0b70282ae3f212975995ed04fc2bdcbfe65a55f9f639d3",
+      "seconds": 13.544667167006992,
+      "status": "ok",
+      "track": "hbm",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 16990,
+        "output_tokens": 256,
+        "reasoning_output_tokens": 0
+      }
+    },
+    "305e39219a7e5c55d28541457c6c4825": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "5a82f939ab8a4f49fbc4c967b79f7b031a6f0decca6ea98f90124d8e3bd446a9",
+      "seconds": 10.10872320807539,
+      "status": "ok",
+      "track": "protocol",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 16848,
+        "output_tokens": 96,
+        "reasoning_output_tokens": 0
+      }
+    },
+    "39f10af1ca187e5ca09d3bb090eaf7d7": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "b3662ba681afc4d9bb2be98d79a6d0199f974f9e087a8ba16812d6de252d36f8",
+      "seconds": 13.099119374994189,
+      "status": "ok",
+      "track": "eda",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 16862,
+        "output_tokens": 292,
+        "reasoning_output_tokens": 0
+      }
+    },
+    "56c9cb18fb0ca4d8c69169970c5b1304": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "2624704c4cd5e33b1f20091a92ac3d26c336afce35337855cb0b8216771e4166",
+      "seconds": 12.613745583104901,
+      "status": "ok",
+      "track": "controller",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 8064,
+        "input_tokens": 17015,
+        "output_tokens": 191,
+        "reasoning_output_tokens": 0
+      }
+    },
+    "64fa63e216fb7551547d233fc0a357ca": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "716afeeda17a7548494548a20c455952e31a8820329983ef579d2435a4f3398a",
+      "seconds": 13.152682958985679,
+      "status": "ok",
+      "track": "controller",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 8064,
+        "input_tokens": 17121,
+        "output_tokens": 142,
+        "reasoning_output_tokens": 0
+      }
+    },
+    "657e9a85fc4800b21fbe8a3b135f3536": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "0f6a61444812cdade169fe763263aad3e3137f22cd1244dfcb0db01103a323f1",
+      "seconds": 11.351122207939625,
+      "status": "ok",
+      "track": "fab",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 8064,
+        "input_tokens": 17037,
+        "output_tokens": 121,
+        "reasoning_output_tokens": 0
+      }
+    },
+    "75b10c6655f11f8fbc8e975adfa19a04": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "754dc5ff39b194b7650cd5524c9e6ee45889429d06744c60c001527d4bb447ed",
+      "seconds": 13.002536084037274,
+      "status": "ok",
+      "track": "controller",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 8064,
+        "input_tokens": 17046,
+        "output_tokens": 209,
+        "reasoning_output_tokens": 0
+      }
+    },
+    "7dff909b1a14c056d71a8ee65f53bbfd": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "d923dbd40eea5f6330fc4cd03a4f1cc9020c64ad2f3c0a3fae5855b8e611eb29",
+      "seconds": 14.35216470900923,
+      "status": "ok",
+      "track": "device",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 14976,
+        "input_tokens": 16875,
+        "output_tokens": 314,
+        "reasoning_output_tokens": 0
+      }
+    },
+    "7f4578bc70b4a54acdc9b9c329788ca2": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "73d89dc18353edb6c30ef209ba3ea9d2e1a3f8b498717bd2c24e8f47d48c20ee",
+      "seconds": 10.886628667009063,
+      "status": "ok",
+      "track": "device",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 8064,
+        "input_tokens": 16920,
+        "output_tokens": 140,
+        "reasoning_output_tokens": 19
+      }
+    },
+    "84936322ea2706ce8258d24bffb1455e": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "0d1fc4df77407e134b6c3e0a6531cfc95b9934b8c2904d6ae20e49826edd65c1",
+      "seconds": 14.797700374969281,
+      "status": "ok",
+      "track": "hbm",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 14976,
+        "input_tokens": 16860,
+        "output_tokens": 244,
+        "reasoning_output_tokens": 0
+      }
+    },
+    "8a9b545d2f6a2b28fb6a421f3f830ed2": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "e9ae0c636d3f9cf871ff02ef26a84776006b3f25f59060fa2aec9be32ec5ed53",
+      "seconds": 13.301135792047717,
+      "status": "ok",
+      "track": "eda",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 8064,
+        "input_tokens": 16943,
+        "output_tokens": 279,
+        "reasoning_output_tokens": 0
+      }
+    },
+    "8feba67a9e627e161f0ba86c2bc678a9": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "68a80491d348bd23cea8d12650831423da9b11beeb0faf33bfb98139e86b9254",
+      "seconds": 11.760667584021576,
+      "status": "ok",
+      "track": "hbm",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 17014,
+        "output_tokens": 176,
+        "reasoning_output_tokens": 0
+      }
+    },
+    "9613c67f5f0710e94a88746504401b26": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "5689ee8503bb5fed28bf6e73c5227249d1f810b0ac1d6642860a63c51d722c0f",
+      "seconds": 11.3791715829866,
+      "status": "ok",
+      "track": "fab",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 8064,
+        "input_tokens": 16965,
+        "output_tokens": 186,
+        "reasoning_output_tokens": 0
+      }
+    },
+    "b7ee07afc1d06339127665159b003ff0": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "d581e99d51dbfda801e66c37b112e9db9048fe02a17910853d4f97600cdb0377",
+      "seconds": 12.330928417039104,
+      "status": "ok",
+      "track": "device",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 8064,
+        "input_tokens": 16928,
+        "output_tokens": 156,
+        "reasoning_output_tokens": 0
+      }
+    },
+    "ea5beb14196e608c0df6aeddcefdd613": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "370b473612293436e000855fb126649e84d4b7f64aa91eaf13232cccae386bd4",
+      "seconds": 10.090097082895227,
+      "status": "ok",
+      "track": "protocol",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 16872,
+        "output_tokens": 107,
+        "reasoning_output_tokens": 0
+      }
+    },
+    "ec9db955520643594c69c0ddab01e52c": {
+      "delivered": true,
+      "graded": {
+        "correct": 48,
+        "examples": 2,
+        "passed": true,
+        "total": 48
+      },
+      "receipt": "80d2336e05f90c5094cb08023c427615ed1033a1f3d5fc7c8db47e1721a84173",
+      "seconds": 12.93672020896338,
+      "status": "ok",
+      "track": "eda",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 8064,
+        "input_tokens": 16880,
+        "output_tokens": 156,
+        "reasoning_output_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>DRAM Bench 0.8 · 独立工程任务试点</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#183447;background:#f1f5f6;font:15px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}header{background:#0b2738;color:white;border-top:5px solid #55d7b8}.wrap{max-width:1140px;margin:auto;padding:0 28px}nav,.bar,.row,.filters{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav{font-size:13px;letter-spacing:.6px;padding:19px 0;border-bottom:1px solid #345264}a{color:#00675a;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#91b7b0}nav a{color:#a9eadf;text-decoration:none}nav div{display:flex;flex-wrap:wrap;gap:16px}h1{letter-spacing:-.4px;font-size:clamp(28px,3.3vw,40px);line-height:1.32;margin:28px 0 10px}header p{color:#d0e5ea;margin:0;max-width:840px}.kpis{padding:26px 0 30px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.kpis div{border-left:2px solid #46cbaa;padding-left:15px;font-size:14px;color:#c7dce3}.kpis div:last-child{border-color:#edb869}.kpis b{display:block;font-size:29px;line-height:1.2;font-weight:600;color:white}.card{padding:23px 26px;background:white;border:1px solid #d6e0e5;border-radius:12px;margin-top:21px}h2{font-size:20px;margin:0;letter-spacing:.1px}h3{font-size:16px;margin:0}p{margin:9px 0 14px}.muted,small,footer{font-size:13px;color:#536c7b}.cols{display:grid;gap:18px;grid-template-columns:1fr 1fr}.cols .card{height:auto}.tag{color:#156055;background:#dbf5ed;padding:3px 8px;border-radius:4px;font-weight:600;font-size:12px;white-space:nowrap}.waiting{color:#904f0e;background:#fff1dc}.row{padding:9px 0;border-bottom:1px solid #e4eaec;flex-wrap:nowrap;line-height:1.6}.row:last-child{border-bottom:0}.row strong{display:inline-block;min-width:99px}.row small{flex:1}.note{border-left:3px solid #eaad5b;background:#fff8ee;padding:12px 16px;margin-top:14px;font-size:14px}.chart{margin-top:15px}.strip{display:grid;grid-template-columns:100px 1fr 65px;align-items:center;margin:14px 0;gap:8px}.strip span{font-size:13px}.strip b{text-align:right;font-weight:500}.track{height:19px;background:#e8eff2;border-radius:4px}.track i{display:block;border-radius:4px;background:#087769;height:100%}.strip:nth-child(2) i{background:#445f8a}.strip:nth-child(3) i{background:repeating-linear-gradient(120deg,#d69a4c,#d69a4c 4px,#f9d497 4px,#f9d497 7px)}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;margin-top:12px}td,th{padding:10px;border-bottom:1px solid #dbe5e8}th{font-weight:500;color:#385468;font-size:13px;background:#eff5f6}td code{font-size:12px}tr:last-child td{border:0}.filters{justify-content:flex-start;margin:14px 0;gap:8px}button,select{font:inherit;color:#183447;font-size:14px;background:white;border:1px solid #cddadd;border-radius:6px;padding:6px 12px}button{cursor:pointer}button[aria-pressed=true]{color:white;background:#00675a}output{margin-left:auto;font-size:14px}footer{padding:22px 0 36px}footer a{margin-right:15px}details{margin:10px 0}summary{cursor:pointer;color:#00675a}strong{font-weight:600}
+@media(max-width:820px){.cols{display:block}.wrap{padding:0 15px}.card{padding:17px 14px}.kpis{grid-template-columns:repeat(2,1fr);gap:19px 10px}.kpis div{padding-left:9px;font-size:12px}.kpis b{font-size:25px}.row{gap:8px;align-items:flex-start}.row strong{min-width:82px;font-size:14px}.tag{font-size:11px}.strip{grid-template-columns:90px 1fr 55px}thead{display:none}tr{display:grid;grid-template-columns:1fr 1fr 1fr;border-top:1px solid #cddadd;padding:9px 0;gap:6px}td{padding:2px 0;display:block;border:0;font-size:13px}td:before{content:attr(data-label);color:#647d87;font-size:11px;display:block}td:last-child{grid-column:2/-1}output{margin-left:0}button,select{padding:6px 9px}h2{font-size:18px}}
+</style></head><body>
+<header><div class="wrap">
+<nav><strong>DRAM BENCH　/　v0.8.0　·　2026.12.19</strong><div><a href="#coverage">准入</a><a href="#receipts">逐题记录</a><a href="../docs/review-v8.zh.md">技术报告 ↗</a><a href="v7.html">v0.7 基线 ↗</a></div></nav>
+<h1>Astra 两轮满分，尚无跨厂商配对</h1>
+<p>本次检验模型能否按明确契约交付可运行的 DRAM 工程函数。两轮都出现满分效应。只有一家通过订阅与费用检查，无法据此比较六家模型的工程能力。</p>
+<div class="kpis"><div><b>18 / 18</b>首轮完整交付</div><div><b>6 / 6</b>后续压力任务</div><div><b>12</b>未向候选发放的保留任务</div><div><b>1 / 6</b>实际参测厂商</div></div>
+</div></header>
+<main class="wrap">
+<div class="cols"><section class="card" id="coverage"><div class="bar"><h2>六家候选的准入结果</h2><span class="tag waiting">企业验收待核</span></div>
+<p class="muted">按用户要求，仅使用可确认的订阅额度。缺席不记零分。</p>
+<div class="row"><strong>OpenAI</strong><small>GPT‑6.3 Astra · medium</small><span class="tag">已参测</span></div>
+<div class="row"><strong>Anthropic</strong><small>默认入口指向其他厂商</small><span class="tag waiting">未发题</span></div>
+<div class="row"><strong>Google</strong><small>未确认 Gemini 订阅调用权限</small><span class="tag waiting">未发题</span></div>
+<div class="row"><strong>DeepSeek</strong><small>按量推理未授权</small><span class="tag waiting">未发题</span></div>
+<div class="row"><strong>智谱 GLM</strong><small>共用订阅凭据已过期</small><span class="tag waiting">未发题</span></div>
+<div class="row"><strong>Kimi</strong><small>订阅认证失败，按量推理关闭</small><span class="tag waiting">未发题</span></div>
+</section>
+<section class="card"><h2>先看任务数，再看输入数</h2>
+<p class="muted">六个方向各有 3 项首轮、1 项压力和 2 项保留任务。</p>
+<div class="chart">
+<div class="strip"><span>首轮 · 已用</span><div class="track"><i style="width:100%"></i></div><b>18 项</b></div>
+<div class="strip"><span>压力 · 已用</span><div class="track"><i style="width:33.333%"></i></div><b>6 项</b></div>
+<div class="strip"><span>保留 · 未用</span><div class="track"><i style="width:66.667%"></i></div><b>12 项</b></div></div>
+<p>每项须同时通过 2 个样例和 48 个隐藏输入。24 份原答卷的 1,152 个正式隐藏输入全部通过。追加 6,144 个输入复验也全部通过，未增加模型调用。</p>
+<div class="note">已用题移入开发池。保留池尚未发题。正式选型还需要多模型同题实验、独立工单和专家复核。</div></section></div>
+<section class="card" id="receipts"><div class="bar"><h2>逐题记录 · GPT‑6.3 Astra</h2><span class="tag">不含题面与答案</span></div>
+<p class="muted">每题一次提交，禁止工具调用，超时 240 秒，总 token 验收上限 64,000。输入含缓存命中。耗时包括客户端启动与服务延迟。</p>
+<div class="filters"><button data-k="all" aria-pressed="true">全部</button><button data-k="pilot" aria-pressed="false">首轮</button><button data-k="stress" aria-pressed="false">压力轮</button>
+<select aria-label="领域" id="domain"><option value="">全部领域</option></select><output id="stats" aria-live="polite"></output></div>
+<table><thead><tr><th>次序</th><th>领域</th><th>隐藏输入</th><th>耗时</th><th>输入 token</th><th>输出 token</th><th>回执摘要</th></tr></thead><tbody id="rows"></tbody></table>
+<details><summary>为何两轮要分开解释</summary>压力任务在首轮收卷后才设计，包含耦合时序、故障识别与优化等多重约束。两轮共用同一执行预算。公开记录可以复算统计，完整评分需要经授权的加密材料与独立密钥。</details>
+</section>
+<footer><a href="../results/v8/pilot.json">首轮记录</a><a href="../results/v8/stress.json">压力轮记录</a><a href="../results/v8/resample.json">追加复验</a><a href="../docs/reproduce-v8.zh.md">复验方法</a></footer></main>
+<script id="records" type="application/json">__EVIDENCE__</script>
+<script>
+const [report,records]=JSON.parse(document.getElementById("records").textContent), names={protocol:"协议",controller:"控制器",device:"器件与测试",eda:"EDA",fab:"制造",hbm:"HBM"},domain=document.getElementById("domain"),rows=document.getElementById("rows");
+for (const [key,name] of Object.entries(names))domain.add(new Option(name,key));
+let stage="all";
+function draw(){
+const chosen=records.filter(r=>(stage==="all"||stage===r[0])&&(!domain.value||domain.value===r[2]));
+const durations=chosen.map(r=>r[7]).sort((a,b)=>a-b), n=chosen.length;
+document.getElementById("stats").textContent=n+" 项 · 耗时中位数 "+((durations[Math.floor(n/2)]+durations[Math.floor((n-1)/2)])/2).toFixed(2)+" 秒";
+rows.replaceChildren();
+for (const [phase,i,t,ok,total,ip,op,seconds,digest] of chosen){
+const tr=rows.insertRow();
+[(phase==="pilot"?"首轮 ":"压力 ")+String(i).padStart(2,"0"),names[t],ok+" / "+total,seconds.toFixed(2)+" 秒",ip.toLocaleString("en-US"),op.toLocaleString("en-US"),digest.slice(0,12)].forEach((s,j)=>{const td=tr.insertCell();td.dataset.label=document.querySelectorAll("th")[j].textContent;td.textContent=s;if(j===6)td.title=digest})
+}}
+for(const btn of document.querySelectorAll("button"))btn.onclick=()=>{stage=btn.dataset.k;for(const b of document.querySelectorAll("button"))b.setAttribute("aria-pressed",String(b===btn));draw()};
+domain.onchange=draw;draw();
+</script></body></html>

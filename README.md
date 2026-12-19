@@ -1,5 +1,13 @@
 # DRAM Bench
 
+**v0.8.0　｜　2026-12-19　｜　未发布工程任务试点**
+
+[实验报告](docs/review-v8.zh.md) · [结果浏览](web/v8.html) · [评测与受控复验](docs/reproduce-v8.zh.md) · [脱敏记录](results/v8)
+
+六家候选中，只有 GPT‑6.3 Astra 通过本次订阅与费用检查。两轮分别完成 18/18 和 6/6 项，12 个保留任务未发题。当前存在满分效应，没有跨厂商名次。企业验收待核。使用 `make verify8` 复算脱敏统计。题目、源代码答卷及密钥不入库。
+
+## 已发布基线 v0.7
+
 **v0.7.0　｜　2026-12-19　｜　公开诊断与受控导入**
 
 [验收报告](docs/review-v7.zh.md) · [离线结果页](web/v7.html) · [复现、提交和受控导入](docs/reproduce-v7.zh.md) · [129 项对照表](data/v7/catalog.csv) · [逐题记录](results/v7)
