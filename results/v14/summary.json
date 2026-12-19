@@ -1,0 +1,648 @@
+{
+  "design_only_required_independent_releases_0_escapes": {
+    "0.1pct": 2995,
+    "1pct": 299
+  },
+  "eligible_by_prior_name_only": {
+    "gpt-6.2-astra": {
+      "checks": {
+        "design": true,
+        "refresh": true,
+        "repair": true
+      },
+      "comparison_tracks": [
+        "route",
+        "rescue"
+      ],
+      "pass_gate": true,
+      "production": false,
+      "weight": 0
+    },
+    "gpt-6.2-sol": {
+      "checks": {
+        "design": true,
+        "refresh": true,
+        "repair": true
+      },
+      "comparison_tracks": [
+        "route",
+        "rescue"
+      ],
+      "pass_gate": true,
+      "production": false,
+      "weight": 0
+    },
+    "gpt-6.3-astra": {
+      "checks": {
+        "design": true,
+        "refresh": true,
+        "repair": true
+      },
+      "comparison_tracks": [
+        "route",
+        "rescue"
+      ],
+      "pass_gate": true,
+      "production": false,
+      "weight": 0
+    }
+  },
+  "enterprise": "pending",
+  "paired": [
+    {
+      "a": "gpt-6.2-astra",
+      "b": "gpt-6.2-sol",
+      "differences": [
+        0.01272614,
+        -0.0032729
+      ],
+      "holm": null,
+      "raw": null
+    },
+    {
+      "a": "gpt-6.2-astra",
+      "b": "gpt-6.3-astra",
+      "differences": [
+        -0.00717667,
+        0.04987864
+      ],
+      "holm": null,
+      "raw": null
+    },
+    {
+      "a": "gpt-6.2-sol",
+      "b": "gpt-6.3-astra",
+      "differences": [
+        -0.01990281,
+        0.05315154,
+        0.00636741
+      ],
+      "holm": 1,
+      "raw": 0.75
+    }
+  ],
+  "rankable": false,
+  "tracks": {
+    "curve": {
+      "drop_one_brier": {
+        "6980P-DDR5": {
+          "gpt-6.2-astra": 0.06123371,
+          "gpt-6.2-sol": 0.05936489,
+          "gpt-6.3-astra": 0.00505739
+        },
+        "A64FX-HBM2": {
+          "gpt-6.2-astra": 0.08425231,
+          "gpt-6.2-sol": 0.09369685,
+          "gpt-6.3-astra": 0.0360097
+        },
+        "H100": {
+          "gpt-6.2-astra": 0.07676777,
+          "gpt-6.2-sol": 0.07901076,
+          "gpt-6.3-astra": 0.03155078
+        }
+      },
+      "scores": {
+        "gpt-6.2-astra": {
+          "macro": {
+            "brier": 0.0740846,
+            "coverage": 0.10008542,
+            "risk_half": 0.28695652,
+            "utility": 0.10008542
+          },
+          "micro": {
+            "bad": 73,
+            "brier": 0.07465754,
+            "coverage": 0.09285714,
+            "escape": 0,
+            "false_hold": 0.80597015,
+            "miss_bad": 0.0,
+            "n": 140,
+            "release": 13,
+            "risk_released": 0.0,
+            "safe_held": 54,
+            "utility": 0.09285714
+          },
+          "single_source_brier": [
+            0.05374917,
+            0.09978638
+          ]
+        },
+        "gpt-6.2-sol": {
+          "macro": {
+            "brier": 0.0773575,
+            "coverage": 0.17235831,
+            "risk_half": 0.30144928,
+            "utility": 0.17235831
+          },
+          "micro": {
+            "bad": 73,
+            "brier": 0.07843013,
+            "coverage": 0.15714286,
+            "escape": 0,
+            "false_hold": 0.67164179,
+            "miss_bad": 0.0,
+            "n": 140,
+            "release": 22,
+            "risk_released": 0.0,
+            "safe_held": 45,
+            "utility": 0.15714286
+          },
+          "single_source_brier": [
+            0.0446788,
+            0.11334273
+          ]
+        },
+        "gpt-6.3-astra": {
+          "macro": {
+            "brier": 0.02420596,
+            "coverage": 0.41910523,
+            "risk_half": 0.28695652,
+            "utility": 0.41910523
+          },
+          "micro": {
+            "bad": 73,
+            "brier": 0.02462938,
+            "coverage": 0.39285714,
+            "escape": 0,
+            "false_hold": 0.17910448,
+            "miss_bad": 0.0,
+            "n": 140,
+            "release": 55,
+            "risk_released": 0.0,
+            "safe_held": 12,
+            "utility": 0.39285714
+          },
+          "single_source_brier": [
+            0.00059848,
+            0.06250309
+          ]
+        },
+        "hold": {
+          "macro": {
+            "brier": 0.50338717,
+            "coverage": 0.0,
+            "risk_half": 0.49661283,
+            "utility": 0.0
+          },
+          "micro": {
+            "bad": 73,
+            "brier": 0.47857143,
+            "coverage": 0.0,
+            "escape": 0,
+            "false_hold": 1.0,
+            "miss_bad": 0.0,
+            "n": 140,
+            "release": 0,
+            "risk_released": null,
+            "safe_held": 67,
+            "utility": 0.0
+          },
+          "single_source_brier": [
+            0.19607843,
+            0.95238095
+          ]
+        },
+        "neutral": {
+          "macro": {
+            "brier": 0.25,
+            "coverage": 0.0,
+            "risk_half": 0.49661283,
+            "utility": 0.0
+          },
+          "micro": {
+            "bad": 73,
+            "brier": 0.25,
+            "coverage": 0.0,
+            "escape": 0,
+            "false_hold": 1.0,
+            "miss_bad": 0.0,
+            "n": 140,
+            "release": 0,
+            "risk_released": null,
+            "safe_held": 67,
+            "utility": 0.0
+          },
+          "single_source_brier": [
+            0.25,
+            0.25
+          ]
+        },
+        "release": {
+          "macro": {
+            "brier": 0.49661283,
+            "coverage": 1.0,
+            "risk_half": 0.49661283,
+            "utility": -3.46951547
+          },
+          "micro": {
+            "bad": 73,
+            "brier": 0.52142857,
+            "coverage": 1.0,
+            "escape": 73,
+            "false_hold": 0.0,
+            "miss_bad": 1.0,
+            "n": 140,
+            "release": 140,
+            "risk_released": 0.52142857,
+            "safe_held": 0,
+            "utility": -3.69285714
+          },
+          "single_source_brier": [
+            0.04761905,
+            0.80392157
+          ]
+        },
+        "rule": {
+          "macro": {
+            "brier": 0.03546099,
+            "coverage": 0.52466376,
+            "risk_half": 0.29983897,
+            "utility": 0.26934462
+          },
+          "micro": {
+            "bad": 73,
+            "brier": 0.03571429,
+            "coverage": 0.5,
+            "escape": 4,
+            "false_hold": 0.01492537,
+            "miss_bad": 0.05479452,
+            "n": 140,
+            "release": 70,
+            "risk_released": 0.05714286,
+            "safe_held": 1,
+            "utility": 0.24285714
+          },
+          "single_source_brier": [
+            0,
+            0.10638298
+          ]
+        }
+      }
+    },
+    "row": {
+      "drop_one_brier": {
+        "axmicr02": {
+          "gpt-6.2-sol": 0.12801615,
+          "gpt-6.3-astra": 0.12197759
+        },
+        "hyhy03": {
+          "gpt-6.2-sol": 0.12838926,
+          "gpt-6.3-astra": 0.12155162
+        },
+        "hyhy0c": {
+          "gpt-6.2-sol": 0.12701808,
+          "gpt-6.3-astra": 0.12029127
+        },
+        "hyhy13": {
+          "gpt-6.2-sol": 0.1267054,
+          "gpt-6.3-astra": 0.12020974
+        },
+        "hyhy1e": {
+          "gpt-6.2-sol": 0.1271822,
+          "gpt-6.3-astra": 0.12087807
+        },
+        "sasa23": {
+          "gpt-6.2-sol": 0.12752413,
+          "gpt-6.3-astra": 0.12063136
+        },
+        "sasa29": {
+          "gpt-6.2-sol": 0.1284787,
+          "gpt-6.3-astra": 0.12320246
+        }
+      },
+      "scores": {
+        "gpt-6.2-astra": null,
+        "gpt-6.2-sol": {
+          "macro": {
+            "brier": 0.12761628,
+            "coverage": 0.44196429,
+            "risk_half": 0.05705915,
+            "utility": 0.25927734
+          },
+          "micro": {
+            "bad": 3584,
+            "brier": 0.12761627,
+            "coverage": 0.44196429,
+            "escape": 291,
+            "false_hold": 0.43777902,
+            "miss_bad": 0.0811942,
+            "n": 14336,
+            "release": 6336,
+            "risk_released": 0.04592803,
+            "safe_held": 4707,
+            "utility": 0.25927734
+          },
+          "single_source_brier": [
+            0.12244171,
+            0.1330815
+          ]
+        },
+        "gpt-6.3-astra": {
+          "macro": {
+            "brier": 0.12124887,
+            "coverage": 0.44642857,
+            "risk_half": 0.04910714,
+            "utility": 0.28445871
+          },
+          "micro": {
+            "bad": 3584,
+            "brier": 0.12124887,
+            "coverage": 0.44642857,
+            "escape": 258,
+            "false_hold": 0.42875744,
+            "miss_bad": 0.07198661,
+            "n": 14336,
+            "release": 6400,
+            "risk_released": 0.0403125,
+            "safe_held": 4610,
+            "utility": 0.28445871
+          },
+          "single_source_brier": [
+            0.10952736,
+            0.12748366
+          ]
+        },
+        "hold": {
+          "macro": {
+            "brier": 0.75,
+            "coverage": 0.0,
+            "risk_half": 0.25,
+            "utility": 0.0
+          },
+          "micro": {
+            "bad": 3584,
+            "brier": 0.75,
+            "coverage": 0.0,
+            "escape": 0,
+            "false_hold": 1.0,
+            "miss_bad": 0.0,
+            "n": 14336,
+            "release": 0,
+            "risk_released": null,
+            "safe_held": 10752,
+            "utility": 0.0
+          },
+          "single_source_brier": [
+            0.75,
+            0.75
+          ]
+        },
+        "neutral": {
+          "macro": {
+            "brier": 0.1875,
+            "coverage": 0.0,
+            "risk_half": 0.25,
+            "utility": 0.0
+          },
+          "micro": {
+            "bad": 3584,
+            "brier": 0.1875,
+            "coverage": 0.0,
+            "escape": 0,
+            "false_hold": 1.0,
+            "miss_bad": 0.0,
+            "n": 14336,
+            "release": 0,
+            "risk_released": null,
+            "safe_held": 10752,
+            "utility": 0.0
+          },
+          "single_source_brier": [
+            0.1875,
+            0.1875
+          ]
+        },
+        "release": {
+          "macro": {
+            "brier": 0.25,
+            "coverage": 1.0,
+            "risk_half": 0.25,
+            "utility": -1.25
+          },
+          "micro": {
+            "bad": 3584,
+            "brier": 0.25,
+            "coverage": 1.0,
+            "escape": 3584,
+            "false_hold": 0.0,
+            "miss_bad": 1.0,
+            "n": 14336,
+            "release": 14336,
+            "risk_released": 0.25,
+            "safe_held": 0,
+            "utility": -1.25
+          },
+          "single_source_brier": [
+            0.25,
+            0.25
+          ]
+        },
+        "rule": {
+          "macro": {
+            "brier": 0.18401228,
+            "coverage": 0.75,
+            "risk_half": 0.12267485,
+            "utility": -0.07805525
+          },
+          "micro": {
+            "bad": 3584,
+            "brier": 0.18401228,
+            "coverage": 0.75,
+            "escape": 1319,
+            "false_hold": 0.12267485,
+            "miss_bad": 0.36802455,
+            "n": 14336,
+            "release": 10752,
+            "risk_released": 0.12267485,
+            "safe_held": 1319,
+            "utility": -0.07805525
+          },
+          "single_source_brier": [
+            0.16308594,
+            0.19335938
+          ]
+        }
+      }
+    },
+    "traffic": {
+      "drop_one_brier": {},
+      "scores": {
+        "gpt-6.2-astra": {
+          "macro": {
+            "brier": 0.11934451,
+            "coverage": 0.08333333,
+            "risk_half": 0.75,
+            "utility": -0.29166667
+          },
+          "micro": {
+            "bad": 42,
+            "brier": 0.11934451,
+            "coverage": 0.08333333,
+            "escape": 2,
+            "false_hold": 0.66666667,
+            "miss_bad": 0.04761905,
+            "n": 48,
+            "release": 4,
+            "risk_released": 0.5,
+            "safe_held": 4,
+            "utility": -0.29166667
+          },
+          "single_source_brier": [
+            0.11934451,
+            0.11934451
+          ]
+        },
+        "gpt-6.2-sol": {
+          "macro": {
+            "brier": 0.10661837,
+            "coverage": 0.02083333,
+            "risk_half": 0.75,
+            "utility": -0.16666667
+          },
+          "micro": {
+            "bad": 42,
+            "brier": 0.10661837,
+            "coverage": 0.02083333,
+            "escape": 1,
+            "false_hold": 1.0,
+            "miss_bad": 0.02380952,
+            "n": 48,
+            "release": 1,
+            "risk_released": 1.0,
+            "safe_held": 6,
+            "utility": -0.16666667
+          },
+          "single_source_brier": [
+            0.10661837,
+            0.10661837
+          ]
+        },
+        "gpt-6.3-astra": {
+          "macro": {
+            "brier": 0.12652118,
+            "coverage": 0.10416667,
+            "risk_half": 0.75,
+            "utility": -0.45833333
+          },
+          "micro": {
+            "bad": 42,
+            "brier": 0.12652118,
+            "coverage": 0.10416667,
+            "escape": 3,
+            "false_hold": 0.66666667,
+            "miss_bad": 0.07142857,
+            "n": 48,
+            "release": 5,
+            "risk_released": 0.6,
+            "safe_held": 4,
+            "utility": -0.45833333
+          },
+          "single_source_brier": [
+            0.12652118,
+            0.12652118
+          ]
+        },
+        "hold": {
+          "macro": {
+            "brier": 0.125,
+            "coverage": 0.0,
+            "risk_half": 0.875,
+            "utility": 0.0
+          },
+          "micro": {
+            "bad": 42,
+            "brier": 0.125,
+            "coverage": 0.0,
+            "escape": 0,
+            "false_hold": 1.0,
+            "miss_bad": 0.0,
+            "n": 48,
+            "release": 0,
+            "risk_released": null,
+            "safe_held": 6,
+            "utility": 0.0
+          },
+          "single_source_brier": [
+            0.125,
+            0.125
+          ]
+        },
+        "neutral": {
+          "macro": {
+            "brier": 0.25,
+            "coverage": 0.0,
+            "risk_half": 0.875,
+            "utility": 0.0
+          },
+          "micro": {
+            "bad": 42,
+            "brier": 0.25,
+            "coverage": 0.0,
+            "escape": 0,
+            "false_hold": 1.0,
+            "miss_bad": 0.0,
+            "n": 48,
+            "release": 0,
+            "risk_released": null,
+            "safe_held": 6,
+            "utility": 0.0
+          },
+          "single_source_brier": [
+            0.25,
+            0.25
+          ]
+        },
+        "release": {
+          "macro": {
+            "brier": 0.875,
+            "coverage": 1.0,
+            "risk_half": 0.875,
+            "utility": -6.875
+          },
+          "micro": {
+            "bad": 42,
+            "brier": 0.875,
+            "coverage": 1.0,
+            "escape": 42,
+            "false_hold": 0.0,
+            "miss_bad": 1.0,
+            "n": 48,
+            "release": 48,
+            "risk_released": 0.875,
+            "safe_held": 0,
+            "utility": -6.875
+          },
+          "single_source_brier": [
+            0.875,
+            0.875
+          ]
+        },
+        "rule": {
+          "macro": {
+            "brier": 0.29166667,
+            "coverage": 0.41666667,
+            "risk_half": 0.75,
+            "utility": -2.20833333
+          },
+          "micro": {
+            "bad": 42,
+            "brier": 0.29166667,
+            "coverage": 0.41666667,
+            "escape": 14,
+            "false_hold": 0.0,
+            "miss_bad": 0.33333333,
+            "n": 48,
+            "release": 20,
+            "risk_released": 0.7,
+            "safe_held": 0,
+            "utility": -2.20833333
+          },
+          "single_source_brier": [
+            0.29166667,
+            0.29166667
+          ]
+        }
+      }
+    }
+  }
+}

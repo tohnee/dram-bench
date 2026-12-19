@@ -1,0 +1,112 @@
+{
+  "budget": {
+    "extra_spend": 0,
+    "seconds": 240,
+    "tokens": 64000,
+    "tools": 0,
+    "turns": 1
+  },
+  "enterprise": "pending",
+  "extra_spend": 0,
+  "files": {
+    "data/v11/assets.json": "399c946a386e9ffecd6abf0f7a82e7dabe336341c9ac60e88fb702aacf41834a",
+    "data/v14/primary-assets.json": "9b0b37d71d42dc526d4e4514b5c8ddc17ad2fff6e5e18745b96a742dc82675fa",
+    "tools/v10/core.py": "bb3ffe95f839c705c0447006e9aa4827ff69c2d16d05af15ab2866b0156c9a88",
+    "tools/v11/core.py": "c1a38c45fddd96cbe78ff0b124780d7e34c27880d12a493b46070bff5076d4c1",
+    "tools/v12/events.py": "67c1bf40e2a464cfe8f49d84917a9cf55bda570518cce57f66434a72d2850acf",
+    "tools/v12/panel.py": "79367450e737ffba3cb990772b1f8005638ce71d678e1033507147b8e9609409",
+    "tools/v12/statistics12.py": "9d1a721d9ff337953736c868f9a6d1ac5888d3c9f5fc6200a0625fdc501dbacd",
+    "tools/v14/capture.py": "9b46c2909b252a488db64034da320550929d40cfef95359d0f35feae1e986c4c",
+    "tools/v14/inputs.py": "4d5143ce59206a2195f088144e82b481c742702a8aa214d05d0a9ea071a392f4",
+    "tools/v14/panel.py": "f9969723b60245587b68ebc78bd657d4de59f881a9b4a1079ac4729ea870d227",
+    "tools/v14/risk.py": "16f46bc7fbc16e440c71da3fe5da9c1ca276968c47d99a4d47b9a0126454490d",
+    "tools/v14/traffic.c": "591fc113d00e2357d71c118fa8cc10998b5ead5bb5f575caf7bd19266cb33149",
+    "tools/v6/seal.py": "6f2a1f7f7b7279ae0c2573646ef2b64b073e052b568436634721007ed7c1502d",
+    "tools/v7/panel.py": "9f387a47e95a8b52e9262904392076f70a5e164b0c831620aa8b28f4ec366ef0",
+    "tools/v8/blind.py": "4e2da53fab62431e8dcc652ebbd685707ff66e5e8d6a0525dd5f617bb1120f4f",
+    "tools/v8/evidence.py": "c0dab5cc9ad9aed1e08b47b6a956593eda222ceadda3f9e32785e1b96806b56c",
+    "tools/v8/trial.py": "bbde4ee3b397ee12812654cef4f80af3a93a925a766199652c2efa35eb6eed7d",
+    "tools/v8/worker.py": "fadaf03018149824f36ee4738f7c72d52cf5fc57eb9ba75d2f0515cd88096837"
+  },
+  "invalid": "abstain from scoring the whole track for missing, unstable or invalid submissions. Report separately.",
+  "live": 48,
+  "mode": "single tool-free function; deterministic double execution; no retries",
+  "models": [
+    "gpt-6.3-astra",
+    "gpt-6.2-astra",
+    "gpt-6.2-sol"
+  ],
+  "order": [
+    [
+      "traffic",
+      "gpt-6.3-astra"
+    ],
+    [
+      "traffic",
+      "gpt-6.2-astra"
+    ],
+    [
+      "traffic",
+      "gpt-6.2-sol"
+    ],
+    [
+      "curve",
+      "gpt-6.2-astra"
+    ],
+    [
+      "curve",
+      "gpt-6.2-sol"
+    ],
+    [
+      "curve",
+      "gpt-6.3-astra"
+    ],
+    [
+      "row",
+      "gpt-6.2-sol"
+    ],
+    [
+      "row",
+      "gpt-6.3-astra"
+    ],
+    [
+      "row",
+      "gpt-6.2-astra"
+    ]
+  ],
+  "primary": "Brier loss macro within track by module, platform or single host. No pooled leaderboard.",
+  "prompts": {
+    "curve": "af6c4bcb4edfe6b5075eefa2050207be2216c7485d2ab136ef87b2132547a841",
+    "row": "61d4aacd6378afe21cc02578e59510314f6bc285cc6afecef0f888170c09e6cf",
+    "traffic": "587054b36b54f8b6103ffaeff28396b91430295e03f9ce3917176ae45bfafd11"
+  },
+  "provenance": "new host measurements and exposed upstream records. Source marginals inspected before freeze; labels not provided for test sources.",
+  "public_input_commitment": {
+    "curve": {
+      "decisions": 140,
+      "digest": "363eb1ec4cf1fb28426ea0c23381df5306ee255789ae68755cb2a55d62498218",
+      "n": 140
+    },
+    "row": {
+      "decisions": 14336,
+      "digest": "21b432b9d2990f42f1630f2b38f632823313ade2ab57cf4702c19e30457c292b",
+      "n": 448
+    }
+  },
+  "rankable": false,
+  "reasoning": "medium",
+  "risk": "P <= 1/9 releases; correct release +1, miss -8, withhold 0. Also matched 50% coverage within each source, random ties in expectation.",
+  "sensitivity": "Two-sided task-level paired sign flips on rounded Brier differences, Holm across 3 pairs. Exploratory.",
+  "traffic": {
+    "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+    "end": 1797695079682827000,
+    "executable": "d0ba61b52feb4e42a99280e79e691c929a77cdf0e7b031074239baa5a230b9f6",
+    "runner": "9b46c2909b252a488db64034da320550929d40cfef95359d0f35feae1e986c4c",
+    "source": "591fc113d00e2357d71c118fa8cc10998b5ead5bb5f575caf7bd19266cb33149",
+    "start": 1797695066022011000,
+    "traffic": "e5c74993649569b3572dbd77304542ac8bd01dbfc5c33b664e1191bb3ec7a0c0",
+    "unused": "2f3068071e14141ab52758244fdd1097a86a4a0828a84b7c995d4dd55e8fda6b"
+  },
+  "unissued": 12,
+  "version": "0.14.0"
+}

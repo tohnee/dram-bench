@@ -1,0 +1,17 @@
+{
+  "factors": [
+    1.5,
+    2,
+    2.5,
+    3,
+    4,
+    5
+  ],
+  "groups": 72,
+  "kernel": "591fc113d00e2357d71c118fa8cc10998b5ead5bb5f575caf7bd19266cb33149",
+  "parent": "f4720ec710646b85c22135ae2a1ef9b1328fa11a26ae4470ad0c25d7f62d15f1",
+  "primary": "3eb1179f302c5ca8add7f687342027999824b1356ee50780423794a2790b05f2",
+  "scope": "Additional fully indexed audit. Same task and policies as prospective run. Diagnostic only.",
+  "source": "62c8b79ef8745064367b829ba3819ec3b427ea0c6a81e90697cc60dc49f75ac2",
+  "windows": 2
+}

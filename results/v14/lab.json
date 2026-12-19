@@ -1,0 +1,58 @@
+{
+  "axi": {
+    "1": {
+      "complete_sets": 0,
+      "max": 8,
+      "sets": 48
+    },
+    "2": {
+      "complete_sets": 0,
+      "max": 16,
+      "sets": 1128
+    },
+    "3": {
+      "complete_sets": 192,
+      "max": 17,
+      "sets": 17296
+    }
+  },
+  "local_only": true,
+  "quadrants": {
+    "always_SE": {
+      "abstained_on_unique": 0,
+      "decided_on_tie": 313,
+      "exact": 11560,
+      "n": 29000
+    },
+    "always_hold": {
+      "abstained_on_unique": 28687,
+      "decided_on_tie": 0,
+      "exact": 313,
+      "n": 29000
+    }
+  },
+  "sta": {
+    "reference": {
+      "cycle": 4,
+      "input": 4,
+      "multi": 4,
+      "omit_band": 4,
+      "omit_input": 4,
+      "omit_refresh": 4,
+      "output": 4,
+      "same": 4,
+      "skew": 4
+    },
+    "zero": {
+      "cycle": 0,
+      "input": 3,
+      "multi": 3,
+      "omit_band": 3,
+      "omit_input": 3,
+      "omit_refresh": 3,
+      "output": 2,
+      "same": 4,
+      "skew": 0
+    }
+  }
+}

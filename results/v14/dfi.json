@@ -1,0 +1,27 @@
+{
+  "after": {
+    "wck_cs": [
+      "lpddr5",
+      "lpddr6"
+    ],
+    "wck_en": [
+      "hbm4",
+      "lpddr5",
+      "lpddr6"
+    ],
+    "wck_toggle": [
+      "hbm4",
+      "lpddr5",
+      "lpddr6"
+    ]
+  },
+  "before": {
+    "wck_cs": null,
+    "wck_en": null,
+    "wck_toggle": null
+  },
+  "die_events": 0,
+  "packing_pairs": 40,
+  "rejected": 6,
+  "scope": "public DFI interface only"
+}

@@ -1,0 +1,16 @@
+{
+  "base_local_Q": {
+    "-1": 313,
+    "0": 4014,
+    "1": 5474,
+    "2": 11560,
+    "3": 7639
+  },
+  "directories": 38,
+  "matches_with_base_labels": 38015,
+  "official_vqa_questions": 0,
+  "public_listing": 38015,
+  "rankable": false,
+  "revision": "b7c426a548caa976c89b9c7627473235c278a1e6",
+  "rotation_checked": 29000
+}

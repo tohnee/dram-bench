@@ -1,0 +1,12 @@
+{
+  "code": "f23db56f102033932c22a9c5e75ea0143f1a5c1c3b5a7240fcd0d10e978faf8e",
+  "design": "Post-primary. Identical 9462 examples and high-load targets, 1 path per held-out product. Report by product even when empty. No refitting, no additional model calls.",
+  "plan": "a3e9184f59c12a4cc04070ad7a79e7a8670e845f2d1a173252426efd020ead50",
+  "primary": "3eb1179f302c5ca8add7f687342027999824b1356ee50780423794a2790b05f2",
+  "products": {
+    "CLX": "Intel-CLX",
+    "EMR": "Intel-EMR/DDR/prefetch-on",
+    "EPYC": "CTE-AMD",
+    "Grace": "NVIDIA-Grace/NEON_NATIVE"
+  }
+}

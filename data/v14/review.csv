@@ -1,0 +1,7 @@
+id,mode14,value14,limit14,evidence14,source
+B006,待接入,原版 PULP AXI 64 转 128 写通路复验 48 个场景和 17 个本地变异,论文故障版本和预算轨迹缺失。原模块仅作对照,results/v14/dwc.json,https://arxiv.org/pdf/2607.16632
+B049,原例局部复判,从图 7 直接提取两个映射与标签并对照计数器验收。另列 10 个换序,仅覆盖论文示例的驻留模式。未运行全量 Timeloop,results/v14/appendix.json,https://arxiv.org/pdf/2609.04476
+B060,待接入,在 OpenHBM 温度刷新门级电路实查时钟和输入输出延迟,缺原始 22 个设计。与 B061 共用同一电路,results/v14/constraints.json,https://cedar.cse.cuhk.edu.hk/cedar-research-presented-at-dac-2026-llm4sdc-leveraging-multi-agent-system-for-automated-sdc-generation-and-benchmarking/
+B061,待接入,实测三项伪路径和多周期设置造成的路径消失与裕量变化,缺原始 140 个任务及参考状态。与 B060 合计一套本地迁移,results/v14/constraints.json,https://arxiv.org/pdf/2611.39330
+B109,原文情景改编,按附录 B 三条注入因果链构建判分并核对九个批次编号。另做 12 个遮挡,只重建叙述证据。无 1000 批遥测或原始逐批判分,results/v14/appendix.json,https://arxiv.org/pdf/2612.19555
+B111,待接入,核对 38015 条公开目录元数据与底图标签并对 29000 张底图做旋转定位,受控问答未取得。原题执行 0。底图与生成数据混合,results/v14/maps.json,https://huggingface.co/datasets/wafervqaanon/MixedWM38-VQA

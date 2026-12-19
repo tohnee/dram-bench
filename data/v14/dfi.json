@@ -1,0 +1,22 @@
+{
+  "before.txt": {
+    "sha256": "7d1016ae5282483ce1a0c5ea7c69d29e1b3c77f1a13f711468ae0004147d8476",
+    "url": "https://raw.githubusercontent.com/sean-galloway/RTLDesignSherpa-DV/2e3f4ff9cb37f381178c7b8eca88ba7f26405c72/src/CocoTBFramework/components/dfi/dfi_signal_catalog.py",
+    "size": 33810
+  },
+  "after.txt": {
+    "sha256": "be1798ce3f738cd90c8e8d100db4c93647b568051a6639bbfa66bde76d011d00",
+    "url": "https://raw.githubusercontent.com/sean-galloway/RTLDesignSherpa-DV/d5faf308e74b522c04eb41e9934767cea11444fd/src/CocoTBFramework/components/dfi/dfi_signal_catalog.py",
+    "size": 34473
+  },
+  "pack.txt": {
+    "sha256": "bf762fc8f68cbe08c1114e2d5b51f67e0c730012bc00214a0dad0693247704ef",
+    "url": "https://raw.githubusercontent.com/sean-galloway/RTLDesignSherpa-DV/d5faf308e74b522c04eb41e9934767cea11444fd/src/CocoTBFramework/components/dfi/hbm_ca.py",
+    "size": 3313
+  },
+  "types.txt": {
+    "sha256": "b3c048b4760135538eabcfb5384b34e32fdea75d552cf7d7d165e576f3e9701f",
+    "url": "https://raw.githubusercontent.com/sean-galloway/RTLDesignSherpa-DV/d5faf308e74b522c04eb41e9934767cea11444fd/src/CocoTBFramework/components/dfi/dfi_signal_types.py",
+    "size": 5533
+  }
+}

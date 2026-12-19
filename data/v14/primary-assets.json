@@ -1,0 +1,77 @@
+{
+  "axi.tgz": {
+    "sha256": "bd0e121a87f3c9d82c4e8bd2e7682991344c008314582aea4c4664faeef5ec44",
+    "size": 1345437,
+    "url": "https://codeload.github.com/pulp-platform/axi/tar.gz/5210dd43453c63c596d5bad32c4e751dec1396e3"
+  },
+  "common_cells.tgz": {
+    "sha256": "d206d7c047cbf0d191331f9f32817f4cb6228f22ac35e6f198c200f5f018609c",
+    "size": 198783,
+    "url": "https://codeload.github.com/pulp-platform/common_cells/tar.gz/7bc4cf929b4140a340bc485cd39cb821e8fac9ed"
+  },
+  "vts_axmicr02_retention.csv": {
+    "sha256": "76e59e8e0a7ad06265ce9a2d2c998d47df13a883df8e3d1319575fb4826277c5",
+    "size": 579756,
+    "url": "https://raw.githubusercontent.com/CMU-SAFARI/ReadDisturbanceVTS25/5d734309457cc8a4ea3b1ec36b93932925548bac/data/axmicr02_retention.csv"
+  },
+  "vts_di_retention.py": {
+    "sha256": "0b552d986914b7659793c76a3cdc6059401c0f92de44b995647b1c7294c5d3d2",
+    "size": 3596,
+    "url": "https://raw.githubusercontent.com/CMU-SAFARI/ReadDisturbanceVTS25/5d734309457cc8a4ea3b1ec36b93932925548bac/python/di_retention.py"
+  },
+  "vts_hisasa00_retention.csv": {
+    "sha256": "326c54f5a58a312670db079b95f33c8c63b04bd648218a25021e196c992f33fa",
+    "size": 658258,
+    "url": "https://raw.githubusercontent.com/CMU-SAFARI/ReadDisturbanceVTS25/5d734309457cc8a4ea3b1ec36b93932925548bac/data/hisasa00_retention.csv"
+  },
+  "vts_hisasa01_retention.csv": {
+    "sha256": "df1a64199c1da3b1a55db7f8d096d0d012aac9a62d060c885393d1b116297be9",
+    "size": 725070,
+    "url": "https://raw.githubusercontent.com/CMU-SAFARI/ReadDisturbanceVTS25/5d734309457cc8a4ea3b1ec36b93932925548bac/data/hisasa01_retention.csv"
+  },
+  "vts_hisasa02_retention.csv": {
+    "sha256": "765a6ac95d0c2e8a1bda649890e7e89280625ec6b05fafb88644a647bf2ffe6d",
+    "size": 682162,
+    "url": "https://raw.githubusercontent.com/CMU-SAFARI/ReadDisturbanceVTS25/5d734309457cc8a4ea3b1ec36b93932925548bac/data/hisasa02_retention.csv"
+  },
+  "vts_hisasa03_retention.csv": {
+    "sha256": "4b127db926e4b784f81a55a21958dafcfe894a9a48095e482af54ac4e09530a0",
+    "size": 703852,
+    "url": "https://raw.githubusercontent.com/CMU-SAFARI/ReadDisturbanceVTS25/5d734309457cc8a4ea3b1ec36b93932925548bac/data/hisasa03_retention.csv"
+  },
+  "vts_hyhy03_retention.csv": {
+    "sha256": "4cd3551a20b032c8f1146c9ea84ddd8083badda5ceef996af859b13108fdefcc",
+    "size": 588717,
+    "url": "https://raw.githubusercontent.com/CMU-SAFARI/ReadDisturbanceVTS25/5d734309457cc8a4ea3b1ec36b93932925548bac/data/hyhy03_retention.csv"
+  },
+  "vts_hyhy0c_retention.csv": {
+    "sha256": "bdc0a6bd801d713b52c6f99d140ce8139a715c8f6968cca878dbf2824c41b333",
+    "size": 797567,
+    "url": "https://raw.githubusercontent.com/CMU-SAFARI/ReadDisturbanceVTS25/5d734309457cc8a4ea3b1ec36b93932925548bac/data/hyhy0c_retention.csv"
+  },
+  "vts_hyhy13_retention.csv": {
+    "sha256": "ce6144873827856a5a6ed3ce68b94f8ae96a960a75067abf8b1ec09e00554479",
+    "size": 635192,
+    "url": "https://raw.githubusercontent.com/CMU-SAFARI/ReadDisturbanceVTS25/5d734309457cc8a4ea3b1ec36b93932925548bac/data/hyhy13_retention.csv"
+  },
+  "vts_hyhy1e_retention.csv": {
+    "sha256": "ec4a095cd9d0c0abe79e4feac15bd2c0c810b2863daad4284f8f9aa1a0ce303f",
+    "size": 743353,
+    "url": "https://raw.githubusercontent.com/CMU-SAFARI/ReadDisturbanceVTS25/5d734309457cc8a4ea3b1ec36b93932925548bac/data/hyhy1e_retention.csv"
+  },
+  "vts_sasa23_retention.csv": {
+    "sha256": "1b15b296fad279ba9ac76812549529671c3c739b37e27d18fd0eb9eab1f0cf0a",
+    "size": 809815,
+    "url": "https://raw.githubusercontent.com/CMU-SAFARI/ReadDisturbanceVTS25/5d734309457cc8a4ea3b1ec36b93932925548bac/data/sasa23_retention.csv"
+  },
+  "vts_sasa29_retention.csv": {
+    "sha256": "dfa2959a53a1c9efaf9dce5397d007c71b6237c44b316901b7f536d2b7877978",
+    "size": 634542,
+    "url": "https://raw.githubusercontent.com/CMU-SAFARI/ReadDisturbanceVTS25/5d734309457cc8a4ea3b1ec36b93932925548bac/data/sasa29_retention.csv"
+  },
+  "vtspaper": {
+    "sha256": "ad909886b30af3381eded0626b0810f4489bf56b1175c65528be9fb2c8d4dbe9",
+    "size": 968140,
+    "url": "https://arxiv.org/pdf/2503.16749"
+  }
+}

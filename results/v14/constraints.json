@@ -1,0 +1,67 @@
+{
+  "checked_paths": 40,
+  "designs": 1,
+  "max_slack_ns": {
+    "base": {
+      "band": 2.24448,
+      "refresh": 2.17982,
+      "state": 2.55933,
+      "temperature": 1.96473
+    },
+    "cycle": {
+      "band": 1.24448,
+      "refresh": 1.17982,
+      "state": 1.55933,
+      "temperature": 0.96473
+    },
+    "input": {
+      "band": 2.24448,
+      "refresh": 2.17982,
+      "state": 2.55933,
+      "temperature": 1.46473
+    },
+    "multi": {
+      "band": 2.24448,
+      "refresh": 2.17982,
+      "state": 2.55933,
+      "temperature": 4.96473
+    },
+    "omit_band": {
+      "band": null,
+      "refresh": 2.17982,
+      "state": 2.55933,
+      "temperature": 1.96473
+    },
+    "omit_input": {
+      "band": 2.24448,
+      "refresh": 2.17982,
+      "state": 2.55933,
+      "temperature": null
+    },
+    "omit_refresh": {
+      "band": 2.24448,
+      "refresh": null,
+      "state": 2.55933,
+      "temperature": 1.96473
+    },
+    "output": {
+      "band": 1.74448,
+      "refresh": 1.67982,
+      "state": 2.55933,
+      "temperature": 1.96473
+    },
+    "same": {
+      "band": 2.24448,
+      "refresh": 2.17982,
+      "state": 2.55933,
+      "temperature": 1.96473
+    },
+    "skew": {
+      "band": 2.04448,
+      "refresh": 1.97982,
+      "state": 2.35933,
+      "temperature": 1.76473
+    }
+  },
+  "official": false
+}

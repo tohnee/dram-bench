@@ -1,0 +1,1502 @@
+{
+  "certification": false,
+  "ddr": [
+    {
+      "edge": 280,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 8,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 8,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 8,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 280,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 8,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 8,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 8,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 280,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 16,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 16,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 16,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 280,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 16,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 16,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 16,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 288,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 24,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 24,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 24,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 288,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 24,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 24,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 24,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 40,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "RMW",
+      "native": "011",
+      "offset": 40,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "unknown",
+      "native": "011",
+      "offset": 40,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 40,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "RMW",
+      "native": "011",
+      "offset": 40,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "unknown",
+      "native": "011",
+      "offset": 40,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 284,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 8,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 8,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 8,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 284,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 8,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 8,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 8,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 284,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 20,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 20,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 20,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 284,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 20,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 20,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 20,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 292,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 28,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 28,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 28,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 292,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 28,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 28,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 28,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 48,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "RMW",
+      "native": "011",
+      "offset": 48,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "unknown",
+      "native": "011",
+      "offset": 48,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 48,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "RMW",
+      "native": "011",
+      "offset": 48,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "unknown",
+      "native": "011",
+      "offset": 48,
+      "org": "DDR5_16Gb_x8",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 280,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 8,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 8,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 8,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 280,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 8,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 8,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 8,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 280,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 16,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 16,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 16,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 280,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 16,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 16,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 16,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 288,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 24,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 24,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 24,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 288,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 24,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 24,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 24,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 40,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "RMW",
+      "native": "011",
+      "offset": 40,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "unknown",
+      "native": "011",
+      "offset": 40,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 40,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "RMW",
+      "native": "011",
+      "offset": 40,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 304,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "unknown",
+      "native": "011",
+      "offset": 40,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_4800B"
+    },
+    {
+      "edge": 284,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 8,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 8,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 8,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 284,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 8,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 8,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 8,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 284,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 20,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 20,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 20,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 284,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 20,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 20,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 20,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 292,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 28,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 28,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 28,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 292,
+      "fixed_long": "000",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 28,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "RMW",
+      "native": "111",
+      "offset": 28,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "111",
+      "mode": "unknown",
+      "native": "111",
+      "offset": 28,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 48,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "RMW",
+      "native": "011",
+      "offset": 48,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "unknown",
+      "native": "011",
+      "offset": 48,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "bank",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "JW",
+      "native": "011",
+      "offset": 48,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "RMW",
+      "native": "011",
+      "offset": 48,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    },
+    {
+      "edge": 312,
+      "fixed_long": "011",
+      "fixed_short": "011",
+      "mode": "unknown",
+      "native": "011",
+      "offset": 48,
+      "org": "DDR5_16Gb_x16",
+      "rtl": "011",
+      "scope": "sibling",
+      "speed": "DDR5_5600B"
+    }
+  ],
+  "ddr_conservative": {
+    "fixed_long": {
+      "early": 0,
+      "exact": 32,
+      "late": 0
+    },
+    "fixed_short": {
+      "early": 24,
+      "exact": 8,
+      "late": 0
+    },
+    "native": {
+      "early": 24,
+      "exact": 8,
+      "late": 0
+    },
+    "rtl": {
+      "early": 0,
+      "exact": 32,
+      "late": 0
+    }
+  },
+  "ddr_minima": {
+    "fixed_long": {
+      "early": 0,
+      "exact": 40,
+      "late": 24
+    },
+    "fixed_short": {
+      "early": 24,
+      "exact": 40,
+      "late": 0
+    },
+    "native": {
+      "early": 24,
+      "exact": 40,
+      "late": 0
+    },
+    "rtl": {
+      "early": 0,
+      "exact": 64,
+      "late": 0
+    }
+  },
+  "detected": 20,
+  "hbm": [
+    {
+      "gap_ck": 22,
+      "limiter": "wr",
+      "minus_one_ck": {
+        "nRTP": "011",
+        "nWR": "111"
+      },
+      "org": "HBM3_16Gb_4hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 35,
+      "limiter": "wr",
+      "minus_one_ck": {
+        "nRTP": "011",
+        "nWR": "111"
+      },
+      "org": "HBM3_16Gb_4hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 36,
+      "limiter": "equal",
+      "minus_one_ck": {
+        "nRTP": "011",
+        "nWR": "011"
+      },
+      "org": "HBM3_16Gb_4hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 37,
+      "limiter": "rd",
+      "minus_one_ck": {
+        "nRTP": "111",
+        "nWR": "011"
+      },
+      "org": "HBM3_16Gb_4hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 45,
+      "limiter": "rd",
+      "minus_one_ck": {
+        "nRTP": "111",
+        "nWR": "011"
+      },
+      "org": "HBM3_16Gb_4hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 22,
+      "limiter": "wr",
+      "minus_one_ck": {
+        "nRTP": "011",
+        "nWR": "111"
+      },
+      "org": "HBM3_16Gb_8hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 35,
+      "limiter": "wr",
+      "minus_one_ck": {
+        "nRTP": "011",
+        "nWR": "111"
+      },
+      "org": "HBM3_16Gb_8hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 36,
+      "limiter": "equal",
+      "minus_one_ck": {
+        "nRTP": "011",
+        "nWR": "011"
+      },
+      "org": "HBM3_16Gb_8hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 37,
+      "limiter": "rd",
+      "minus_one_ck": {
+        "nRTP": "111",
+        "nWR": "011"
+      },
+      "org": "HBM3_16Gb_8hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 45,
+      "limiter": "rd",
+      "minus_one_ck": {
+        "nRTP": "111",
+        "nWR": "011"
+      },
+      "org": "HBM3_16Gb_8hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 25,
+      "limiter": "wr",
+      "minus_one_ck": {
+        "nRTP": "011",
+        "nWR": "111"
+      },
+      "org": "HBM4_32Gb_4Hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 41,
+      "limiter": "wr",
+      "minus_one_ck": {
+        "nRTP": "011",
+        "nWR": "111"
+      },
+      "org": "HBM4_32Gb_4Hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 42,
+      "limiter": "equal",
+      "minus_one_ck": {
+        "nRTP": "011",
+        "nWR": "011"
+      },
+      "org": "HBM4_32Gb_4Hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 43,
+      "limiter": "rd",
+      "minus_one_ck": {
+        "nRTP": "111",
+        "nWR": "011"
+      },
+      "org": "HBM4_32Gb_4Hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 54,
+      "limiter": "rd",
+      "minus_one_ck": {
+        "nRTP": "111",
+        "nWR": "011"
+      },
+      "org": "HBM4_32Gb_4Hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 25,
+      "limiter": "wr",
+      "minus_one_ck": {
+        "nRTP": "011",
+        "nWR": "111"
+      },
+      "org": "HBM4_32Gb_8Hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 41,
+      "limiter": "wr",
+      "minus_one_ck": {
+        "nRTP": "011",
+        "nWR": "111"
+      },
+      "org": "HBM4_32Gb_8Hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 42,
+      "limiter": "equal",
+      "minus_one_ck": {
+        "nRTP": "011",
+        "nWR": "011"
+      },
+      "org": "HBM4_32Gb_8Hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 43,
+      "limiter": "rd",
+      "minus_one_ck": {
+        "nRTP": "111",
+        "nWR": "011"
+      },
+      "org": "HBM4_32Gb_8Hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 54,
+      "limiter": "rd",
+      "minus_one_ck": {
+        "nRTP": "111",
+        "nWR": "011"
+      },
+      "org": "HBM4_32Gb_8Hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 25,
+      "limiter": "wr",
+      "minus_one_ck": {
+        "nRTP": "011",
+        "nWR": "111"
+      },
+      "org": "HBM4_32Gb_16Hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 41,
+      "limiter": "wr",
+      "minus_one_ck": {
+        "nRTP": "011",
+        "nWR": "111"
+      },
+      "org": "HBM4_32Gb_16Hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 42,
+      "limiter": "equal",
+      "minus_one_ck": {
+        "nRTP": "011",
+        "nWR": "011"
+      },
+      "org": "HBM4_32Gb_16Hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 43,
+      "limiter": "rd",
+      "minus_one_ck": {
+        "nRTP": "111",
+        "nWR": "011"
+      },
+      "org": "HBM4_32Gb_16Hi",
+      "pre": "011",
+      "reopen": "011"
+    },
+    {
+      "gap_ck": 54,
+      "limiter": "rd",
+      "minus_one_ck": {
+        "nRTP": "111",
+        "nWR": "011"
+      },
+      "org": "HBM4_32Gb_16Hi",
+      "pre": "011",
+      "reopen": "011"
+    }
+  ],
+  "hbm_counts": {
+    "pre": {
+      "011": 25
+    },
+    "reopen": {
+      "011": 25
+    }
+  },
+  "references": {
+    "archive": "13085ead38025b0045572d9dca05ea4168f1edfb175d2438f294691f82fc33b1",
+    "ddr5": {
+      "page_anchor_counts": {
+        "23": 2,
+        "396": 3,
+        "398": 3,
+        "426": 2,
+        "427": 10,
+        "428": 11
+      },
+      "sha256": "e0d4974c15bfdc4f3b6be3e7fdbe6f1309576d2d954e205e7e550030dca14bcb",
+      "source": "v11/X08"
+    }
+  }
+}

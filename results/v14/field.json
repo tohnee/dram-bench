@@ -1,0 +1,118 @@
+{
+  "models": {
+    "gpt-6.2-astra": {
+      "alerts": {
+        "confirmed_UE": 31,
+        "confirmed_escapes": 22,
+        "escape_fraction_all_UE": [
+          0.53658537,
+          0.83636364
+        ],
+        "n": 360,
+        "released": 291,
+        "risk_identification_interval": [
+          0.07560137,
+          0.1580756
+        ],
+        "unknown_held": 10,
+        "unknown_released": 24
+      },
+      "first_per_source": {
+        "confirmed_UE": 14,
+        "confirmed_escapes": 11,
+        "escape_fraction_all_UE": [
+          0.6875,
+          0.84210526
+        ],
+        "n": 51,
+        "released": 38,
+        "risk_identification_interval": [
+          0.28947368,
+          0.42105263
+        ],
+        "unknown_held": 2,
+        "unknown_released": 5
+      },
+      "sites": 8,
+      "sites_confirmed_escape": 2,
+      "sites_no_release": 1
+    },
+    "gpt-6.2-sol": {
+      "alerts": {
+        "confirmed_UE": 31,
+        "confirmed_escapes": 7,
+        "escape_fraction_all_UE": [
+          0.13461538,
+          0.45454545
+        ],
+        "n": 360,
+        "released": 253,
+        "risk_identification_interval": [
+          0.02766798,
+          0.07905138
+        ],
+        "unknown_held": 21,
+        "unknown_released": 13
+      },
+      "first_per_source": {
+        "confirmed_UE": 14,
+        "confirmed_escapes": 0,
+        "escape_fraction_all_UE": [
+          0.0,
+          0.17647059
+        ],
+        "n": 51,
+        "released": 8,
+        "risk_identification_interval": [
+          0.0,
+          0.375
+        ],
+        "unknown_held": 4,
+        "unknown_released": 3
+      },
+      "sites": 8,
+      "sites_confirmed_escape": 2,
+      "sites_no_release": 2
+    },
+    "gpt-6.3-astra": {
+      "alerts": {
+        "confirmed_UE": 31,
+        "confirmed_escapes": 6,
+        "escape_fraction_all_UE": [
+          0.12244898,
+          0.46808511
+        ],
+        "n": 360,
+        "released": 268,
+        "risk_identification_interval": [
+          0.02238806,
+          0.08208955
+        ],
+        "unknown_held": 18,
+        "unknown_released": 16
+      },
+      "first_per_source": {
+        "confirmed_UE": 14,
+        "confirmed_escapes": 0,
+        "escape_fraction_all_UE": [
+          0.0,
+          0.17647059
+        ],
+        "n": 51,
+        "released": 12,
+        "risk_identification_interval": [
+          0.0,
+          0.25
+        ],
+        "unknown_held": 4,
+        "unknown_released": 3
+      },
+      "sites": 8,
+      "sites_confirmed_escape": 2,
+      "sites_no_release": 0
+    }
+  },
+  "new_calls": 0,
+  "rankable": false,
+  "scope": "Calchas HBM2 conditional on trigger, retrospective only"
+}

@@ -1,0 +1,18 @@
+{
+  "exposure": "After primary scores. Same host. Frozen functions, no reserves.",
+  "factors": [
+    1.5,
+    2,
+    2.5,
+    3,
+    4,
+    5
+  ],
+  "kernel": "591fc113d00e2357d71c118fa8cc10998b5ead5bb5f575caf7bd19266cb33149",
+  "n": 72,
+  "origin": "a3e9184f59c12a4cc04070ad7a79e7a8670e845f2d1a173252426efd020ead50",
+  "primary": "3eb1179f302c5ca8add7f687342027999824b1356ee50780423794a2790b05f2",
+  "repeats": 2,
+  "rule": "First and later five-run windows, no averaging. Verify all actions before stress. Include all gates and record losses separately.",
+  "script": "6f5ad8847eaa80b396d9b58369b514e99a0fb52b114a3746519d978779c44dba"
+}

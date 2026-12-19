@@ -1,8 +1,29 @@
 # DRAM Bench
 
-## 当前版本 v0.13.0　·　2026-12-19
+## 当前版本 v0.14.0　·　2026-12-20
 
-[60 页操作手册](docs/DRAM-Bench-Handbook-v0.13.zh.pdf) · [评审和复现步骤](docs/review-v13.zh.md) · [八项 P1 台账](data/v13/review.csv) · [175 条来源](docs/handbook-sources.csv) · [离线检索](web/handbook.html) · [代码](tools/v13) · [可复算证据](results/v13)
+[68 页操作手册](docs/DRAM-Bench-Handbook-v0.14.zh.pdf) · [技术评审与复算](docs/review-v14.zh.md) · [六项 P1 复审](data/v14/review.csv) · [183 条来源](docs/handbook-sources.csv) · [离线检索](web/handbook.html) · [代码](tools/v14) · [结果](results/v14)
+
+**跨产品验证改变了部分结论。** 6.3 Astra 在三个主试平台放行 55 组，无误放。追加四个产品后放行 118 组，出现 1 次误放。另两款在出错的 DDR5 平台上全部暂缓，不能以零误放推断其更安全。当前结果可用于研发初筛，尚不足以稳定排名或授权放行。
+
+| 请求配置 | 主机 Brier ↓ | 三平台 Brier ↓ | 七个 DDR4 模组 Brier ↓ | 追加四产品误放 / 放行 |
+|---|---:|---:|---:|---:|
+| GPT-6.3 Astra | 0.1265 | 0.0242 | 0.1212 | 1 / 118 |
+| GPT-6.2 Astra | 0.1193 | 0.0741 | 缺测 | 0 / 97 |
+| GPT-6.2 Sol | 0.1066 | 0.0774 | 0.1276 | 0 / 82 |
+| 简单规则 | 0.2917 | 0.0355 | 0.1840 | 5 / 149 |
+
+- [订阅盲测](results/v14/summary.json)只用同一厂商三种已确认配置。每款三次首交，9 次返回、8 份有效，1 份在执行时达到 CPU 限额。未追加调用或使用付费 API，其他五家席位留空。仅一对完成三个任务的配对比较，Holm 校正 p 为 1。
+- [主机前瞻复测](results/v14/windows.json)与[带组号审计批次](results/v14/traced.json)各 72 组。两批各有 11 组改变结局。首批缺原始计时和组号的完整对应，后批提供逐组重算。另有主试 48 组、未评保留 12 组。共 2,964 次计时，均为同机负载测试。
+- [时序](results/v14/timing.json)中 DDR5 动态门控与已知模式的 64 组局部边界一致。HBM3、HBM4 的 25 组组合历史中只检出 20/50 次参数扰动。[HBM2 告警风险](results/v14/field.json)含未随访结局，不能外推到逐裸片失效率。
+- [六项 P1](data/v14/review.csv)中 B049 进入论文实例复判，B109 进入原文情景改编。B006、B060、B061、B111 已跑[本地对照](results/v14/lab.json)，原始任务仍待接入。六项完整官方复跑为 0，目录待接入 71 项。
+- **验收待核**　缺未曝光生产工单、DDR5/HBM3/HBM4 逐裸片自然失效队列、授权 JEDEC 义务台账与专家复核。[受控审查器](tools/v14/cohort.py)按产品留出并处理随访不足，不能代替授权。
+
+Python 3.12 从仓库根运行 `make verify14 test14 handbook-check PYTHON=python3` 进行离线复算。原件、判分器和受控导入见[技术评审](docs/review-v14.zh.md)。
+
+## 上一版 v0.13.0　·　2026-12-19
+
+[60 页操作手册](docs/DRAM-Bench-Handbook-v0.13.zh.pdf) · [评审和复现步骤](docs/review-v13.zh.md) · [八项 P1 台账](data/v13/review.csv) · [当时的 175 条来源](https://github.com/tohnee/dram-bench/blob/c254a3c5d2eb564695953ce368c042549d32c1f8/docs/handbook-sources.csv) · [当时的离线检索](https://github.com/tohnee/dram-bench/blob/c254a3c5d2eb564695953ce368c042549d32c1f8/web/handbook.html) · [代码](tools/v13) · [可复算证据](results/v13)
 
 **本版能观察补测选择、复发和证据不足时的处置差异。现有样本还不足以稳定排名。** 同一厂商三款配置共完成 12 次订阅首答。主试验三项各一次，另加一项 HBM2 公开现场日志预测。按请求前的普通订阅和额度检查执行，额外支出预算为 0。其他五家入口未确认满足费用条件，保留空位。
 
@@ -24,7 +45,7 @@
 Python 3.12 可直接执行 `make verify13 test13 handbook-check PYTHON=python3` 离线校验。原件复跑、候选测试和受控导入见[评审指南](docs/review-v13.zh.md)。原始私有材料、密钥和未发题不随 Git 发布。
 
 
-## 上一版 v0.12.0　·　2026-12-19
+## 历史版本 v0.12.0　·　2026-12-19
 
 [52 页操作手册](docs/DRAM-Bench-Handbook-v0.12.zh.pdf) · [技术评审与复现](docs/review-v12.zh.md) · [11 项 P1 逐条复审](data/v12/upstream.csv) · [当时的 167 条来源](https://github.com/tohnee/dram-bench/blob/99a5f914ea405e04f842e654e85fcd53ad9a603d/docs/handbook-sources.csv) · [代码](tools/v12) · [结果](results/v12)
 
@@ -91,16 +112,16 @@ Python 3.12 可直接执行 `make verify13 test13 handbook-check PYTHON=python3`
 
 ## 先读评测手册
 
-[**评测操作与判读手册**](docs/handbook.zh.md) · [60 页打印版](docs/DRAM-Bench-Handbook-v0.13.zh.pdf) · [离线检索页](web/handbook.html) · [来源 CSV](docs/handbook-sources.csv) · [复算 JSON](docs/handbook-evidence.json)
+[**评测操作与判读手册**](docs/handbook.zh.md) · [68 页打印版](docs/DRAM-Bench-Handbook-v0.14.zh.pdf) · [离线检索页](web/handbook.html) · [来源 CSV](docs/handbook-sources.csv) · [复算 JSON](docs/handbook-evidence.json)
 
-- [来源与构成](docs/handbook.zh.md#s03)按主要用途区分 129 个报告条目，另附 46 条历史、自建与受控流程索引。来源条目数、题量与独立工单数分别统计。
+- [来源与构成](docs/handbook.zh.md#s03)按主要用途区分 129 个报告条目，另附 54 条历史、自建与受控流程索引。来源条目数、题量与独立工单数分别统计。
 - [实操与打分](docs/handbook.zh.md#s05)从一条公开 DDR5 命令历史开始，逐步计算整题通过、误放、误拒和缺答。六个例子均可离线复跑。
 - [盲测和统计](docs/handbook.zh.md#s15)说明首交、缺测、簇配对、Holm 校正和风险上界。[评审模板](docs/handbook.zh.md#s22)可复用于下一轮选型。
 
 使用 Python 3.12 从根目录运行。以下流程无需模型、联网或第三方包。每次练习指定新目录。克隆后直接用浏览器打开 `web/handbook.html`，可搜索章节与来源。
 
 ```bash
-make verify7 verify8 verify9 verify10 verify11 verify12 verify13 handbook-check PYTHON=python3
+make verify7 verify8 verify9 verify10 verify11 verify12 verify13 verify14 handbook-check PYTHON=python3
 PYTHONPATH=tools python3 -m v9.checks demo
 python3 tools/handbook.py demo runs/lesson-01
 python3 tools/bench7.py grade ddr runs/lesson-01/ddr_allow.json

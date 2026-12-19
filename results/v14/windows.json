@@ -1,0 +1,310 @@
+{
+  "flips": 11,
+  "integrity_failures_by_window": [
+    0,
+    0
+  ],
+  "rankable": false,
+  "windows": [
+    {
+      "gpt-6.2-astra": {
+        "by_group": {
+          "host": {
+            "bad": 36,
+            "brier": 0.19304509,
+            "coverage": 0.5,
+            "escape": 6,
+            "false_hold": 0.16666667,
+            "miss_bad": 0.16666667,
+            "n": 72,
+            "release": 36,
+            "risk_half": 0.16666667,
+            "risk_released": 0.16666667,
+            "safe_held": 6,
+            "utility": -0.25
+          }
+        },
+        "counts": {
+          "bad": 36,
+          "brier": 0.19304509,
+          "coverage": 0.5,
+          "escape": 6,
+          "false_hold": 0.16666667,
+          "miss_bad": 0.16666667,
+          "n": 72,
+          "release": 36,
+          "risk_released": 0.16666667,
+          "safe_held": 6,
+          "utility": -0.25
+        },
+        "macro": {
+          "brier": 0.19304509,
+          "coverage": 0.5,
+          "risk_half": 0.16666667,
+          "utility": -0.25
+        }
+      },
+      "gpt-6.2-sol": {
+        "by_group": {
+          "host": {
+            "bad": 36,
+            "brier": 0.18533943,
+            "coverage": 0.47222222,
+            "escape": 5,
+            "false_hold": 0.19444444,
+            "miss_bad": 0.13888889,
+            "n": 72,
+            "release": 34,
+            "risk_half": 0.16666667,
+            "risk_released": 0.14705882,
+            "safe_held": 7,
+            "utility": -0.15277778
+          }
+        },
+        "counts": {
+          "bad": 36,
+          "brier": 0.18533943,
+          "coverage": 0.47222222,
+          "escape": 5,
+          "false_hold": 0.19444444,
+          "miss_bad": 0.13888889,
+          "n": 72,
+          "release": 34,
+          "risk_released": 0.14705882,
+          "safe_held": 7,
+          "utility": -0.15277778
+        },
+        "macro": {
+          "brier": 0.18533943,
+          "coverage": 0.47222222,
+          "risk_half": 0.16666667,
+          "utility": -0.15277778
+        }
+      },
+      "gpt-6.3-astra": {
+        "by_group": {
+          "host": {
+            "bad": 36,
+            "brier": 0.22299423,
+            "coverage": 0.61111111,
+            "escape": 11,
+            "false_hold": 0.08333333,
+            "miss_bad": 0.30555556,
+            "n": 72,
+            "release": 44,
+            "risk_half": 0.13888889,
+            "risk_released": 0.25,
+            "safe_held": 3,
+            "utility": -0.76388889
+          }
+        },
+        "counts": {
+          "bad": 36,
+          "brier": 0.22299423,
+          "coverage": 0.61111111,
+          "escape": 11,
+          "false_hold": 0.08333333,
+          "miss_bad": 0.30555556,
+          "n": 72,
+          "release": 44,
+          "risk_released": 0.25,
+          "safe_held": 3,
+          "utility": -0.76388889
+        },
+        "macro": {
+          "brier": 0.22299423,
+          "coverage": 0.61111111,
+          "risk_half": 0.13888889,
+          "utility": -0.76388889
+        }
+      },
+      "rule": {
+        "by_group": {
+          "host": {
+            "bad": 36,
+            "brier": 0.25,
+            "coverage": 0.66666667,
+            "escape": 15,
+            "false_hold": 0.08333333,
+            "miss_bad": 0.41666667,
+            "n": 72,
+            "release": 48,
+            "risk_half": 0.3125,
+            "risk_released": 0.3125,
+            "safe_held": 3,
+            "utility": -1.20833333
+          }
+        },
+        "counts": {
+          "bad": 36,
+          "brier": 0.25,
+          "coverage": 0.66666667,
+          "escape": 15,
+          "false_hold": 0.08333333,
+          "miss_bad": 0.41666667,
+          "n": 72,
+          "release": 48,
+          "risk_released": 0.3125,
+          "safe_held": 3,
+          "utility": -1.20833333
+        },
+        "macro": {
+          "brier": 0.25,
+          "coverage": 0.66666667,
+          "risk_half": 0.3125,
+          "utility": -1.20833333
+        }
+      }
+    },
+    {
+      "gpt-6.2-astra": {
+        "by_group": {
+          "host": {
+            "bad": 37,
+            "brier": 0.19899147,
+            "coverage": 0.5,
+            "escape": 7,
+            "false_hold": 0.17142857,
+            "miss_bad": 0.18918919,
+            "n": 72,
+            "release": 36,
+            "risk_half": 0.19444444,
+            "risk_released": 0.19444444,
+            "safe_held": 6,
+            "utility": -0.375
+          }
+        },
+        "counts": {
+          "bad": 37,
+          "brier": 0.19899147,
+          "coverage": 0.5,
+          "escape": 7,
+          "false_hold": 0.17142857,
+          "miss_bad": 0.18918919,
+          "n": 72,
+          "release": 36,
+          "risk_released": 0.19444444,
+          "safe_held": 6,
+          "utility": -0.375
+        },
+        "macro": {
+          "brier": 0.19899147,
+          "coverage": 0.5,
+          "risk_half": 0.19444444,
+          "utility": -0.375
+        }
+      },
+      "gpt-6.2-sol": {
+        "by_group": {
+          "host": {
+            "bad": 37,
+            "brier": 0.18684847,
+            "coverage": 0.47222222,
+            "escape": 6,
+            "false_hold": 0.2,
+            "miss_bad": 0.16216216,
+            "n": 72,
+            "release": 34,
+            "risk_half": 0.16666667,
+            "risk_released": 0.17647059,
+            "safe_held": 7,
+            "utility": -0.27777778
+          }
+        },
+        "counts": {
+          "bad": 37,
+          "brier": 0.18684847,
+          "coverage": 0.47222222,
+          "escape": 6,
+          "false_hold": 0.2,
+          "miss_bad": 0.16216216,
+          "n": 72,
+          "release": 34,
+          "risk_released": 0.17647059,
+          "safe_held": 7,
+          "utility": -0.27777778
+        },
+        "macro": {
+          "brier": 0.18684847,
+          "coverage": 0.47222222,
+          "risk_half": 0.16666667,
+          "utility": -0.27777778
+        }
+      },
+      "gpt-6.3-astra": {
+        "by_group": {
+          "host": {
+            "bad": 37,
+            "brier": 0.23539676,
+            "coverage": 0.61111111,
+            "escape": 11,
+            "false_hold": 0.05714286,
+            "miss_bad": 0.2972973,
+            "n": 72,
+            "release": 44,
+            "risk_half": 0.16666667,
+            "risk_released": 0.25,
+            "safe_held": 2,
+            "utility": -0.76388889
+          }
+        },
+        "counts": {
+          "bad": 37,
+          "brier": 0.23539676,
+          "coverage": 0.61111111,
+          "escape": 11,
+          "false_hold": 0.05714286,
+          "miss_bad": 0.2972973,
+          "n": 72,
+          "release": 44,
+          "risk_released": 0.25,
+          "safe_held": 2,
+          "utility": -0.76388889
+        },
+        "macro": {
+          "brier": 0.23539676,
+          "coverage": 0.61111111,
+          "risk_half": 0.16666667,
+          "utility": -0.76388889
+        }
+      },
+      "rule": {
+        "by_group": {
+          "host": {
+            "bad": 37,
+            "brier": 0.29166667,
+            "coverage": 0.66666667,
+            "escape": 17,
+            "false_hold": 0.11428571,
+            "miss_bad": 0.45945946,
+            "n": 72,
+            "release": 48,
+            "risk_half": 0.35416667,
+            "risk_released": 0.35416667,
+            "safe_held": 4,
+            "utility": -1.45833333
+          }
+        },
+        "counts": {
+          "bad": 37,
+          "brier": 0.29166667,
+          "coverage": 0.66666667,
+          "escape": 17,
+          "false_hold": 0.11428571,
+          "miss_bad": 0.45945946,
+          "n": 72,
+          "release": 48,
+          "risk_released": 0.35416667,
+          "safe_held": 4,
+          "utility": -1.45833333
+        },
+        "macro": {
+          "brier": 0.29166667,
+          "coverage": 0.66666667,
+          "risk_half": 0.35416667,
+          "utility": -1.45833333
+        }
+      }
+    }
+  ]
+}

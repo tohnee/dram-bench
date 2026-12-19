@@ -1,0 +1,63 @@
+{
+  "B049": {
+    "distinct_outputs": 5,
+    "exhaustive_checks": 162,
+    "fig7": {
+      "fig7-0": true,
+      "fig7-1": true
+    },
+    "local_permutations": {
+      "fig7-0-KMN": true,
+      "fig7-0-KNM": true,
+      "fig7-0-MKN": true,
+      "fig7-0-MNK": true,
+      "fig7-0-NMK": true,
+      "fig7-1-KNM": true,
+      "fig7-1-MKN": true,
+      "fig7-1-MNK": true,
+      "fig7-1-NKM": true,
+      "fig7-1-NMK": true
+    }
+  },
+  "B109": {
+    "appendix": {
+      "scenario-1": true,
+      "scenario-2": true,
+      "scenario-3": true
+    },
+    "independent_scenarios": 3,
+    "local_masked": {
+      "masked-1-0": true,
+      "masked-1-1": true,
+      "masked-1-2": true,
+      "masked-1-3": true,
+      "masked-2-0": true,
+      "masked-2-1": true,
+      "masked-2-2": true,
+      "masked-2-3": true,
+      "masked-3-0": true,
+      "masked-3-1": true,
+      "masked-3-2": true,
+      "masked-3-3": true
+    },
+    "lot_ranges": [
+      [
+        3901,
+        3902,
+        3903
+      ],
+      [
+        3904,
+        3905,
+        3906
+      ],
+      [
+        3907,
+        3908,
+        3909
+      ]
+    ]
+  },
+  "control": true,
+  "official": false
+}

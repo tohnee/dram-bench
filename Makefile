@@ -99,3 +99,20 @@ replay13: verify13
 		echo "Replaying $$module"; \
 		OPENBLAS_NUM_THREADS=1 PYTHONPATH=tools $(PYTHON) -m v13.$$module | diff - results/v13/$$name.json; \
 	done
+
+.PHONY: verify14 test14 assets14 replay14
+verify14:
+	PYTHONPATH=tools $(PYTHON) -m v14.evidence
+test14:
+	$(PYTHON) -m unittest discover -s tests -p 'test_*v14.py' -v
+assets14: assets13
+	PYTHONPATH=tools $(PYTHON) -m v14.inputs
+	PYTHONPATH=tools $(PYTHON) -m v14.dfi --assets
+	PYTHONPATH=tools $(PYTHON) -m v14.maps --assets
+replay14: verify14
+	@set -e; for module in appendix field constraints timing dfi dwc maps lab transfer prospective traced; do \
+		case $$module in prospective) name=windows;; *) name=$$module;; esac; \
+		echo "Replaying $$module"; \
+		PYTHONPATH=tools $(PYTHON) -m v14.$$module | diff - results/v14/$$name.json; \
+	done
+	PYTHONPATH=tools $(PYTHON) -m v14.audit --replay | diff - results/v14/summary.json

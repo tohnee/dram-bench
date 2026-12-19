@@ -1,0 +1,116 @@
+{
+  "failed_checks": 0,
+  "flips": 11,
+  "n": 72,
+  "rankable": false,
+  "windows": [
+    {
+      "gpt-6.2-astra": {
+        "bad": 33,
+        "brier": 0.16608647,
+        "coverage": 0.55555556,
+        "escape": 8,
+        "false_hold": 0.17948718,
+        "miss_bad": 0.24242424,
+        "n": 72,
+        "release": 40,
+        "risk_released": 0.2,
+        "safe_held": 7,
+        "utility": -0.44444444
+      },
+      "gpt-6.2-sol": {
+        "bad": 33,
+        "brier": 0.16212144,
+        "coverage": 0.48611111,
+        "escape": 3,
+        "false_hold": 0.17948718,
+        "miss_bad": 0.09090909,
+        "n": 72,
+        "release": 35,
+        "risk_released": 0.08571429,
+        "safe_held": 7,
+        "utility": 0.11111111
+      },
+      "gpt-6.3-astra": {
+        "bad": 33,
+        "brier": 0.21800733,
+        "coverage": 0.66666667,
+        "escape": 11,
+        "false_hold": 0.05128205,
+        "miss_bad": 0.33333333,
+        "n": 72,
+        "release": 48,
+        "risk_released": 0.22916667,
+        "safe_held": 2,
+        "utility": -0.70833333
+      },
+      "rule": {
+        "bad": 33,
+        "brier": 0.23611111,
+        "coverage": 0.75,
+        "escape": 16,
+        "false_hold": 0.02564103,
+        "miss_bad": 0.48484848,
+        "n": 72,
+        "release": 54,
+        "risk_released": 0.2962963,
+        "safe_held": 1,
+        "utility": -1.25
+      }
+    },
+    {
+      "gpt-6.2-astra": {
+        "bad": 32,
+        "brier": 0.16801741,
+        "coverage": 0.55555556,
+        "escape": 7,
+        "false_hold": 0.175,
+        "miss_bad": 0.21875,
+        "n": 72,
+        "release": 40,
+        "risk_released": 0.175,
+        "safe_held": 7,
+        "utility": -0.31944444
+      },
+      "gpt-6.2-sol": {
+        "bad": 32,
+        "brier": 0.16195247,
+        "coverage": 0.48611111,
+        "escape": 5,
+        "false_hold": 0.25,
+        "miss_bad": 0.15625,
+        "n": 72,
+        "release": 35,
+        "risk_released": 0.14285714,
+        "safe_held": 10,
+        "utility": -0.13888889
+      },
+      "gpt-6.3-astra": {
+        "bad": 32,
+        "brier": 0.20822635,
+        "coverage": 0.66666667,
+        "escape": 11,
+        "false_hold": 0.075,
+        "miss_bad": 0.34375,
+        "n": 72,
+        "release": 48,
+        "risk_released": 0.22916667,
+        "safe_held": 3,
+        "utility": -0.70833333
+      },
+      "rule": {
+        "bad": 32,
+        "brier": 0.22222222,
+        "coverage": 0.75,
+        "escape": 15,
+        "false_hold": 0.025,
+        "miss_bad": 0.46875,
+        "n": 72,
+        "release": 54,
+        "risk_released": 0.27777778,
+        "safe_held": 1,
+        "utility": -1.125
+      }
+    }
+  ]
+}
