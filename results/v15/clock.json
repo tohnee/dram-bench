@@ -1,0 +1,66 @@
+{
+  "official": false,
+  "rtl_rises": [
+    42,
+    21
+  ],
+  "sim_rstlen": 2,
+  "trials": {
+    "derived": {
+      "clock_only": true,
+      "export": "create_generated_clock -name child -source [get_ports {clk}] -divide_by 2 [get_pins {_21_/Q}]",
+      "observed": [
+        4.0,
+        8.0,
+        1.0,
+        5.0
+      ],
+      "preserves_edges": true
+    },
+    "edges": {
+      "clock_only": true,
+      "export": "create_generated_clock -name child -source [get_ports {clk}] -edges {1 3 5} [get_pins {_21_/Q}]",
+      "observed": [
+        4.0,
+        8.0,
+        1.0,
+        5.0
+      ],
+      "preserves_edges": true
+    },
+    "independent": {
+      "clock_only": true,
+      "export": "create_clock -name child -period 8.0000 [get_pins {_21_/Q}]",
+      "observed": [
+        4.0,
+        8.0,
+        1.0,
+        5.0
+      ],
+      "preserves_edges": false
+    },
+    "phase": {
+      "clock_only": true,
+      "export": "create_generated_clock -name child -source [get_ports {clk}] -edges {2 4 6} [get_pins {_21_/Q}]",
+      "observed": [
+        4.0,
+        8.0,
+        1.0,
+        5.0
+      ],
+      "preserves_edges": false
+    },
+    "quarter": {
+      "clock_only": false,
+      "export": "create_generated_clock -name child -source [get_ports {clk}] -divide_by 4 [get_pins {_21_/Q}]",
+      "observed": [
+        4.0,
+        16.0,
+        1.0,
+        5.0
+      ],
+      "preserves_edges": false
+    }
+  },
+  "wrapper": "local divide by two; only priority register outputs retained"
+}

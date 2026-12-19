@@ -1,0 +1,5 @@
+id,mode15,value15,limit15,evidence15,source
+B006,待接入,PULP 64 转 128 多拍写通路。原版与 17 个局部故障和双缺陷修复对照共 1920 次事务，短测迁移后检出 16/17,本地迁移。没有核验论文故障源码和隐藏记分板。原版任务执行 0,results/v15/burst.json,https://arxiv.org/pdf/2607.16632
+B060,待接入,对真实 PLIC 跑 Yosys 追踪和 OpenSTA 时钟覆盖，5 种分频约束中 4 种过周期检查，2 种过边沿检查,本地迁移。未取得 22 个设计的原始任务包和完整规则。与 B061 共用设计,results/v15/clock.json,https://cedar.cse.cuhk.edu.hk/cedar-research-presented-at-dac-2026-llm4sdc-leveraging-multi-agent-system-for-automated-sdc-generation-and-benchmarking/
+B061,待接入,按 SDCoder 图 2 改编时序例题，实测两份同源 RTL 和 7 个约束方案。另测 60 组 OpenHBM 状态,图例缺原始网表与端口表，不能确认属于 140 个正式任务。原始参考约束状态未取得,results/v15/plic.json,https://arxiv.org/pdf/2611.39330
+B111,待接入,核对九个标注文件名，新增授权后双格式对齐与 Q2 复核接口。用底图作三种缺陷的混合图迁移盲测 288 项,仍需人工授权。未验证导出格式和原题评分。底图测试不等于受控问答或 DRAM 良率,results/v15/vqa.json,https://huggingface.co/datasets/wafervqaanon/MixedWM38-VQA

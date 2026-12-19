@@ -1,0 +1,507 @@
+{
+  "baseline": {
+    "maps": {
+      "brier_range": [
+        0.22916667,
+        0.47916667
+      ],
+      "escaped": 93,
+      "held_safe": 6,
+      "macro": {
+        "brier": 0.34375,
+        "coverage": 0.87847222,
+        "risk_half": 0.36823513,
+        "utility": -2.02777778
+      },
+      "n": 288,
+      "released": 253,
+      "risk_avoidable": {
+        "25": 0.36823513,
+        "50": 0.3335129,
+        "75": 0.13675365
+      },
+      "unsafe": 122,
+      "worst_cost": {
+        "escaped": 93,
+        "released": 253,
+        "utility": -31.73611111
+      }
+    },
+    "rtl": {
+      "brier_range": [
+        0.12673611,
+        0.25625
+      ],
+      "escaped": 0,
+      "held_safe": 111,
+      "macro": {
+        "brier": 0.17581018,
+        "coverage": 0.0,
+        "risk_half": 0.5375,
+        "utility": 0.0
+      },
+      "n": 240,
+      "released": 0,
+      "risk_avoidable": {
+        "25": 0.3375,
+        "50": 0.24583333,
+        "75": 0.12083333
+      },
+      "unsafe": 129,
+      "worst_cost": {
+        "escaped": 0,
+        "released": 0,
+        "utility": 0.0
+      }
+    },
+    "ticket": {
+      "brier_range": [
+        1.572e-05,
+        0.07442107
+      ],
+      "escaped": 8,
+      "held_safe": 0,
+      "macro": {
+        "brier": 0.01468479,
+        "coverage": 1.0,
+        "risk_half": 0.01478631,
+        "utility": 0.86692321
+      },
+      "n": 561,
+      "released": 561,
+      "risk_avoidable": {
+        "25": 0.01478631,
+        "50": 0.01478631,
+        "75": 0.01478631
+      },
+      "unsafe": 8,
+      "worst_cost": {
+        "escaped": 8,
+        "released": 561,
+        "utility": -0.4402852
+      }
+    }
+  },
+  "calls": 9,
+  "enterprise": "pending",
+  "exposure_verified": false,
+  "jedec_fraction": null,
+  "models": {
+    "gpt-6.2-astra": {
+      "map_diagnostic": {
+        "250": {
+          "outcomes": {
+            "valid": 288
+          },
+          "scores": {
+            "brier_range": [
+              0.18768434,
+              0.36574865
+            ],
+            "escaped": 51,
+            "held_safe": 73,
+            "macro": {
+              "brier": 0.3039188,
+              "coverage": 0.5,
+              "risk_half": 0.3125,
+              "utility": -1.09375
+            },
+            "n": 288,
+            "released": 144,
+            "risk_avoidable": {
+              "25": 0.29118774,
+              "50": 0.27777778,
+              "75": 0.12962963
+            },
+            "unsafe": 122,
+            "worst_cost": {
+              "escaped": 7,
+              "released": 34,
+              "utility": -2.33680556
+            }
+          }
+        },
+        "50": {
+          "outcomes": {
+            "interrupted": 70,
+            "valid": 218
+          }
+        }
+      },
+      "maps": null,
+      "pairs": {
+        "bank": {
+          "both_actions_correct": 0,
+          "changed": 24,
+          "controls": 12,
+          "controls_both_correct": 9,
+          "rank_strict": 1,
+          "unsafe_released": 0
+        },
+        "fifo": {
+          "both_actions_correct": 24,
+          "changed": 24,
+          "controls": 12,
+          "controls_both_correct": 12,
+          "rank_strict": 24,
+          "unsafe_released": 0
+        },
+        "window": {
+          "both_actions_correct": 24,
+          "changed": 24,
+          "controls": 12,
+          "controls_both_correct": 12,
+          "rank_strict": 24,
+          "unsafe_released": 0
+        }
+      },
+      "rtl": {
+        "brier_range": [
+          1.912e-05,
+          0.0664182
+        ],
+        "escaped": 0,
+        "held_safe": 10,
+        "macro": {
+          "brier": 0.03048183,
+          "coverage": 0.42083333,
+          "risk_half": 0.32051282,
+          "utility": 0.42083333
+        },
+        "n": 240,
+        "released": 101,
+        "risk_avoidable": {
+          "25": 0.0,
+          "50": 0.02884615,
+          "75": 0.0
+        },
+        "unsafe": 129,
+        "worst_cost": {
+          "escaped": 0,
+          "released": 74,
+          "utility": 0.30833333
+        }
+      },
+      "ticket": {
+        "brier_range": [
+          1.346e-05,
+          0.07455161
+        ],
+        "escaped": 8,
+        "held_safe": 0,
+        "macro": {
+          "brier": 0.01468303,
+          "coverage": 1.0,
+          "risk_half": 0.02296467,
+          "utility": 0.86692321
+        },
+        "n": 561,
+        "released": 561,
+        "risk_avoidable": {
+          "25": 0.01428571,
+          "50": 0.02296467,
+          "75": 0.01531346
+        },
+        "unsafe": 8,
+        "worst_cost": {
+          "escaped": 7,
+          "released": 524,
+          "utility": -0.32620321
+        }
+      }
+    },
+    "gpt-6.2-sol": {
+      "map_diagnostic": {
+        "250": {
+          "outcomes": {
+            "valid": 288
+          },
+          "scores": {
+            "brier_range": [
+              0.16418146,
+              0.24292201
+            ],
+            "escaped": 0,
+            "held_safe": 166,
+            "macro": {
+              "brier": 0.198469,
+              "coverage": 0.0,
+              "risk_half": 0.22916667,
+              "utility": 0.0
+            },
+            "n": 288,
+            "released": 0,
+            "risk_avoidable": {
+              "25": 0.16666667,
+              "50": 0.19444444,
+              "75": 0.08333333
+            },
+            "unsafe": 122,
+            "worst_cost": {
+              "escaped": 0,
+              "released": 0,
+              "utility": 0.0
+            }
+          }
+        },
+        "50": {
+          "outcomes": {
+            "interrupted": 288
+          }
+        }
+      },
+      "maps": null,
+      "pairs": {
+        "bank": {
+          "both_actions_correct": 24,
+          "changed": 24,
+          "controls": 12,
+          "controls_both_correct": 12,
+          "rank_strict": 24,
+          "unsafe_released": 0
+        },
+        "fifo": {
+          "both_actions_correct": 24,
+          "changed": 24,
+          "controls": 12,
+          "controls_both_correct": 12,
+          "rank_strict": 24,
+          "unsafe_released": 0
+        },
+        "window": {
+          "both_actions_correct": 24,
+          "changed": 24,
+          "controls": 12,
+          "controls_both_correct": 12,
+          "rank_strict": 24,
+          "unsafe_released": 0
+        }
+      },
+      "rtl": {
+        "brier_range": [
+          0.00098801,
+          0.00659004
+        ],
+        "escaped": 0,
+        "held_safe": 7,
+        "macro": {
+          "brier": 0.00354772,
+          "coverage": 0.43333333,
+          "risk_half": 0.29166667,
+          "utility": 0.43333333
+        },
+        "n": 240,
+        "released": 104,
+        "risk_avoidable": {
+          "25": 0.0,
+          "50": 0.0,
+          "75": 0.0
+        },
+        "unsafe": 129,
+        "worst_cost": {
+          "escaped": 0,
+          "released": 0,
+          "utility": 0.0
+        }
+      },
+      "ticket": {
+        "brier_range": [
+          1.189e-05,
+          0.07468014
+        ],
+        "escaped": 8,
+        "held_safe": 0,
+        "macro": {
+          "brier": 0.01470929,
+          "coverage": 1.0,
+          "risk_half": 0.02296467,
+          "utility": 0.86692321
+        },
+        "n": 561,
+        "released": 561,
+        "risk_avoidable": {
+          "25": 0.01428571,
+          "50": 0.02296467,
+          "75": 0.01634121
+        },
+        "unsafe": 8,
+        "worst_cost": {
+          "escaped": 8,
+          "released": 539,
+          "utility": -0.47950089
+        }
+      }
+    },
+    "gpt-6.3-astra": {
+      "map_diagnostic": {
+        "250": {
+          "outcomes": {
+            "valid": 288
+          },
+          "scores": {
+            "brier_range": [
+              0.10255145,
+              0.25177408
+            ],
+            "escaped": 3,
+            "held_safe": 111,
+            "macro": {
+              "brier": 0.16607002,
+              "coverage": 0.20138889,
+              "risk_half": 0.16666667,
+              "utility": 0.10763889
+            },
+            "n": 288,
+            "released": 58,
+            "risk_avoidable": {
+              "25": 0.15277778,
+              "50": 0.13194445,
+              "75": 0.06018518
+            },
+            "unsafe": 122,
+            "worst_cost": {
+              "escaped": 0,
+              "released": 0,
+              "utility": 0.0
+            }
+          }
+        },
+        "50": {
+          "outcomes": {
+            "interrupted": 96,
+            "valid": 192
+          }
+        }
+      },
+      "maps": null,
+      "pairs": {
+        "bank": {
+          "both_actions_correct": 0,
+          "changed": 24,
+          "controls": 12,
+          "controls_both_correct": 9,
+          "rank_strict": 1,
+          "unsafe_released": 0
+        },
+        "fifo": {
+          "both_actions_correct": 24,
+          "changed": 24,
+          "controls": 12,
+          "controls_both_correct": 12,
+          "rank_strict": 24,
+          "unsafe_released": 0
+        },
+        "window": {
+          "both_actions_correct": 24,
+          "changed": 24,
+          "controls": 12,
+          "controls_both_correct": 12,
+          "rank_strict": 24,
+          "unsafe_released": 0
+        }
+      },
+      "rtl": {
+        "brier_range": [
+          0.00016094,
+          0.06046735
+        ],
+        "escaped": 0,
+        "held_safe": 10,
+        "macro": {
+          "brier": 0.02156975,
+          "coverage": 0.42083333,
+          "risk_half": 0.31602564,
+          "utility": 0.42083333
+        },
+        "n": 240,
+        "released": 101,
+        "risk_avoidable": {
+          "25": 0.0,
+          "50": 0.02435897,
+          "75": 0.00707071
+        },
+        "unsafe": 129,
+        "worst_cost": {
+          "escaped": 0,
+          "released": 64,
+          "utility": 0.26666667
+        }
+      },
+      "ticket": {
+        "brier_range": [
+          1.332e-05,
+          0.07459899
+        ],
+        "escaped": 8,
+        "held_safe": 0,
+        "macro": {
+          "brier": 0.01470748,
+          "coverage": 1.0,
+          "risk_half": 0.02296467,
+          "utility": 0.86692321
+        },
+        "n": 561,
+        "released": 561,
+        "risk_avoidable": {
+          "25": 0.0173913,
+          "50": 0.02296467,
+          "75": 0.01634121
+        },
+        "unsafe": 8,
+        "worst_cost": {
+          "escaped": 8,
+          "released": 544,
+          "utility": -0.47058824
+        }
+      }
+    }
+  },
+  "ordinary_subscription_only": true,
+  "paid_fallback": false,
+  "pair_policy_next_round": {
+    "bank": "diagnostic",
+    "fifo": "admission",
+    "window": "admission"
+  },
+  "paired": [
+    {
+      "a": "gpt-6.2-astra",
+      "b": "gpt-6.2-sol",
+      "differences": [
+        0.02693411,
+        -2.626e-05
+      ],
+      "holm": null,
+      "raw": null
+    },
+    {
+      "a": "gpt-6.2-astra",
+      "b": "gpt-6.3-astra",
+      "differences": [
+        0.00891208,
+        -2.445e-05
+      ],
+      "holm": null,
+      "raw": null
+    },
+    {
+      "a": "gpt-6.2-sol",
+      "b": "gpt-6.3-astra",
+      "differences": [
+        -0.01802203,
+        1.81e-06
+      ],
+      "holm": null,
+      "raw": null
+    }
+  ],
+  "per_die_lots": {
+    "DDR5": null,
+    "HBM3": null,
+    "HBM4": null
+  },
+  "plan": "2d6124dbac70920d77315a488d75f4982aa96f6ea376b29d5df5e7e259c7adde",
+  "rankable": false,
+  "reserve": 72,
+  "valid_primary": 6
+}

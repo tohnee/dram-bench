@@ -1,0 +1,19 @@
+{
+  "calls": 0,
+  "cpu_ms": [
+    50,
+    250
+  ],
+  "diagnostic_only": true,
+  "input": {
+    "n": 288,
+    "sha256": "b97880ab99d89f3bb87b9c131fb0fb15326c5a72b723335e83a7ef67d8c07ab6"
+  },
+  "memory_mib": 8,
+  "primary": "7a5f2618f452b83a47dbb32aa2753c0fa20b749dc2ddfe598a82b3a0957a20ec",
+  "repeats": 2,
+  "runner": "d3087afc959e2861a6f288aa8dafa2c1d9902ae2169e5f585e74dc65a10ca7fa",
+  "sample": "same 288 public mixed patterns for all methods",
+  "scoring": "no loss computed if any invalid or unstable case in that cell",
+  "worker": "7cfcdc383303a25be9315b3fc29fb7bd6cc38c1054853b60df566ff47ece9048"
+}

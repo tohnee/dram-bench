@@ -1,0 +1,24 @@
+{
+  "access": "manual",
+  "groups": {
+    "mixed_2": 13000,
+    "mixed_3": 13000,
+    "mixed_4": 4000,
+    "single": 8015
+  },
+  "image_path_pin": "b246c0c640a3f75e556a1870ff980c3229b50b431a19b21ea316beaf9a03140d",
+  "images_indexed": 38015,
+  "official_questions_run": 0,
+  "projection": "local Q2 only, unvalidated against gated export",
+  "verified_annotation_names": [
+    "annotations/metadata/class_taxonomy.json",
+    "annotations/metadata/eval_reference_pool.json",
+    "annotations/stepwise_reasoning/test.json",
+    "annotations/stepwise_reasoning/train.json",
+    "annotations/stepwise_reasoning/val.json",
+    "annotations/tuple_generation/test.json",
+    "annotations/tuple_generation/train.json",
+    "annotations/tuple_generation/train_5pct.json",
+    "annotations/tuple_generation/val.json"
+  ]
+}

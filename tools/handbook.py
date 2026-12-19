@@ -22,7 +22,7 @@ GUIDE = Path("docs/handbook.zh.md")
 CSV = Path("docs/handbook-sources.csv")
 STATS = Path("docs/handbook-evidence.json")
 WEB = Path("web/handbook.html")
-PDF = Path("docs/DRAM-Bench-Handbook-v0.14.zh.pdf")
+PDF = Path("docs/DRAM-Bench-Handbook-v0.15.zh.pdf")
 REFS = Path("data/v7/catalog.csv")
 BASE = "68a19b6adae06ac79bc9004c8e12af32bad665f6"
 EXAMPLES = {
@@ -120,10 +120,20 @@ X50|前瞻误放复测|自建|windows|v14|两批各 72 组，先记录决策再�
 X51|DDR5 动态门控及 HBM 再激活|自建|timing|v14|96 组 DDR5 多写历史，25 组 HBM 组合历史，50 个扰动|厂商局部最低间隔与模拟器假设分列|results/v14/timing.json
 X52|HBM4 DFI 工单 66|案例改编|dfi|v14|修复前后复验 WCK 成员和 40 个双边沿编码|接口软件问题，未获得 HBM4 裸片观测|results/v14/dfi.json
 X53|Calchas 风险界限|数据派生|field|v14|基于 X46 既有三份预测，360 个窗口和每源首窗分列|仅 HBM2 事后分析，未增加请求或站点|results/v14/field.json
-X54|验证设计与拒判|自建|lab|v14|在 B006、B060、B061、B111 的对照上判实验选择、路径与空间定位|局部测量和对照共用底层来源，不计原题|results/v14/lab.json"""
+X54|验证设计与拒判|自建|lab|v14|在 B006、B060、B061、B111 的对照上判实验选择、路径与空间定位|局部测量和对照共用底层来源，不计原题|results/v14/lab.json
+X55|SmartMem 料号与时间留出|数据派生|ticket|v15|开发 1009 条，留出 14 个料号 561 条，8 条后续告警|与 X06 同源，DDR4 告警，未确认完整随访|results/v15/field.json
+X56|OpenHBM 回归工单|自建|rtl|v15|三个模块，129 个公开场景与 240 个封存测试输入|双模拟器和局部改动，未获得实物故障|results/v15/rig.json
+X57|单条件成对处置|自建|pairs|v15|三类各 24 对变化和 12 对对照，沿用原答卷|同一控制器的复测，未增加独立设计|results/v15/pairs.json
+X58|逐批误放审查|自建|lots|v15|逐裸片关联、整批移除与三产品轮换|只通过接口测试。未获企业数据|tools/v15/lots.py
+X59|读自动预充电时序链|自建|timing|v15|9 种配置 1458 个检查点，72 次参数扰动|按厂商手册与实现分别解释|results/v15/timing.json
+X60|混合缺陷盲测|数据派生|maps|v15|每类 96 张，共 288 张。两档限时诊断|原时限三份均缺测。仅公开底图|results/v15/sensitivity.json
+X61|OpenHBM 约束回读|自建|state|v15|两个模块的 60 个方案导出和重新加载|只看路径裕量漏掉 4 个复位约束差异|results/v15/state.json
+X62|PLIC 设计与生成时钟|案例改编|plic|v15|SDCoder 图 2 约束迁移与分频边沿核对|两个同名同源模块只计一个设计。论文网表身份未核|results/v15/clock.json"""
 
 
 def inventory():
+    with Path("data/v15/review.csv").open(encoding="utf-8-sig") as fh:
+        reviewed15 = {r["id"]:r for r in csv.DictReader(fh)}
     with Path("data/v14/review.csv").open(encoding="utf-8-sig") as fh:
         reviewed14 = {r["id"]:r for r in csv.DictReader(fh)}
     with Path("data/v13/review.csv").open(encoding="utf-8-sig") as fh:
@@ -174,6 +184,7 @@ def inventory():
                 r[prefix + "12"] = reviewed12.get(r["id"], {}).get(prefix + "12", r[prefix + "11"])
                 r[prefix + "13"] = reviewed13.get(r["id"], {}).get(prefix + "13", r[prefix + "12"])
                 r[prefix + "14"] = reviewed14.get(r["id"], {}).get(prefix + "14", r[prefix + "13"])
+                r[prefix + "15"] = reviewed15.get(r["id"], {}).get(prefix + "15", r[prefix + "14"])
     for row in EXTRA.splitlines():
         code, name, mode, unit, rev, what, limit, proof = row.split("|")
         rows.append(
@@ -194,7 +205,7 @@ def inventory():
 
 def ledger():
     out = io.StringIO()
-    fields = "id name type mode unit version execution boundary evidence page v06 v07 result url priority area mode09 value limit_or_next evidence09 mode10 value10 limit10 evidence10 mode11 value11 limit11 evidence11 mode12 value12 limit12 evidence12 mode13 value13 limit13 evidence13 mode14 value14 limit14 evidence14"
+    fields = "id name type mode unit version execution boundary evidence page v06 v07 result url priority area mode09 value limit_or_next evidence09 mode10 value10 limit10 evidence10 mode11 value11 limit11 evidence11 mode12 value12 limit12 evidence12 mode13 value13 limit13 evidence13 mode14 value14 limit14 evidence14 mode15 value15 limit15 evidence15"
     w = csv.DictWriter(out, fields.split(), lineterminator="\n")
     w.writeheader()
     w.writerows(inventory())
@@ -296,6 +307,14 @@ def snapshot():
     r = load("v8/resample")["replay"].values()
     return {
         "baseline": BASE,
+        "v15": {
+            "by_status": dict(Counter(x["mode15"] for x in rows if x.get("mode15"))),
+            "pending_p1": sum(x.get("priority") == "P1" and x["mode15"] == "待接入" for x in rows),
+            "primary": load("v15/summary"),
+            "engineering": load("v15/lab"),
+            "field": load("v15/field"),
+            "timing": {k:v for k,v in load("v15/timing").items() if k!="rows"},
+        },
         "v14": {
             "by_status": dict(Counter(x["mode14"] for x in rows if x.get("mode14"))),
             "pending_p1": sum(x.get("priority") == "P1" and x["mode14"] == "待接入" for x in rows),
@@ -398,7 +417,7 @@ def check():
         if path.read_text(encoding="utf-8") != expected:
             raise ValueError(f"stale {path}")
     for r in inventory():
-        for field in ("evidence", "result", "evidence09", "evidence10", "evidence11", "evidence12", "evidence13", "evidence14"):
+        for field in ("evidence", "result", "evidence09", "evidence10", "evidence11", "evidence12", "evidence13", "evidence14", "evidence15"):
             value = r.get(field)
             if value and not Path(value).exists():
                 raise ValueError(value)
@@ -406,7 +425,7 @@ def check():
     for label, count in current["by_use"].items():
         if f"| {label} | {count} |" not in text:
             raise ValueError("review counts in source table: " + label)
-    if len(text.split("<!-- page -->")) != 68:
+    if len(text.split("<!-- page -->")) != 76:
         raise ValueError("review pagination and contents")
 
     anchors = re.findall(r'<a id="(s\d+)"></a>', text)
@@ -445,6 +464,7 @@ def fingerprint():
         Path("results/v12/manifest.json"),
         Path("results/v13/manifest.json"),
         Path("results/v14/manifest.json"),
+        Path("results/v15/manifest.json"),
     ]:
         h.update(path.read_bytes())
     return h.hexdigest()

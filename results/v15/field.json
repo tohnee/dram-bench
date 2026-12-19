@@ -1,0 +1,25 @@
+{
+  "alarms": 8,
+  "context": 82,
+  "data_overlap_v6": true,
+  "dev": 1009,
+  "disjoint_pn": true,
+  "disjoint_serials": true,
+  "eligible": [
+    1451,
+    1933
+  ],
+  "enterprise": "pending",
+  "horizon_days": 60,
+  "products": [
+    1,
+    14
+  ],
+  "scope": "SmartMem DDR4 type B, logged tickets, no verified negative observation time",
+  "test": 561,
+  "time_utc": [
+    1706745600,
+    1711929600
+  ],
+  "window_days": 31
+}

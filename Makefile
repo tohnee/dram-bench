@@ -116,3 +116,21 @@ replay14: verify14
 		PYTHONPATH=tools $(PYTHON) -m v14.$$module | diff - results/v14/$$name.json; \
 	done
 	PYTHONPATH=tools $(PYTHON) -m v14.audit --replay | diff - results/v14/summary.json
+
+.PHONY: verify15 test15 assets15 replay15
+verify15:
+	PYTHONPATH=tools $(PYTHON) -m v15.evidence
+test15:
+	$(PYTHON) -m unittest discover -s tests -p 'test_*v15.py' -v
+assets15: assets13
+	PYTHONPATH=tools $(PYTHON) -m v14.inputs
+	PYTHONPATH=tools $(PYTHON) -m v14.maps --assets
+	PYTHONPATH=tools $(PYTHON) -m v15.plic --fetch
+	PYTHONPATH=tools $(PYTHON) -c "from v6.field import fetch;fetch()"
+replay15: verify15
+	@set -e; mkdir -p runs/v15; for module in field rig burst timing plic clock state vqa lab; do \
+		echo "Replaying $$module"; \
+		PYTHONPATH=tools $(PYTHON) -m v15.$$module > runs/v15/$$module.json; \
+		diff -q runs/v15/$$module.json results/v15/$$module.json; \
+	done
+	PYTHONPATH=tools $(PYTHON) -m v15.audit --full | diff - results/v15/summary.json

@@ -1,0 +1,13 @@
+{
+  "additional_requests": 0,
+  "design": "36 paired interventions per block; evaluate changes and controls separately. Strict ordering and two actions at p<=1/9.",
+  "paired": "ae5e9424aa2916b6b40d57799d69104b01da5a5139c0203f582b836b8bb5c4fa",
+  "primary": "5910fb067f2e0a2aa28b3a984764b506e61d1bdc65f24ab3acf6641cb290645a",
+  "rankable": false,
+  "script": "3eb01148c64cd0e044499ebd9f860adba92768ef2ae72f3390c91667b2908892",
+  "sources": {
+    "gpt-6.2-astra": "56550e2b1480ab9e27ad6adcfdd00619806e63569ebccfdc54dcc2c1e2d65db9",
+    "gpt-6.2-sol": "c9b37588be74e6af3f4ecb0f99bd2f4d637e154c5c8d4684758a76035f658703",
+    "gpt-6.3-astra": "11141433d8806bc61a87f7c22ba64c73442591bcfc2682fd3a846e112ba19cb2"
+  }
+}

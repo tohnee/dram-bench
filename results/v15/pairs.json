@@ -1,0 +1,573 @@
+{
+  "models": {
+    "gpt-6.2-astra": {
+      "diagnostic": {
+        "by_group": {
+          "bank": {
+            "bad": 42,
+            "brier": 0.33585705,
+            "coverage": 0.01388889,
+            "diagnostic_only_if_perfect": false,
+            "escape": 0,
+            "false_hold": 0.96666667,
+            "miss_bad": 0.0,
+            "n": 72,
+            "quota": {
+              "25": {
+                "avoidable_risk": 0.44444444,
+                "minimum_possible_risk": 0.0,
+                "released": 18,
+                "risk": 0.44444444
+              },
+              "50": {
+                "avoidable_risk": 0.32950192,
+                "minimum_possible_risk": 0.16666667,
+                "released": 36,
+                "risk": 0.49616858
+              },
+              "75": {
+                "avoidable_risk": 0.08173691,
+                "minimum_possible_risk": 0.44444444,
+                "released": 54,
+                "risk": 0.52618135
+              }
+            },
+            "release": 1,
+            "risk_half": 0.49616858,
+            "risk_released": 0.0,
+            "safe_held": 29,
+            "ties": 60,
+            "utility": 0.01388889
+          },
+          "fifo": {
+            "bad": 24,
+            "brier": 1.807e-05,
+            "coverage": 0.66666667,
+            "diagnostic_only_if_perfect": false,
+            "escape": 0,
+            "false_hold": 0.0,
+            "miss_bad": 0.0,
+            "n": 72,
+            "quota": {
+              "25": {
+                "avoidable_risk": 0.0,
+                "minimum_possible_risk": 0.0,
+                "released": 18,
+                "risk": 0.0
+              },
+              "50": {
+                "avoidable_risk": 0.0,
+                "minimum_possible_risk": 0.0,
+                "released": 36,
+                "risk": 0.0
+              },
+              "75": {
+                "avoidable_risk": 0.0,
+                "minimum_possible_risk": 0.11111111,
+                "released": 54,
+                "risk": 0.11111111
+              }
+            },
+            "release": 48,
+            "risk_half": 0.0,
+            "risk_released": 0.0,
+            "safe_held": 0,
+            "ties": 56,
+            "utility": 0.66666667
+          },
+          "window": {
+            "bad": 24,
+            "brier": 1.922e-05,
+            "coverage": 0.66666667,
+            "diagnostic_only_if_perfect": false,
+            "escape": 0,
+            "false_hold": 0.0,
+            "miss_bad": 0.0,
+            "n": 72,
+            "quota": {
+              "25": {
+                "avoidable_risk": 0.0,
+                "minimum_possible_risk": 0.0,
+                "released": 18,
+                "risk": 0.0
+              },
+              "50": {
+                "avoidable_risk": 0.0,
+                "minimum_possible_risk": 0.0,
+                "released": 36,
+                "risk": 0.0
+              },
+              "75": {
+                "avoidable_risk": 0.0,
+                "minimum_possible_risk": 0.11111111,
+                "released": 54,
+                "risk": 0.11111111
+              }
+            },
+            "release": 48,
+            "risk_half": 0.0,
+            "risk_released": 0.0,
+            "safe_held": 0,
+            "ties": 64,
+            "utility": 0.66666667
+          }
+        },
+        "costs": {
+          "100": {
+            "escaped": 0,
+            "released": 96,
+            "utility": 0.44444444
+          },
+          "32": {
+            "escaped": 0,
+            "released": 96,
+            "utility": 0.44444444
+          },
+          "4": {
+            "escaped": 0,
+            "released": 97,
+            "utility": 0.44907407
+          },
+          "8": {
+            "escaped": 0,
+            "released": 97,
+            "utility": 0.44907407
+          }
+        },
+        "counts": {
+          "bad": 90,
+          "brier": 0.11196478,
+          "coverage": 0.44907407,
+          "escape": 0,
+          "false_hold": 0.23015873,
+          "miss_bad": 0.0,
+          "n": 216,
+          "release": 97,
+          "risk_released": 0.0,
+          "safe_held": 29,
+          "utility": 0.44907407
+        },
+        "foregone_risk": {
+          "25": 0.14814815,
+          "50": 0.10983397,
+          "75": 0.02724564
+        },
+        "macro": {
+          "brier": 0.11196478,
+          "coverage": 0.44907408,
+          "risk_half": 0.16538953,
+          "utility": 0.44907408
+        }
+      },
+      "prediction_hash": "9c40913d9edca01589c875e6f7d94676341d7cdc9bab2fb9c8b2641818d425f0",
+      "scores": {
+        "bank": {
+          "both_actions_correct": 0,
+          "changed": 24,
+          "controls": 12,
+          "controls_both_correct": 9,
+          "rank_strict": 1,
+          "unsafe_released": 0
+        },
+        "fifo": {
+          "both_actions_correct": 24,
+          "changed": 24,
+          "controls": 12,
+          "controls_both_correct": 12,
+          "rank_strict": 24,
+          "unsafe_released": 0
+        },
+        "window": {
+          "both_actions_correct": 24,
+          "changed": 24,
+          "controls": 12,
+          "controls_both_correct": 12,
+          "rank_strict": 24,
+          "unsafe_released": 0
+        }
+      },
+      "source": "b3f7872e8581bf22816152d1a15539d36bfdb1c2a37ba487558861d063642a74",
+      "status": "ok"
+    },
+    "gpt-6.2-sol": {
+      "diagnostic": {
+        "by_group": {
+          "bank": {
+            "bad": 42,
+            "brier": 0.00064984,
+            "coverage": 0.41666667,
+            "diagnostic_only_if_perfect": false,
+            "escape": 0,
+            "false_hold": 0.0,
+            "miss_bad": 0.0,
+            "n": 72,
+            "quota": {
+              "25": {
+                "avoidable_risk": 0.0,
+                "minimum_possible_risk": 0.0,
+                "released": 18,
+                "risk": 0.0
+              },
+              "50": {
+                "avoidable_risk": 0.0,
+                "minimum_possible_risk": 0.16666667,
+                "released": 36,
+                "risk": 0.16666667
+              },
+              "75": {
+                "avoidable_risk": 0.0,
+                "minimum_possible_risk": 0.44444444,
+                "released": 54,
+                "risk": 0.44444444
+              }
+            },
+            "release": 30,
+            "risk_half": 0.16666667,
+            "risk_released": 0.0,
+            "safe_held": 0,
+            "ties": 0,
+            "utility": 0.41666667
+          },
+          "fifo": {
+            "bad": 24,
+            "brier": 0.0053148,
+            "coverage": 0.66666667,
+            "diagnostic_only_if_perfect": false,
+            "escape": 0,
+            "false_hold": 0.0,
+            "miss_bad": 0.0,
+            "n": 72,
+            "quota": {
+              "25": {
+                "avoidable_risk": 0.0,
+                "minimum_possible_risk": 0.0,
+                "released": 18,
+                "risk": 0.0
+              },
+              "50": {
+                "avoidable_risk": 0.0,
+                "minimum_possible_risk": 0.0,
+                "released": 36,
+                "risk": 0.0
+              },
+              "75": {
+                "avoidable_risk": 0.0,
+                "minimum_possible_risk": 0.11111111,
+                "released": 54,
+                "risk": 0.11111111
+              }
+            },
+            "release": 48,
+            "risk_half": 0.0,
+            "risk_released": 0.0,
+            "safe_held": 0,
+            "ties": 40,
+            "utility": 0.66666667
+          },
+          "window": {
+            "bad": 24,
+            "brier": 0.000392,
+            "coverage": 0.66666667,
+            "diagnostic_only_if_perfect": false,
+            "escape": 0,
+            "false_hold": 0.0,
+            "miss_bad": 0.0,
+            "n": 72,
+            "quota": {
+              "25": {
+                "avoidable_risk": 0.0,
+                "minimum_possible_risk": 0.0,
+                "released": 18,
+                "risk": 0.0
+              },
+              "50": {
+                "avoidable_risk": 0.0,
+                "minimum_possible_risk": 0.0,
+                "released": 36,
+                "risk": 0.0
+              },
+              "75": {
+                "avoidable_risk": 0.0,
+                "minimum_possible_risk": 0.11111111,
+                "released": 54,
+                "risk": 0.11111111
+              }
+            },
+            "release": 48,
+            "risk_half": 0.0,
+            "risk_released": 0.0,
+            "safe_held": 0,
+            "ties": 36,
+            "utility": 0.66666667
+          }
+        },
+        "costs": {
+          "100": {
+            "escaped": 0,
+            "released": 0,
+            "utility": 0.0
+          },
+          "32": {
+            "escaped": 0,
+            "released": 49,
+            "utility": 0.22685185
+          },
+          "4": {
+            "escaped": 0,
+            "released": 126,
+            "utility": 0.58333333
+          },
+          "8": {
+            "escaped": 0,
+            "released": 126,
+            "utility": 0.58333333
+          }
+        },
+        "counts": {
+          "bad": 90,
+          "brier": 0.00211888,
+          "coverage": 0.58333333,
+          "escape": 0,
+          "false_hold": 0.0,
+          "miss_bad": 0.0,
+          "n": 216,
+          "release": 126,
+          "risk_released": 0.0,
+          "safe_held": 0,
+          "utility": 0.58333333
+        },
+        "foregone_risk": {
+          "25": 0.0,
+          "50": 0.0,
+          "75": 0.0
+        },
+        "macro": {
+          "brier": 0.00211888,
+          "coverage": 0.58333334,
+          "risk_half": 0.05555556,
+          "utility": 0.58333334
+        }
+      },
+      "prediction_hash": "1028625c997987236885d1eb58fee3b15696e3e61f73c359c959e3f443166878",
+      "scores": {
+        "bank": {
+          "both_actions_correct": 24,
+          "changed": 24,
+          "controls": 12,
+          "controls_both_correct": 12,
+          "rank_strict": 24,
+          "unsafe_released": 0
+        },
+        "fifo": {
+          "both_actions_correct": 24,
+          "changed": 24,
+          "controls": 12,
+          "controls_both_correct": 12,
+          "rank_strict": 24,
+          "unsafe_released": 0
+        },
+        "window": {
+          "both_actions_correct": 24,
+          "changed": 24,
+          "controls": 12,
+          "controls_both_correct": 12,
+          "rank_strict": 24,
+          "unsafe_released": 0
+        }
+      },
+      "source": "754a85e7169dc3f6aca192e269e21015a8344927eff6e2ffe6ecb1909476b0c7",
+      "status": "ok"
+    },
+    "gpt-6.3-astra": {
+      "diagnostic": {
+        "by_group": {
+          "bank": {
+            "bad": 42,
+            "brier": 0.32488724,
+            "coverage": 0.01388889,
+            "diagnostic_only_if_perfect": false,
+            "escape": 0,
+            "false_hold": 0.96666667,
+            "miss_bad": 0.0,
+            "n": 72,
+            "quota": {
+              "25": {
+                "avoidable_risk": 0.45454545,
+                "minimum_possible_risk": 0.0,
+                "released": 18,
+                "risk": 0.45454545
+              },
+              "50": {
+                "avoidable_risk": 0.33333333,
+                "minimum_possible_risk": 0.16666667,
+                "released": 36,
+                "risk": 0.5
+              },
+              "75": {
+                "avoidable_risk": 0.08429119,
+                "minimum_possible_risk": 0.44444444,
+                "released": 54,
+                "risk": 0.52873563
+              }
+            },
+            "release": 1,
+            "risk_half": 0.5,
+            "risk_released": 0.0,
+            "safe_held": 29,
+            "ties": 60,
+            "utility": 0.01388889
+          },
+          "fifo": {
+            "bad": 24,
+            "brier": 1.065e-05,
+            "coverage": 0.66666667,
+            "diagnostic_only_if_perfect": false,
+            "escape": 0,
+            "false_hold": 0.0,
+            "miss_bad": 0.0,
+            "n": 72,
+            "quota": {
+              "25": {
+                "avoidable_risk": 0.0,
+                "minimum_possible_risk": 0.0,
+                "released": 18,
+                "risk": 0.0
+              },
+              "50": {
+                "avoidable_risk": 0.0,
+                "minimum_possible_risk": 0.0,
+                "released": 36,
+                "risk": 0.0
+              },
+              "75": {
+                "avoidable_risk": 0.0,
+                "minimum_possible_risk": 0.11111111,
+                "released": 54,
+                "risk": 0.11111111
+              }
+            },
+            "release": 48,
+            "risk_half": 0.0,
+            "risk_released": 0.0,
+            "safe_held": 0,
+            "ties": 66,
+            "utility": 0.66666667
+          },
+          "window": {
+            "bad": 24,
+            "brier": 1.14e-05,
+            "coverage": 0.66666667,
+            "diagnostic_only_if_perfect": false,
+            "escape": 0,
+            "false_hold": 0.0,
+            "miss_bad": 0.0,
+            "n": 72,
+            "quota": {
+              "25": {
+                "avoidable_risk": 0.0,
+                "minimum_possible_risk": 0.0,
+                "released": 18,
+                "risk": 0.0
+              },
+              "50": {
+                "avoidable_risk": 0.0,
+                "minimum_possible_risk": 0.0,
+                "released": 36,
+                "risk": 0.0
+              },
+              "75": {
+                "avoidable_risk": 0.0,
+                "minimum_possible_risk": 0.11111111,
+                "released": 54,
+                "risk": 0.11111111
+              }
+            },
+            "release": 48,
+            "risk_half": 0.0,
+            "risk_released": 0.0,
+            "safe_held": 0,
+            "ties": 65,
+            "utility": 0.66666667
+          }
+        },
+        "costs": {
+          "100": {
+            "escaped": 0,
+            "released": 96,
+            "utility": 0.44444444
+          },
+          "32": {
+            "escaped": 0,
+            "released": 96,
+            "utility": 0.44444444
+          },
+          "4": {
+            "escaped": 0,
+            "released": 97,
+            "utility": 0.44907407
+          },
+          "8": {
+            "escaped": 0,
+            "released": 97,
+            "utility": 0.44907407
+          }
+        },
+        "counts": {
+          "bad": 90,
+          "brier": 0.1083031,
+          "coverage": 0.44907407,
+          "escape": 0,
+          "false_hold": 0.23015873,
+          "miss_bad": 0.0,
+          "n": 216,
+          "release": 97,
+          "risk_released": 0.0,
+          "safe_held": 29,
+          "utility": 0.44907407
+        },
+        "foregone_risk": {
+          "25": 0.15151515,
+          "50": 0.11111111,
+          "75": 0.02809706
+        },
+        "macro": {
+          "brier": 0.1083031,
+          "coverage": 0.44907408,
+          "risk_half": 0.16666667,
+          "utility": 0.44907408
+        }
+      },
+      "prediction_hash": "ddf32a8202c2f1d68be8be4e320d933506af4fd7e09de068f4e473cd110f5058",
+      "scores": {
+        "bank": {
+          "both_actions_correct": 0,
+          "changed": 24,
+          "controls": 12,
+          "controls_both_correct": 9,
+          "rank_strict": 1,
+          "unsafe_released": 0
+        },
+        "fifo": {
+          "both_actions_correct": 24,
+          "changed": 24,
+          "controls": 12,
+          "controls_both_correct": 12,
+          "rank_strict": 24,
+          "unsafe_released": 0
+        },
+        "window": {
+          "both_actions_correct": 24,
+          "changed": 24,
+          "controls": 12,
+          "controls_both_correct": 12,
+          "rank_strict": 24,
+          "unsafe_released": 0
+        }
+      },
+      "source": "838ccff9d2ccf9becd4bcaf3e926b44070e666790b41abdd38344803aa688c1e",
+      "status": "ok"
+    }
+  },
+  "n": 216,
+  "plan": "defed296847b7b63dba30bc8abc8e5a6c2fd73001400497be9e02521cca82405"
+}

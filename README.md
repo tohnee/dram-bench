@@ -1,8 +1,29 @@
 # DRAM Bench
 
-## 当前版本 v0.14.0　·　2026-12-20
+## 当前版本 v0.15.0　·　2026-12-20
 
-[68 页操作手册](docs/DRAM-Bench-Handbook-v0.14.zh.pdf) · [技术评审与复算](docs/review-v14.zh.md) · [六项 P1 复审](data/v14/review.csv) · [183 条来源](docs/handbook-sources.csv) · [离线检索](web/handbook.html) · [代码](tools/v14) · [结果](results/v14)
+[76 页手册](docs/DRAM-Bench-Handbook-v0.15.zh.pdf) · [技术评审和复现步骤](docs/review-v15.zh.md) · [四项 P1 台账](data/v15/review.csv) · [191 条来源](docs/handbook-sources.csv) · [离线检索](web/handbook.html) · [代码](tools/v15) · [结果](results/v15/summary.json)
+
+**三款在控制器主测都未误放，换到现场告警却都漏掉 8/8。** 在低发生率的 DDR4 留出集中，全部放行也能得到 98.57% 的表面准确率。当前可用于诊断工程能力，缺少生产放行和跨厂商稳定排名的依据。
+
+| 订阅请求配置 | 控制器 Brier ↓ | 误放 / 放行 | 刷新变化对全对 | DDR4 告警 Brier ↓ | 告警漏报 |
+|---|---:|---:|---:|---:|---:|
+| GPT-6.3 Astra | 0.021570 | 0/101 | 0/24 | 0.014707 | 8/8 |
+| GPT-6.2 Astra | 0.030482 | 0/101 | 0/24 | 0.014683 | 8/8 |
+| GPT-6.2 Sol | 0.003548 | 0/104 | 24/24 | 0.014709 | 8/8 |
+
+- [同预算盲测](data/v15/plan.json)用了已核实的普通订阅，无额外付费调用。三款同厂商配置各提交 3 份首答，共 9 份返回，6 份通过原时限。另五家缺席。混合晶圆图三款均有超时，统一放宽时限后只列[事后诊断](results/v15/sensitivity.json)，不补入主试。
+- [三个本地控制器工单](results/v15/rig.json)在两种仿真器上运行。240 个主试输入后另测 [108 对单条件变化与对照](results/v15/pairs.json)，要求成对决策都正确。日志和功耗处置对三款都满分，下一轮只作准入。72 个保留输入未用于评分。
+- [SmartMem](results/v15/field.json)按时间、料号与序列号留出 561 条 DDR4 现场记录。8 条登记告警全部漏报。没有告警的日志不能证明器件正常。
+- [时序](results/v15/timing.json)覆盖 9 种配置、1,458 个发令检查点。72 次参数扰动中，18 次只看最终激活会漏检，另有 18 次被其他约束遮挡。厂商局部时序与模型假设分列。
+- 四项 P1 完成[多拍 AXI 和时钟关系实验](results/v15/lab.json)、[真实网表例题迁移](results/v15/plic.json)与[公开目录复核](results/v15/vqa.json)。没有取得完整原题包或受控问答，原版 0/4，均保留待接入。
+- [企业材料导入](tools/v15/lots.py)支持逐裸片对应工单、整批留出和三次独立产品轮换。未取得未曝光 CP/FT 原件、DDR5/HBM3/HBM4 跨批次逐裸片自然失效数据或完整 JEDEC 义务台账，企业验收待核。
+
+Python 3.12 从仓库根运行 `make verify15 test15 handbook-check PYTHON="python3 -S"`。不请求模型。原生工具复跑与受控复判见[操作说明](docs/review-v15.zh.md)。
+
+## 上一版 v0.14.0　·　2026-12-20
+
+[68 页操作手册](docs/DRAM-Bench-Handbook-v0.14.zh.pdf) · [技术评审与复算](docs/review-v14.zh.md) · [六项 P1 复审](data/v14/review.csv) · [当时的 183 条来源](https://github.com/tohnee/dram-bench/blob/8d303dac2ddbcab60fe485f9b1d1c06c1fb4e4ec/docs/handbook-sources.csv) · [当时的离线检索](https://github.com/tohnee/dram-bench/blob/8d303dac2ddbcab60fe485f9b1d1c06c1fb4e4ec/web/handbook.html) · [代码](tools/v14) · [结果](results/v14)
 
 **跨产品验证改变了部分结论。** 6.3 Astra 在三个主试平台放行 55 组，无误放。追加四个产品后放行 118 组，出现 1 次误放。另两款在出错的 DDR5 平台上全部暂缓，不能以零误放推断其更安全。当前结果可用于研发初筛，尚不足以稳定排名或授权放行。
 
@@ -21,7 +42,7 @@
 
 Python 3.12 从仓库根运行 `make verify14 test14 handbook-check PYTHON=python3` 进行离线复算。原件、判分器和受控导入见[技术评审](docs/review-v14.zh.md)。
 
-## 上一版 v0.13.0　·　2026-12-19
+## 历史版本 v0.13.0　·　2026-12-19
 
 [60 页操作手册](docs/DRAM-Bench-Handbook-v0.13.zh.pdf) · [评审和复现步骤](docs/review-v13.zh.md) · [八项 P1 台账](data/v13/review.csv) · [当时的 175 条来源](https://github.com/tohnee/dram-bench/blob/c254a3c5d2eb564695953ce368c042549d32c1f8/docs/handbook-sources.csv) · [当时的离线检索](https://github.com/tohnee/dram-bench/blob/c254a3c5d2eb564695953ce368c042549d32c1f8/web/handbook.html) · [代码](tools/v13) · [可复算证据](results/v13)
 
@@ -112,9 +133,9 @@ Python 3.12 可直接执行 `make verify13 test13 handbook-check PYTHON=python3`
 
 ## 先读评测手册
 
-[**评测操作与判读手册**](docs/handbook.zh.md) · [68 页打印版](docs/DRAM-Bench-Handbook-v0.14.zh.pdf) · [离线检索页](web/handbook.html) · [来源 CSV](docs/handbook-sources.csv) · [复算 JSON](docs/handbook-evidence.json)
+[**评测操作与判读手册**](docs/handbook.zh.md) · [76 页打印版](docs/DRAM-Bench-Handbook-v0.15.zh.pdf) · [离线检索页](web/handbook.html) · [来源 CSV](docs/handbook-sources.csv) · [复算 JSON](docs/handbook-evidence.json)
 
-- [来源与构成](docs/handbook.zh.md#s03)按主要用途区分 129 个报告条目，另附 54 条历史、自建与受控流程索引。来源条目数、题量与独立工单数分别统计。
+- [来源与构成](docs/handbook.zh.md#s03)按主要用途区分 129 个报告条目，另附 62 条历史、自建与受控流程索引。来源条目数、题量与独立工单数分别统计。
 - [实操与打分](docs/handbook.zh.md#s05)从一条公开 DDR5 命令历史开始，逐步计算整题通过、误放、误拒和缺答。六个例子均可离线复跑。
 - [盲测和统计](docs/handbook.zh.md#s15)说明首交、缺测、簇配对、Holm 校正和风险上界。[评审模板](docs/handbook.zh.md#s22)可复用于下一轮选型。
 

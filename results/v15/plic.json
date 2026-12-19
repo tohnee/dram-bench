@@ -1,0 +1,113 @@
+{
+  "checks": {
+    "alias": {
+      "clock_pass": true,
+      "covered": 8,
+      "export": "aa1add0055d1c7df680982f69b887f8f4f21f1330f42beee08235f0f6f5483ce",
+      "path_slacks": [
+        15.62276,
+        0.12944
+      ],
+      "period": 8.0
+    },
+    "figure": {
+      "clock_pass": true,
+      "covered": 8,
+      "export": "aa1add0055d1c7df680982f69b887f8f4f21f1330f42beee08235f0f6f5483ce",
+      "path_slacks": [
+        15.62276,
+        0.12944
+      ],
+      "period": 8.0
+    },
+    "hold_omitted": {
+      "clock_pass": true,
+      "covered": 8,
+      "export": "57cd480a01110e6b0eb316447c07c56e42398a4a2a4a2b8a1373935dbbabdf6b",
+      "path_slacks": [
+        15.62276,
+        -7.87056
+      ],
+      "period": 8.0
+    },
+    "missing_io": {
+      "clock_pass": true,
+      "covered": 8,
+      "export": "42f979cda39a7f6977b6ae07df71d3e739389bc204713bb6d6961004c2461af2",
+      "path_slacks": [
+        15.62276,
+        0.12944
+      ],
+      "period": 8.0
+    },
+    "period": {
+      "clock_pass": false,
+      "covered": 8,
+      "export": "c27465ac4c39edd45b0046b48c548b70796c1b5c012d75ada71ad662314e7f5b",
+      "path_slacks": [
+        13.62276,
+        0.12944
+      ],
+      "period": 7.0
+    },
+    "single": {
+      "clock_pass": true,
+      "covered": 8,
+      "export": "db32162ca15364e348012cdf4df885d4b4d767bde556a2b77240e296dd67c6cb",
+      "path_slacks": [
+        7.62276,
+        0.12944
+      ],
+      "period": 8.0
+    },
+    "wrong_port": {
+      "clock_pass": false,
+      "covered": 0,
+      "export": "5af5b0e3c56a562a1bbd3ac15c8c27e9617fcee1f00768c29aadc8ea0c3652ab",
+      "path_slacks": [],
+      "period": 8.0
+    }
+  },
+  "copies": 2,
+  "exception_authorized": false,
+  "mapped_q": "int_priority[2]",
+  "name_in_rtl": false,
+  "official": false,
+  "registers": 8,
+  "scope": "abbreviated paper target and local expansion of omitted port lists, no proof of upstream design identity",
+  "simulated_tick_value": [
+    [
+      13,
+      4
+    ],
+    [
+      21,
+      0
+    ],
+    [
+      29,
+      4
+    ],
+    [
+      37,
+      0
+    ],
+    [
+      45,
+      4
+    ],
+    [
+      53,
+      0
+    ],
+    [
+      61,
+      4
+    ],
+    [
+      69,
+      0
+    ]
+  ],
+  "tasks": 1
+}

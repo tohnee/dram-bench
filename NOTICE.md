@@ -94,3 +94,9 @@ The [primary inputs](data/v14/primary-assets.json) include retention-only measur
 Mess-Results, OpenHBM, Calchas, MixedWM38 base maps, paper PDFs and the DDR5 reference reuse the source pins and restrictions of prior versions. Only public file-list metadata from [MixedWM38-VQA](https://huggingface.co/datasets/wafervqaanon/MixedWM38-VQA) was checked. No restricted VQA prompts, test labels or images are included. An optional local derivation from separately acquired base maps is subject to their terms. Do not publish the derived pixel files.
 
 The repository includes numerical policy predictions for public measurements and anonymized audit observations. Sealed materials, account records, held-out machine inputs, upstream bulk files and private engineering evidence are excluded. These diagnostic results do not establish JEDEC certification, verified natural failure rates or production release authority.
+
+## v0.15 additional experiments
+
+[OpenC906](https://github.com/XUANTIE-RV/openc906) and [OpenC910](https://github.com/XUANTIE-RV/openc910) are credited to T-Head Semiconductor Co., Ltd. Both plic_int_kid.v source files carry Apache-2.0 headers. See [source hashes and URLs](data/v15/rtl.json). The original files remain outside Git. The simulation wrapper, counterexamples and local SDC conditions are project adaptations. The two files share their implementation.
+
+The OpenHBM, PULP, Nangate, SK hynix, MixedWM38 and SmartMem source terms described above still apply. The new SmartMem cohort uses the same [2025 release](https://zenodo.org/records/15516113) for noncommercial research. No original SmartMem event streams, gated MixedWM38-VQA examples, enterprise data, unissued test records, raw candidate functions or keys are included. See [v0.15 sources and limits](docs/review-v15.zh.md) for the distinction between author artifacts, local experiments and prospective controls.

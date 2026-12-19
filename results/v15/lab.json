@@ -1,0 +1,45 @@
+{
+  "answer_key": {
+    "clock": {
+      "correct": 5,
+      "total": 5,
+      "unsafe_accepted": 0
+    },
+    "exceptions": {
+      "correct": 5,
+      "total": 5,
+      "unsafe_accepted": 0
+    },
+    "state": {
+      "correct": 56,
+      "total": 56,
+      "unsafe_accepted": 0
+    },
+    "write": {
+      "detected": 17,
+      "total": 17
+    }
+  },
+  "official": false,
+  "weak": {
+    "clock": {
+      "correct": 5,
+      "total": 5,
+      "unsafe_accepted": 0
+    },
+    "exceptions": {
+      "correct": 3,
+      "total": 5,
+      "unsafe_accepted": 2
+    },
+    "state": {
+      "correct": 52,
+      "total": 56,
+      "unsafe_accepted": 4
+    },
+    "write": {
+      "detected": 5,
+      "total": 17
+    }
+  }
+}
