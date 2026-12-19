@@ -1,0 +1,16 @@
+{
+  "scope": "WM-811K offline adaptation only, retrospective; not B111 or DRAM",
+  "prior_v11_test_lots": "excluded",
+  "lot_eligibility": "at least 15 consecutive positions from 1, every fingerprint occurs exactly once in the full source",
+  "salt": "wafer17-lot-v1/",
+  "partition": "sha256(salt+lot) mod 10, 0..4 development, 5..9 hold-out blocks",
+  "visible": "first five wafer positions, chip-weighted rate at most 0.10",
+  "hidden": "last five positions only; at least five unobserved positions in between",
+  "target": "hidden minus visible chip-weighted rate strictly above development nearest-rank 99th percentile",
+  "rules": ["constant", "level", "spread", "trend", "tail_frequency"],
+  "tail_frequency": "Empirical rate smoothed by 2 prior-equivalent lots in 5x5x5 bins on visible level, spread, and last two minus first two rates. Boundaries fitted to development only.",
+  "review_percent": [1,5,10],
+  "primary": "top 5 percent of pooled eligible test lots by risk (ceiling), ties averaged",
+  "operating_point": "flag if score > development nearest-rank 95th percentile",
+  "execution": "retrospective methodological audit; no candidate model calls"
+}

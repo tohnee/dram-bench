@@ -1,0 +1,14 @@
+id,update17,evidence17
+B006,原版待核。新增 PULP 读通路 1152 次实跑与七种本地故障。,docs/eda-v17.zh.md
+B060,作者包部分接入。22 套原设计和时钟核对，21 套有顶层波形。非原版完整得分。,docs/eda-v17.zh.md
+B061,接入上游状态比较函数。在 109 个本地状态上核验。原 140 项缺失。,docs/eda-v17.zh.md
+B111,问答原件仍需审批，双签与 Q2 核验只跑合成夹具。分开列出制造迁移。,docs/wafer-v17.zh.md
+X06,同源新样本见 X55。旧 B 类序列与本轮 A 类无交集。,docs/review-v17.zh.md
+X29,事后按批重验。4467 批留出中 38 个目标批，趋势规则命中 9 个。,docs/wafer-v17.zh.md
+X42,另核一份 HBM3 八卡公开工单，软件报错与计数快照分列。该工单与既有案例分别核对。,docs/device-sources-v17.zh.md
+X52,额外核验 OpenHBM 登记说明。HBM4 RTL 不能充当器件证据。,docs/device-sources-v17.zh.md
+X54,总线与约束反例升级。对应原版交付状态见 B006、B060、B061。,docs/eda-v17.zh.md
+X55,SmartMem A 主试 3639 条记录及异组复验 1785 条。六份答卷在固定 5% 配额下分别命中 4/24 与 2/9。,docs/review-v17.zh.md
+X58,跨轮锁定来源和特征可知时间。三个产品 × 三种外推条件的真实数据均待核。,docs/cohort-v17.zh.md
+X61,用 SDCoder 上游状态比较函数重验局部约束。验收对象限本地 OpenHBM。,docs/eda-v17.zh.md
+X62,另在 SDCBench 原始内存控制器上测试分频错误与覆盖率盲点。,docs/eda-v17.zh.md

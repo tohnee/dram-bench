@@ -1,0 +1,612 @@
+{
+  "B111": {
+    "acquired_annotations": 0,
+    "annotation_names": 9,
+    "files": 38031,
+    "gated": "manual",
+    "image_names": 38015,
+    "official_questions_run": 0,
+    "official_score": null,
+    "revision": "b7c426a548caa976c89b9c7627473235c278a1e6"
+  },
+  "WM811K": {
+    "dev_n": 4359,
+    "dev_rate": 0.009864647855012617,
+    "inclusion": {
+      "all": 46293,
+      "already_high": 4755,
+      "duplicate_lot_excluded": 10691,
+      "eligible": 8826,
+      "historical_test_excluded": 9265,
+      "incomplete_or_short": 12756,
+      "retained_fingerprint_overlap": 0
+    },
+    "methods": {
+      "constant": {
+        "development_cut": {
+          "coverage": 1.0,
+          "escape": 38,
+          "held_good": 0,
+          "miss": 1.0,
+          "n": 4467,
+          "positive": 38,
+          "released": 4467,
+          "risk_released": 0.00850682784866801
+        },
+        "drop_block_ap": [
+          0.007323943661971831,
+          0.009441821716189947,
+          0.008554083885209713,
+          0.008707865168539325,
+          0.008491367110104727
+        ],
+        "pooled": {
+          "ap": 0.00850682784866801,
+          "groups": 4467,
+          "groups_with_positive": 38,
+          "macro_mixed_group_ap": null,
+          "macro_positive_group_ap": null,
+          "max_positive_in_group": 1,
+          "mixed_groups": 0,
+          "n": 4467,
+          "positive": 38,
+          "review": {
+            "1": {
+              "false_alarms": 44.61719274680994,
+              "hits": 0.3828072531900604,
+              "misses": 37.61719274680994,
+              "positive_groups_found": 0.3828072531900608,
+              "precision": 0.008506827848668009,
+              "recall": 0.010073875083948958,
+              "reviewed": 45,
+              "risk_remaining": 0.00850682784866801
+            },
+            "10": {
+              "false_alarms": 443.1974479516454,
+              "hits": 3.8025520483546003,
+              "misses": 34.1974479516454,
+              "positive_groups_found": 3.8025520483546,
+              "precision": 0.008506827848668009,
+              "recall": 0.10006715916722632,
+              "reviewed": 447,
+              "risk_remaining": 0.00850682784866801
+            },
+            "5": {
+              "false_alarms": 222.09447056189836,
+              "hits": 1.905529438101634,
+              "misses": 36.09447056189837,
+              "positive_groups_found": 1.9055294381016346,
+              "precision": 0.008506827848668009,
+              "recall": 0.05014551152899037,
+              "reviewed": 224,
+              "risk_remaining": 0.00850682784866801
+            }
+          }
+        },
+        "test_blocks": [
+          {
+            "coverage": 1.0,
+            "escape": 12,
+            "held_good": 0,
+            "miss": 1.0,
+            "n": 917,
+            "positive": 12,
+            "released": 917,
+            "risk_released": 0.013086150490730643
+          },
+          {
+            "coverage": 1.0,
+            "escape": 4,
+            "held_good": 0,
+            "miss": 1.0,
+            "n": 866,
+            "positive": 4,
+            "released": 866,
+            "risk_released": 0.004618937644341801
+          },
+          {
+            "coverage": 1.0,
+            "escape": 7,
+            "held_good": 0,
+            "miss": 1.0,
+            "n": 843,
+            "positive": 7,
+            "released": 843,
+            "risk_released": 0.00830367734282325
+          },
+          {
+            "coverage": 1.0,
+            "escape": 7,
+            "held_good": 0,
+            "miss": 1.0,
+            "n": 907,
+            "positive": 7,
+            "released": 907,
+            "risk_released": 0.007717750826901874
+          },
+          {
+            "coverage": 1.0,
+            "escape": 8,
+            "held_good": 0,
+            "miss": 1.0,
+            "n": 934,
+            "positive": 8,
+            "released": 934,
+            "risk_released": 0.008565310492505354
+          }
+        ],
+        "threshold": 0.009864647855012617
+      },
+      "level": {
+        "development_cut": {
+          "coverage": 0.941571524513096,
+          "escape": 31,
+          "held_good": 254,
+          "miss": 0.8157894736842105,
+          "n": 4467,
+          "positive": 38,
+          "released": 4206,
+          "risk_released": 0.007370423204945316
+        },
+        "drop_block_ap": [
+          0.02038935460275444,
+          0.026668659387528115,
+          0.0195638850696867,
+          0.026369409261287478,
+          0.018635207810597902
+        ],
+        "pooled": {
+          "ap": 0.021706575633050756,
+          "groups": 4467,
+          "groups_with_positive": 38,
+          "macro_mixed_group_ap": null,
+          "macro_positive_group_ap": null,
+          "max_positive_in_group": 1,
+          "mixed_groups": 0,
+          "n": 4467,
+          "positive": 38,
+          "review": {
+            "1": {
+              "false_alarms": 44.0,
+              "hits": 1.0,
+              "misses": 37.0,
+              "positive_groups_found": 1,
+              "precision": 0.022222222222222223,
+              "recall": 0.02631578947368421,
+              "reviewed": 45,
+              "risk_remaining": 0.008367254635911352
+            },
+            "10": {
+              "false_alarms": 436.0,
+              "hits": 11.0,
+              "misses": 27.0,
+              "positive_groups_found": 11,
+              "precision": 0.024608501118568233,
+              "recall": 0.2894736842105263,
+              "reviewed": 447,
+              "risk_remaining": 0.006716417910447761
+            },
+            "5": {
+              "false_alarms": 218.0,
+              "hits": 6.0,
+              "misses": 32.0,
+              "positive_groups_found": 6,
+              "precision": 0.026785714285714284,
+              "recall": 0.15789473684210525,
+              "reviewed": 224,
+              "risk_remaining": 0.007541833608296017
+            }
+          }
+        },
+        "test_blocks": [
+          {
+            "coverage": 0.9443838604143948,
+            "escape": 9,
+            "held_good": 48,
+            "miss": 0.75,
+            "n": 917,
+            "positive": 12,
+            "released": 866,
+            "risk_released": 0.010392609699769052
+          },
+          {
+            "coverage": 0.9330254041570438,
+            "escape": 4,
+            "held_good": 58,
+            "miss": 1.0,
+            "n": 866,
+            "positive": 4,
+            "released": 808,
+            "risk_released": 0.0049504950495049506
+          },
+          {
+            "coverage": 0.9430604982206405,
+            "escape": 6,
+            "held_good": 47,
+            "miss": 0.8571428571428571,
+            "n": 843,
+            "positive": 7,
+            "released": 795,
+            "risk_released": 0.007547169811320755
+          },
+          {
+            "coverage": 0.9426681367144433,
+            "escape": 6,
+            "held_good": 51,
+            "miss": 0.8571428571428571,
+            "n": 907,
+            "positive": 7,
+            "released": 855,
+            "risk_released": 0.007017543859649123
+          },
+          {
+            "coverage": 0.9443254817987152,
+            "escape": 6,
+            "held_good": 50,
+            "miss": 0.75,
+            "n": 934,
+            "positive": 8,
+            "released": 882,
+            "risk_released": 0.006802721088435374
+          }
+        ],
+        "threshold": 0.09256926952141058
+      },
+      "spread": {
+        "development_cut": {
+          "coverage": 0.9496306245802552,
+          "escape": 32,
+          "held_good": 219,
+          "miss": 0.8421052631578947,
+          "n": 4467,
+          "positive": 38,
+          "released": 4242,
+          "risk_released": 0.007543611504007544
+        },
+        "drop_block_ap": [
+          0.020581681818920013,
+          0.025525084369855407,
+          0.020546650699675657,
+          0.023882658903003583,
+          0.019080039565317442
+        ],
+        "pooled": {
+          "ap": 0.021290103681189304,
+          "groups": 4467,
+          "groups_with_positive": 38,
+          "macro_mixed_group_ap": null,
+          "macro_positive_group_ap": null,
+          "max_positive_in_group": 1,
+          "mixed_groups": 0,
+          "n": 4467,
+          "positive": 38,
+          "review": {
+            "1": {
+              "false_alarms": 44.0,
+              "hits": 1.0,
+              "misses": 37.0,
+              "positive_groups_found": 1,
+              "precision": 0.022222222222222223,
+              "recall": 0.02631578947368421,
+              "reviewed": 45,
+              "risk_remaining": 0.008367254635911352
+            },
+            "10": {
+              "false_alarms": 439.0,
+              "hits": 8.0,
+              "misses": 30.0,
+              "positive_groups_found": 8,
+              "precision": 0.017897091722595078,
+              "recall": 0.21052631578947367,
+              "reviewed": 447,
+              "risk_remaining": 0.007462686567164179
+            },
+            "5": {
+              "false_alarms": 218.0,
+              "hits": 6.0,
+              "misses": 32.0,
+              "positive_groups_found": 6,
+              "precision": 0.026785714285714284,
+              "recall": 0.15789473684210525,
+              "reviewed": 224,
+              "risk_remaining": 0.007541833608296017
+            }
+          }
+        },
+        "test_blocks": [
+          {
+            "coverage": 0.9465648854961832,
+            "escape": 9,
+            "held_good": 46,
+            "miss": 0.75,
+            "n": 917,
+            "positive": 12,
+            "released": 868,
+            "risk_released": 0.010368663594470046
+          },
+          {
+            "coverage": 0.9515011547344111,
+            "escape": 4,
+            "held_good": 42,
+            "miss": 1.0,
+            "n": 866,
+            "positive": 4,
+            "released": 824,
+            "risk_released": 0.0048543689320388345
+          },
+          {
+            "coverage": 0.9430604982206405,
+            "escape": 6,
+            "held_good": 47,
+            "miss": 0.8571428571428571,
+            "n": 843,
+            "positive": 7,
+            "released": 795,
+            "risk_released": 0.007547169811320755
+          },
+          {
+            "coverage": 0.9525909592061742,
+            "escape": 7,
+            "held_good": 43,
+            "miss": 1.0,
+            "n": 907,
+            "positive": 7,
+            "released": 864,
+            "risk_released": 0.008101851851851851
+          },
+          {
+            "coverage": 0.9539614561027837,
+            "escape": 6,
+            "held_good": 41,
+            "miss": 0.75,
+            "n": 934,
+            "positive": 8,
+            "released": 891,
+            "risk_released": 0.006734006734006734
+          }
+        ],
+        "threshold": 0.057603686635944694
+      },
+      "tail_frequency": {
+        "development_cut": {
+          "coverage": 0.9599283635549586,
+          "escape": 35,
+          "held_good": 176,
+          "miss": 0.9210526315789473,
+          "n": 4467,
+          "positive": 38,
+          "released": 4288,
+          "risk_released": 0.00816231343283582
+        },
+        "drop_block_ap": [
+          0.015283726103554152,
+          0.01728926714722875,
+          0.014213362176540262,
+          0.01567715794094134,
+          0.014309950656203734
+        ],
+        "pooled": {
+          "ap": 0.015035222480174177,
+          "groups": 4467,
+          "groups_with_positive": 38,
+          "macro_mixed_group_ap": null,
+          "macro_positive_group_ap": null,
+          "max_positive_in_group": 1,
+          "mixed_groups": 0,
+          "n": 4467,
+          "positive": 38,
+          "review": {
+            "1": {
+              "false_alarms": 45.0,
+              "hits": 0.0,
+              "misses": 38.0,
+              "positive_groups_found": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "reviewed": 45,
+              "risk_remaining": 0.008593396653098146
+            },
+            "10": {
+              "false_alarms": 438.258064516129,
+              "hits": 8.741935483870968,
+              "misses": 29.258064516129032,
+              "positive_groups_found": 8.741935483870968,
+              "precision": 0.019556902648480912,
+              "recall": 0.2300509337860781,
+              "reviewed": 447,
+              "risk_remaining": 0.007278125501524635
+            },
+            "5": {
+              "false_alarms": 221.0,
+              "hits": 3.0,
+              "misses": 35.0,
+              "positive_groups_found": 3,
+              "precision": 0.013392857142857142,
+              "recall": 0.07894736842105263,
+              "reviewed": 224,
+              "risk_remaining": 0.00824888050907377
+            }
+          }
+        },
+        "test_blocks": [
+          {
+            "coverage": 0.955288985823337,
+            "escape": 12,
+            "held_good": 41,
+            "miss": 1.0,
+            "n": 917,
+            "positive": 12,
+            "released": 876,
+            "risk_released": 0.0136986301369863
+          },
+          {
+            "coverage": 0.9630484988452656,
+            "escape": 4,
+            "held_good": 32,
+            "miss": 1.0,
+            "n": 866,
+            "positive": 4,
+            "released": 834,
+            "risk_released": 0.004796163069544364
+          },
+          {
+            "coverage": 0.9679715302491103,
+            "escape": 6,
+            "held_good": 26,
+            "miss": 0.8571428571428571,
+            "n": 843,
+            "positive": 7,
+            "released": 816,
+            "risk_released": 0.007352941176470588
+          },
+          {
+            "coverage": 0.9558985667034179,
+            "escape": 6,
+            "held_good": 39,
+            "miss": 0.8571428571428571,
+            "n": 907,
+            "positive": 7,
+            "released": 867,
+            "risk_released": 0.006920415224913495
+          },
+          {
+            "coverage": 0.9582441113490364,
+            "escape": 7,
+            "held_good": 38,
+            "miss": 0.875,
+            "n": 934,
+            "positive": 8,
+            "released": 895,
+            "risk_released": 0.00782122905027933
+          }
+        ],
+        "threshold": 0.03672235083109137
+      },
+      "trend": {
+        "development_cut": {
+          "coverage": 0.9464965301096933,
+          "escape": 28,
+          "held_good": 229,
+          "miss": 0.7368421052631579,
+          "n": 4467,
+          "positive": 38,
+          "released": 4228,
+          "risk_released": 0.006622516556291391
+        },
+        "drop_block_ap": [
+          0.02996903293728397,
+          0.038093140004726425,
+          0.02207143608455888,
+          0.033995760755913304,
+          0.0344408437590328
+        ],
+        "pooled": {
+          "ap": 0.03037207753364112,
+          "groups": 4467,
+          "groups_with_positive": 38,
+          "macro_mixed_group_ap": null,
+          "macro_positive_group_ap": null,
+          "max_positive_in_group": 1,
+          "mixed_groups": 0,
+          "n": 4467,
+          "positive": 38,
+          "review": {
+            "1": {
+              "false_alarms": 43.0,
+              "hits": 2.0,
+              "misses": 36.0,
+              "positive_groups_found": 2,
+              "precision": 0.044444444444444446,
+              "recall": 0.05263157894736842,
+              "reviewed": 45,
+              "risk_remaining": 0.008141112618724558
+            },
+            "10": {
+              "false_alarms": 430.0,
+              "hits": 17.0,
+              "misses": 21.0,
+              "positive_groups_found": 17,
+              "precision": 0.03803131991051454,
+              "recall": 0.4473684210526316,
+              "reviewed": 447,
+              "risk_remaining": 0.0052238805970149255
+            },
+            "5": {
+              "false_alarms": 215.0,
+              "hits": 9.0,
+              "misses": 29.0,
+              "positive_groups_found": 9,
+              "precision": 0.04017857142857143,
+              "recall": 0.23684210526315788,
+              "reviewed": 224,
+              "risk_remaining": 0.006834786707518265
+            }
+          }
+        },
+        "test_blocks": [
+          {
+            "coverage": 0.9422028353326063,
+            "escape": 9,
+            "held_good": 50,
+            "miss": 0.75,
+            "n": 917,
+            "positive": 12,
+            "released": 864,
+            "risk_released": 0.010416666666666666
+          },
+          {
+            "coverage": 0.9434180138568129,
+            "escape": 4,
+            "held_good": 49,
+            "miss": 1.0,
+            "n": 866,
+            "positive": 4,
+            "released": 817,
+            "risk_released": 0.004895960832313341
+          },
+          {
+            "coverage": 0.9347568208778173,
+            "escape": 3,
+            "held_good": 51,
+            "miss": 0.42857142857142855,
+            "n": 843,
+            "positive": 7,
+            "released": 788,
+            "risk_released": 0.0038071065989847717
+          },
+          {
+            "coverage": 0.9558985667034179,
+            "escape": 5,
+            "held_good": 38,
+            "miss": 0.7142857142857143,
+            "n": 907,
+            "positive": 7,
+            "released": 867,
+            "risk_released": 0.0057670126874279125
+          },
+          {
+            "coverage": 0.9550321199143469,
+            "escape": 7,
+            "held_good": 41,
+            "miss": 0.875,
+            "n": 934,
+            "positive": 8,
+            "released": 892,
+            "risk_released": 0.007847533632286996
+          }
+        ],
+        "threshold": 0.5084459459459459
+      }
+    },
+    "scores_digest": "15727fa4ba36ea4faa7d19c3b3a46a1735dd9dc0f9d497e94fb819808dec9fc9",
+    "split_digest": "f2cb4e849ca43a6d5b0e0a3b77668559d1a2951686e3458121d486b50c26ce58",
+    "tail_delta": 0.05787965616045846,
+    "test_n": 4467,
+    "test_positive": 38
+  },
+  "enterprise": "pending",
+  "model_calls": 0,
+  "plan": "00cfc7ad963ec4d3623625192b2bb4a5eaa35b9beed2d090da82b58964e6e953",
+  "rankable": false,
+  "scope": "adjacent_manufacturing"
+}

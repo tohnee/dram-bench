@@ -1,0 +1,19 @@
+{
+  "features": [
+    {
+      "alarms_with_identical_negative": 5,
+      "largest": 1055,
+      "nonunique_records": 1927,
+      "vectors": 1797
+    },
+    {
+      "alarms_with_identical_negative": 2,
+      "largest": 518,
+      "nonunique_records": 892,
+      "vectors": 940
+    }
+  ],
+  "pin": "5437759f61e5c8ab72bd450a8a4c8faa0a39cb51b592fd60e7814a3a9a5da7f5",
+  "reserved_directory_only": 54880,
+  "unexposed": false
+}

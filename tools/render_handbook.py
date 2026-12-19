@@ -28,6 +28,7 @@ GROUPS = {
     61: "v0.14 跨产品留出与误放",
     69: "v0.15 工程工单与跨批次风险",
     77: "v0.16 独立性、重验与盲测",
+    85: "v0.17 低发生率与实机证据",
 }
 CSS = """
 :root{--ink:#162e42;--mid:#476379;--green:#006a62;--warm:#ad521a;--rule:#d5e1e4;--paper:#fff;--bg:#eef3f5;--side:279px}
@@ -135,7 +136,7 @@ const $ = s => document.querySelector(s), all = s => [...document.querySelectorA
 let articles=all('article'), links=all('nav a'), sources=all('#index tbody tr');
 all('article table').forEach(t=>{
   const labels=[...t.tHead.rows[0].cells].map(c=>c.textContent);
-  if(labels.length>4&&!t.closest('#s27,#s41,#s58,#s61,#s62,#s63,#s64,#s65,#s66,#s67,#s68,#s69,#s70,#s71,#s72,#s73,#s74,#s75,#s76,#s77,#s78,#s79,#s80,#s81,#s82,#s83,#s84')){ t.classList.add('matrix'); return; }
+  if(labels.length>4&&!t.closest('#s27,#s41,#s58,#s61,#s62,#s63,#s64,#s65,#s66,#s67,#s68,#s69,#s70,#s71,#s72,#s73,#s74,#s75,#s76,#s77,#s78,#s79,#s80,#s81,#s82,#s83,#s84,#s85,#s86,#s87,#s88,#s89,#s90,#s91,#s92')){ t.classList.add('matrix'); return; }
   for(const row of t.tBodies[0].rows) for(const c of row.cells){
     c.dataset.label=labels[c.cellIndex];
     let value=document.createElement('span'); value.append(...c.childNodes); c.append(value);
@@ -228,7 +229,10 @@ def source_finder():
         if proof == "data/v7/catalog.csv":
             pointer = '<a href="../data/v7/catalog.csv">原表</a>'
         if r["evidence16"]:
-            pointer += f'<a href="../{esc(r["evidence16"])}">本轮</a>'
+            pointer += f'<a href="../{esc(r["evidence16"])}">v16</a>'
+        if r.get("evidence17"):
+            pointer += f'<a href="../{esc(r["evidence17"])}">v17</a>'
+        changed = f'<b>v17 · {esc(r["update17"])}</b>' if r.get("update17") else ""
         label = (
             r["id"] + (" · p." + r["page"] if ref == "B" else "") + " · " + r["type"]
         )
@@ -236,13 +240,13 @@ def source_finder():
             f"""<tr data-code="{r['id'].lower()}" data-role="{esc(r['role16'])}" data-pool="{ref}" data-mode="{esc(mode)}" data-priority="{level}">
         <td><small>{esc(label)}</small><b>{esc(r["name"])}</b></td>
         <td><b>{esc(r["role16"])}</b><br>{esc(mode)}<small>{esc(detail)}</small></td>
-        <td>{esc(r.get("value15", r["execution"]))}<div class="limit">{esc(r.get("limit15", r["boundary"]))}</div><small>按{esc(r["group16"])}审查 · {esc(r["note16"])}</small></td>
+        <td>{changed}{esc(r.get("value15", r["execution"]))}<div class="limit">{esc(r.get("limit15", r["boundary"]))}</div><small>按{esc(r["group16"])}审查 · {esc(r["note16"])}</small></td>
         <td>{pointer}{review}</td></tr>"""
         )
     return f"""<section id="index" hidden>
-    <div class="top"><span>DRAM BENCH　/　来源检索</span><span>v0.16.0</span></div>
+    <div class="top"><span>DRAM BENCH　/　来源检索</span><span>v0.17.0</span></div>
     <h2>按来源和复用方式查找</h2>
-    <p>原报告 B001–B129 与补充索引 X01–X62 分开编号。用途针对审查时的原任务，新对照单列。<a href="../data/v15/review.csv" download>4 项 P1 复审</a>。<a href="../data/v9/review.csv" download>下载 v0.9 原表</a>。浏览内容已内嵌，打开证据文件需要完整仓库。<a href="../docs/handbook-sources.csv" download>导出完整 CSV</a></p>
+    <p>原报告 B001–B129 与补充索引 X01–X62 分开编号。用途针对审查时的原任务，新对照单列。<a href="../data/v15/review.csv" download>v15 原表</a> · <a href="../data/v17/review.csv" download>v17 复核条目</a> · <a href="../data/v17/device-sources.csv" download>器件证据表</a>。<a href="../data/v9/review.csv" download>下载 v0.9 原表</a>。浏览内容已内嵌，打开证据文件需要完整仓库。<a href="../docs/handbook-sources.csv" download>导出完整 CSV</a></p>
     <div class="filters">
       <input id="q" type="search" placeholder="搜索名称、编号、版本或能力" aria-label="搜索来源">
       <select id="role" aria-label="审查用途"><option value="">全部用途</option><option>优先重验</option><option>专项诊断</option><option>基础准入</option><option>暂停计分</option><option>证据与资源</option><option>原版未接入</option></select>
@@ -275,13 +279,13 @@ def render():
             "</table>", "</table></div>"
         )
         content.append(f"""<article id="{key}">
-        <div class="top"><span>DRAM BENCH　/　{group}</span><span>评测手册　·　v0.16.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　{group}</span><span>评测手册　·　v0.17.0</span></div>
         <div class="body">{body}</div>
         <div class="bottom"><span>2026-12-20　 · 　历史基线 68a19b6</span><b>{n:02d} / {len(chapters)}</b></div>
         </article>""")
     return f"""<!DOCTYPE html><html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="handbook-input" content="{h.fingerprint()}"><title>DRAM Bench v0.16.0 · 评测操作与判读手册</title>
+<meta name="handbook-input" content="{h.fingerprint()}"><title>DRAM Bench v0.17.0 · 评测操作与判读手册</title>
 <style>{CSS}</style></head><body>
 <aside><div class="logo"><svg viewBox="0 0 40 40" fill="none" stroke="#72d3c3" stroke-width="2" aria-hidden="true">
 <rect x="6" y="6" width="28" height="28" rx="3"/><path d="M1 12h5M1 20h5M1 28h5M34 12h5M34 20h5M34 28h5M12 1v5M20 1v5M28 1v5M12 34v5M20 34v5M28 34v5M12 14h16M12 20h16M12 26h10"/></svg>
@@ -310,6 +314,8 @@ def test_web(page):
     assert page.locator("nav a:visible").count() >= 1
     page.locator("#find").fill("")
     page.locator("#toIndex").click()
+    page.locator("#q").fill("B060")
+    assert "作者包部分接入" in page.locator("#index tbody tr:visible").inner_text()
     page.locator("#q").fill("B070")
     assert page.locator("#index tbody tr:visible").count() == 1
     page.locator("#clear").click()
@@ -368,6 +374,7 @@ def publish_links(page):
             or "v14" in path.as_posix()
             or "v15" in path.as_posix()
             or "v16" in path.as_posix()
+            or "v17" in path.as_posix()
             or path
             in (
                 h.WEB,

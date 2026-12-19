@@ -1,0 +1,367 @@
+{
+  "absent": [
+    "Anthropic",
+    "Google",
+    "DeepSeek",
+    "GLM",
+    "Kimi"
+  ],
+  "controlled_evidence": {
+    "DDR5": {
+      "held-product": null,
+      "new-site": null,
+      "same-site": null
+    },
+    "HBM3": {
+      "held-product": null,
+      "new-site": null,
+      "same-site": null
+    },
+    "HBM4": {
+      "held-product": null,
+      "new-site": null,
+      "same-site": null
+    }
+  },
+  "device": {
+    "attempts": 135,
+    "die_failures": {
+      "DDR5": null,
+      "HBM3": null,
+      "HBM4": null
+    },
+    "gpu": 8,
+    "negative_controls": 4,
+    "paired_rdimm": 11,
+    "rankable": false
+  },
+  "eda": {
+    "B006": {
+      "by_mode": [
+        5,
+        6,
+        7,
+        7
+      ],
+      "cases": 128,
+      "detected_cases": {
+        "context": [
+          24,
+          24
+        ],
+        "drop_id": [
+          0,
+          96
+        ],
+        "first_last": [
+          0,
+          112
+        ],
+        "stall_corrupt": [
+          0,
+          64
+        ],
+        "swallow_error": [
+          0,
+          64
+        ],
+        "tag": [
+          0,
+          124
+        ],
+        "upper_lane": [
+          128,
+          128
+        ]
+      },
+      "first_witness": {
+        "context": 20,
+        "drop_id": 2,
+        "first_last": 0,
+        "stall_corrupt": 8,
+        "swallow_error": 1,
+        "tag": 2,
+        "upper_lane": 0
+      },
+      "simulations": 1152,
+      "strict_kills": 7,
+      "weak_kills": 2
+    },
+    "B060": {
+      "author_triples": 22,
+      "bad_ratio_detected": 22,
+      "crg_positive_controls": 22,
+      "duplicate_clock_detected": 22,
+      "generated_and_generated_m": [
+        {
+          "both_unit_rewards_with_ratio": 1,
+          "checked_at_least_one_ratio": 5
+        },
+        {
+          "both_unit_rewards_with_ratio": 15,
+          "checked_at_least_one_ratio": 19
+        }
+      ],
+      "iverilog_rtl": 16,
+      "iverilog_with_tb": 0,
+      "mc_register_counts": [
+        1126,
+        9,
+        126,
+        959
+      ],
+      "rtl_files": 281,
+      "top_wave": 21,
+      "unresolved": [
+        "usb_phy"
+      ]
+    },
+    "B061": {
+      "checked": 109,
+      "endpoints": 35,
+      "equivalent": 3,
+      "global_slack_misses": {
+        "cut": 33,
+        "pair": 34,
+        "setup": 0
+      },
+      "rejected": 106,
+      "unpaired_reset_missed": 1
+    },
+    "mux": {
+      "controls": 14,
+      "period_coverage_false_accepts": 8,
+      "static_modes": 2,
+      "strict_false_accepts": 0,
+      "valid": 4
+    },
+    "official_end_to_end": 0,
+    "rankable": false
+  },
+  "enterprise": "pending",
+  "jedec_fraction": null,
+  "low_rate_diagnostics": {
+    "features": [
+      {
+        "alarms_with_identical_negative": 5,
+        "largest": 1055,
+        "nonunique_records": 1927,
+        "vectors": 1797
+      },
+      {
+        "alarms_with_identical_negative": 2,
+        "largest": 518,
+        "nonunique_records": 892,
+        "vectors": 940
+      }
+    ],
+    "pin": "5437759f61e5c8ab72bd450a8a4c8faa0a39cb51b592fd60e7814a3a9a5da7f5",
+    "reserved_directory_only": 54880,
+    "unexposed": false
+  },
+  "new_paid_calls": 0,
+  "p1_original_complete": [],
+  "p1_partial": [
+    "B006",
+    "B060",
+    "B061",
+    "B111"
+  ],
+  "panel": {
+    "primary": {
+      "by_method": {
+        "0-gpt-6.2-astra": {
+          "AP": 0.02721850631102651,
+          "arrival_hits": 2,
+          "arrival_reviews": 15,
+          "caught": 4.0,
+          "rolling_hits_posthoc": 2
+        },
+        "0-gpt-6.3-astra": {
+          "AP": 0.023358618509268875,
+          "arrival_hits": 1,
+          "arrival_reviews": 17,
+          "caught": 4.0,
+          "rolling_hits_posthoc": 2
+        },
+        "1-gpt-6.2-astra": {
+          "AP": 0.02650835115193483,
+          "arrival_hits": 2,
+          "arrival_reviews": 14,
+          "caught": 4.0,
+          "rolling_hits_posthoc": 2
+        },
+        "1-gpt-6.3-astra": {
+          "AP": 0.026126636551205593,
+          "arrival_hits": 1,
+          "arrival_reviews": 16,
+          "caught": 4.0,
+          "rolling_hits_posthoc": 2
+        },
+        "2-gpt-6.2-astra": {
+          "AP": 0.0546162860421755,
+          "arrival_hits": 2,
+          "arrival_reviews": 14,
+          "caught": 4.0,
+          "rolling_hits_posthoc": 2
+        },
+        "2-gpt-6.3-astra": {
+          "AP": 0.03428658803825629,
+          "arrival_hits": 2,
+          "arrival_reviews": 39,
+          "caught": 4.0,
+          "rolling_hits_posthoc": 2
+        },
+        "addresses": {
+          "AP": 0.016885130241911257,
+          "arrival_hits": 2,
+          "arrival_reviews": 140,
+          "caught": 4.0,
+          "rolling_hits_posthoc": 2
+        },
+        "constant_1pct": {
+          "AP": 0.006595218466611707,
+          "arrival_hits": 0,
+          "arrival_reviews": 0,
+          "caught": 1.193734542456719,
+          "rolling_hits_posthoc": 0
+        },
+        "count": {
+          "AP": 0.033185315670883765,
+          "arrival_hits": 2,
+          "arrival_reviews": 29,
+          "caught": 4.0,
+          "rolling_hits_posthoc": 2
+        },
+        "recent6h": {
+          "AP": 0.031468172284810116,
+          "arrival_hits": 2,
+          "arrival_reviews": 23,
+          "caught": 3.0,
+          "rolling_hits_posthoc": 3
+        }
+      },
+      "n": 3639,
+      "nominal_rate": 0.006595218466611707,
+      "positive": 24,
+      "review": 181
+    },
+    "replica": {
+      "by_method": {
+        "0-gpt-6.2-astra": {
+          "AP": 0.018547272870568,
+          "arrival_hits": 0,
+          "arrival_reviews": 10,
+          "caught": 2.0,
+          "rolling_hits_posthoc": 1
+        },
+        "0-gpt-6.3-astra": {
+          "AP": 0.016909679181683235,
+          "arrival_hits": 0,
+          "arrival_reviews": 11,
+          "caught": 2.0,
+          "rolling_hits_posthoc": 1
+        },
+        "1-gpt-6.2-astra": {
+          "AP": 0.01773791784231705,
+          "arrival_hits": 0,
+          "arrival_reviews": 10,
+          "caught": 2.0,
+          "rolling_hits_posthoc": 1
+        },
+        "1-gpt-6.3-astra": {
+          "AP": 0.017514514796795003,
+          "arrival_hits": 0,
+          "arrival_reviews": 9,
+          "caught": 2.0,
+          "rolling_hits_posthoc": 1
+        },
+        "2-gpt-6.2-astra": {
+          "AP": 0.018153264120351988,
+          "arrival_hits": 0,
+          "arrival_reviews": 10,
+          "caught": 2.0,
+          "rolling_hits_posthoc": 1
+        },
+        "2-gpt-6.3-astra": {
+          "AP": 0.017187475363840146,
+          "arrival_hits": 0,
+          "arrival_reviews": 22,
+          "caught": 2.0,
+          "rolling_hits_posthoc": 1
+        },
+        "addresses": {
+          "AP": 0.015571118536738772,
+          "arrival_hits": 1,
+          "arrival_reviews": 81,
+          "caught": 1.0,
+          "rolling_hits_posthoc": 1
+        },
+        "constant_1pct": {
+          "AP": 0.005042016806722689,
+          "arrival_hits": 0,
+          "arrival_reviews": 0,
+          "caught": 0.44873949579831934,
+          "rolling_hits_posthoc": 0
+        },
+        "count": {
+          "AP": 0.018275665883302376,
+          "arrival_hits": 0,
+          "arrival_reviews": 15,
+          "caught": 1.0,
+          "rolling_hits_posthoc": 1
+        },
+        "mature_count": {
+          "AP": 0.004977634024090939,
+          "arrival_hits": 0,
+          "arrival_reviews": 62,
+          "caught": 0.13846153846153847,
+          "rolling_hits_posthoc": 0
+        },
+        "recent6h": {
+          "AP": 0.014651640798163236,
+          "arrival_hits": 0,
+          "arrival_reviews": 14,
+          "caught": 2.0,
+          "rolling_hits_posthoc": 0
+        }
+      },
+      "n": 1785,
+      "nominal_rate": 0.005042016806722689,
+      "positive": 9,
+      "review": 89
+    }
+  },
+  "position": {
+    "enterprise": "pending",
+    "post_hoc": true,
+    "primary": {
+      "address_collision": 411,
+      "multi_position": 554,
+      "n": 3639,
+      "registered_multi": 3
+    },
+    "rankable": false,
+    "replica": {
+      "address_collision": 188,
+      "multi_position": 245,
+      "n": 1785,
+      "registered_multi": 1
+    }
+  },
+  "providers": [
+    "OpenAI"
+  ],
+  "rankable": false,
+  "repeats": 3,
+  "sessions": 6,
+  "version": "0.17.0",
+  "wafer": {
+    "B111_official_questions": 0,
+    "WM811K_lots": 4467,
+    "WM811K_tail_events": 38,
+    "rankable": false,
+    "trend_hits": 9.0,
+    "trend_reviewed": 224
+  }
+}

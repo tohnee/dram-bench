@@ -150,3 +150,27 @@ replay16: verify16
 		PYTHONPATH=tools $(PYTHON) -m v16.$$module > runs/v16/$$module.json; \
 		diff -q runs/v16/$$module.json results/v16/$$module.json; \
 	done
+
+.PHONY: verify17 test17 assets17 replay17 device17
+verify17:
+	PYTHONPATH=tools $(PYTHON) -m v17.evidence
+
+test17:
+	PYTHONPATH=tools $(PYTHON) -m unittest discover -s tests -p 'test_v17*.py' -v
+
+# Optional, public network. Research-only SmartMem terms and prior prerequisites in docs.
+assets17:
+	PYTHONPATH=tools $(PYTHON) -m v17.source fetch
+	PYTHONPATH=tools $(PYTHON) -m v17.source fetch --second
+	PYTHONPATH=tools $(PYTHON) -m v17.eda fetch
+device17:
+	PYTHONPATH=tools $(PYTHON) -m v17.device --native
+
+# No model calls. Repopulate the local feature cache with 'v17.source extract' first.
+replay17: verify17
+	PYTHONPATH=tools $(PYTHON) -m v17.replay public
+	PYTHONPATH=tools $(PYTHON) -m v17.position --native
+	PYTHONPATH=tools $(PYTHON) -m v17.wafer --native
+	@mkdir -p runs/v17
+	PYTHONPATH=tools $(PYTHON) -m v17.eda native > runs/v17/eda.json
+	diff -q runs/v17/eda.json results/v17/eda.json

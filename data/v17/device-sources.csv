@@ -1,0 +1,14 @@
+id,checked_cst,source,product,unit,evidence,missing,status,url
+D01,2026-12-20,Antmicro #190,DDR5,RDIMM × 测试板,12根模块11对已测,制造批及裸片身份与独立结案,v17-replayed,https://github.com/antmicro/rowhammer-tester/issues/190
+D02,2026-12-20,Antmicro #190 附件,DDR5,训练与内存测试尝试,135次测试及136份刷写日志,试验顺序随机化及裸片映射,v17-replayed,https://github.com/user-attachments/files/18037832/logs-validation.tar.gz
+D03,2026-12-20,SGLang #9151,HBM3,H100 GPU × 节点,8张卡所在环境的软件报错,单卡故障与结案,v17-replayed,https://github.com/sgl-project/sglang/issues/9151
+D04,2026-12-20,SGLang #9151 评论,HBM3,GPU × 计数窗口,32处DRAM计数全为零,窗口起止与堆栈和层位,v17-replayed,https://github.com/sgl-project/sglang/issues/9151#issuecomment-3187386411
+D05,2026-12-20,OpenHBM,HBM4,RTL与仿真,登记描述可验证仿真属性,物理器件与结案,v17-negative-control,https://doi.org/10.5281/zenodo.20690157
+D06,2026-12-20,HBM-CASO,HBM3,时序模型与蒙特卡洛注入,模拟故障与生命周期,实机堆栈身份与自然故障,metadata-only,https://doi.org/10.5281/zenodo.20059720
+D07,2026-12-20,HBM Errors at Scale,HBM2e/3/3e,大规模GPU群组,12个月行重映射时空聚集汇总,公开逐堆栈分母与结案,abstract-only,https://doi.org/10.1109/DSN-S70715.2026.00038
+D08,2026-12-20,Gammoh 等保持性研究,DDR5,存储单元受控实验,温度和数据图形与访问方式,可核对逐颗原表与批次,abstract-only,https://re.public.polimi.it/handle/11311/1333645
+D09,2026-12-20,Antmicro 试验板,DDR5,单颗16Gb Micron IC,设计公开支持单通道实验,实测失效标签和批次,design-only,https://github.com/antmicro/ddr5-testbed
+D10,2026-12-20,DSN 2025,DDR5,厂商 × 模式,三家匿名厂商16种模式FIT,逐颗轨迹与批次,v12-existing,https://drive.google.com/file/d/1HsGBW-3sYdNsRrqRk4We7KN-cwt9VngS/view
+D11,2026-12-20,SC 2025,HBM3,H100,608张卡146天内24起事件,堆栈层位与批次,v12-existing,https://doi.org/10.1145/3712285.3759821
+D12,2026-12-20,Calchas,HBM2,设备告警窗口,历史站点日志,目标代际与制造批,v16-existing,https://github.com/wrl297/Calchas/tree/9d3955cf0a1687731f35baa8e38aa7bc25108773/Data/raw_data
+D13,2026-12-20,Micron,HBM4,产品说明,产品代际,独立堆栈实测失效表,v12-existing,https://www.micron.com/products/memory/hbm/hbm4

@@ -1,0 +1,198 @@
+{
+  "new_calls": 0,
+  "posthoc": true,
+  "primary": {
+    "0-gpt-6.2-astra": {
+      "hits": 2,
+      "miss": 22,
+      "n": 3639,
+      "positive": 24,
+      "release": 3493,
+      "review": 146,
+      "risk": 0.006298310907529345
+    },
+    "0-gpt-6.3-astra": {
+      "hits": 2,
+      "miss": 22,
+      "n": 3639,
+      "positive": 24,
+      "release": 3491,
+      "review": 148,
+      "risk": 0.006301919220853624
+    },
+    "1-gpt-6.2-astra": {
+      "hits": 2,
+      "miss": 22,
+      "n": 3639,
+      "positive": 24,
+      "release": 3485,
+      "review": 154,
+      "risk": 0.006312769010043041
+    },
+    "1-gpt-6.3-astra": {
+      "hits": 2,
+      "miss": 22,
+      "n": 3639,
+      "positive": 24,
+      "release": 3495,
+      "review": 144,
+      "risk": 0.006294706723891273
+    },
+    "2-gpt-6.2-astra": {
+      "hits": 2,
+      "miss": 22,
+      "n": 3639,
+      "positive": 24,
+      "release": 3490,
+      "review": 149,
+      "risk": 0.006303724928366762
+    },
+    "2-gpt-6.3-astra": {
+      "hits": 2,
+      "miss": 22,
+      "n": 3639,
+      "positive": 24,
+      "release": 3485,
+      "review": 154,
+      "risk": 0.006312769010043041
+    },
+    "addresses": {
+      "hits": 2,
+      "miss": 22,
+      "n": 3639,
+      "positive": 24,
+      "release": 3493,
+      "review": 146,
+      "risk": 0.006298310907529345
+    },
+    "constant_1pct": {
+      "hits": 0,
+      "miss": 24,
+      "n": 3639,
+      "positive": 24,
+      "release": 3639,
+      "review": 0,
+      "risk": 0.006595218466611707
+    },
+    "count": {
+      "hits": 2,
+      "miss": 22,
+      "n": 3639,
+      "positive": 24,
+      "release": 3478,
+      "review": 161,
+      "risk": 0.0063254744105807935
+    },
+    "recent6h": {
+      "hits": 3,
+      "miss": 21,
+      "n": 3639,
+      "positive": 24,
+      "release": 3494,
+      "review": 145,
+      "risk": 0.006010303377218088
+    }
+  },
+  "rankable": false,
+  "replica": {
+    "0-gpt-6.2-astra": {
+      "hits": 1,
+      "miss": 8,
+      "n": 1785,
+      "positive": 9,
+      "release": 1707,
+      "review": 78,
+      "risk": 0.0046865846514352666
+    },
+    "0-gpt-6.3-astra": {
+      "hits": 1,
+      "miss": 8,
+      "n": 1785,
+      "positive": 9,
+      "release": 1700,
+      "review": 85,
+      "risk": 0.004705882352941176
+    },
+    "1-gpt-6.2-astra": {
+      "hits": 1,
+      "miss": 8,
+      "n": 1785,
+      "positive": 9,
+      "release": 1704,
+      "review": 81,
+      "risk": 0.004694835680751174
+    },
+    "1-gpt-6.3-astra": {
+      "hits": 1,
+      "miss": 8,
+      "n": 1785,
+      "positive": 9,
+      "release": 1708,
+      "review": 77,
+      "risk": 0.00468384074941452
+    },
+    "2-gpt-6.2-astra": {
+      "hits": 1,
+      "miss": 8,
+      "n": 1785,
+      "positive": 9,
+      "release": 1703,
+      "review": 82,
+      "risk": 0.004697592483852026
+    },
+    "2-gpt-6.3-astra": {
+      "hits": 1,
+      "miss": 8,
+      "n": 1785,
+      "positive": 9,
+      "release": 1711,
+      "review": 74,
+      "risk": 0.004675628287551139
+    },
+    "addresses": {
+      "hits": 1,
+      "miss": 8,
+      "n": 1785,
+      "positive": 9,
+      "release": 1717,
+      "review": 68,
+      "risk": 0.004659289458357601
+    },
+    "constant_1pct": {
+      "hits": 0,
+      "miss": 9,
+      "n": 1785,
+      "positive": 9,
+      "release": 1785,
+      "review": 0,
+      "risk": 0.005042016806722689
+    },
+    "count": {
+      "hits": 1,
+      "miss": 8,
+      "n": 1785,
+      "positive": 9,
+      "release": 1702,
+      "review": 83,
+      "risk": 0.004700352526439483
+    },
+    "mature_count": {
+      "hits": 0,
+      "miss": 9,
+      "n": 1785,
+      "positive": 9,
+      "release": 1772,
+      "review": 13,
+      "risk": 0.005079006772009029
+    },
+    "recent6h": {
+      "hits": 0,
+      "miss": 9,
+      "n": 1785,
+      "positive": 9,
+      "release": 1721,
+      "review": 64,
+      "risk": 0.005229517722254503
+    }
+  }
+}

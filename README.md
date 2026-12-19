@@ -1,8 +1,28 @@
 # DRAM Bench
 
-## 当前版本 v0.16.0　·　2026-12-20
+## 当前版本 v0.17.0　·　2026-12-20
 
-[84 页操作手册](docs/DRAM-Bench-Handbook-v0.16.zh.pdf) · [重验报告与操作命令](docs/review-v16.zh.md) · [191 条来源与处置](docs/handbook-sources.csv) · [离线检索](web/handbook.html) · [预先冻结的试验](data/v16/blind.json) · [结果](results/v16/summary.json) · [代码](tools/v16)
+[92 页操作手册](docs/DRAM-Bench-Handbook-v0.17.zh.pdf) · [研究结果与复算](docs/review-v17.zh.md) · [191 条来源与处置](docs/handbook-sources.csv) · [离线检索](web/handbook.html) · [受控队列](docs/cohort-v17.zh.md) · [试验协议](data/v17/plan.json) · [结果](results/v17/summary.json) · [代码](tools/v17)
+
+**六份提交在 5% 批量复核指标上同分。改成按到达顺序决策，六份在第二批均未检出告警。** 本轮从 SmartMem 公开 DDR4 错误日志中入组两批共 5,424 条序列记录，观察首日后预测未来 60 天的登记告警。两批序列号无交集，但共享 32 个料号。33 条告警无法确认为 33 个独立失效根因。
+
+| 复核方式 | 主试 3,639 条，24 条有告警 | 第二批 1,785 条，9 条有告警 |
+|---|---:|---:|
+| 六份提交各按风险取前 5% | 各命中 4/24 | 各命中 2/9 |
+| 仅按首日日志数取前 5% | 4/24 | 1/9 |
+| 仅按首日末六小时日志数取前 5% | 3/24 | 2/9 |
+| 六份提交各按全历史分位在线复核，每 20 条增加 1 个名额 | 复核 14–39 条，命中 1–2 条 | 复核 9–22 条，命中 0 条 |
+
+仅使用已核实的 OpenAI 订阅。GPT-6.3 Astra 与 GPT-6.2 Astra 各三次独立会话，每份限 240 秒、64,000 tokens，禁工具、不补考。第二批复用六份首答。其余五家额度未核实，保留空缺。以 1/101 为放行概率阈值，第二批每份放行 619–1,045 条，各漏掉 3 条告警。公开回放不足以支持厂商排名或生产放行。
+
+- [器件复核](docs/device-sources-v17.zh.md)覆盖 135 次 DDR5 测试尝试、一个八卡 HBM3 工单和 HBM4 仿真元数据。[位置核验](docs/position-v17.zh.md)追查日志通道。三种产品的未曝光跨批逐裸片结案及九个企业留出条件均待核。
+- [B006、B060、B061](docs/eda-v17.zh.md)推进仿真、时钟和约束检查。[B111](docs/wafer-v17.zh.md)验证受控导入，另以 WM-811K 回放按批决策。四项均未达到原版全协议验收。
+
+Python 3.12 从仓库根执行 `make verify17 handbook-check PYTHON="python3 -S"`。安装 [依赖](requirements-v17.txt)后运行 `make test17 PYTHON=python3`。按[复算说明](docs/review-v17.zh.md)准备原件和工具后，`make replay17 PYTHON=python3` 使用本地缓存，`make device17 PYTHON=python3` 访问公开来源。以上均不调用模型。本机全库 589 项，588 通过、1 项因缺 v3 工具和 bubblewrap 跳过。新增 56 项全部通过。
+
+## 上一版 v0.16.0　·　2026-12-20
+
+[84 页操作手册](docs/DRAM-Bench-Handbook-v0.16.zh.pdf) · [重验报告与操作命令](docs/review-v16.zh.md) · [191 条来源与处置](https://github.com/tohnee/dram-bench/blob/3a8eba68e697edcb0531412e893d3522c9be4558/docs/handbook-sources.csv) · [离线检索](https://github.com/tohnee/dram-bench/blob/3a8eba68e697edcb0531412e893d3522c9be4558/web/handbook.html) · [预先冻结的试验](data/v16/blind.json) · [结果](results/v16/summary.json) · [代码](tools/v16)
 
 **完成 11 项优先重验。当前适合评审具体工程能力和失败路径，无法据此确定跨厂商排名或批准生产放行。** DDR4 留出集 8 条登记告警中 7 条与更早队列重合。剔除 v0.6 合格对象后仅剩 1/300。六份有效提交都能在前 15 个复核名额中找到它，日志量规则也能做到。按固定概率阈值放行时，六份都漏掉该告警。
 
@@ -21,7 +41,7 @@
 
 Python 3.12 从仓库根运行 `make verify16 handbook-check PYTHON="python3 -S"`。安装依赖后运行 `make test16 PYTHON=python3`。原件与工具链就绪后执行 `make replay16 PYTHON=python3`。这些命令均不派发模型请求。本机全库验证 533 项，532 通过、1 项因缺 v3 工具和 bubblewrap 跳过，其中 v0.16 新增 101 项全部通过。
 
-## 上一版 v0.15.0　·　2026-12-20
+## 历史版本 v0.15.0　·　2026-12-20
 
 [76 页手册](docs/DRAM-Bench-Handbook-v0.15.zh.pdf) · [技术评审和复现步骤](docs/review-v15.zh.md) · [四项 P1 台账](data/v15/review.csv) · [当时的 191 条来源](https://github.com/tohnee/dram-bench/blob/dae45eefee450934ae7b1a6ee6a794aa44b465fe/docs/handbook-sources.csv) · [当时的离线检索](https://github.com/tohnee/dram-bench/blob/dae45eefee450934ae7b1a6ee6a794aa44b465fe/web/handbook.html) · [代码](tools/v15) · [结果](results/v15/summary.json)
 

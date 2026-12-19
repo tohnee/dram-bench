@@ -1,0 +1,12 @@
+{
+  "PiyiHan.tgz": {
+    "sha256": "8e178f8dea7e08a0de385158eee4b7ea1c5444c7b153a5290462a62250fab47f",
+    "size": 145011351,
+    "url": "https://codeload.github.com/PiyiHan/LLM4DC/tar.gz/ec662d83d0139566861eb98afc7213d1bbd24ebb"
+  },
+  "zanehpn.tgz": {
+    "sha256": "625efbbd8207f4f1bd0d3393aa7acf92377b0a4d8143bda4680c8a4a775c7049",
+    "size": 778451,
+    "url": "https://codeload.github.com/zanehpn/SDC_automation/tar.gz/e996846d83680c2ce0b9e3e9e2c73e553aa49110"
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "enterprise": "pending",
+  "panels": {
+    "primary": {
+      "all": {
+        "n": 3639,
+        "rate": 0.006595218466611707,
+        "registered": 24,
+        "without_tail_negative": 392
+      },
+      "cache": "933ab85eadf6a79340c6397dcb5a70f6f869708574c0b90878f089ad70416359",
+      "distinct_vectors": 1797,
+      "exploratory_5pct": {
+        "distinct_original": {
+          "AP": 0.016885130241911257,
+          "hit_range": [
+            4,
+            4
+          ],
+          "hits": 4.0,
+          "precision": 0.022099447513812154,
+          "recall": 0.16666666666666666,
+          "review": 181
+        },
+        "distinct_with_position": {
+          "AP": 0.016704741120044744,
+          "hit_range": [
+            4,
+            4
+          ],
+          "hits": 4.0,
+          "precision": 0.022099447513812154,
+          "recall": 0.16666666666666666,
+          "review": 181
+        },
+        "peak_original": {
+          "AP": 0.0125494392263392,
+          "hit_range": [
+            3,
+            3
+          ],
+          "hits": 3.0,
+          "precision": 0.016574585635359115,
+          "recall": 0.125,
+          "review": 181
+        },
+        "peak_with_position": {
+          "AP": 0.012707424576373765,
+          "hit_range": [
+            3,
+            3
+          ],
+          "hits": 3.0,
+          "precision": 0.016574585635359115,
+          "recall": 0.125,
+          "review": 181
+        }
+      },
+      "first_day": {
+        "multiple": {
+          "n": 554,
+          "rate": 0.005415162454873646,
+          "registered": 3,
+          "without_tail_negative": 72
+        },
+        "single": {
+          "n": 3085,
+          "rate": 0.006807131280388979,
+          "registered": 21,
+          "without_tail_negative": 320
+        }
+      },
+      "first_day_counts": {
+        "address_collision": 411,
+        "bank_collision": 457,
+        "channel_varies": 554,
+        "cpu_varies": 0,
+        "dimm_varies": 0,
+        "peak_overcount": 371
+      },
+      "largest_tie": 1055,
+      "material": "984725697defbfa00d552438e0ab35ce26a1727e0a09816e4cb3ee27bcdba3d4",
+      "post_decision_sensitivity_only": {
+        "additional": {
+          "n": 772,
+          "rate": 0.0038860103626943004,
+          "registered": 3,
+          "without_tail_negative": 5
+        },
+        "unchanged": {
+          "n": 2867,
+          "rate": 0.007324729682595047,
+          "registered": 21,
+          "without_tail_negative": 387
+        }
+      }
+    },
+    "replica": {
+      "all": {
+        "n": 1785,
+        "rate": 0.005042016806722689,
+        "registered": 9,
+        "without_tail_negative": 213
+      },
+      "cache": "f4b62d341d74c5fc556071a9e24cdf9a4cced9ca623ae2ef81d5302a5d8c66fb",
+      "distinct_vectors": 940,
+      "exploratory_5pct": {
+        "distinct_original": {
+          "AP": 0.015571118536738772,
+          "hit_range": [
+            1,
+            1
+          ],
+          "hits": 1.0,
+          "precision": 0.011235955056179775,
+          "recall": 0.1111111111111111,
+          "review": 89
+        },
+        "distinct_with_position": {
+          "AP": 0.015727951850142585,
+          "hit_range": [
+            0,
+            1
+          ],
+          "hits": 0.75,
+          "precision": 0.008426966292134831,
+          "recall": 0.08333333333333333,
+          "review": 89
+        },
+        "peak_original": {
+          "AP": 0.01506846293318289,
+          "hit_range": [
+            2,
+            2
+          ],
+          "hits": 2.0,
+          "precision": 0.02247191011235955,
+          "recall": 0.2222222222222222,
+          "review": 89
+        },
+        "peak_with_position": {
+          "AP": 0.015004905561090687,
+          "hit_range": [
+            2,
+            2
+          ],
+          "hits": 2.0,
+          "precision": 0.02247191011235955,
+          "recall": 0.2222222222222222,
+          "review": 89
+        }
+      },
+      "first_day": {
+        "multiple": {
+          "n": 245,
+          "rate": 0.004081632653061225,
+          "registered": 1,
+          "without_tail_negative": 29
+        },
+        "single": {
+          "n": 1540,
+          "rate": 0.005194805194805195,
+          "registered": 8,
+          "without_tail_negative": 184
+        }
+      },
+      "first_day_counts": {
+        "address_collision": 188,
+        "bank_collision": 209,
+        "channel_varies": 245,
+        "cpu_varies": 0,
+        "dimm_varies": 0,
+        "peak_overcount": 163
+      },
+      "largest_tie": 518,
+      "material": "0c37cc7e068d8f40dfa63d01369672386690ed4afc81d6c398ed668cbfa03c24",
+      "post_decision_sensitivity_only": {
+        "additional": {
+          "n": 381,
+          "rate": 0.0,
+          "registered": 0,
+          "without_tail_negative": 3
+        },
+        "unchanged": {
+          "n": 1404,
+          "rate": 0.00641025641025641,
+          "registered": 9,
+          "without_tail_negative": 210
+        }
+      }
+    }
+  },
+  "rankable": false,
+  "scope": "post-hoc position audit; same public source; no new model sessions"
+}
