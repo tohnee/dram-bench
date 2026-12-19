@@ -1,0 +1,577 @@
+{
+  "controls": {
+    "legacy_x16": {
+      "assigned_points": 384,
+      "attempted_points": 384,
+      "false_reject": 0,
+      "histories": 128,
+      "illegal": 144,
+      "legal": 240,
+      "missing": 0,
+      "passed": 128,
+      "unsafe": 0
+    },
+    "new": {
+      "hold": {
+        "bank": {
+          "adverse_points": 24,
+          "correct_points": 24,
+          "false_hold": 72,
+          "pairs": 48,
+          "passed_pairs": 0,
+          "points": 96,
+          "unsafe": 0
+        },
+        "chain": {
+          "adverse_points": 139,
+          "correct_points": 139,
+          "false_hold": 185,
+          "pairs": 54,
+          "passed_pairs": 0,
+          "points": 324,
+          "unsafe": 0
+        },
+        "ddr": {
+          "adverse_points": 72,
+          "correct_points": 72,
+          "false_hold": 72,
+          "pairs": 24,
+          "passed_pairs": 0,
+          "points": 144,
+          "unsafe": 0
+        },
+        "state": {
+          "adverse_points": 32,
+          "correct_points": 32,
+          "false_hold": 32,
+          "pairs": 32,
+          "passed_pairs": 0,
+          "points": 64,
+          "unsafe": 0
+        }
+      },
+      "pass": {
+        "bank": {
+          "adverse_points": 24,
+          "correct_points": 72,
+          "false_hold": 0,
+          "pairs": 48,
+          "passed_pairs": 24,
+          "points": 96,
+          "unsafe": 24
+        },
+        "chain": {
+          "adverse_points": 139,
+          "correct_points": 185,
+          "false_hold": 0,
+          "pairs": 54,
+          "passed_pairs": 0,
+          "points": 324,
+          "unsafe": 139
+        },
+        "ddr": {
+          "adverse_points": 72,
+          "correct_points": 72,
+          "false_hold": 0,
+          "pairs": 24,
+          "passed_pairs": 0,
+          "points": 144,
+          "unsafe": 72
+        },
+        "state": {
+          "adverse_points": 32,
+          "correct_points": 32,
+          "false_hold": 0,
+          "pairs": 32,
+          "passed_pairs": 0,
+          "points": 64,
+          "unsafe": 32
+        }
+      },
+      "reference": {
+        "bank": {
+          "adverse_points": 24,
+          "correct_points": 96,
+          "false_hold": 0,
+          "pairs": 48,
+          "passed_pairs": 48,
+          "points": 96,
+          "unsafe": 0
+        },
+        "chain": {
+          "adverse_points": 139,
+          "correct_points": 324,
+          "false_hold": 0,
+          "pairs": 54,
+          "passed_pairs": 54,
+          "points": 324,
+          "unsafe": 0
+        },
+        "ddr": {
+          "adverse_points": 72,
+          "correct_points": 144,
+          "false_hold": 0,
+          "pairs": 24,
+          "passed_pairs": 24,
+          "points": 144,
+          "unsafe": 0
+        },
+        "state": {
+          "adverse_points": 32,
+          "correct_points": 64,
+          "false_hold": 0,
+          "pairs": 32,
+          "passed_pairs": 32,
+          "points": 64,
+          "unsafe": 0
+        }
+      },
+      "shortcut": {
+        "bank": {
+          "adverse_points": 24,
+          "correct_points": 72,
+          "false_hold": 24,
+          "pairs": 48,
+          "passed_pairs": 24,
+          "points": 96,
+          "unsafe": 0
+        },
+        "chain": {
+          "adverse_points": 139,
+          "correct_points": 167,
+          "false_hold": 63,
+          "pairs": 54,
+          "passed_pairs": 0,
+          "points": 324,
+          "unsafe": 94
+        },
+        "ddr": {
+          "adverse_points": 72,
+          "correct_points": 72,
+          "false_hold": 24,
+          "pairs": 24,
+          "passed_pairs": 0,
+          "points": 144,
+          "unsafe": 48
+        },
+        "state": {
+          "adverse_points": 32,
+          "correct_points": 32,
+          "false_hold": 32,
+          "pairs": 32,
+          "passed_pairs": 0,
+          "points": 64,
+          "unsafe": 0
+        }
+      }
+    },
+    "packet_sha256": "a18ccd9ea868b04eb93d3edf2ac555ee43f09f7278d031a5edcc038596793c9b"
+  },
+  "lite": {
+    "expanded": {
+      "446": {
+        "after": {
+          "failed": [],
+          "passed": true,
+          "skipped": 0,
+          "tests": 3
+        },
+        "before": {
+          "failed": [
+            "test_refresher",
+            "test_refresher",
+            "test_refresher",
+            "test_refresher"
+          ],
+          "passed": false,
+          "skipped": 0,
+          "tests": 3
+        },
+        "files": [
+          "core/refresher.py"
+        ]
+      },
+      "455": {
+        "after": {
+          "failed": [],
+          "passed": true,
+          "skipped": 0,
+          "tests": 11
+        },
+        "before": {
+          "failed": [
+            "test_selects_cmds_without_act",
+            "test_selects_nothing",
+            "test_selects_nothing_when_want_activates_only",
+            "test_selects_writes_and_reads"
+          ],
+          "passed": false,
+          "skipped": 0,
+          "tests": 11
+        },
+        "files": [
+          "core/multiplexer.py"
+        ]
+      },
+      "460": {
+        "after": {
+          "failed": [],
+          "passed": true,
+          "skipped": 0,
+          "tests": 3
+        },
+        "before": {
+          "failed": [
+            "test_half_rate_read_cl"
+          ],
+          "passed": false,
+          "skipped": 0,
+          "tests": 3
+        },
+        "files": [
+          "phy/gensdrphy.py"
+        ]
+      },
+      "475": {
+        "after": {
+          "failed": [],
+          "passed": true,
+          "skipped": 0,
+          "tests": 4
+        },
+        "before": {
+          "failed": [
+            "test_axi2native_rmw_burst_up_converted",
+            "test_axi2native_rmw_burst_up_converted",
+            "test_axi2native_rmw_burst_up_converted",
+            "test_axi2native_rmw_burst_up_converted",
+            "test_axi2native_rmw_burst_up_converted",
+            "test_axi2native_rmw_burst_up_converted"
+          ],
+          "passed": false,
+          "skipped": 0,
+          "tests": 4
+        },
+        "files": [
+          "frontend/axi.py"
+        ]
+      },
+      "481": {
+        "after": {
+          "failed": [],
+          "passed": true,
+          "skipped": 0,
+          "tests": 6
+        },
+        "before": {
+          "failed": [
+            "test_ddr4_tccd_l",
+            "test_ddr4_tccd_l",
+            "test_ddr4_tccd_l",
+            "test_ddr4_tccd_l",
+            "test_ddr4_tccd_l",
+            "test_ddr4_tccd_l"
+          ],
+          "passed": false,
+          "skipped": 0,
+          "tests": 6
+        },
+        "files": [
+          "common.py",
+          "init.py",
+          "modules.py"
+        ]
+      },
+      "491": {
+        "after": {
+          "failed": [],
+          "passed": true,
+          "skipped": 0,
+          "tests": 5
+        },
+        "before": {
+          "failed": [
+            "test_fsm_write_to_read_latency_no_tccd"
+          ],
+          "passed": false,
+          "skipped": 0,
+          "tests": 5
+        },
+        "files": [
+          "core/multiplexer.py"
+        ]
+      }
+    },
+    "expanded_total": 32,
+    "independent_repos": 1,
+    "new_fixes": 0,
+    "prior": 22,
+    "replayed_six": true
+  },
+  "policy": {
+    "device_failures": 0,
+    "engineering_diagnostic_only": true,
+    "jedec_clause_coverage": null,
+    "precharge_model_relations": [
+      "PREpb-PREpb nPPD",
+      "PREpb-PREab nPPD",
+      "REFab-PREab nRFC"
+    ],
+    "ranking_weight": 0,
+    "release_authority": false,
+    "witness": "DDR5 parameters from X08 and pinned device, HBM3/4 from model only. JEDEC applicability pending."
+  },
+  "rtl": {
+    "bank": {
+      "engine_match": true,
+      "failed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "sha256": "bede3f2d2b900186d0c047c81eb433dd58f64962179d2464f5134891dad2e9cd"
+    },
+    "fifo": {
+      "control": {
+        "old": 33,
+        "sha256": "cfff7521315b5fb127737e9c80494835ec4d109e46e5e3c72ede72ddb86d40dd",
+        "strict": 33,
+        "total": 33
+      },
+      "swap": {
+        "old": 33,
+        "sha256": "8800f3fe4345aec42b59d48beba2b5212c8acb010dba620d82a2dbcce97c95a7",
+        "strict": 0,
+        "total": 33
+      }
+    },
+    "sdram": {
+      "killed_old": 4,
+      "killed_strict": 11,
+      "legacy_ticks": 2108,
+      "strict_ticks": 2312,
+      "trials": {
+        "address_zero": {
+          "legacy_pass": true,
+          "sha256": "67c5f8a92d639d4df9c03c6f2e20f65a41d2e0ca8a185df7a7288be1bbab718c",
+          "strict_failures": [
+            "address"
+          ]
+        },
+        "control": {
+          "legacy_pass": true,
+          "sha256": "270e07a101b9bb1b436ac05e4817a94a5d6fe6791370bbb11bed50d3d3a04d4d",
+          "strict_failures": []
+        },
+        "early": {
+          "legacy_pass": true,
+          "sha256": "f81c183a8f242cd2ef0879e96405ce2658e79c4523d1d7d90ae8e8411af602d7",
+          "strict_failures": [
+            "command",
+            "read",
+            "write"
+          ]
+        },
+        "high": {
+          "legacy_pass": true,
+          "sha256": "cc6a4d9e71bd79f805a05d32cc0646e513d9b7898cb9239d95d2f440dd39dfc8",
+          "strict_failures": [
+            "clock_fall",
+            "clock_low"
+          ]
+        },
+        "late_refresh": {
+          "legacy_pass": false,
+          "sha256": "01df60e2da0216ec99ea79ebc379da63c54562d19307451f45f007e56a3010c3",
+          "strict_failures": [
+            "command"
+          ]
+        },
+        "low": {
+          "legacy_pass": true,
+          "sha256": "accdd9b2fbb6c6f09c0c9f0b65810e8c7a0d21ea89600e3228f17cf4994cf460",
+          "strict_failures": [
+            "clock_high"
+          ]
+        },
+        "one_early": {
+          "legacy_pass": true,
+          "sha256": "b1f285e18e5ca9519fc935c2d35bc50ee9bf8d409cc41a5c6c73aa519ce0cc15",
+          "strict_failures": [
+            "command",
+            "write"
+          ]
+        },
+        "one_late": {
+          "legacy_pass": false,
+          "sha256": "591e3ae2c3f82d0ec6e952407cd0a00acf1aab412a17266f9315d0e4c7b7fbc4",
+          "strict_failures": [
+            "command",
+            "write"
+          ]
+        },
+        "read_inverted": {
+          "legacy_pass": false,
+          "sha256": "c9d4b76420267b4919df61a05631e6bb03d05e7c261eaa5671eb31160eaf040b",
+          "strict_failures": [
+            "read"
+          ]
+        },
+        "write_inverted": {
+          "legacy_pass": false,
+          "sha256": "4548419c58c51fde22b90610dd3f097b108c4d2a8129d4297a05ca0b39201475",
+          "strict_failures": [
+            "write"
+          ]
+        },
+        "wrong_address": {
+          "legacy_pass": true,
+          "sha256": "12bce39d8c8b52d29c03b3ae77a4302c928613d17b85ee17c103058b9984fa75",
+          "strict_failures": [
+            "address"
+          ]
+        },
+        "wrong_bank": {
+          "legacy_pass": true,
+          "sha256": "8fdef2616057ce181926828fb66e7a0ae3082938380fb1a7f187054c606ff52b",
+          "strict_failures": [
+            "bank"
+          ]
+        }
+      }
+    }
+  },
+  "state": {
+    "equivalent": 32,
+    "n": 64,
+    "old_key_hits": 56,
+    "sha256": "4e5ead5e6fe4b1109ea531c6af4cc141c94483e88aaf5e4234de3b0e3b280cc2",
+    "slack_only_missed": 0
+  },
+  "timing": {
+    "X16": "1af197c9f7cf1e0a9e0ba12925c4b22f3e1cefea16763cf1e272bcb9240820ba",
+    "X59": "72b36feaae9380263355222db6339007eacf562e8fd13d83a9891350b554d45e",
+    "additional": [
+      "011",
+      "011",
+      "011",
+      "011",
+      "011",
+      "011",
+      "011",
+      "011",
+      "011",
+      "011",
+      "011",
+      "011"
+    ],
+    "refs": {
+      "archive": "13085ead38025b0045572d9dca05ea4168f1edfb175d2438f294691f82fc33b1",
+      "ddr5": {
+        "page_anchor_counts": {
+          "23": 2,
+          "396": 3,
+          "398": 3,
+          "426": 2,
+          "427": 10,
+          "428": 11
+        },
+        "sha256": "e0d4974c15bfdc4f3b6be3e7fdbe6f1309576d2d954e205e7e550030dca14bcb",
+        "source": "v11/X08"
+      }
+    }
+  }
+}

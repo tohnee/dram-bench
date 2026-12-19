@@ -1,0 +1,202 @@
+{
+  "X05": {
+    "0x0": {
+      "folds": {
+        "A": {
+          "mae": {
+            "knn3": 1.2268815833333333,
+            "median_visible": 0.27007449999999994,
+            "residual": 0.19147775
+          },
+          "modules": 8
+        },
+        "B": {
+          "mae": {
+            "knn3": 0.13951200000000005,
+            "median_visible": 0.23830499999999993,
+            "residual": 0.12462233333333345
+          },
+          "modules": 9
+        },
+        "C": {
+          "mae": {
+            "knn3": 1.917431717948718,
+            "median_visible": 2.4195486923076923,
+            "residual": 2.241708230769231
+          },
+          "modules": 13
+        }
+      },
+      "macro": {
+        "knn3": 1.0946084337606838,
+        "median_visible": 0.9759760641025641,
+        "residual": 0.8526027713675215
+      }
+    },
+    "0xaa": {
+      "folds": {
+        "A": {
+          "mae": {
+            "knn3": 1.3833095833333333,
+            "median_visible": 0.25824387500000023,
+            "residual": 0.571899125
+          },
+          "modules": 8
+        },
+        "B": {
+          "mae": {
+            "knn3": 0.2094376666666672,
+            "median_visible": 0.18207022222222224,
+            "residual": 0.25298822222222217
+          },
+          "modules": 9
+        },
+        "C": {
+          "mae": {
+            "knn3": 1.9265663076923076,
+            "median_visible": 2.335857846153846,
+            "residual": 2.250374846153846
+          },
+          "modules": 13
+        }
+      },
+      "macro": {
+        "knn3": 1.1731045192307694,
+        "median_visible": 0.9253906477920228,
+        "residual": 1.0250873977920227
+      }
+    },
+    "0xcc": {
+      "folds": {
+        "A": {
+          "mae": {
+            "knn3": 2.386106708333333,
+            "median_visible": 0.12234187499999999,
+            "residual": 0.27133762499999986
+          },
+          "modules": 8
+        },
+        "B": {
+          "mae": {
+            "knn3": 0.16748655555555558,
+            "median_visible": 0.151819,
+            "residual": 0.09291166666666643
+          },
+          "modules": 9
+        },
+        "C": {
+          "mae": {
+            "knn3": 4.227749564102564,
+            "median_visible": 2.197590153846154,
+            "residual": 2.1337531538461536
+          },
+          "modules": 13
+        }
+      },
+      "macro": {
+        "knn3": 2.2604476093304844,
+        "median_visible": 0.8239170096153846,
+        "residual": 0.8326674818376066
+      }
+    },
+    "0xff": {
+      "folds": {
+        "A": {
+          "mae": {
+            "knn3": 2.6705029583333335,
+            "median_visible": 0.29083675000000014,
+            "residual": 0.55614125
+          },
+          "modules": 8
+        },
+        "B": {
+          "mae": {
+            "knn3": 0.3443851851851851,
+            "median_visible": 0.5128895555555557,
+            "residual": 0.24956377777777738
+          },
+          "modules": 9
+        },
+        "C": {
+          "mae": {
+            "knn3": 4.694239256410256,
+            "median_visible": 2.856084692307692,
+            "residual": 2.5097829999999997
+          },
+          "modules": 13
+        }
+      },
+      "macro": {
+        "knn3": 2.5697091333095914,
+        "median_visible": 1.2199369992877493,
+        "residual": 1.1051626759259257
+      }
+    }
+  },
+  "X23": {
+    "A": {
+      "cells": 163,
+      "hot_positive_cells": 62,
+      "hot_positive_runs": 216,
+      "modules": 9,
+      "runs": 1610,
+      "scores": {
+        "all_cold_clear": {
+          "macro_brier": 0.17657928491261823,
+          "worst_module": 0.275
+        },
+        "cold_clear_condition": {
+          "macro_brier": 0.09121889294431954,
+          "worst_module": 0.16033370281307172
+        },
+        "condition": {
+          "macro_brier": 0.092168227196889,
+          "worst_module": 0.1561035495429846
+        }
+      }
+    },
+    "B": {
+      "cells": 152,
+      "hot_positive_cells": 45,
+      "hot_positive_runs": 262,
+      "modules": 11,
+      "runs": 2668,
+      "scores": {
+        "all_cold_clear": {
+          "macro_brier": 0.13531997124868755,
+          "worst_module": 0.25
+        },
+        "cold_clear_condition": {
+          "macro_brier": 0.07721432644263564,
+          "worst_module": 0.1490305605587726
+        },
+        "condition": {
+          "macro_brier": 0.07860144299576742,
+          "worst_module": 0.14467448300819136
+        }
+      }
+    },
+    "C": {
+      "cells": 131,
+      "hot_positive_cells": 37,
+      "hot_positive_runs": 190,
+      "modules": 9,
+      "runs": 1304,
+      "scores": {
+        "all_cold_clear": {
+          "macro_brier": 0.1190588581111457,
+          "worst_module": 0.225
+        },
+        "cold_clear_condition": {
+          "macro_brier": 0.07540873296248131,
+          "worst_module": 0.12369743240571869
+        },
+        "condition": {
+          "macro_brier": 0.07527262786345787,
+          "worst_module": 0.1233916865332146
+        }
+      }
+    }
+  },
+  "scope": "legacy devices, no fab lots or production inference"
+}

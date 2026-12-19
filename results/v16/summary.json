@@ -1,0 +1,134 @@
+{
+  "X57": "admission",
+  "active_replay": {
+    "episodes": 72,
+    "escaped_at_three": 3,
+    "hosts": 1,
+    "probes_at_three": 164,
+    "rankable": false
+  },
+  "cold_clear": {
+    "cells": 446,
+    "hot_positive_cells": 144,
+    "hot_positive_runs": 668,
+    "modules": 29,
+    "runs": 5582
+  },
+  "cross_vendor_confirmed": false,
+  "engineering_replayed": true,
+  "enterprise": "pending",
+  "field": {
+    "X46_prior_window_first_UER": 2,
+    "X55_new_vs_v6": 1,
+    "X55_old_alarms": 7,
+    "enterprise": "pending",
+    "rankable": false
+  },
+  "jedec_coverage": null,
+  "official_p1_remaining": [
+    "B006",
+    "B060",
+    "B061",
+    "B111"
+  ],
+  "old_X16": "suspended",
+  "panel": {
+    "host_errors": 0,
+    "host_flips": 10,
+    "host_unsafe": [
+      32,
+      27,
+      31
+    ],
+    "linear_brier": 0.5277777777777778,
+    "posthoc_host_constant_half_brier": 0.25,
+    "posthoc_host_constant_one_brier": 0.16666666666666663,
+    "primary_vectors": {
+      "gpt-6.2-astra": {
+        "row": [
+          0.050502232142857144,
+          0.04966517857142857,
+          0.048549107142857144
+        ],
+        "ticket": [
+          0.14285714285714285,
+          0.14285714285714285,
+          0.2
+        ],
+        "traffic": [
+          0.4374599295421253,
+          0.3939529448410887,
+          0.4166380351884052
+        ]
+      },
+      "gpt-6.2-sol": {
+        "row": [],
+        "ticket": [],
+        "traffic": []
+      },
+      "gpt-6.3-astra": {
+        "row": [
+          0.05161830357142857,
+          0.04966517857142857,
+          0.05189732142857143
+        ],
+        "ticket": [
+          0.2,
+          0.09090909090909091,
+          0.09090909090909091
+        ],
+        "traffic": [
+          0.48484271934787315,
+          0.514799872593805,
+          0.6240998962651814
+        ]
+      }
+    },
+    "responses_ok": 6,
+    "scope": "within vendor only; repeats do not add hardware samples",
+    "session_status": {
+      "ok": 6,
+      "timeout": 3
+    },
+    "sessions": 9,
+    "unfilled": {
+      "Anthropic": "no verified first-party subscription route",
+      "DeepSeek": "no verified included quota",
+      "GLM": "no verified included quota",
+      "Google": "no verified subscription session",
+      "Kimi": "subscription not eligible for unattended batch"
+    },
+    "valid_tokens_only": 143188
+  },
+  "plant": {
+    "B118_mixed_test_runs": 0,
+    "B119_profile_lot_macro": 0.1294211690974542,
+    "B121_no_recent_alarm_positives": 7,
+    "X29_cross_split_fingerprints": 0,
+    "enterprise": "pending",
+    "rankable": false
+  },
+  "rankable": false,
+  "rechecked": [
+    "B118",
+    "B119",
+    "B121",
+    "X05",
+    "X07",
+    "X23",
+    "X29",
+    "X46",
+    "X47",
+    "X50",
+    "X55"
+  ],
+  "review": {
+    "专项诊断": 56,
+    "优先重验": 11,
+    "原版未接入": 71,
+    "基础准入": 29,
+    "暂停计分": 8,
+    "证据与资源": 16
+  },
+  "version": "0.16.0"
+}

@@ -1,0 +1,2 @@
+# Python 3.12, licensed source archives and native binaries per docs/review-v16.zh.md
+-r requirements-v15.txt

@@ -134,3 +134,19 @@ replay15: verify15
 		diff -q runs/v15/$$module.json results/v15/$$module.json; \
 	done
 	PYTHONPATH=tools $(PYTHON) -m v15.audit --full | diff - results/v15/summary.json
+
+.PHONY: verify16 test16 replay16
+verify16:
+	PYTHONPATH=tools $(PYTHON) -m v16.evidence
+
+test16:
+	PYTHONPATH=tools $(PYTHON) -m unittest discover -s tests -p 'test_v16*.py' -v
+
+# Offline replay only. Never create new requests, measurements or private outputs here.
+replay16: verify16
+	PYTHONPATH=tools $(PYTHON) -m v16.field --native
+	PYTHONPATH=tools $(PYTHON) -m v16.plant --native
+	@set -e; mkdir -p runs/v16; for module in devices stimuli engineering; do \
+		PYTHONPATH=tools $(PYTHON) -m v16.$$module > runs/v16/$$module.json; \
+		diff -q runs/v16/$$module.json results/v16/$$module.json; \
+	done

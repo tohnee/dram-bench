@@ -22,7 +22,7 @@ GUIDE = Path("docs/handbook.zh.md")
 CSV = Path("docs/handbook-sources.csv")
 STATS = Path("docs/handbook-evidence.json")
 WEB = Path("web/handbook.html")
-PDF = Path("docs/DRAM-Bench-Handbook-v0.15.zh.pdf")
+PDF = Path("docs/DRAM-Bench-Handbook-v0.16.zh.pdf")
 REFS = Path("data/v7/catalog.csv")
 BASE = "68a19b6adae06ac79bc9004c8e12af32bad665f6"
 EXAMPLES = {
@@ -200,12 +200,17 @@ def inventory():
                 "evidence": proof,
             }
         )
+    with Path("data/v16/review.csv").open(encoding="utf-8-sig") as fh:
+        for row, review in zip(rows, csv.DictReader(fh), strict=True):
+            if row["id"] != review["id"]:
+                raise ValueError("inconsistent audit ID")
+            row.update(review)
     return rows
 
 
 def ledger():
     out = io.StringIO()
-    fields = "id name type mode unit version execution boundary evidence page v06 v07 result url priority area mode09 value limit_or_next evidence09 mode10 value10 limit10 evidence10 mode11 value11 limit11 evidence11 mode12 value12 limit12 evidence12 mode13 value13 limit13 evidence13 mode14 value14 limit14 evidence14 mode15 value15 limit15 evidence15"
+    fields = "id name type mode unit version execution boundary evidence page v06 v07 result url priority area mode09 value limit_or_next evidence09 mode10 value10 limit10 evidence10 mode11 value11 limit11 evidence11 mode12 value12 limit12 evidence12 mode13 value13 limit13 evidence13 mode14 value14 limit14 evidence14 mode15 value15 limit15 evidence15 role16 group16 note16 evidence16"
     w = csv.DictWriter(out, fields.split(), lineterminator="\n")
     w.writeheader()
     w.writerows(inventory())
@@ -307,6 +312,7 @@ def snapshot():
     r = load("v8/resample")["replay"].values()
     return {
         "baseline": BASE,
+        "v16": load("v16/summary"),
         "v15": {
             "by_status": dict(Counter(x["mode15"] for x in rows if x.get("mode15"))),
             "pending_p1": sum(x.get("priority") == "P1" and x["mode15"] == "待接入" for x in rows),
@@ -417,7 +423,7 @@ def check():
         if path.read_text(encoding="utf-8") != expected:
             raise ValueError(f"stale {path}")
     for r in inventory():
-        for field in ("evidence", "result", "evidence09", "evidence10", "evidence11", "evidence12", "evidence13", "evidence14", "evidence15"):
+        for field in ("evidence", "result", "evidence09", "evidence10", "evidence11", "evidence12", "evidence13", "evidence14", "evidence15", "evidence16"):
             value = r.get(field)
             if value and not Path(value).exists():
                 raise ValueError(value)
@@ -425,7 +431,7 @@ def check():
     for label, count in current["by_use"].items():
         if f"| {label} | {count} |" not in text:
             raise ValueError("review counts in source table: " + label)
-    if len(text.split("<!-- page -->")) != 76:
+    if len(text.split("<!-- page -->")) != 84:
         raise ValueError("review pagination and contents")
 
     anchors = re.findall(r'<a id="(s\d+)"></a>', text)
@@ -465,6 +471,7 @@ def fingerprint():
         Path("results/v13/manifest.json"),
         Path("results/v14/manifest.json"),
         Path("results/v15/manifest.json"),
+        Path("results/v16/manifest.json"),
     ]:
         h.update(path.read_bytes())
     return h.hexdigest()

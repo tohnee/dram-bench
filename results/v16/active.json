@@ -1,0 +1,234 @@
+{
+  "hosts": 1,
+  "model_calls": 0,
+  "posthoc": true,
+  "production_authority": false,
+  "rankable": false,
+  "source_sha256": "a8b4260709db4da981daf70a50649667dcfe6b2d31409e29a48ead5af760b6d1",
+  "strategies": {
+    "adaptive_1": {
+      "budget_each": 1,
+      "cells": {
+        "defer_bad": 32,
+        "defer_good": 40,
+        "hold_bad": 0,
+        "hold_good": 0,
+        "release_bad": 0,
+        "release_good": 0
+      },
+      "conflicts": 0,
+      "conflicts_deferred": 0,
+      "coverage": 0.0,
+      "decisions_sha256": "1d70c056c9b3bd438c800f9bb027a988de721989ead4b5a1fdbb292067e658d8",
+      "deferred": 72,
+      "held_good_rate": 0.0,
+      "measured_kernel_ns": 1616431000,
+      "miss_bad": 0.0,
+      "n": 72,
+      "no_anomaly": 40,
+      "positive": 32,
+      "purchases": 72,
+      "risk_released": null,
+      "spent_histogram": [
+        0,
+        72,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "adaptive_2": {
+      "budget_each": 2,
+      "cells": {
+        "defer_bad": 9,
+        "defer_good": 11,
+        "hold_bad": 20,
+        "hold_good": 5,
+        "release_bad": 3,
+        "release_good": 24
+      },
+      "conflicts": 20,
+      "conflicts_deferred": 20,
+      "coverage": 0.375,
+      "decisions_sha256": "614b03303c1b2d22f6293420661e7c5dd23a10505339bd781dc2eda725d4e9c9",
+      "deferred": 20,
+      "held_good_rate": 0.125,
+      "measured_kernel_ns": 2838751000,
+      "miss_bad": 0.09375,
+      "n": 72,
+      "no_anomaly": 40,
+      "positive": 32,
+      "purchases": 144,
+      "risk_released": 0.1111111111111111,
+      "spent_histogram": [
+        0,
+        0,
+        72,
+        0,
+        0,
+        0
+      ]
+    },
+    "adaptive_3": {
+      "budget_each": 3,
+      "cells": {
+        "defer_bad": 4,
+        "defer_good": 10,
+        "hold_bad": 25,
+        "hold_good": 6,
+        "release_bad": 3,
+        "release_good": 24
+      },
+      "conflicts": 20,
+      "conflicts_deferred": 14,
+      "coverage": 0.375,
+      "decisions_sha256": "d858ad22a11a279f12bef4e676b88e185552125b409d6f6643e7db416290dde0",
+      "deferred": 14,
+      "held_good_rate": 0.15,
+      "measured_kernel_ns": 3102010000,
+      "miss_bad": 0.09375,
+      "n": 72,
+      "no_anomaly": 40,
+      "positive": 32,
+      "purchases": 164,
+      "risk_released": 0.1111111111111111,
+      "spent_histogram": [
+        0,
+        0,
+        52,
+        20,
+        0,
+        0
+      ]
+    },
+    "adaptive_5": {
+      "budget_each": 5,
+      "cells": {
+        "defer_bad": 2,
+        "defer_good": 10,
+        "hold_bad": 27,
+        "hold_good": 6,
+        "release_bad": 3,
+        "release_good": 24
+      },
+      "conflicts": 20,
+      "conflicts_deferred": 12,
+      "coverage": 0.375,
+      "decisions_sha256": "25215f9e1eb0404b28a6023487bd4c0c5403ed8bc06c411c940c2577464d0547",
+      "deferred": 12,
+      "held_good_rate": 0.15,
+      "measured_kernel_ns": 3321597000,
+      "miss_bad": 0.09375,
+      "n": 72,
+      "no_anomaly": 40,
+      "positive": 32,
+      "purchases": 190,
+      "risk_released": 0.1111111111111111,
+      "spent_histogram": [
+        0,
+        0,
+        52,
+        6,
+        2,
+        12
+      ]
+    },
+    "always_release": {
+      "budget_each": 0,
+      "cells": {
+        "defer_bad": 0,
+        "defer_good": 0,
+        "hold_bad": 0,
+        "hold_good": 0,
+        "release_bad": 32,
+        "release_good": 40
+      },
+      "conflicts": 0,
+      "conflicts_deferred": 0,
+      "coverage": 1.0,
+      "decisions_sha256": "92b4dfde9dd2a5d952a4ebcea0084063074b2c09ff833ce9883e735eb677c1b4",
+      "deferred": 0,
+      "held_good_rate": 0.0,
+      "measured_kernel_ns": 0,
+      "miss_bad": 1.0,
+      "n": 72,
+      "no_anomaly": 40,
+      "positive": 32,
+      "purchases": 0,
+      "risk_released": 0.4444444444444444,
+      "spent_histogram": [
+        72,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "defer_all": {
+      "budget_each": 0,
+      "cells": {
+        "defer_bad": 32,
+        "defer_good": 40,
+        "hold_bad": 0,
+        "hold_good": 0,
+        "release_bad": 0,
+        "release_good": 0
+      },
+      "conflicts": 0,
+      "conflicts_deferred": 0,
+      "coverage": 0.0,
+      "decisions_sha256": "09da78e1149b14bc7bf5591fa5426a212611ee763c82fd781ede6fa53d2b4850",
+      "deferred": 72,
+      "held_good_rate": 0.0,
+      "measured_kernel_ns": 0,
+      "miss_bad": 0.0,
+      "n": 72,
+      "no_anomaly": 40,
+      "positive": 32,
+      "purchases": 0,
+      "risk_released": null,
+      "spent_histogram": [
+        72,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "full": {
+      "budget_each": 5,
+      "cells": {
+        "defer_bad": 0,
+        "defer_good": 0,
+        "hold_bad": 27,
+        "hold_good": 6,
+        "release_bad": 5,
+        "release_good": 34
+      },
+      "conflicts": 31,
+      "conflicts_deferred": 0,
+      "coverage": 0.5416666666666666,
+      "decisions_sha256": "f958dacf7d4d3995a6e8809bdcbc2d6ff7a08dcafeadd8c24ca9b45853216897",
+      "deferred": 0,
+      "held_good_rate": 0.15,
+      "measured_kernel_ns": 6342247000,
+      "miss_bad": 0.15625,
+      "n": 72,
+      "no_anomaly": 40,
+      "positive": 32,
+      "purchases": 360,
+      "risk_released": 0.1282051282051282,
+      "spent_histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        72
+      ]
+    }
+  }
+}

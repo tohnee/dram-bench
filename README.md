@@ -1,8 +1,29 @@
 # DRAM Bench
 
-## 当前版本 v0.15.0　·　2026-12-20
+## 当前版本 v0.16.0　·　2026-12-20
 
-[76 页手册](docs/DRAM-Bench-Handbook-v0.15.zh.pdf) · [技术评审和复现步骤](docs/review-v15.zh.md) · [四项 P1 台账](data/v15/review.csv) · [191 条来源](docs/handbook-sources.csv) · [离线检索](web/handbook.html) · [代码](tools/v15) · [结果](results/v15/summary.json)
+[84 页操作手册](docs/DRAM-Bench-Handbook-v0.16.zh.pdf) · [重验报告与操作命令](docs/review-v16.zh.md) · [191 条来源与处置](docs/handbook-sources.csv) · [离线检索](web/handbook.html) · [预先冻结的试验](data/v16/blind.json) · [结果](results/v16/summary.json) · [代码](tools/v16)
+
+**完成 11 项优先重验。当前适合评审具体工程能力和失败路径，无法据此确定跨厂商排名或批准生产放行。** DDR4 留出集 8 条登记告警中 7 条与更早队列重合。剔除 v0.6 合格对象后仅剩 1/300。六份有效提交都能在前 15 个复核名额中找到它，日志量规则也能做到。按固定概率阈值放行时，六份都漏掉该告警。
+
+| 现有订阅请求配置 | 按时首答 | 告警 AP ↑ | 半数放行弱行率 ↓ | 单机三窗 Brier ↓ |
+|---|---:|---:|---:|---:|
+| GPT-6.3 Astra | 3/3 | 0.0909–0.2000 | 4.967%–5.190% | 0.4848–0.6241 |
+| GPT-6.2 Astra | 3/3 | 0.1429–0.2000 | 4.855%–5.050% | 0.3940–0.4375 |
+| GPT-6.2 Sol | 0/3，三次超时 | — | — | — |
+| 各轨预设简单规则 | — | 0.1111 | 4.974% | 0.5278 |
+
+表列三次新会话的实际范围。每次一个函数、240 秒、64,000 tokens、禁工具，固定预算不补考。仅确认 OpenAI 订阅可用，另五家缺席。未调用额外付费接口。[逐轮判分](results/v16/pilot.json)中只有单机负载的结局在提交后实测。三窗有 10/36 组改标，事后常数 0.5 的损失 0.25 低于全部有效提交。重复不增加独立设备或事件数。
+
+- [现场与工单](docs/field-v16.zh.md)区分首次风险、复发、历史未知和随访不足，按母事件及共因隔离，受控核对签审、原件与结案。[制造重验](docs/plant-v16.zh.md)按批次、设备、复核量和重合指纹核算。
+- [工程反例](docs/engineering-v16.zh.md)覆盖引脚、FIFO 顺序、刷新、DDR5 与 HBM 时序及 SDC 回读。[主动补测](docs/active-v16.zh.md)使用另一批历史单机记录。基础准入和暂停计分的旧题不用于排位。
+- [跨厂商导入和统计](docs/replicate-v16.zh.md)已通过受控格式测试。DDR5、HBM3、HBM4 未曝光跨批逐裸片结案、独立签审与 JEDEC 台账待核。B006、B060、B061、B111 原版缺件仍未通过接入验收。
+
+Python 3.12 从仓库根运行 `make verify16 handbook-check PYTHON="python3 -S"`。安装依赖后运行 `make test16 PYTHON=python3`。原件与工具链就绪后执行 `make replay16 PYTHON=python3`。这些命令均不派发模型请求。本机全库验证 533 项，532 通过、1 项因缺 v3 工具和 bubblewrap 跳过，其中 v0.16 新增 101 项全部通过。
+
+## 上一版 v0.15.0　·　2026-12-20
+
+[76 页手册](docs/DRAM-Bench-Handbook-v0.15.zh.pdf) · [技术评审和复现步骤](docs/review-v15.zh.md) · [四项 P1 台账](data/v15/review.csv) · [当时的 191 条来源](https://github.com/tohnee/dram-bench/blob/dae45eefee450934ae7b1a6ee6a794aa44b465fe/docs/handbook-sources.csv) · [当时的离线检索](https://github.com/tohnee/dram-bench/blob/dae45eefee450934ae7b1a6ee6a794aa44b465fe/web/handbook.html) · [代码](tools/v15) · [结果](results/v15/summary.json)
 
 **三款在控制器主测都未误放，换到现场告警却都漏掉 8/8。** 在低发生率的 DDR4 留出集中，全部放行也能得到 98.57% 的表面准确率。当前可用于诊断工程能力，缺少生产放行和跨厂商稳定排名的依据。
 
@@ -21,7 +42,7 @@
 
 Python 3.12 从仓库根运行 `make verify15 test15 handbook-check PYTHON="python3 -S"`。不请求模型。原生工具复跑与受控复判见[操作说明](docs/review-v15.zh.md)。
 
-## 上一版 v0.14.0　·　2026-12-20
+## 历史版本 v0.14.0　·　2026-12-20
 
 [68 页操作手册](docs/DRAM-Bench-Handbook-v0.14.zh.pdf) · [技术评审与复算](docs/review-v14.zh.md) · [六项 P1 复审](data/v14/review.csv) · [当时的 183 条来源](https://github.com/tohnee/dram-bench/blob/8d303dac2ddbcab60fe485f9b1d1c06c1fb4e4ec/docs/handbook-sources.csv) · [当时的离线检索](https://github.com/tohnee/dram-bench/blob/8d303dac2ddbcab60fe485f9b1d1c06c1fb4e4ec/web/handbook.html) · [代码](tools/v14) · [结果](results/v14)
 

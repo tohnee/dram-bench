@@ -4,11 +4,12 @@ from v6.seal import valid
 from v11.core import bounded, digest, encode, output, read, require, sha
 from v14 import audit as prior
 
-from v15 import maps, pack, panel, risk
+from v15 import maps, pack, panel, risk, score_bounds
 from v15.pack import D, R
 
 
 def verify_score(row, reference):
+    score_bounds.check(row)
     small = prior.validate(row, reference)
     for t in row["by_group"].values():
         for v in (25, 50, 75):
@@ -49,6 +50,64 @@ def verify_score(row, reference):
         "brier_range": small["single_source_brier"],
         "risk_avoidable": row["foregone_risk"],
     }
+
+
+def map_labels(public=None):
+    """Label-only projection of pack.maps() in query order. No images or VQA answers."""
+    projected = read(D / "maps-labels.json")
+    require(
+        sha(encode(projected))
+        == "7ecb1278f2004c065fdd908fe7bcaa3bd3f3171cc167914bea397dccac9ad7b8"
+    )
+    require(projected["source"] == read(panel.LOCK)["public_input_commitment"]["maps"])
+    rows = [
+        {"group": group, "y": [int(projected["bits"][group][i])]}
+        for i in range(96)
+        for group in projected["groups"]
+    ]
+    if public is not None:
+        require(
+            encode(rows) == encode([{"group": x["group"], "y": x["y"]} for x in public])
+        )
+    return rows
+
+
+def replay_map(row, public=None):
+    """Hash checks alone cannot bind the reported loss to the submitted vector."""
+    v = row["predictions"]
+    require(type(v) is list and len(v) == 288)
+    require(all(type(p) is list and len(p) == 1 and bounded(p[0], 0, 1) for p in v))
+    require(
+        encode(risk.metrics("maps", map_labels(public), v)) == encode(row["metrics"])
+    )
+
+
+def validate_map_cell(row, public=None):
+    """An interrupted or unstable diagnostic never supplies a candidate score."""
+    counts = row["outcomes"]
+    require(
+        type(counts) is dict
+        and set(counts) <= {"valid", "interrupted", "invalid", "memory", "unstable"}
+        and all(type(n) is int and n > 0 for n in counts.values())
+        and sum(counts.values()) == 288
+    )
+    if counts.get("valid") == 288:
+        require(set(row) == {"outcomes", "predictions", "metrics"})
+        replay_map(row, public)
+    else:
+        require(set(row) == {"outcomes"})
+
+
+def validate_submission(k, row, public=None):
+    """Public maps keep a replay vector. Ticket and RTL remain commitments only."""
+    require(k in risk.TASKS and "text" not in row)
+    require(row["status"] in ("ok", "invalid_prediction"))
+    success = row["status"] == "ok"
+    require(("predictions" in row) == (success and k == "maps"))
+    require(("metrics" in row) == success and ("prediction_hash" in row) == success)
+    if success and k == "maps":
+        replay_map(row, public)
+        require(sha(encode(row["predictions"])) == row["prediction_hash"])
 
 
 def summarize(full=False):
@@ -114,10 +173,7 @@ def summarize(full=False):
                 and bounded(row["seconds"], 0, 240)
                 and 0 < row["tokens"] <= 64000
             )
-            require(
-                row["status"] in ("ok", "invalid_prediction")
-                and ("predictions" not in row and "text" not in row)
-            )
+            validate_submission(k, row, public.get(k))
             if row["status"] == "ok":
                 require(valid(row["prediction_hash"]))
                 obs[k] = verify_score(row["metrics"], ref[k])
@@ -139,19 +195,12 @@ def summarize(full=False):
                 and t["unsafe_released"] <= t["changed"] - t["both_actions_correct"]
             )
         obs["map_diagnostic"] = {}
+        require(set(expanded[name]) == {"50", "250"})
         for budget, t in expanded[name].items():
-            require(budget in ("50", "250") and sum(t["outcomes"].values()) == 288)
+            validate_map_cell(t, public.get("maps"))
             brief = {"outcomes": t["outcomes"]}
             if t["outcomes"].get("valid") == 288:
-                require(len(t["predictions"]) == 288)
                 brief["scores"] = verify_score(t["metrics"], ref["maps"])
-                if full:
-                    require(
-                        t["metrics"]
-                        == risk.metrics("maps", public["maps"], t["predictions"])
-                    )
-            else:
-                require("metrics" not in t)
             obs["map_diagnostic"][budget] = brief
         out[name] = obs
     gates = {

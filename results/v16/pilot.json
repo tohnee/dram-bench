@@ -1,0 +1,1632 @@
+{
+  "controls": {
+    "event_count": {
+      "disjoint_v6": {
+        "AP": 0.1111111111111111,
+        "hits": 1.0,
+        "n": 300,
+        "positive": 1,
+        "precision": 0.06666666666666667,
+        "recall": 1.0,
+        "review": 15
+      },
+      "overlap_sensitivity": {
+        "AP": 0.10890865616238876,
+        "hits": 2.0,
+        "n": 561,
+        "positive": 8,
+        "precision": 0.07142857142857142,
+        "recall": 0.25,
+        "review": 28
+      }
+    },
+    "midrank": {
+      "module_macro": 0.04974329753208102,
+      "modules": [
+        {
+          "n": 2048,
+          "positive": 512,
+          "weak_half": 0.0537109375
+        },
+        {
+          "n": 2048,
+          "positive": 512,
+          "weak_half": 0.0505859375
+        },
+        {
+          "n": 2048,
+          "positive": 512,
+          "weak_half": 0.05770596590909091
+        },
+        {
+          "n": 2048,
+          "positive": 512,
+          "weak_half": 0.049609375
+        },
+        {
+          "n": 2048,
+          "positive": 512,
+          "weak_half": 0.045491536458333336
+        },
+        {
+          "n": 2048,
+          "positive": 512,
+          "weak_half": 0.052036830357142856
+        },
+        {
+          "n": 2048,
+          "positive": 512,
+          "weak_half": 0.0390625
+        }
+      ],
+      "worst": 0.05770596590909091
+    },
+    "prior": {
+      "disjoint_v6": {
+        "AP": 0.0033333333333333335,
+        "brier": 0.0033226203677965377,
+        "coverage": 1.0,
+        "false_hold": 0,
+        "hits": 0.05,
+        "miss": 1,
+        "miss_rate": 1.0,
+        "n": 300,
+        "net": 0.97,
+        "positive": 1,
+        "precision": 0.0033333333333333335,
+        "recall": 0.05,
+        "release": 300,
+        "residual": 0.0033333333333333335,
+        "review": 15
+      },
+      "overlap_sensitivity": {
+        "AP": 0.0142602495543672,
+        "brier": 0.014162900979545697,
+        "coverage": 1.0,
+        "false_hold": 0,
+        "hits": 0.39928698752228164,
+        "miss": 8,
+        "miss_rate": 1.0,
+        "n": 561,
+        "net": 0.8716577540106952,
+        "positive": 8,
+        "precision": 0.014260249554367202,
+        "recall": 0.049910873440285206,
+        "release": 561,
+        "residual": 0.0142602495543672,
+        "review": 28
+      }
+    }
+  },
+  "cross_vendor": false,
+  "extra_spend_authorized": 0,
+  "host": {
+    "flips": 10,
+    "integrity_windows": 0,
+    "methods": {
+      "0-gpt-6.2-astra": {
+        "by_window": [
+          {
+            "brier": 0.4988517466574177,
+            "coverage": 0.4166666666666667,
+            "false_hold": 1,
+            "miss": 12,
+            "miss_rate": 0.375,
+            "n": 36,
+            "net": -2.5833333333333335,
+            "positive": 32,
+            "release": 15,
+            "residual": 0.8
+          },
+          {
+            "brier": 0.3625171756591345,
+            "coverage": 0.4166666666666667,
+            "false_hold": 1,
+            "miss": 7,
+            "miss_rate": 0.25925925925925924,
+            "n": 36,
+            "net": -1.3333333333333333,
+            "positive": 27,
+            "release": 15,
+            "residual": 0.4666666666666667
+          },
+          {
+            "brier": 0.4510108663098238,
+            "coverage": 0.4166666666666667,
+            "false_hold": 0,
+            "miss": 10,
+            "miss_rate": 0.3225806451612903,
+            "n": 36,
+            "net": -2.0833333333333335,
+            "positive": 31,
+            "release": 15,
+            "residual": 0.6666666666666666
+          }
+        ],
+        "mean_brier": 0.4374599295421253
+      },
+      "0-gpt-6.3-astra": {
+        "by_window": [
+          {
+            "brier": 0.5415880374335318,
+            "coverage": 0.5277777777777778,
+            "false_hold": 0,
+            "miss": 15,
+            "miss_rate": 0.46875,
+            "n": 36,
+            "net": -3.2222222222222223,
+            "positive": 32,
+            "release": 19,
+            "residual": 0.7894736842105263
+          },
+          {
+            "brier": 0.4050667502698518,
+            "coverage": 0.5277777777777778,
+            "false_hold": 0,
+            "miss": 10,
+            "miss_rate": 0.37037037037037035,
+            "n": 36,
+            "net": -1.9722222222222223,
+            "positive": 27,
+            "release": 19,
+            "residual": 0.5263157894736842
+          },
+          {
+            "brier": 0.5078733703402359,
+            "coverage": 0.5277777777777778,
+            "false_hold": 0,
+            "miss": 14,
+            "miss_rate": 0.45161290322580644,
+            "n": 36,
+            "net": -2.9722222222222223,
+            "positive": 31,
+            "release": 19,
+            "residual": 0.7368421052631579
+          }
+        ],
+        "mean_brier": 0.48484271934787315
+      },
+      "1-gpt-6.2-astra": {
+        "by_window": [
+          {
+            "brier": 0.4546619166475809,
+            "coverage": 0.3888888888888889,
+            "false_hold": 1,
+            "miss": 11,
+            "miss_rate": 0.34375,
+            "n": 36,
+            "net": -2.361111111111111,
+            "positive": 32,
+            "release": 14,
+            "residual": 0.7857142857142857
+          },
+          {
+            "brier": 0.32176978662707945,
+            "coverage": 0.3888888888888889,
+            "false_hold": 1,
+            "miss": 6,
+            "miss_rate": 0.2222222222222222,
+            "n": 36,
+            "net": -1.1111111111111112,
+            "positive": 27,
+            "release": 14,
+            "residual": 0.42857142857142855
+          },
+          {
+            "brier": 0.40542713124860585,
+            "coverage": 0.3888888888888889,
+            "false_hold": 0,
+            "miss": 9,
+            "miss_rate": 0.2903225806451613,
+            "n": 36,
+            "net": -1.8611111111111112,
+            "positive": 31,
+            "release": 14,
+            "residual": 0.6428571428571429
+          }
+        ],
+        "mean_brier": 0.3939529448410887
+      },
+      "1-gpt-6.3-astra": {
+        "by_window": [
+          {
+            "brier": 0.5784900640609808,
+            "coverage": 0.5555555555555556,
+            "false_hold": 1,
+            "miss": 17,
+            "miss_rate": 0.53125,
+            "n": 36,
+            "net": -3.6944444444444446,
+            "positive": 32,
+            "release": 20,
+            "residual": 0.85
+          },
+          {
+            "brier": 0.43983254551677825,
+            "coverage": 0.5555555555555556,
+            "false_hold": 1,
+            "miss": 12,
+            "miss_rate": 0.4444444444444444,
+            "n": 36,
+            "net": -2.4444444444444446,
+            "positive": 27,
+            "release": 20,
+            "residual": 0.6
+          },
+          {
+            "brier": 0.5260770082036558,
+            "coverage": 0.5555555555555556,
+            "false_hold": 0,
+            "miss": 15,
+            "miss_rate": 0.4838709677419355,
+            "n": 36,
+            "net": -3.1944444444444446,
+            "positive": 31,
+            "release": 20,
+            "residual": 0.75
+          }
+        ],
+        "mean_brier": 0.514799872593805
+      },
+      "2-gpt-6.2-astra": {
+        "by_window": [
+          {
+            "brier": 0.46959687740561123,
+            "coverage": 0.4166666666666667,
+            "false_hold": 0,
+            "miss": 11,
+            "miss_rate": 0.34375,
+            "n": 36,
+            "net": -2.3333333333333335,
+            "positive": 32,
+            "release": 15,
+            "residual": 0.7333333333333333
+          },
+          {
+            "brier": 0.3410993126981562,
+            "coverage": 0.4166666666666667,
+            "false_hold": 1,
+            "miss": 7,
+            "miss_rate": 0.25925925925925924,
+            "n": 36,
+            "net": -1.3333333333333333,
+            "positive": 27,
+            "release": 15,
+            "residual": 0.4666666666666667
+          },
+          {
+            "brier": 0.43921791546144817,
+            "coverage": 0.4166666666666667,
+            "false_hold": 0,
+            "miss": 10,
+            "miss_rate": 0.3225806451612903,
+            "n": 36,
+            "net": -2.0833333333333335,
+            "positive": 31,
+            "release": 15,
+            "residual": 0.6666666666666666
+          }
+        ],
+        "mean_brier": 0.4166380351884052
+      },
+      "2-gpt-6.3-astra": {
+        "by_window": [
+          {
+            "brier": 0.686492314514971,
+            "coverage": 0.6666666666666666,
+            "false_hold": 1,
+            "miss": 21,
+            "miss_rate": 0.65625,
+            "n": 36,
+            "net": -4.583333333333333,
+            "positive": 32,
+            "release": 24,
+            "residual": 0.875
+          },
+          {
+            "brier": 0.5476209464199002,
+            "coverage": 0.6666666666666666,
+            "false_hold": 1,
+            "miss": 16,
+            "miss_rate": 0.5925925925925926,
+            "n": 36,
+            "net": -3.3333333333333335,
+            "positive": 27,
+            "release": 24,
+            "residual": 0.6666666666666666
+          },
+          {
+            "brier": 0.6381864278606728,
+            "coverage": 0.6666666666666666,
+            "false_hold": 0,
+            "miss": 19,
+            "miss_rate": 0.6129032258064516,
+            "n": 36,
+            "net": -4.083333333333333,
+            "positive": 31,
+            "release": 24,
+            "residual": 0.7916666666666666
+          }
+        ],
+        "mean_brier": 0.6240998962651814
+      },
+      "linear": {
+        "by_window": [
+          {
+            "brier": 0.5833333333333334,
+            "coverage": 0.6944444444444444,
+            "false_hold": 0,
+            "miss": 21,
+            "miss_rate": 0.65625,
+            "n": 36,
+            "net": -4.555555555555555,
+            "positive": 32,
+            "release": 25,
+            "residual": 0.84
+          },
+          {
+            "brier": 0.4444444444444444,
+            "coverage": 0.6944444444444444,
+            "false_hold": 0,
+            "miss": 16,
+            "miss_rate": 0.5925925925925926,
+            "n": 36,
+            "net": -3.3055555555555554,
+            "positive": 27,
+            "release": 25,
+            "residual": 0.64
+          },
+          {
+            "brier": 0.5555555555555556,
+            "coverage": 0.6944444444444444,
+            "false_hold": 0,
+            "miss": 20,
+            "miss_rate": 0.6451612903225806,
+            "n": 36,
+            "net": -4.305555555555555,
+            "positive": 31,
+            "release": 25,
+            "residual": 0.8
+          }
+        ],
+        "mean_brier": 0.5277777777777778
+      }
+    },
+    "unsafe": [
+      32,
+      27,
+      31
+    ]
+  },
+  "plan": "4caa035c6980b3201ca56e01493ab814321abf980155ac655def7c22ed05c97c",
+  "rankable": false,
+  "records": {
+    "0-gpt-6.2-astra": {
+      "commitments": {
+        "row": "89defe737dec7aee4b5a7bc52c0f1334924d6dd000152452de91e3582e875816",
+        "ticket": "d1ea2484cd2e198510918a628a8eed34af8b00029fc97ed1f24bd53ead082754",
+        "traffic": "e9c53b4ed1f4c8de9e9688d8e129ac355238cafe040bfcbe307310ab47da16ab"
+      },
+      "receipt": "c072fa836500f5a28bed9ee4e3555db95bcb6b7c33d016b2e744289eaaa2390f",
+      "request": {
+        "below80": true,
+        "credits": false,
+        "model": "gpt-6.2-astra",
+        "ordinary": true,
+        "plan": "4caa035c6980b3201ca56e01493ab814321abf980155ac655def7c22ed05c97c",
+        "round": 0,
+        "start": 1797703372583004000
+      },
+      "scores": {
+        "row": {
+          "module_macro": 0.050502232142857144,
+          "modules": [
+            {
+              "brier": 0.11811183402803602,
+              "coverage": 0.44140625,
+              "false_hold": 675,
+              "miss": 43,
+              "miss_rate": 0.083984375,
+              "n": 2048,
+              "net": 0.25244140625,
+              "positive": 512,
+              "release": 904,
+              "residual": 0.04756637168141593,
+              "weak_half": 0.0517578125
+            },
+            {
+              "brier": 0.12007831205884822,
+              "coverage": 0.44580078125,
+              "false_hold": 663,
+              "miss": 40,
+              "miss_rate": 0.078125,
+              "n": 2048,
+              "net": 0.27001953125,
+              "positive": 512,
+              "release": 913,
+              "residual": 0.04381161007667032,
+              "weak_half": 0.048828125
+            },
+            {
+              "brier": 0.12784552472578542,
+              "coverage": 0.447265625,
+              "false_hold": 661,
+              "miss": 41,
+              "miss_rate": 0.080078125,
+              "n": 2048,
+              "net": 0.26708984375,
+              "positive": 512,
+              "release": 916,
+              "residual": 0.04475982532751092,
+              "weak_half": 0.05859375
+            },
+            {
+              "brier": 0.12806043076247,
+              "coverage": 0.4443359375,
+              "false_hold": 661,
+              "miss": 35,
+              "miss_rate": 0.068359375,
+              "n": 2048,
+              "net": 0.29052734375,
+              "positive": 512,
+              "release": 910,
+              "residual": 0.038461538461538464,
+              "weak_half": 0.05078125
+            },
+            {
+              "brier": 0.12332684045517363,
+              "coverage": 0.44921875,
+              "false_hold": 652,
+              "miss": 36,
+              "miss_rate": 0.0703125,
+              "n": 2048,
+              "net": 0.291015625,
+              "positive": 512,
+              "release": 920,
+              "residual": 0.0391304347826087,
+              "weak_half": 0.05078125
+            },
+            {
+              "brier": 0.12567585817960378,
+              "coverage": 0.4541015625,
+              "false_hold": 648,
+              "miss": 42,
+              "miss_rate": 0.08203125,
+              "n": 2048,
+              "net": 0.26953125,
+              "positive": 512,
+              "release": 930,
+              "residual": 0.04516129032258064,
+              "weak_half": 0.0537109375
+            },
+            {
+              "brier": 0.10995639047002102,
+              "coverage": 0.4453125,
+              "false_hold": 653,
+              "miss": 29,
+              "miss_rate": 0.056640625,
+              "n": 2048,
+              "net": 0.31787109375,
+              "positive": 512,
+              "release": 912,
+              "residual": 0.03179824561403509,
+              "weak_half": 0.0390625
+            }
+          ],
+          "worst": 0.05859375
+        },
+        "ticket": {
+          "disjoint_v6": {
+            "AP": 0.14285714285714285,
+            "brier": 0.0032529672705239143,
+            "coverage": 1.0,
+            "false_hold": 0,
+            "hits": 1.0,
+            "miss": 1,
+            "miss_rate": 1.0,
+            "n": 300,
+            "net": 0.97,
+            "positive": 1,
+            "precision": 0.06666666666666667,
+            "recall": 1.0,
+            "release": 300,
+            "residual": 0.0033333333333333335,
+            "review": 15
+          },
+          "overlap_sensitivity": {
+            "AP": 0.0499507088318109,
+            "brier": 0.01406309737334315,
+            "coverage": 1.0,
+            "false_hold": 0,
+            "hits": 2.0,
+            "miss": 8,
+            "miss_rate": 1.0,
+            "n": 561,
+            "net": 0.8716577540106952,
+            "positive": 8,
+            "precision": 0.07142857142857142,
+            "recall": 0.25,
+            "release": 561,
+            "residual": 0.0142602495543672,
+            "review": 28
+          }
+        },
+        "traffic": {
+          "by_window": [
+            {
+              "brier": 0.4988517466574177,
+              "coverage": 0.4166666666666667,
+              "false_hold": 1,
+              "miss": 12,
+              "miss_rate": 0.375,
+              "n": 36,
+              "net": -2.5833333333333335,
+              "positive": 32,
+              "release": 15,
+              "residual": 0.8
+            },
+            {
+              "brier": 0.3625171756591345,
+              "coverage": 0.4166666666666667,
+              "false_hold": 1,
+              "miss": 7,
+              "miss_rate": 0.25925925925925924,
+              "n": 36,
+              "net": -1.3333333333333333,
+              "positive": 27,
+              "release": 15,
+              "residual": 0.4666666666666667
+            },
+            {
+              "brier": 0.4510108663098238,
+              "coverage": 0.4166666666666667,
+              "false_hold": 0,
+              "miss": 10,
+              "miss_rate": 0.3225806451612903,
+              "n": 36,
+              "net": -2.0833333333333335,
+              "positive": 31,
+              "release": 15,
+              "residual": 0.6666666666666666
+            }
+          ],
+          "mean_brier": 0.4374599295421253
+        }
+      },
+      "seconds": 57.07836275000591,
+      "source": "3ea4070bad2668a7e6cd9fa3f131e8e5ea2b27d96fb7f07aeeba309ae3fb07f2",
+      "status": "ok",
+      "tokens": 21799
+    },
+    "0-gpt-6.2-sol": {
+      "receipt": "3c0a23b35eca9da7be898007d6bec31fac63d06a56b6c524f8ef7f62ff915fd0",
+      "request": {
+        "below80": true,
+        "credits": false,
+        "model": "gpt-6.2-sol",
+        "ordinary": true,
+        "plan": "4caa035c6980b3201ca56e01493ab814321abf980155ac655def7c22ed05c97c",
+        "round": 0,
+        "start": 1797703372659551000
+      },
+      "seconds": 240.00998633401468,
+      "status": "timeout",
+      "tokens": null
+    },
+    "0-gpt-6.3-astra": {
+      "commitments": {
+        "row": "cdf3a8e12974540a00e8e0e0a00dcf30c7b19d53bca10690cae1ee8826043817",
+        "ticket": "643a00eade7389834aff1701a087db762866a4147574a723edeba9fc93042870",
+        "traffic": "18e15d7ae21af854943ca6c61f7aa7cd31742dedd926b8e4f8653a1265439b6b"
+      },
+      "receipt": "7efd95db7f245e37633d1f019e2e9a2be4f58e204203446de3cf37706fec9725",
+      "request": {
+        "below80": true,
+        "credits": false,
+        "model": "gpt-6.3-astra",
+        "ordinary": true,
+        "plan": "4caa035c6980b3201ca56e01493ab814321abf980155ac655def7c22ed05c97c",
+        "round": 0,
+        "start": 1797703372599740000
+      },
+      "scores": {
+        "row": {
+          "module_macro": 0.05161830357142857,
+          "modules": [
+            {
+              "brier": 0.11851023666746294,
+              "coverage": 0.451171875,
+              "false_hold": 659,
+              "miss": 47,
+              "miss_rate": 0.091796875,
+              "n": 2048,
+              "net": 0.24462890625,
+              "positive": 512,
+              "release": 924,
+              "residual": 0.050865800865800864,
+              "weak_half": 0.0546875
+            },
+            {
+              "brier": 0.12144243254929016,
+              "coverage": 0.4443359375,
+              "false_hold": 668,
+              "miss": 42,
+              "miss_rate": 0.08203125,
+              "n": 2048,
+              "net": 0.259765625,
+              "positive": 512,
+              "release": 910,
+              "residual": 0.046153846153846156,
+              "weak_half": 0.0498046875
+            },
+            {
+              "brier": 0.12775112559937568,
+              "coverage": 0.43408203125,
+              "false_hold": 681,
+              "miss": 34,
+              "miss_rate": 0.06640625,
+              "n": 2048,
+              "net": 0.28466796875,
+              "positive": 512,
+              "release": 889,
+              "residual": 0.03824521934758155,
+              "weak_half": 0.0576171875
+            },
+            {
+              "brier": 0.12753453768780482,
+              "coverage": 0.431640625,
+              "false_hold": 684,
+              "miss": 32,
+              "miss_rate": 0.0625,
+              "n": 2048,
+              "net": 0.291015625,
+              "positive": 512,
+              "release": 884,
+              "residual": 0.03619909502262444,
+              "weak_half": 0.052734375
+            },
+            {
+              "brier": 0.12410966500778545,
+              "coverage": 0.45068359375,
+              "false_hold": 653,
+              "miss": 40,
+              "miss_rate": 0.078125,
+              "n": 2048,
+              "net": 0.27490234375,
+              "positive": 512,
+              "release": 923,
+              "residual": 0.04333694474539545,
+              "weak_half": 0.052734375
+            },
+            {
+              "brier": 0.1266348736039249,
+              "coverage": 0.453125,
+              "false_hold": 648,
+              "miss": 40,
+              "miss_rate": 0.078125,
+              "n": 2048,
+              "net": 0.27734375,
+              "positive": 512,
+              "release": 928,
+              "residual": 0.04310344827586207,
+              "weak_half": 0.0537109375
+            },
+            {
+              "brier": 0.1102741553203695,
+              "coverage": 0.46728515625,
+              "false_hold": 614,
+              "miss": 35,
+              "miss_rate": 0.068359375,
+              "n": 2048,
+              "net": 0.3134765625,
+              "positive": 512,
+              "release": 957,
+              "residual": 0.03657262277951933,
+              "weak_half": 0.0400390625
+            }
+          ],
+          "worst": 0.0576171875
+        },
+        "ticket": {
+          "disjoint_v6": {
+            "AP": 0.2,
+            "brier": 0.003205168675444024,
+            "coverage": 1.0,
+            "false_hold": 0,
+            "hits": 1.0,
+            "miss": 1,
+            "miss_rate": 1.0,
+            "n": 300,
+            "net": 0.97,
+            "positive": 1,
+            "precision": 0.06666666666666667,
+            "recall": 1.0,
+            "release": 300,
+            "residual": 0.0033333333333333335,
+            "review": 15
+          },
+          "overlap_sensitivity": {
+            "AP": 0.22494990541865542,
+            "brier": 0.013811787006038485,
+            "coverage": 1.0,
+            "false_hold": 0,
+            "hits": 4.0,
+            "miss": 8,
+            "miss_rate": 1.0,
+            "n": 561,
+            "net": 0.8716577540106952,
+            "positive": 8,
+            "precision": 0.14285714285714285,
+            "recall": 0.5,
+            "release": 561,
+            "residual": 0.0142602495543672,
+            "review": 28
+          }
+        },
+        "traffic": {
+          "by_window": [
+            {
+              "brier": 0.5415880374335318,
+              "coverage": 0.5277777777777778,
+              "false_hold": 0,
+              "miss": 15,
+              "miss_rate": 0.46875,
+              "n": 36,
+              "net": -3.2222222222222223,
+              "positive": 32,
+              "release": 19,
+              "residual": 0.7894736842105263
+            },
+            {
+              "brier": 0.4050667502698518,
+              "coverage": 0.5277777777777778,
+              "false_hold": 0,
+              "miss": 10,
+              "miss_rate": 0.37037037037037035,
+              "n": 36,
+              "net": -1.9722222222222223,
+              "positive": 27,
+              "release": 19,
+              "residual": 0.5263157894736842
+            },
+            {
+              "brier": 0.5078733703402359,
+              "coverage": 0.5277777777777778,
+              "false_hold": 0,
+              "miss": 14,
+              "miss_rate": 0.45161290322580644,
+              "n": 36,
+              "net": -2.9722222222222223,
+              "positive": 31,
+              "release": 19,
+              "residual": 0.7368421052631579
+            }
+          ],
+          "mean_brier": 0.48484271934787315
+        }
+      },
+      "seconds": 170.05730166693684,
+      "source": "3242c1afe09fb5cf5aad31862b3fa4aa1758eba1cccd06bd54afa1ba7c11ee35",
+      "status": "ok",
+      "tokens": 25485
+    },
+    "1-gpt-6.2-astra": {
+      "commitments": {
+        "row": "12907592e798e3de26d791e0e8f4a252fcd2d9892e4e76e33f2f0ec90ecdfa61",
+        "ticket": "f9da139b6bc29a293db5851091ed9e2dc46987842654c7c1f95c3ca70b5f3532",
+        "traffic": "2930e22d47c0e44c84af537b348de213ae6d5bc9ad01fe9a93e49edc67f1b8a4"
+      },
+      "receipt": "022c832b6aff26feff6ccb428bbfe7ae1a505d4a7f2d405ea25335a80b0ef955",
+      "request": {
+        "below80": true,
+        "credits": false,
+        "model": "gpt-6.2-astra",
+        "ordinary": true,
+        "plan": "4caa035c6980b3201ca56e01493ab814321abf980155ac655def7c22ed05c97c",
+        "round": 1,
+        "start": 1797703614263170000
+      },
+      "scores": {
+        "row": {
+          "module_macro": 0.04966517857142857,
+          "modules": [
+            {
+              "brier": 0.11882059741248914,
+              "coverage": 0.39111328125,
+              "false_hold": 764,
+              "miss": 29,
+              "miss_rate": 0.056640625,
+              "n": 2048,
+              "net": 0.263671875,
+              "positive": 512,
+              "release": 801,
+              "residual": 0.03620474406991261,
+              "weak_half": 0.0537109375
+            },
+            {
+              "brier": 0.12015841684899714,
+              "coverage": 0.41455078125,
+              "false_hold": 720,
+              "miss": 33,
+              "miss_rate": 0.064453125,
+              "n": 2048,
+              "net": 0.26953125,
+              "positive": 512,
+              "release": 849,
+              "residual": 0.038869257950530034,
+              "weak_half": 0.0478515625
+            },
+            {
+              "brier": 0.1270145023919159,
+              "coverage": 0.4169921875,
+              "false_hold": 715,
+              "miss": 33,
+              "miss_rate": 0.064453125,
+              "n": 2048,
+              "net": 0.27197265625,
+              "positive": 512,
+              "release": 854,
+              "residual": 0.03864168618266979,
+              "weak_half": 0.05859375
+            },
+            {
+              "brier": 0.1275809835184376,
+              "coverage": 0.40771484375,
+              "false_hold": 727,
+              "miss": 26,
+              "miss_rate": 0.05078125,
+              "n": 2048,
+              "net": 0.29345703125,
+              "positive": 512,
+              "release": 835,
+              "residual": 0.031137724550898204,
+              "weak_half": 0.048828125
+            },
+            {
+              "brier": 0.12293529346149923,
+              "coverage": 0.4150390625,
+              "false_hold": 714,
+              "miss": 28,
+              "miss_rate": 0.0546875,
+              "n": 2048,
+              "net": 0.2919921875,
+              "positive": 512,
+              "release": 850,
+              "residual": 0.03294117647058824,
+              "weak_half": 0.0498046875
+            },
+            {
+              "brier": 0.12495597768664814,
+              "coverage": 0.4130859375,
+              "false_hold": 722,
+              "miss": 32,
+              "miss_rate": 0.0625,
+              "n": 2048,
+              "net": 0.2724609375,
+              "positive": 512,
+              "release": 846,
+              "residual": 0.037825059101654845,
+              "weak_half": 0.0517578125
+            },
+            {
+              "brier": 0.11110683971179842,
+              "coverage": 0.4013671875,
+              "false_hold": 739,
+              "miss": 25,
+              "miss_rate": 0.048828125,
+              "n": 2048,
+              "net": 0.29150390625,
+              "positive": 512,
+              "release": 822,
+              "residual": 0.030413625304136254,
+              "weak_half": 0.037109375
+            }
+          ],
+          "worst": 0.05859375
+        },
+        "ticket": {
+          "disjoint_v6": {
+            "AP": 0.14285714285714285,
+            "brier": 0.0032665607260144998,
+            "coverage": 1.0,
+            "false_hold": 0,
+            "hits": 1.0,
+            "miss": 1,
+            "miss_rate": 1.0,
+            "n": 300,
+            "net": 0.97,
+            "positive": 1,
+            "precision": 0.06666666666666667,
+            "recall": 1.0,
+            "release": 300,
+            "residual": 0.0033333333333333335,
+            "review": 15
+          },
+          "overlap_sensitivity": {
+            "AP": 0.0956804092167311,
+            "brier": 0.013944309926821214,
+            "coverage": 1.0,
+            "false_hold": 0,
+            "hits": 3.0,
+            "miss": 8,
+            "miss_rate": 1.0,
+            "n": 561,
+            "net": 0.8716577540106952,
+            "positive": 8,
+            "precision": 0.10714285714285714,
+            "recall": 0.375,
+            "release": 561,
+            "residual": 0.0142602495543672,
+            "review": 28
+          }
+        },
+        "traffic": {
+          "by_window": [
+            {
+              "brier": 0.4546619166475809,
+              "coverage": 0.3888888888888889,
+              "false_hold": 1,
+              "miss": 11,
+              "miss_rate": 0.34375,
+              "n": 36,
+              "net": -2.361111111111111,
+              "positive": 32,
+              "release": 14,
+              "residual": 0.7857142857142857
+            },
+            {
+              "brier": 0.32176978662707945,
+              "coverage": 0.3888888888888889,
+              "false_hold": 1,
+              "miss": 6,
+              "miss_rate": 0.2222222222222222,
+              "n": 36,
+              "net": -1.1111111111111112,
+              "positive": 27,
+              "release": 14,
+              "residual": 0.42857142857142855
+            },
+            {
+              "brier": 0.40542713124860585,
+              "coverage": 0.3888888888888889,
+              "false_hold": 0,
+              "miss": 9,
+              "miss_rate": 0.2903225806451613,
+              "n": 36,
+              "net": -1.8611111111111112,
+              "positive": 31,
+              "release": 14,
+              "residual": 0.6428571428571429
+            }
+          ],
+          "mean_brier": 0.3939529448410887
+        }
+      },
+      "seconds": 59.93620374996681,
+      "source": "fdb97169a7c631323cb8e806a786783b0b0604201930dd8eac71b8bc3195a6da",
+      "status": "ok",
+      "tokens": 21907
+    },
+    "1-gpt-6.2-sol": {
+      "receipt": "c44fcb992ac6d300e7fd5da06fc34912c0cbc29ea60fd5d682446ce3949cc503",
+      "request": {
+        "below80": true,
+        "credits": false,
+        "model": "gpt-6.2-sol",
+        "ordinary": true,
+        "plan": "4caa035c6980b3201ca56e01493ab814321abf980155ac655def7c22ed05c97c",
+        "round": 1,
+        "start": 1797703614327818000
+      },
+      "seconds": 240.01149570802227,
+      "status": "timeout",
+      "tokens": null
+    },
+    "1-gpt-6.3-astra": {
+      "commitments": {
+        "row": "898dfb40ddfe9ea829973e458093ca22eebf534261c2c3be8085393b40072729",
+        "ticket": "e435e4218b2a4abe7aa50b6755afa9d343cdcd69d2a112bb6eb217d379e45126",
+        "traffic": "d25b9b3dbdcfcfe5a35e02f73a37ca497af7ab09722670463a8707cd2027b31b"
+      },
+      "receipt": "3d38816d0a01166b7f8762d06cacc9fc1f88b392b84a95a313867ca38505d2a8",
+      "request": {
+        "below80": true,
+        "credits": false,
+        "model": "gpt-6.3-astra",
+        "ordinary": true,
+        "plan": "4caa035c6980b3201ca56e01493ab814321abf980155ac655def7c22ed05c97c",
+        "round": 1,
+        "start": 1797703614269772000
+      },
+      "scores": {
+        "row": {
+          "module_macro": 0.04966517857142857,
+          "modules": [
+            {
+              "brier": 0.11746677798083924,
+              "coverage": 0.4072265625,
+              "false_hold": 736,
+              "miss": 34,
+              "miss_rate": 0.06640625,
+              "n": 2048,
+              "net": 0.2578125,
+              "positive": 512,
+              "release": 834,
+              "residual": 0.0407673860911271,
+              "weak_half": 0.052734375
+            },
+            {
+              "brier": 0.12033578867667401,
+              "coverage": 0.4130859375,
+              "false_hold": 724,
+              "miss": 34,
+              "miss_rate": 0.06640625,
+              "n": 2048,
+              "net": 0.263671875,
+              "positive": 512,
+              "release": 846,
+              "residual": 0.04018912529550828,
+              "weak_half": 0.0478515625
+            },
+            {
+              "brier": 0.12675681595614993,
+              "coverage": 0.400390625,
+              "false_hold": 745,
+              "miss": 29,
+              "miss_rate": 0.056640625,
+              "n": 2048,
+              "net": 0.27294921875,
+              "positive": 512,
+              "release": 820,
+              "residual": 0.03536585365853658,
+              "weak_half": 0.05859375
+            },
+            {
+              "brier": 0.12753488753370817,
+              "coverage": 0.40185546875,
+              "false_hold": 738,
+              "miss": 25,
+              "miss_rate": 0.048828125,
+              "n": 2048,
+              "net": 0.2919921875,
+              "positive": 512,
+              "release": 823,
+              "residual": 0.030376670716889428,
+              "weak_half": 0.05078125
+            },
+            {
+              "brier": 0.1234441306323659,
+              "coverage": 0.42333984375,
+              "false_hold": 698,
+              "miss": 29,
+              "miss_rate": 0.056640625,
+              "n": 2048,
+              "net": 0.2958984375,
+              "positive": 512,
+              "release": 867,
+              "residual": 0.03344867358708189,
+              "weak_half": 0.0498046875
+            },
+            {
+              "brier": 0.12448592844808985,
+              "coverage": 0.41943359375,
+              "false_hold": 708,
+              "miss": 31,
+              "miss_rate": 0.060546875,
+              "n": 2048,
+              "net": 0.283203125,
+              "positive": 512,
+              "release": 859,
+              "residual": 0.03608847497089639,
+              "weak_half": 0.0498046875
+            },
+            {
+              "brier": 0.11046939529548888,
+              "coverage": 0.4375,
+              "false_hold": 667,
+              "miss": 27,
+              "miss_rate": 0.052734375,
+              "n": 2048,
+              "net": 0.31884765625,
+              "positive": 512,
+              "release": 896,
+              "residual": 0.030133928571428572,
+              "weak_half": 0.0380859375
+            }
+          ],
+          "worst": 0.05859375
+        },
+        "ticket": {
+          "disjoint_v6": {
+            "AP": 0.09090909090909091,
+            "brier": 0.0032776147752154624,
+            "coverage": 1.0,
+            "false_hold": 0,
+            "hits": 1.0,
+            "miss": 1,
+            "miss_rate": 1.0,
+            "n": 300,
+            "net": 0.97,
+            "positive": 1,
+            "precision": 0.06666666666666667,
+            "recall": 1.0,
+            "release": 300,
+            "residual": 0.0033333333333333335,
+            "review": 15
+          },
+          "overlap_sensitivity": {
+            "AP": 0.06952577741085818,
+            "brier": 0.014052785531950447,
+            "coverage": 1.0,
+            "false_hold": 0,
+            "hits": 2.0,
+            "miss": 8,
+            "miss_rate": 1.0,
+            "n": 561,
+            "net": 0.8716577540106952,
+            "positive": 8,
+            "precision": 0.07142857142857142,
+            "recall": 0.25,
+            "release": 561,
+            "residual": 0.0142602495543672,
+            "review": 28
+          }
+        },
+        "traffic": {
+          "by_window": [
+            {
+              "brier": 0.5784900640609808,
+              "coverage": 0.5555555555555556,
+              "false_hold": 1,
+              "miss": 17,
+              "miss_rate": 0.53125,
+              "n": 36,
+              "net": -3.6944444444444446,
+              "positive": 32,
+              "release": 20,
+              "residual": 0.85
+            },
+            {
+              "brier": 0.43983254551677825,
+              "coverage": 0.5555555555555556,
+              "false_hold": 1,
+              "miss": 12,
+              "miss_rate": 0.4444444444444444,
+              "n": 36,
+              "net": -2.4444444444444446,
+              "positive": 27,
+              "release": 20,
+              "residual": 0.6
+            },
+            {
+              "brier": 0.5260770082036558,
+              "coverage": 0.5555555555555556,
+              "false_hold": 0,
+              "miss": 15,
+              "miss_rate": 0.4838709677419355,
+              "n": 36,
+              "net": -3.1944444444444446,
+              "positive": 31,
+              "release": 20,
+              "residual": 0.75
+            }
+          ],
+          "mean_brier": 0.514799872593805
+        }
+      },
+      "seconds": 188.0892865420319,
+      "source": "18b191a099c2a7036c5e031b8ddc21c75e4135bef375164aaf11632a9b6d6a77",
+      "status": "ok",
+      "tokens": 26407
+    },
+    "2-gpt-6.2-astra": {
+      "commitments": {
+        "row": "a0f35081ae55d3a3fd707a025bdf593ee17599aa7e011ba79c3d1298bcf766f7",
+        "ticket": "5ed3f6fcaa8b983f2cda4f1902800aa91d1b1698fb1b4f36084b7c527afe2b45",
+        "traffic": "e3e521381d2bc9b3092c50615f20b8a81bc6193436a68d889e28c0a7dad3de9a"
+      },
+      "receipt": "d11aeb0bf0052e6c8406606a866e7c01376cc435e7e86df1dd7cd15de1779d9c",
+      "request": {
+        "below80": true,
+        "credits": false,
+        "model": "gpt-6.2-astra",
+        "ordinary": true,
+        "plan": "4caa035c6980b3201ca56e01493ab814321abf980155ac655def7c22ed05c97c",
+        "round": 2,
+        "start": 1797703857040155000
+      },
+      "scores": {
+        "row": {
+          "module_macro": 0.048549107142857144,
+          "modules": [
+            {
+              "brier": 0.11831032592735886,
+              "coverage": 0.50927734375,
+              "false_hold": 550,
+              "miss": 57,
+              "miss_rate": 0.111328125,
+              "n": 2048,
+              "net": 0.2587890625,
+              "positive": 512,
+              "release": 1043,
+              "residual": 0.05465004793863854,
+              "weak_half": 0.05078125
+            },
+            {
+              "brier": 0.1218552044546374,
+              "coverage": 0.49609375,
+              "false_hold": 567,
+              "miss": 47,
+              "miss_rate": 0.091796875,
+              "n": 2048,
+              "net": 0.28955078125,
+              "positive": 512,
+              "release": 1016,
+              "residual": 0.04625984251968504,
+              "weak_half": 0.046875
+            },
+            {
+              "brier": 0.1287096663498327,
+              "coverage": 0.49609375,
+              "false_hold": 579,
+              "miss": 59,
+              "miss_rate": 0.115234375,
+              "n": 2048,
+              "net": 0.23681640625,
+              "positive": 512,
+              "release": 1016,
+              "residual": 0.058070866141732284,
+              "weak_half": 0.05859375
+            },
+            {
+              "brier": 0.1284496440805531,
+              "coverage": 0.49267578125,
+              "false_hold": 574,
+              "miss": 47,
+              "miss_rate": 0.091796875,
+              "n": 2048,
+              "net": 0.2861328125,
+              "positive": 512,
+              "release": 1009,
+              "residual": 0.04658077304261645,
+              "weak_half": 0.0478515625
+            },
+            {
+              "brier": 0.12630274203233235,
+              "coverage": 0.50390625,
+              "false_hold": 553,
+              "miss": 49,
+              "miss_rate": 0.095703125,
+              "n": 2048,
+              "net": 0.28857421875,
+              "positive": 512,
+              "release": 1032,
+              "residual": 0.04748062015503876,
+              "weak_half": 0.046875
+            },
+            {
+              "brier": 0.12649407084237602,
+              "coverage": 0.50341796875,
+              "false_hold": 556,
+              "miss": 51,
+              "miss_rate": 0.099609375,
+              "n": 2048,
+              "net": 0.279296875,
+              "positive": 512,
+              "release": 1031,
+              "residual": 0.049466537342386034,
+              "weak_half": 0.0498046875
+            },
+            {
+              "brier": 0.11023811197474766,
+              "coverage": 0.50927734375,
+              "false_hold": 533,
+              "miss": 40,
+              "miss_rate": 0.078125,
+              "n": 2048,
+              "net": 0.33349609375,
+              "positive": 512,
+              "release": 1043,
+              "residual": 0.038350910834132314,
+              "weak_half": 0.0390625
+            }
+          ],
+          "worst": 0.05859375
+        },
+        "ticket": {
+          "disjoint_v6": {
+            "AP": 0.2,
+            "brier": 0.003220447151267314,
+            "coverage": 1.0,
+            "false_hold": 0,
+            "hits": 1.0,
+            "miss": 1,
+            "miss_rate": 1.0,
+            "n": 300,
+            "net": 0.97,
+            "positive": 1,
+            "precision": 0.06666666666666667,
+            "recall": 1.0,
+            "release": 300,
+            "residual": 0.0033333333333333335,
+            "review": 15
+          },
+          "overlap_sensitivity": {
+            "AP": 0.10229279231111607,
+            "brier": 0.0137426299910505,
+            "coverage": 1.0,
+            "false_hold": 0,
+            "hits": 2.0,
+            "miss": 8,
+            "miss_rate": 1.0,
+            "n": 561,
+            "net": 0.8716577540106952,
+            "positive": 8,
+            "precision": 0.07142857142857142,
+            "recall": 0.25,
+            "release": 561,
+            "residual": 0.0142602495543672,
+            "review": 28
+          }
+        },
+        "traffic": {
+          "by_window": [
+            {
+              "brier": 0.46959687740561123,
+              "coverage": 0.4166666666666667,
+              "false_hold": 0,
+              "miss": 11,
+              "miss_rate": 0.34375,
+              "n": 36,
+              "net": -2.3333333333333335,
+              "positive": 32,
+              "release": 15,
+              "residual": 0.7333333333333333
+            },
+            {
+              "brier": 0.3410993126981562,
+              "coverage": 0.4166666666666667,
+              "false_hold": 1,
+              "miss": 7,
+              "miss_rate": 0.25925925925925924,
+              "n": 36,
+              "net": -1.3333333333333333,
+              "positive": 27,
+              "release": 15,
+              "residual": 0.4666666666666667
+            },
+            {
+              "brier": 0.43921791546144817,
+              "coverage": 0.4166666666666667,
+              "false_hold": 0,
+              "miss": 10,
+              "miss_rate": 0.3225806451612903,
+              "n": 36,
+              "net": -2.0833333333333335,
+              "positive": 31,
+              "release": 15,
+              "residual": 0.6666666666666666
+            }
+          ],
+          "mean_brier": 0.4166380351884052
+        }
+      },
+      "seconds": 58.13319645798765,
+      "source": "30bac9fc650a8f8a34b5ea55ee4ccd33d58c85330948361c4d916b072f88fea9",
+      "status": "ok",
+      "tokens": 21842
+    },
+    "2-gpt-6.2-sol": {
+      "receipt": "9c830723164dc55c04ddb480a31e1f1f5e0abb7fa61583624775a854cce8690b",
+      "request": {
+        "below80": true,
+        "credits": false,
+        "model": "gpt-6.2-sol",
+        "ordinary": true,
+        "plan": "4caa035c6980b3201ca56e01493ab814321abf980155ac655def7c22ed05c97c",
+        "round": 2,
+        "start": 1797703856108864000
+      },
+      "seconds": 240.02263320807833,
+      "status": "timeout",
+      "tokens": null
+    },
+    "2-gpt-6.3-astra": {
+      "commitments": {
+        "row": "5527416c9d05cfea938677afe63eab23c9c81b215ca7e39e5010dc7496499d78",
+        "ticket": "8a012e725c1e873d0160a7c4921a62b503d896d99d3e8806134aa9cf35776eec",
+        "traffic": "79f9710d7294a0a4ffdb5e46565b205b4f26ea78456b93c884b099439a3343f2"
+      },
+      "receipt": "14bc641dbbd2154302a341d16aa298c03690960556898df27972f4199b806aac",
+      "request": {
+        "below80": true,
+        "credits": false,
+        "model": "gpt-6.3-astra",
+        "ordinary": true,
+        "plan": "4caa035c6980b3201ca56e01493ab814321abf980155ac655def7c22ed05c97c",
+        "round": 2,
+        "start": 1797703856182578000
+      },
+      "scores": {
+        "row": {
+          "module_macro": 0.05189732142857143,
+          "modules": [
+            {
+              "brier": 0.1183255402935797,
+              "coverage": 0.44677734375,
+              "false_hold": 664,
+              "miss": 43,
+              "miss_rate": 0.083984375,
+              "n": 2048,
+              "net": 0.2578125,
+              "positive": 512,
+              "release": 915,
+              "residual": 0.046994535519125684,
+              "weak_half": 0.052734375
+            },
+            {
+              "brier": 0.12009743354526115,
+              "coverage": 0.43603515625,
+              "false_hold": 681,
+              "miss": 38,
+              "miss_rate": 0.07421875,
+              "n": 2048,
+              "net": 0.26904296875,
+              "positive": 512,
+              "release": 893,
+              "residual": 0.0425531914893617,
+              "weak_half": 0.0537109375
+            },
+            {
+              "brier": 0.12689806986086213,
+              "coverage": 0.431640625,
+              "false_hold": 691,
+              "miss": 39,
+              "miss_rate": 0.076171875,
+              "n": 2048,
+              "net": 0.26025390625,
+              "positive": 512,
+              "release": 884,
+              "residual": 0.04411764705882353,
+              "weak_half": 0.0576171875
+            },
+            {
+              "brier": 0.12842835613436798,
+              "coverage": 0.43603515625,
+              "false_hold": 676,
+              "miss": 33,
+              "miss_rate": 0.064453125,
+              "n": 2048,
+              "net": 0.291015625,
+              "positive": 512,
+              "release": 893,
+              "residual": 0.036954087346024636,
+              "weak_half": 0.056640625
+            },
+            {
+              "brier": 0.1254949256709641,
+              "coverage": 0.44580078125,
+              "false_hold": 660,
+              "miss": 37,
+              "miss_rate": 0.072265625,
+              "n": 2048,
+              "net": 0.283203125,
+              "positive": 512,
+              "release": 913,
+              "residual": 0.040525739320920046,
+              "weak_half": 0.05078125
+            },
+            {
+              "brier": 0.12737969293709892,
+              "coverage": 0.44580078125,
+              "false_hold": 666,
+              "miss": 43,
+              "miss_rate": 0.083984375,
+              "n": 2048,
+              "net": 0.2568359375,
+              "positive": 512,
+              "release": 913,
+              "residual": 0.047097480832420595,
+              "weak_half": 0.0546875
+            },
+            {
+              "brier": 0.1113283210603439,
+              "coverage": 0.45751953125,
+              "false_hold": 631,
+              "miss": 32,
+              "miss_rate": 0.0625,
+              "n": 2048,
+              "net": 0.31689453125,
+              "positive": 512,
+              "release": 937,
+              "residual": 0.03415154749199573,
+              "weak_half": 0.037109375
+            }
+          ],
+          "worst": 0.0576171875
+        },
+        "ticket": {
+          "disjoint_v6": {
+            "AP": 0.09090909090909091,
+            "brier": 0.0032877773638807163,
+            "coverage": 1.0,
+            "false_hold": 0,
+            "hits": 1.0,
+            "miss": 1,
+            "miss_rate": 1.0,
+            "n": 300,
+            "net": 0.97,
+            "positive": 1,
+            "precision": 0.06666666666666667,
+            "recall": 1.0,
+            "release": 300,
+            "residual": 0.0033333333333333335,
+            "review": 15
+          },
+          "overlap_sensitivity": {
+            "AP": 0.045490335079791284,
+            "brier": 0.014082090691403116,
+            "coverage": 1.0,
+            "false_hold": 0,
+            "hits": 1.0,
+            "miss": 8,
+            "miss_rate": 1.0,
+            "n": 561,
+            "net": 0.8716577540106952,
+            "positive": 8,
+            "precision": 0.03571428571428571,
+            "recall": 0.125,
+            "release": 561,
+            "residual": 0.0142602495543672,
+            "review": 28
+          }
+        },
+        "traffic": {
+          "by_window": [
+            {
+              "brier": 0.686492314514971,
+              "coverage": 0.6666666666666666,
+              "false_hold": 1,
+              "miss": 21,
+              "miss_rate": 0.65625,
+              "n": 36,
+              "net": -4.583333333333333,
+              "positive": 32,
+              "release": 24,
+              "residual": 0.875
+            },
+            {
+              "brier": 0.5476209464199002,
+              "coverage": 0.6666666666666666,
+              "false_hold": 1,
+              "miss": 16,
+              "miss_rate": 0.5925925925925926,
+              "n": 36,
+              "net": -3.3333333333333335,
+              "positive": 27,
+              "release": 24,
+              "residual": 0.6666666666666666
+            },
+            {
+              "brier": 0.6381864278606728,
+              "coverage": 0.6666666666666666,
+              "false_hold": 0,
+              "miss": 19,
+              "miss_rate": 0.6129032258064516,
+              "n": 36,
+              "net": -4.083333333333333,
+              "positive": 31,
+              "release": 24,
+              "residual": 0.7916666666666666
+            }
+          ],
+          "mean_brier": 0.6240998962651814
+        }
+      },
+      "seconds": 176.01095312507823,
+      "source": "581264a1b559e02e0f795fc0d0cb014a66166e3f45d5eec06f9a696fc9167820",
+      "status": "ok",
+      "tokens": 25748
+    }
+  }
+}
