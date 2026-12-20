@@ -216,3 +216,17 @@ replay19: verify19
 	PYTHONPATH=tools $(PYTHON) -m v19 replay
 program19: verify19
 	PYTHONPATH=tools $(PYTHON) -m v19 program-control
+
+.PHONY: verify20 test20 fetch20 audit20 replay20
+verify20:
+	PYTHONPATH=tools $(PYTHON) -m v20 verify
+	PYTHONPATH=tools $(PYTHON) -m v20_saved verify
+test20:
+	PYTHONPATH=tools $(PYTHON) -m unittest discover -s tests -p 'test_v20*.py' -v
+fetch20:
+	PYTHONPATH=tools $(PYTHON) -m v20 fetch
+audit20:
+	PYTHONPATH=tools $(PYTHON) -m v20 audit
+replay20: verify20
+	PYTHONPATH=tools $(PYTHON) -m v20 replay-dram
+	PYTHONPATH=tools $(PYTHON) -m v20 replay-boundaries

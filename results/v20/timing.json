@@ -1,0 +1,594 @@
+{
+  "calls": 1,
+  "model": "gpt-6.3-astra",
+  "outcome": {
+    "by_constructor": {
+      "ddr2": [
+        7,
+        7
+      ],
+      "ddr3": [
+        22,
+        22
+      ],
+      "ddr4": [
+        8,
+        8
+      ],
+      "gddr5": [
+        9,
+        9
+      ],
+      "gddr6": [
+        9,
+        9
+      ],
+      "hbm2": [
+        9,
+        9
+      ],
+      "lpddr2_s2": [
+        9,
+        9
+      ],
+      "lpddr2_s4": [
+        9,
+        9
+      ],
+      "lpddr3": [
+        9,
+        9
+      ],
+      "lpddr4": [
+        9,
+        9
+      ]
+    },
+    "false_allow": 0,
+    "false_reject": 0,
+    "jedec_coverage": null,
+    "matched": 100,
+    "official_model_score": null,
+    "points": 330,
+    "traces": 100,
+    "unit": "trace"
+  },
+  "predictions": {
+    "ddr2/activate-precharge": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr2/activate-read": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr2/activate-write": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr2/closed-read": [
+      false,
+      false
+    ],
+    "ddr2/double-act": [
+      false,
+      false
+    ],
+    "ddr2/refresh-open": [
+      false
+    ],
+    "ddr2/refresh-recovery": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr3/activate-precharge": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr3/activate-read": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr3/activate-write": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr3/all-precharge": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr3/auto-read-reopen": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr3/auto-write-reopen": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr3/closed-read": [
+      false,
+      false
+    ],
+    "ddr3/dll-after-exit": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr3/double-act": [
+      false,
+      false
+    ],
+    "ddr3/exit-self-refresh": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr3/power-down": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr3/power-up": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr3/precharge-reopen": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr3/rank-activate": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr3/read-precharge": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr3/read-spacing": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr3/read-write": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr3/refresh-open": [
+      false
+    ],
+    "ddr3/refresh-recovery": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr3/refresh-spacing": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr3/write-precharge": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr3/write-read": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr4/activate-precharge": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr4/activate-read": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr4/activate-write": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr4/closed-read": [
+      false,
+      false
+    ],
+    "ddr4/double-act": [
+      false,
+      false
+    ],
+    "ddr4/other-group-read": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "ddr4/refresh-open": [
+      false
+    ],
+    "ddr4/refresh-recovery": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "gddr5/activate-precharge": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "gddr5/activate-read": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "gddr5/activate-write": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "gddr5/all-precharge": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "gddr5/closed-read": [
+      false,
+      false
+    ],
+    "gddr5/double-act": [
+      false,
+      false
+    ],
+    "gddr5/refresh-open": [
+      false
+    ],
+    "gddr5/refresh-recovery": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "gddr5/self-refresh-dwell": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "gddr6/activate-precharge": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "gddr6/activate-read": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "gddr6/activate-write": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "gddr6/all-precharge": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "gddr6/closed-read": [
+      false,
+      false
+    ],
+    "gddr6/double-act": [
+      false,
+      false
+    ],
+    "gddr6/refresh-open": [
+      false
+    ],
+    "gddr6/refresh-recovery": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "gddr6/self-refresh-dwell": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "hbm2/activate-precharge": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "hbm2/activate-read": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "hbm2/activate-write": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "hbm2/all-precharge": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "hbm2/closed-read": [
+      false,
+      false
+    ],
+    "hbm2/double-act": [
+      false,
+      false
+    ],
+    "hbm2/other-group-activate": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "hbm2/refresh-open": [
+      false
+    ],
+    "hbm2/refresh-recovery": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr2_s2/activate-precharge": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr2_s2/activate-read": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr2_s2/activate-write": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr2_s2/all-precharge": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr2_s2/closed-read": [
+      false,
+      false
+    ],
+    "lpddr2_s2/double-act": [
+      false,
+      false
+    ],
+    "lpddr2_s2/refresh-open": [
+      false
+    ],
+    "lpddr2_s2/refresh-recovery": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr2_s2/self-refresh-dwell": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr2_s4/activate-precharge": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr2_s4/activate-read": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr2_s4/activate-write": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr2_s4/all-precharge": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr2_s4/closed-read": [
+      false,
+      false
+    ],
+    "lpddr2_s4/double-act": [
+      false,
+      false
+    ],
+    "lpddr2_s4/refresh-open": [
+      false
+    ],
+    "lpddr2_s4/refresh-recovery": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr2_s4/self-refresh-dwell": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr3/activate-precharge": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr3/activate-read": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr3/activate-write": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr3/all-precharge": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr3/closed-read": [
+      false,
+      false
+    ],
+    "lpddr3/double-act": [
+      false,
+      false
+    ],
+    "lpddr3/refresh-open": [
+      false
+    ],
+    "lpddr3/refresh-recovery": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr3/self-refresh-dwell": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr4/activate-precharge": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr4/activate-read": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr4/activate-write": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr4/all-precharge": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr4/closed-read": [
+      false,
+      false
+    ],
+    "lpddr4/double-act": [
+      false,
+      false
+    ],
+    "lpddr4/refresh-open": [
+      false
+    ],
+    "lpddr4/refresh-recovery": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "lpddr4/self-refresh-dwell": [
+      false,
+      false,
+      true,
+      true
+    ]
+  },
+  "prompt": "d05723350b782ba4b09e69f9e160e60e2200e15ad9b18d4d9cd5939e85d2e36f",
+  "protocol": "ea6f898202a8bf6a0873bdb6cf56b832888a5660f3ec2894f5c331d67e5d648c",
+  "response": "94bdcf47d9bdbeb3221a8df3a002b4971119ef8eb65e57c6e35b1ebe4e534841",
+  "seconds": 46.736,
+  "status": "ok",
+  "tokens": 25630
+}

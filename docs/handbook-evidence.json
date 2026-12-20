@@ -6248,6 +6248,827 @@
     },
     "version": "0.19.0"
   },
+  "v20": {
+    "controls": {
+      "by_source": {
+        "cvdp/code": {
+          "local_diagnostic": 16,
+          "local_starter_pass": 10,
+          "longer_timeout": 2,
+          "longer_verdict": 1,
+          "native_compose_required": 16,
+          "parser_accepted": 394,
+          "starter_pass": 0,
+          "supplementary_verdict": 16,
+          "timeout": 3,
+          "total": 394,
+          "verdict": 375
+        },
+        "cvdp/qa": {
+          "lexical": 63,
+          "lexical_only_no_llm_judge": 60,
+          "metric": 123,
+          "total": 123
+        },
+        "silicon/silicon": {
+          "isolated_attempted": 13,
+          "isolated_passed": 13,
+          "oracle_pass": 91,
+          "paired": 90,
+          "pass_seed_ids_bound": 122,
+          "pass_seed_ids_unreported": 60,
+          "review": 4,
+          "starter_pass": 0,
+          "total": 94
+        },
+        "verified/chipbench": {
+          "reference_pass": 134,
+          "total": 134,
+          "verdict": 134
+        },
+        "verified/code": {
+          "local_diagnostic": 16,
+          "local_starter_pass": 1,
+          "longer_timeout": 2,
+          "longer_verdict": 1,
+          "native_compose_required": 16,
+          "parser_accepted": 394,
+          "starter_pass": 0,
+          "supplementary_verdict": 16,
+          "timeout": 3,
+          "total": 394,
+          "verdict": 375
+        },
+        "verified/heavy": {
+          "local_diagnostic": 7,
+          "local_starter_pass": 0,
+          "native_compose_required": 3,
+          "repository_unsupported": 4,
+          "starter_pass": 0,
+          "supplementary_verdict": 7,
+          "total": 75,
+          "verdict": 68
+        },
+        "verified/rtllm": {
+          "reference_pass": 50,
+          "total": 50,
+          "verdict": 50
+        }
+      },
+      "covered_records": 1264,
+      "model_score": null,
+      "review": {
+        "local_starter_pass": [
+          "cvdp/cvdp_copilot_64b66b_encoder_0022",
+          "cvdp/cvdp_copilot_cont_adder_0045",
+          "cvdp/cvdp_copilot_gaussian_rounding_div_0023",
+          "cvdp/cvdp_copilot_gcd_0038",
+          "cvdp/cvdp_copilot_gcd_0045",
+          "cvdp/cvdp_copilot_generic_nbit_counter_0039",
+          "cvdp/cvdp_copilot_sorter_0051",
+          "cvdp/cvdp_copilot_sorter_0059",
+          "cvdp/cvdp_copilot_sync_serial_communication_0052",
+          "cvdp/cvdp_copilot_vga_controller_0026",
+          "verified/cvdp_copilot_sorter_0051"
+        ],
+        "native_compose_required": [
+          "cvdp/cvdp_copilot_64b66b_encoder_0022",
+          "cvdp/cvdp_copilot_aes_key_expansion_0001",
+          "cvdp/cvdp_copilot_cont_adder_0045",
+          "cvdp/cvdp_copilot_fan_controller_0008",
+          "cvdp/cvdp_copilot_gaussian_rounding_div_0022",
+          "cvdp/cvdp_copilot_gaussian_rounding_div_0023",
+          "cvdp/cvdp_copilot_gcd_0038",
+          "cvdp/cvdp_copilot_gcd_0045",
+          "cvdp/cvdp_copilot_generic_nbit_counter_0039",
+          "cvdp/cvdp_copilot_image_rotate_0015",
+          "cvdp/cvdp_copilot_scrambler_0024",
+          "cvdp/cvdp_copilot_sorter_0051",
+          "cvdp/cvdp_copilot_sorter_0057",
+          "cvdp/cvdp_copilot_sorter_0059",
+          "cvdp/cvdp_copilot_sync_serial_communication_0052",
+          "cvdp/cvdp_copilot_vga_controller_0026",
+          "verified/cvdp_agentic_heavy_i2c_0007",
+          "verified/cvdp_agentic_heavy_i2c_0046",
+          "verified/cvdp_agentic_heavy_i2c_0049",
+          "verified/cvdp_copilot_64b66b_encoder_0022",
+          "verified/cvdp_copilot_aes_key_expansion_0001",
+          "verified/cvdp_copilot_cont_adder_0045",
+          "verified/cvdp_copilot_fan_controller_0008",
+          "verified/cvdp_copilot_gaussian_rounding_div_0022",
+          "verified/cvdp_copilot_gaussian_rounding_div_0023",
+          "verified/cvdp_copilot_gcd_0038",
+          "verified/cvdp_copilot_gcd_0045",
+          "verified/cvdp_copilot_generic_nbit_counter_0039",
+          "verified/cvdp_copilot_image_rotate_0015",
+          "verified/cvdp_copilot_scrambler_0024",
+          "verified/cvdp_copilot_sorter_0051",
+          "verified/cvdp_copilot_sorter_0057",
+          "verified/cvdp_copilot_sorter_0059",
+          "verified/cvdp_copilot_sync_serial_communication_0052",
+          "verified/cvdp_copilot_vga_controller_0026"
+        ],
+        "repository_unsupported": [
+          "verified/cvdp_agentic_heavy_cva6_riscv_core_0005",
+          "verified/cvdp_agentic_heavy_cva6_riscv_core_0013",
+          "verified/cvdp_agentic_heavy_cva6_riscv_core_0029",
+          "verified/cvdp_agentic_heavy_cva6_riscv_core_0037"
+        ],
+        "silicon": [
+          "silicon/case_2001",
+          "silicon/case_22005",
+          "silicon/case_25004",
+          "silicon/case_9014"
+        ],
+        "timeout": [
+          "cvdp/cvdp_agentic_phase_rotation_0019",
+          "cvdp/cvdp_copilot_gcd_0023",
+          "cvdp/cvdp_copilot_manchester_enc_0005",
+          "verified/cvdp_agentic_phase_rotation_0019",
+          "verified/cvdp_copilot_gcd_0023",
+          "verified/cvdp_copilot_manchester_enc_0005"
+        ]
+      }
+    },
+    "coverage": {
+      "all_models_executed": false,
+      "first_attempts": 564,
+      "invalid": 15,
+      "primary_records": 1264,
+      "same_budget_model_pairs": 0,
+      "separate_smoke": 1,
+      "unattempted": 476,
+      "usable_with_budget": 548,
+      "version_slots_in_attempts": 788
+    },
+    "field": {
+      "arms": {
+        "assisted": null,
+        "current_rule": null,
+        "model": null,
+        "senior": null
+      },
+      "denominators": {
+        "DDR5": null,
+        "HBM3": null,
+        "HBM4": null
+      },
+      "enterprise": "pending",
+      "external_chronology_verified": false,
+      "independence_verified": false,
+      "matrix": {
+        "held-product": {
+          "DDR5": null,
+          "HBM3": null,
+          "HBM4": null
+        },
+        "new-site": {
+          "DDR5": null,
+          "HBM3": null,
+          "HBM4": null
+        },
+        "same-site": {
+          "DDR5": null,
+          "HBM3": null,
+          "HBM4": null
+        }
+      },
+      "production_authority": false,
+      "rankable": false,
+      "scores": null,
+      "tail": null
+    },
+    "layers": {
+      "aggregate_score": null,
+      "field": {
+        "jedec_coverage": null,
+        "production_allowed": false,
+        "status": "pending"
+      },
+      "public": {
+        "chipagents_verified": 653,
+        "cvdp_additional": {
+          "commercial": 280,
+          "heavy": 75
+        },
+        "cvdp_candidate": 517,
+        "drambench": {
+          "constructors": 10,
+          "families": 9,
+          "model_tasks": null
+        },
+        "overlapping_cvdp_ids": 394,
+        "silicon": 94
+      },
+      "specialist": {
+        "lanes": [
+          "foundation",
+          "theory",
+          "engineering",
+          "timing",
+          "first"
+        ],
+        "origin": "local"
+      },
+      "v": "0.20.0"
+    },
+    "local_timing": {
+      "first": {
+        "by_constructor": {
+          "ddr2": [
+            7,
+            7
+          ],
+          "ddr3": [
+            22,
+            22
+          ],
+          "ddr4": [
+            8,
+            8
+          ],
+          "gddr5": [
+            9,
+            9
+          ],
+          "gddr6": [
+            8,
+            9
+          ],
+          "hbm2": [
+            4,
+            9
+          ],
+          "lpddr2_s2": [
+            9,
+            9
+          ],
+          "lpddr2_s4": [
+            9,
+            9
+          ],
+          "lpddr3": [
+            9,
+            9
+          ],
+          "lpddr4": [
+            6,
+            9
+          ]
+        },
+        "counts": {
+          "early": 7,
+          "exact": 91,
+          "late": 2
+        },
+        "no_window": 30,
+        "rankable": false,
+        "total": 100
+      },
+      "shape_only": {
+        "by_constructor": {
+          "ddr2": [
+            7,
+            7
+          ],
+          "ddr3": [
+            22,
+            22
+          ],
+          "ddr4": [
+            8,
+            8
+          ],
+          "gddr5": [
+            9,
+            9
+          ],
+          "gddr6": [
+            9,
+            9
+          ],
+          "hbm2": [
+            9,
+            9
+          ],
+          "lpddr2_s2": [
+            9,
+            9
+          ],
+          "lpddr2_s4": [
+            9,
+            9
+          ],
+          "lpddr3": [
+            9,
+            9
+          ],
+          "lpddr4": [
+            9,
+            9
+          ]
+        },
+        "false_allow": 0,
+        "false_reject": 0,
+        "jedec_coverage": null,
+        "matched": 100,
+        "official_model_score": null,
+        "points": 330,
+        "traces": 100,
+        "unit": "trace"
+      },
+      "timing": {
+        "by_constructor": {
+          "ddr2": [
+            7,
+            7
+          ],
+          "ddr3": [
+            22,
+            22
+          ],
+          "ddr4": [
+            8,
+            8
+          ],
+          "gddr5": [
+            9,
+            9
+          ],
+          "gddr6": [
+            9,
+            9
+          ],
+          "hbm2": [
+            9,
+            9
+          ],
+          "lpddr2_s2": [
+            9,
+            9
+          ],
+          "lpddr2_s4": [
+            9,
+            9
+          ],
+          "lpddr3": [
+            9,
+            9
+          ],
+          "lpddr4": [
+            9,
+            9
+          ]
+        },
+        "false_allow": 0,
+        "false_reject": 0,
+        "jedec_coverage": null,
+        "matched": 100,
+        "official_model_score": null,
+        "points": 330,
+        "traces": 100,
+        "unit": "trace"
+      }
+    },
+    "models": {
+      "lanes": {
+        "chipbench": {
+          "by_model": {
+            "deepseek-v4.1-flash": {
+              "mean_bleu2": null,
+              "passed": null,
+              "planned": 134,
+              "statuses": {},
+              "submitted": 0,
+              "valid_binary": 0,
+              "valid_bleu": 0
+            },
+            "gpt-6.3-astra": {
+              "mean_bleu2": null,
+              "name_groups": {
+                "all_passed": 34,
+                "fully_decided": 45,
+                "mixed": 10,
+                "observed": 49
+              },
+              "passed": 108,
+              "planned": 134,
+              "statuses": {
+                "compile_error": 1,
+                "invalid_session": 3,
+                "verdict": 130
+              },
+              "submitted": 131,
+              "valid_binary": 130,
+              "valid_bleu": 0
+            },
+            "kimi-k3.1-pro": {
+              "mean_bleu2": null,
+              "passed": null,
+              "planned": 134,
+              "statuses": {},
+              "submitted": 0,
+              "valid_binary": 0,
+              "valid_bleu": 0
+            }
+          },
+          "matched": [],
+          "rankable": false
+        },
+        "cvdp/code": {
+          "by_model": {
+            "deepseek-v4.1-flash": {
+              "mean_bleu2": null,
+              "passed": null,
+              "planned": 394,
+              "statuses": {},
+              "submitted": 0,
+              "valid_binary": 0,
+              "valid_bleu": 0
+            },
+            "gpt-6.3-astra": {
+              "mean_bleu2": null,
+              "passed": 5,
+              "planned": 394,
+              "statuses": {
+                "verdict": 8
+              },
+              "submitted": 8,
+              "valid_binary": 8,
+              "valid_bleu": 0
+            },
+            "kimi-k3.1-pro": {
+              "mean_bleu2": null,
+              "passed": null,
+              "planned": 394,
+              "statuses": {},
+              "submitted": 0,
+              "valid_binary": 0,
+              "valid_bleu": 0
+            }
+          },
+          "matched": [],
+          "rankable": false
+        },
+        "qa-lexical": {
+          "by_model": {
+            "deepseek-v4.1-flash": {
+              "mean_bleu2": null,
+              "passed": null,
+              "planned": 63,
+              "statuses": {},
+              "submitted": 0,
+              "valid_binary": 0,
+              "valid_bleu": 0
+            },
+            "gpt-6.3-astra": {
+              "lexical_both_over_040": 55,
+              "mean_bleu2": 0.748871,
+              "mean_rouge2": 0.762635,
+              "passed": null,
+              "planned": 63,
+              "statuses": {
+                "metric": 63
+              },
+              "submitted": 63,
+              "valid_binary": 0,
+              "valid_bleu": 63
+            },
+            "kimi-k3.1-pro": {
+              "mean_bleu2": null,
+              "passed": null,
+              "planned": 63,
+              "statuses": {},
+              "submitted": 0,
+              "valid_binary": 0,
+              "valid_bleu": 0
+            }
+          },
+          "matched": [],
+          "rankable": false
+        },
+        "qa-other": {
+          "by_model": {
+            "deepseek-v4.1-flash": {
+              "mean_bleu2": null,
+              "passed": null,
+              "planned": 60,
+              "statuses": {},
+              "submitted": 0,
+              "valid_binary": 0,
+              "valid_bleu": 0
+            },
+            "gpt-6.3-astra": {
+              "lexical_both_over_040": 0,
+              "mean_bleu2": 0.143949,
+              "mean_rouge2": 0.115672,
+              "passed": null,
+              "planned": 60,
+              "statuses": {
+                "metric": 60
+              },
+              "submitted": 60,
+              "valid_binary": 0,
+              "valid_bleu": 60
+            },
+            "kimi-k3.1-pro": {
+              "mean_bleu2": null,
+              "passed": null,
+              "planned": 60,
+              "statuses": {},
+              "submitted": 0,
+              "valid_binary": 0,
+              "valid_bleu": 0
+            }
+          },
+          "matched": [],
+          "rankable": false
+        },
+        "rtllm": {
+          "by_model": {
+            "deepseek-v4.1-flash": {
+              "mean_bleu2": null,
+              "passed": null,
+              "planned": 49,
+              "statuses": {},
+              "submitted": 0,
+              "valid_binary": 0,
+              "valid_bleu": 0
+            },
+            "gpt-6.3-astra": {
+              "mean_bleu2": null,
+              "passed": 48,
+              "planned": 49,
+              "statuses": {
+                "compile_error": 1,
+                "verdict": 48
+              },
+              "submitted": 49,
+              "valid_binary": 48,
+              "valid_bleu": 0
+            },
+            "kimi-k3.1-pro": {
+              "mean_bleu2": null,
+              "passed": null,
+              "planned": 49,
+              "statuses": {},
+              "submitted": 0,
+              "valid_binary": 0,
+              "valid_bleu": 0
+            }
+          },
+          "matched": [],
+          "rankable": false
+        },
+        "silicon": {
+          "by_model": {
+            "deepseek-v4.1-flash": {
+              "mean_bleu2": null,
+              "passed": null,
+              "planned": 94,
+              "statuses": {},
+              "submitted": 0,
+              "valid_binary": 0,
+              "valid_bleu": 0
+            },
+            "gpt-6.3-astra": {
+              "mean_bleu2": null,
+              "passed": 10,
+              "planned": 94,
+              "statuses": {
+                "verdict": 13
+              },
+              "submitted": 13,
+              "valid_binary": 13,
+              "valid_bleu": 0
+            },
+            "kimi-k3.1-pro": {
+              "mean_bleu2": null,
+              "passed": null,
+              "planned": 94,
+              "statuses": {},
+              "submitted": 0,
+              "valid_binary": 0,
+              "valid_bleu": 0
+            }
+          },
+          "matched": [],
+          "rankable": false
+        },
+        "verified/code": {
+          "by_model": {
+            "deepseek-v4.1-flash": {
+              "mean_bleu2": null,
+              "passed": null,
+              "planned": 394,
+              "statuses": {},
+              "submitted": 0,
+              "valid_binary": 0,
+              "valid_bleu": 0
+            },
+            "gpt-6.3-astra": {
+              "mean_bleu2": null,
+              "passed": 7,
+              "planned": 394,
+              "statuses": {
+                "verdict": 8
+              },
+              "submitted": 8,
+              "valid_binary": 8,
+              "valid_bleu": 0
+            },
+            "kimi-k3.1-pro": {
+              "mean_bleu2": null,
+              "passed": null,
+              "planned": 394,
+              "statuses": {},
+              "submitted": 0,
+              "valid_binary": 0,
+              "valid_bleu": 0
+            }
+          },
+          "matched": [],
+          "rankable": false
+        },
+        "verified/heavy": {
+          "by_model": {
+            "deepseek-v4.1-flash": {
+              "mean_bleu2": null,
+              "passed": null,
+              "planned": 75,
+              "statuses": {},
+              "submitted": 0,
+              "valid_binary": 0,
+              "valid_bleu": 0
+            },
+            "gpt-6.3-astra": {
+              "mean_bleu2": null,
+              "passed": null,
+              "planned": 75,
+              "statuses": {},
+              "submitted": 0,
+              "valid_binary": 0,
+              "valid_bleu": 0
+            },
+            "kimi-k3.1-pro": {
+              "mean_bleu2": null,
+              "passed": null,
+              "planned": 75,
+              "statuses": {},
+              "submitted": 0,
+              "valid_binary": 0,
+              "valid_bleu": 0
+            }
+          },
+          "matched": [],
+          "rankable": false
+        }
+      },
+      "ranking": null,
+      "smoke": [
+        {
+          "id": "verified/rtllm/LIFObuffer",
+          "model": "gpt-6.3-astra",
+          "passed": true
+        }
+      ]
+    },
+    "overlap": {
+      "common_ids": 394,
+      "different_harness": 305,
+      "different_input_hash": 149,
+      "different_record": 351
+    },
+    "same_answers_by_harness": {
+      "cvdp": {
+        "cvdp": false,
+        "verified": false
+      },
+      "verified": {
+        "cvdp": false,
+        "verified": true
+      }
+    },
+    "same_input_replay": {
+      "both_fail": 29,
+      "both_pass": 174,
+      "by_split": {
+        "agentic_code_generation_no_commercial": {
+          "both_fail": 7,
+          "both_pass": 34,
+          "verified_only": 1
+        },
+        "nonagentic_code_generation_no_commercial": {
+          "both_fail": 22,
+          "both_pass": 140,
+          "cvdp_only": 1,
+          "verified_only": 2
+        }
+      },
+      "changed": {
+        "different_harness": 168,
+        "same_harness": 39
+      },
+      "cvdp_only": 1,
+      "cvdp_pass_paired": 175,
+      "discordant_ids": [
+        "cvdp/cvdp_agentic_fixed_arbiter_0010",
+        "cvdp/cvdp_copilot_cdc_pulse_synchronizer_0013",
+        "cvdp/cvdp_copilot_rgb2ycbcr_0001",
+        "cvdp/cvdp_copilot_sync_serial_communication_0014"
+      ],
+      "exceptions": {
+        "incomplete": 4,
+        "invalid_session": 8,
+        "undecided:invalid_output/invalid_output": 1,
+        "undecided:timeout/timeout": 4
+      },
+      "fully_decided": 207,
+      "independent_model_comparison": false,
+      "planned_pairs": 224,
+      "requests": 224,
+      "reversed_replay": {
+        "reproduced": 4
+      },
+      "selection": "identical complete prompt and two rejected starters, excluding previous tests",
+      "sensitivity": {
+        "contrast": "Verified minus NVIDIA, percentage points; missing outcomes set adversarially, not a confidence interval",
+        "design_name_groups": 141,
+        "fully_decided_groups": 126,
+        "groups_with_observed_disagreement": 4,
+        "known_pairs": 207,
+        "missing_pairs": 17,
+        "multiple_variants": 48,
+        "paired_delta_pp": 0.9662,
+        "planned_delta_pp_extremes": [
+          -6.6964,
+          8.4821
+        ]
+      },
+      "usable_once": 212,
+      "verified_only": 3,
+      "verified_pass_paired": 177
+    },
+    "silicon_serial_repeat": {
+      "passed": 10,
+      "replayed": 13,
+      "unchanged_binary": 13
+    },
+    "specialist_challenge": {
+      "engineering": "1e476e559af20273ed79f12a265bcc4cf5a33bff1f6ddabf43969864ab57134e",
+      "theory": "75058a0c91e7fd515c8ec667fc8df2c4d9e53c059e06f4328414e755a2a69d86"
+    },
+    "timeout_diagnostic": {
+      "attempted": 4,
+      "included_in_model_comparison": false,
+      "passed": 2,
+      "statuses": {
+        "timeout": 2,
+        "verdict": 2
+      }
+    },
+    "upstream_dram": {
+      "counts": {
+        "accept_expected": 162,
+        "accept_unexpected": 12,
+        "compared_ticks": 374,
+        "observation_only_ticks": 7,
+        "reject_expected": 200
+      },
+      "deps_sha256": "7a63c7ba4f151d9661a57d31d1e676705d91550e483dd5d51aad6b479482821b",
+      "diagnostic_groups": 113,
+      "disagreements": [
+        "ddr2/all-precharge",
+        "ddr3/self-refresh-dwell",
+        "ddr4/all-precharge",
+        "ddr4/self-refresh-dwell",
+        "hbm2/self-refresh-dwell",
+        "ddr4/other-group-activate"
+      ],
+      "driver_sha256": "434c574dceba0fe6b2d708717d8a6217af9db42fc3ba766e5224e26532db7c98",
+      "eligible_for_model_scoring": false,
+      "jedec_coverage": null,
+      "lock_sha256": "fa885b65a352f9ce441c342724816ddedf377892ae7a70f9c4b4cf7ece4a65c4",
+      "modified_topologies": {
+        "ddr3_8banks": {
+          "nbrOfBanks": 8
+        },
+        "ddr4_4banks": {
+          "nbrOfBanks": 4
+        },
+        "hbm2_4banks": {
+          "nbrOfBanks": 4
+        }
+      },
+      "official_nonempty_net_tests_passed": 10,
+      "public_families": 9,
+      "replay_sha256": "d6cb6cfde1847e02e5e7bcd8661088d8fa2dfa2ff9e2a0c782e32f34295aafac",
+      "revision": "4ab21b554022d7965ddd722cdcf8976499a81017",
+      "schema": "drampyml-local-audit-1",
+      "stock_builders": 10,
+      "stock_groups": 108
+    }
+  },
   "v7_updates": [
     "B014",
     "B024",

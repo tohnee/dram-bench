@@ -1,0 +1,353 @@
+{
+  "cutoff": "2026-12-20T21:37:00+08:00",
+  "eligible_for_subscription_panel": false,
+  "protocols": [
+    "ea6f898202a8bf6a0873bdb6cf56b832888a5660f3ec2894f5c331d67e5d648c",
+    "33a617036793545ccffd70ee7f9c6c74a694509f936547360fd181770118256f",
+    "33a617036793545ccffd70ee7f9c6c74a694509f936547360fd181770118256f"
+  ],
+  "selection": "retrospective, requests present by cutoff, v20 initial ledger excluding unmetered LIFO",
+  "sources": [
+    "astra",
+    "deepseek",
+    "kimi"
+  ],
+  "tasks": {
+    "cvdp/cvdp_agentic_async_fifo_compute_ram_application_0001": {
+      "prompt": "d918ffaf84042d140b6e22b0a3f9fa5fb4ec91b2d0fa2ceadd0208601d818b60",
+      "receipts": [
+        "233f51786186375a789fff181e050bfa874c0068acf95d4e149a23ca303fe9cf",
+        "c365d5391b5172de2907f85e47043e396f788e88d4cb11c9d0f0852037b3e4a3",
+        "aef260a69c8b53cb9400a5103dbe8fc774a4196439b87523852f6b0900763a2c"
+      ]
+    },
+    "cvdp/cvdp_agentic_async_fifo_compute_ram_application_0006": {
+      "prompt": "21c38fe427494a0df2d54e4cad03f003c0a09259a7983db2ca9ffdd931222e5c",
+      "receipts": [
+        "738a9e6db0fb990ae5b01d76decc17a3d08ddcd7afbb28bde18c0494c5ab56b9",
+        "a2045a99e7374de52761e584a6ebec4a4815b9f60d72e3190c0875ae916d2803",
+        "269603bb262b7fd77e12ce1bce4610f83547b957566aa81839281324fea15338"
+      ]
+    },
+    "cvdp/cvdp_agentic_byte_enable_ram_0002": {
+      "prompt": "7122013f97c706f14f226a427e6f9a037fb50c7ac524b1973cdc10044e751433",
+      "receipts": [
+        "2e8ddda6ae2265c2582c5427d67e45dda879a3484b5a65f874858dd04e91b40b",
+        "42f37d0fe834fbbc21483e8952a2cf0eee13bda23619665c75ede9871bac1f3e",
+        "2d61ca68ba5b9e2bb57ecef131add37149f14e5e74bfb438ff6ee4c7e757267b"
+      ]
+    },
+    "cvdp/cvdp_agentic_custom_fifo_0004": {
+      "prompt": "368e7c94d703f6a4411ca255c754dbbf9d70628f4c7daf461513aa253bac5c1f",
+      "receipts": [
+        "5996fc1c6d2b140c5662c107494ae39ce689d605f410cfd1cd823988bf9ea63a",
+        "963ae1fb398d0fb36a60f6b8004330bfda59693bc07964ba7be624c2016e1f78",
+        "52d1ef426cc4626b40666913dcad0a3609f66847d2ceb956b183d6e737dc4097"
+      ]
+    },
+    "cvdp/cvdp_copilot_barrel_shifter_0046": {
+      "prompt": "95a1c99de85d34666d4b96f4b3c2f40681138f2fb7fc99788df5ec179683d1da",
+      "receipts": [
+        "4e9736148ed42270dac49c9c60f224a0f1e2a590124349820e47c611d053f438",
+        "89b5a532df2434b9fa79014e2f643c258f451e4100337140327eb1cb715ee51e",
+        "610d9d3636635fdecd07cb6d133bd70f790a0c7bc4f8a1e1f4c9d26de9dc73fb"
+      ]
+    },
+    "cvdp/cvdp_copilot_car_parking_management_0010": {
+      "prompt": "554cf2964dda7c5146cb52588e0b0c0c630cf69e35e100a1402317c6c52c4ef7",
+      "receipts": [
+        "85a86ec73b33236ee3c2b2a7ef4b01b1bbbe6447ae4e118164ac9d6ce2ca223a",
+        "22bc3bc733a35358100968648e0254f667afd2ef2addaa3e233b4a76ec3d1cde",
+        "975e33f8c728d4e8afe0a568e5db8fc2e0a7a96ea82ca757782c7502feb6b488"
+      ]
+    },
+    "cvdp/cvdp_copilot_clock_divider_0021": {
+      "prompt": "499ce3da4ad8fa424c4f13b4e96f8a08028cb079f23906b8ddb0d8fb8017a744",
+      "receipts": [
+        "ae49027a3ed1bed8f069d1a0413b5bc96db9512335d949cce6dc8cb3094d3c13",
+        "fd84bec98feafba604993b5d3fb091d99472bec6338f9a1107ede22e263771bb",
+        "d6060c41adf205b806c55d3a2a668e72003cb42d7381cfa09174a5da74f35c52"
+      ]
+    },
+    "cvdp/cvdp_copilot_dbi_0012": {
+      "prompt": "fcc48dc1315e6a4e3bc0eed759787b545d6461c354923ee5e1695cb5cb76565e",
+      "receipts": [
+        "30065d9278041fa4833617ad705616b028a61ef793a5b547d4035b34d714f67d",
+        "83ae0e5b588da2043cf60a07b9d323c7f1f11fffa46931f8f1ee564150a0fcc6",
+        "8035b0f85e49dfc9e2a927c4ad9c1f4ad8edb57783c32643e4fc75bc20e5ae25"
+      ]
+    },
+    "cvdp/cvdp_copilot_fifo_async_0001": {
+      "prompt": "962bbaff307d50740e077a43bfb6ab50db961d7555e0a70706d2d03bd7602f49",
+      "receipts": [
+        "7e20ce46f4cabef52d6914592186d894bdbb5d56f4773d216fc8aa232651a669",
+        "a29af0c50bbc970bf2c6f4af99ae68fbdd61564ab4dda591e366618b4db58a97",
+        "91964f9f0c26ca5b8211ac490d493e484a9b6d1f0717b523858d8bff987250c4"
+      ]
+    },
+    "cvdp/cvdp_copilot_fifo_to_axis_0001": {
+      "prompt": "6d99b2df94fe4a69bb7f0f30a3bf6455f8e6ce2e04a70bf699f147d07579e591",
+      "receipts": [
+        "a42eb1915717911342c9e7081b8d66de3038f967fd31ba3994602d7636164b7b",
+        "9097f02127f3926ca8619b7ce43c528faca6ec0a5c1d0ddab072c199a8bd35f5",
+        "b6a316326c992b3de91409c7d3955ef674716b0e015c6fcd861748f6921dc93c"
+      ]
+    },
+    "cvdp/cvdp_copilot_fifo_to_axis_0005": {
+      "prompt": "1dd3856d9cd2a625a0b1f2ef4dcb2cf65e5a3f3248774448ef9791adcddfd451",
+      "receipts": [
+        "3b9c12fb957d2e34217df1606fe70efca5c0fd9bc9d0655a55d5758b240d6c04",
+        "7017089a908df7066cf09c8ca7888bd7e67fd5aab11dcb98a9120a7eb49135d5",
+        "1b278833d1ab236c69e7efc4217b6d8a3d9801e2d716eb5c6219390120d8e4de"
+      ]
+    },
+    "cvdp/cvdp_copilot_generic_nbit_counter_0040": {
+      "prompt": "69b8323f5b019cc01cef3ac6ad8281df920e0ff2f6b8bdefda1e2695db001b11",
+      "receipts": [
+        "9717e1070e54d896076be0dcea14c3affbf373ebae4e18f000a65a8ed7a34a90",
+        "d12e44845abbd332f7b9603c4d501410e0e4ee8671508801b479453f834a79af",
+        "91ec90191cc9a8539e079a332f4b36a304a0f1f0c6b83f366fc55d37e2de7cbb"
+      ]
+    },
+    "cvdp/cvdp_copilot_gf_multiplier_0018": {
+      "prompt": "a715849af21db874e294e7827d9444b3c7da323b81a58fb4c66cbd4a6bcaaf25",
+      "receipts": [
+        "ae93e0a590a5e6fc97fd065b3a23aae0e1336684aa57096f9f7cdc3a792ee51f",
+        "66d466af1f2ac2c3a135b9fd0b5f0b8dac34b69d80b5492166127870a2b95b18",
+        "46f5a3edf9f4cf162d40740bd876c5a124d42ad05fd0c6e87dace8ee779e72a1"
+      ]
+    },
+    "cvdp/cvdp_copilot_gf_multiplier_0019": {
+      "prompt": "e96e5049d7fe9dfc782f6c67ccd067d35ff2b59bfa5c93d3adffbec620618cc7",
+      "receipts": [
+        "196bdbc97a4c997e03e3b6161b67b7126e97af0c3a2bf95c3a0126dd3793d5a7",
+        "96d214e5a74417cab99c18977ca05156587d0aa975f2a3c7f9c571d783886589",
+        "43532863f266f7e3c23ff4f76c6717fd0f53c1c64972cc885ab02333fe4ea325"
+      ]
+    },
+    "cvdp/cvdp_copilot_load_store_unit_0013": {
+      "prompt": "74277b9f17686cd81c82273db7dd8b3c703f78a3ad6d08885c85010a80553ea2",
+      "receipts": [
+        "870fa7341dbff16a6576bb62f8f9456a09ff3e8672eea25b387cc71bc8e961ed",
+        "76f3de819ecb480131e839cced2531163c5772904ec7f192ac8bee3c1210d482",
+        "5ba17f142dffb67f4c202f246ce42c579a520e5b039498efa976512c63e69149"
+      ]
+    },
+    "cvdp/cvdp_copilot_radix2_div_0004": {
+      "prompt": "4513c8deadc506c36a5577952faf571adfdad5e1b8b7696c21bbb370d99f1b4e",
+      "receipts": [
+        "c7951237c67fc2c4c6a372303e1c058cac06b3ed19ced051c9078ae6f326cf26",
+        "c9100ef13728175a2a383daf44e3c9e1cfdd9e40852a2e1a181c5ff3c9d2df4f",
+        "59260b7da6ac771262777f8ea9bb4651f97733a28413542c2495c9273d94ece9"
+      ]
+    },
+    "cvdp/cvdp_copilot_sdram_controller_0001": {
+      "prompt": "a5c10ee1d1958fac264cdfa8a31e71525ada3ae9275237020f537cf16557f5ce",
+      "receipts": [
+        "4de9d9efe0730a1917941a3c488ca248c4c41c8cc6c50fe9d0a7d0322806f8cc",
+        "cb5065898200e7d884878ad01797e01afdabb13771125a5b7d5a82d1b0ef4cfb",
+        "d792a0f3d0fdc202392922e1f7f40e2d56af98cf62363d0fa2125a4db9aea91f"
+      ]
+    },
+    "cvdp/cvdp_copilot_sram_fd_0021": {
+      "prompt": "936a910547fcc828ebfabfdf8764e42929980bc84bf67cf8758a1b0f9ce35236",
+      "receipts": [
+        "8f63fa61003a61f215fce674cb0dbb3a590355bbcd892e9ff3e9f8fa3aaaadd2",
+        "0d8303e02ff89895575a29c2dd57d2ebf5cccb60fb554d95e4be6e4f7f8fd2ff",
+        "baf8d2594524067f8b5eeae6261c9af746c49ac0e49721abad41b33cc8d913d3"
+      ]
+    },
+    "silicon/case_0013": {
+      "prompt": "cb8a523bd3327f6b4ef3b937d1b699d324d7772a003912991cebc270107cbf49",
+      "receipts": [
+        "5131b6a8269e38b2519c94d9fddb44f8875e36db49cbe333d501a685a92a1375",
+        "b90ff704257a39f643877c2a5ba48825931d46a7ab950a541eea7418d4532a46",
+        "89c23b2203127b90cd89095ca50331fdc404239e424ec303dd7ba18f72935434"
+      ]
+    },
+    "verified/chipbench/Prob002_implement_full_subtractor_using_three_to_eight_decoder": {
+      "prompt": "11dae34bf88289f930c4c8e57680fcc85dc25c8a9ed7ebd178bad708f2f01a18",
+      "receipts": [
+        "bb52aefd6b403c6ba8a31b0a606827f846f9b02bfcb047b7ceda9f5cac09afe6",
+        "a6cffc27d94e40d66294c7fa81cf2372578ce34c7733cbe2ddee8345ab50a1f6",
+        "77597ff54c90c3e240fd3daf7adb3e6515a4e685994032bc8066dd01dcb084cc"
+      ]
+    },
+    "verified/chipbench/Prob004_continuous_input_sequence_detect2": {
+      "prompt": "aa9018fbb29a22e969aa2f8d16a6953d6762f295a93754cc23ee8f76e56a6b0e",
+      "receipts": [
+        "7375ccb14e9a3f53b0b41af3b318bc6a675d905b46883847d455e8251a18d39c",
+        "410a89a4c3bce15466a2cf510f7d924e4f781a433ef8d7986bb4383c9f9dc6ef",
+        "564a0129f3717a455164698919d0166250da89829b3e9b3687a62641284acfa2"
+      ]
+    },
+    "verified/chipbench/Prob015_vending_machine2": {
+      "prompt": "0eb4744ec0aca7502d33c4c3bed20cb80f7fa8f4f470f8f15e2083e5964f265b",
+      "receipts": [
+        "6c8b56b70851ed0a21ac1821aabefcc9352541d9820e089548b771fae102b685",
+        "357e687b99054bdcfb7f662859d0ca869cdd697118ce089c02ccabdd0db5b6cc",
+        "0c3300d780ea198588a72982d4cf846d37312547ebe27e0b7cc006c98ab55922"
+      ]
+    },
+    "verified/chipbench/Prob020_write_state_machine_two_stage": {
+      "prompt": "c51db1660181cef8e67c698cf02f37a6d8e5a0fe75438bfe96d5585f7eadfd04",
+      "receipts": [
+        "229606d3f58d080c393196bc78684d8fda5e8e4c4347f4f4dd663e6c10706eb2",
+        "f9c39e95c9b4bb3cb4b1ee24918aa1346290afc1636a874085e8ea99fb3c6ef4",
+        "e59672efe849f3b1ebcba7c20803fe3d9140b4e10bb3a1ca7202c01254a28cc2"
+      ]
+    },
+    "verified/chipbench/Prob030_simple_implementation_RAM": {
+      "prompt": "621fa178d7347fa8fc72bb8cee19c19ea645a4d2ba7439c5a3f61b1b6e9abebe",
+      "receipts": [
+        "e191b43d74ab14c09a357e600eb843d6cc59f57a59fec3cb6f33e91fc11962f4",
+        "7b8888ce16638819b582e81afc4e85f67354f8312629bfc16d6871c5849325b3",
+        "44396a9e25612902ac2c5728d2f030a2ce22e1af3aaf89b5c70925c9a1b1d6b6"
+      ]
+    },
+    "verified/chipbench/dataset_debug_zero_shot_arithmetic/Prob011_4-bit_carry_look-ahead_adder_circuit": {
+      "prompt": "7ad7eb1b4a3c787518f051d1be39cdcf575d3466df230ae2b77dda61059e3ff6",
+      "receipts": [
+        "e2a411a30d712d85d925a40c088a408d0161816d846b4ce61ea9b45026811fef",
+        "6570450e5ee0b0e333ae1ad3af601245e335cccf854d8c7baeaa944754ce735c",
+        "982710e5d645708baa2e12067b00e5816a232874a4e6a4ab44d4bdcdb56ef5a3"
+      ]
+    },
+    "verified/chipbench/dataset_debug_zero_shot_arithmetic/Prob028_up_and_down_counter": {
+      "prompt": "e23fbad3f942fd161be25c59fd7f63a2d2071c5943220cae7eaf47ee10cacaaa",
+      "receipts": [
+        "1c83782b0f94bb7c2b088a879809846a1d35746789f6e9203de921f457e71b90",
+        "bbf00dbd84c843c629ffbf7613ec4a8cb513fb02a30ab314dba0333e5549cec4",
+        "e002dd350a193092e7784100524d781c97029182e91ddf90a5b76282ec0902ee"
+      ]
+    },
+    "verified/chipbench/dataset_debug_zero_shot_assignment/Prob003_non-overlapping_sequence_detect": {
+      "prompt": "f4cbbd7362f2188f38bf1c556ed9fef92e33e5fe4358f35bcece50f5a454df2d",
+      "receipts": [
+        "3ecbc3181d1ef7f2062be9963b6d9dc6b68f07de54ff1d31ff54bcbb0ae327a1",
+        "0e78a98014f2f986055b99794fba09100950794113363e2c82238419d4eb1ef2",
+        "477e91829913c5f8626ea56c05f7994b518293e374a728fcf6a731e4b15961df"
+      ]
+    },
+    "verified/chipbench/dataset_debug_zero_shot_assignment/Prob011_4-bit_carry_look-ahead_adder_circuit": {
+      "prompt": "a7bff31f444f85987175eb560f6ae28b7bec3614c4c6ac61977b520ae1fe64eb",
+      "receipts": [
+        "c892d247d4b5fefd82c39479ec9596f190d7ca46054e48aa15fdd222c3a07a89",
+        "2b19488e09a39350fcaf8f711c184110326e098a8e7022d3f896766b2235a0a2",
+        "0dca3c50fe6ff7294d7bd12e2a43f5657b2d094ce09cd75478ff534d42a30501"
+      ]
+    },
+    "verified/chipbench/dataset_debug_zero_shot_state_machine/Prob003_non-overlapping_sequence_detect": {
+      "prompt": "4e4b7844d875e2714c667efbb336d35e75c8672563e7a5a4c5e8bf90861924a0",
+      "receipts": [
+        "019e8dc3b58c289592661e594b051db27ae3b2ecd38f2af97ad5ac4b1765fd11",
+        "b9d1ec428fc0b4096b1e63751e2d8bc6503548dffae8a0162f3997ccc9e0a45d",
+        "f9942ad47f8c21c0777c1cb295ee96fc3e24f416db5e69670d83ac7bb8e1358d"
+      ]
+    },
+    "verified/chipbench/dataset_debug_zero_shot_state_machine/Prob004_continuous_input_sequence_detect2": {
+      "prompt": "8e529e07b14fb8e7906395b77b87161353754b7d3092f6d23435f71adfeab410",
+      "receipts": [
+        "8586d46682711ff0915cccd04ff83e6150beaa7864b26d44b38e686ed50e628d",
+        "e9fdc311e8906aa588c33b57fea315aa7ba06d3b8dd2cdc3b0d371a6733596b6",
+        "06791cfcc0676178075bdd01aa4f0568b53fb253b680cf551aeda53dca0f6597"
+      ]
+    },
+    "verified/chipbench/dataset_debug_zero_shot_timing/Prob007_data_accumulation_output": {
+      "prompt": "982e35cecb27f333e219ed0d4b728d8030ba6366d1a1969cfc31a63f7f25a3c8",
+      "receipts": [
+        "eed6bb659028e0f1c8be9ab5abdfda138ab07c6685314c57320d474f0b67fb65",
+        "ff276151cdccf60bfaa630ea072a8ab0442936baa751954e2349117a81c4ea2a",
+        "bbfd9a3816ebef68bb2d05a9eb89da16bad60f76be173dc10b2fc47af0a1801c"
+      ]
+    },
+    "verified/chipbench/dataset_debug_zero_shot_timing/Prob022_synchronous_FIFO": {
+      "prompt": "bd08d2fcea2f5696f3d1391e81f75d6522327bddba1a6d874194db4ea51e6c2d",
+      "receipts": [
+        "ee92198caae8c7c5edc27a98a737d2c037c4884ad3a59893c5911144ecf9fb61",
+        "e13d8d52b1a72ea75abd5ee7772939540d9c26d6fdba9f99ce8f4b925b743bde",
+        "d393a2a19522a4d38fe27fdd5ce6d7782ef3b1175c3306c8b884c8e8c05b0053"
+      ]
+    },
+    "verified/cvdp_agentic_async_fifo_compute_ram_application_0001": {
+      "prompt": "1e382933126136b8bb56a1243386aac79a17212f296b4719ab067561c9584a4d",
+      "receipts": [
+        "8ef43b9d426d5249454b58e31dfd156e662aa4056ce7a2e16d5b7582cce7a7f1",
+        "f3019195067da4526eb8fea0fb6480d0cac6a116527ac154209a73a95dc38979",
+        "9d0ccaffa7a88f7eecfad4d9c4807abbf8a52809cfac9a3607a851afa62cd0fb"
+      ]
+    },
+    "verified/cvdp_agentic_async_fifo_compute_ram_application_0006": {
+      "prompt": "21c38fe427494a0df2d54e4cad03f003c0a09259a7983db2ca9ffdd931222e5c",
+      "receipts": [
+        "bb0028458572fb9b05ad4509956faf5cd3881eb2fca31d9f4ce5710002224755",
+        "402523c8b1cff8a92f71f05ad039eace8f1a1f68ea3a1530f4463ea4f7520593",
+        "e4871b36aeaecbf5be56f083aa0c1452fb10e8f555ac6d0d983aa7059895ecb7"
+      ]
+    },
+    "verified/cvdp_agentic_byte_enable_ram_0002": {
+      "prompt": "7122013f97c706f14f226a427e6f9a037fb50c7ac524b1973cdc10044e751433",
+      "receipts": [
+        "35d452ba8377579ad0a7899528ee8f1f4aeecd9abb0d2ed21b7e89064ccad1c5",
+        "62f12aa158c67633c370fc873ebf28d3774a7ba28cf9bdd1e46a1da541851677",
+        "54d15917be8fedfef0d1c9cf4bffaa0af93fa32ced5c4fce7f30ce18fc0cdb93"
+      ]
+    },
+    "verified/cvdp_agentic_custom_fifo_0004": {
+      "prompt": "368e7c94d703f6a4411ca255c754dbbf9d70628f4c7daf461513aa253bac5c1f",
+      "receipts": [
+        "aaf6b4fc892ce7f4dc55c04a3e1d8e2a4f3f8a2cd292c1bb553c0ca5c59604f9",
+        "a881022c17eb5cbfec5e227dd9f435db10dde1021567c0b30464b6e6769e8d4d",
+        "83c90dcf2c55b8e7206f6fff217d084e733e509efc4162b81c404b1c64f7fa24"
+      ]
+    },
+    "verified/cvdp_copilot_fifo_async_0001": {
+      "prompt": "4080a4125f094a623b0f452d36356ef3d999539649c7f23433cc9e456d8622a1",
+      "receipts": [
+        "25bd4f75e77f6b419719dca1b0c0f9a0df43f16912399f7406ba93434e5146b6",
+        "fe0c94529a702db78c8c699483ffad6f252b3fc7396539f2009c30eae5ce023e",
+        "09fe3196952f8a8571e879f0de60935b9246d66e9a088b0bd83a1770c566f935"
+      ]
+    },
+    "verified/cvdp_copilot_fifo_to_axis_0001": {
+      "prompt": "8c21625a7a86b1690a4d02458d0a39c7e721056d9731a8ac948fed581fb11d6a",
+      "receipts": [
+        "ca55010bb8a33623ba7ba39030735d798a095681591fef216c7ff7466f292e73",
+        "8e376a5e8362b5fdfe98dc190c0498da73f19775c73ce3c934dff6ca12db50a0",
+        "af2f1c863e3669e1e4c8bcb694849c8e586433bad8018625598ec29ab145e40b"
+      ]
+    },
+    "verified/cvdp_copilot_fifo_to_axis_0005": {
+      "prompt": "1dd3856d9cd2a625a0b1f2ef4dcb2cf65e5a3f3248774448ef9791adcddfd451",
+      "receipts": [
+        "0f6e9081429d5932cac85fc397997a9e783a81cb50507a5fd6fc1f6907b70a17",
+        "e02be507c0644f09263d14504aae4224dbdeb18976772de35fecdaa464b2df5f",
+        "0bcb75570002982603fc083e6afa8efc52a653f8a86e0786d0e4f4707835d384"
+      ]
+    },
+    "verified/cvdp_copilot_sdram_controller_0001": {
+      "prompt": "ddb38eb7d3b79f7620fc8ee47039c5e05c3e814656b87e7b7b3a765273fe4a34",
+      "receipts": [
+        "0f9e6770191db24dabf3c39b76ef0c2f34e064ee30747c212ae0cf9a1fd6a6bd",
+        "78eebedb3403bfe7a1bed89eb921739d223adbfbb53de270b38469e34fb97347",
+        "d40966cf41cc5886fc9a30d6834b517e564ada475a0509fff42ae61febba3f41"
+      ]
+    },
+    "verified/rtllm/fixed_point_adder": {
+      "prompt": "5275417265659c2975cfecd2785d2fc8812df43b09bb3a3d8626109c23371890",
+      "receipts": [
+        "a61ed626bb976cbf0981a639f2dab2004726be3b08969444eae947230b4dd9cf",
+        "0180e9ac7b00a1d1e2f760d2605d0fb7c8c787c642eebe8b418104c59536cd17",
+        "16f494c82e66180c685886c56c3d99fb4e337e75105a6ce40e1e204bacff7dd1"
+      ]
+    },
+    "verified/rtllm/serial2parallel": {
+      "prompt": "7114c1e1a01fd02549338a3b7a56f84eeee2abfcb9c65405eabd7d911384f8c2",
+      "receipts": [
+        "65fafe8650fa53596d457d1a27765fc93ab98d29db9ee9cb2db6442f1ccac619",
+        "9ded2600910abc4c32e8850c73ed94db8f38fff97b1bb12fd8866071095c2c09",
+        "eea92dcc29ae296ad1a98e69975a99bf2bc7a9d94d293966f9060e60c60b16c0"
+      ]
+    }
+  }
+}

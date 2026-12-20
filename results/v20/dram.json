@@ -1,0 +1,41 @@
+{
+  "counts": {
+    "accept_expected": 162,
+    "accept_unexpected": 12,
+    "compared_ticks": 374,
+    "observation_only_ticks": 7,
+    "reject_expected": 200
+  },
+  "deps_sha256": "7a63c7ba4f151d9661a57d31d1e676705d91550e483dd5d51aad6b479482821b",
+  "diagnostic_groups": 113,
+  "disagreements": [
+    "ddr2/all-precharge",
+    "ddr3/self-refresh-dwell",
+    "ddr4/all-precharge",
+    "ddr4/self-refresh-dwell",
+    "hbm2/self-refresh-dwell",
+    "ddr4/other-group-activate"
+  ],
+  "driver_sha256": "434c574dceba0fe6b2d708717d8a6217af9db42fc3ba766e5224e26532db7c98",
+  "eligible_for_model_scoring": false,
+  "jedec_coverage": null,
+  "lock_sha256": "fa885b65a352f9ce441c342724816ddedf377892ae7a70f9c4b4cf7ece4a65c4",
+  "modified_topologies": {
+    "ddr3_8banks": {
+      "nbrOfBanks": 8
+    },
+    "ddr4_4banks": {
+      "nbrOfBanks": 4
+    },
+    "hbm2_4banks": {
+      "nbrOfBanks": 4
+    }
+  },
+  "official_nonempty_net_tests_passed": 10,
+  "public_families": 9,
+  "replay_sha256": "d6cb6cfde1847e02e5e7bcd8661088d8fa2dfa2ff9e2a0c782e32f34295aafac",
+  "revision": "4ab21b554022d7965ddd722cdcf8976499a81017",
+  "schema": "drampyml-local-audit-1",
+  "stock_builders": 10,
+  "stock_groups": 108
+}

@@ -1,0 +1,16 @@
+[
+  "cvdp/cvdp_agentic_async_fifo_compute_ram_application_0001",
+  "cvdp/cvdp_agentic_async_fifo_compute_ram_application_0006",
+  "cvdp/cvdp_agentic_byte_enable_ram_0002",
+  "cvdp/cvdp_agentic_custom_fifo_0004",
+  "cvdp/cvdp_copilot_fifo_async_0001",
+  "cvdp/cvdp_copilot_fifo_to_axis_0001",
+  "cvdp/cvdp_copilot_fifo_to_axis_0005",
+  "verified/cvdp_agentic_async_fifo_compute_ram_application_0001",
+  "verified/cvdp_agentic_async_fifo_compute_ram_application_0006",
+  "verified/cvdp_agentic_byte_enable_ram_0002",
+  "verified/cvdp_agentic_custom_fifo_0004",
+  "verified/cvdp_copilot_fifo_async_0001",
+  "verified/cvdp_copilot_fifo_to_axis_0001",
+  "verified/cvdp_copilot_fifo_to_axis_0005"
+]

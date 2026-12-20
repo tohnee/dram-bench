@@ -1,0 +1,38 @@
+[
+  {
+    "answer": "d5d505d723e12f4a4c6269c345eef0c7f694d0433471dfa26d636f3cae8a21c7",
+    "harness": "14147e71f705c0e223dbea32d683e372719814ed10c2b895c6d29dc805f34b7b",
+    "log_hash": "771e8c1045ae2306c1f57bd9140c48fce52b97dc96b47ad43ccdf3f8aba7f12e",
+    "passed": false,
+    "source": "cvdp",
+    "status": "verdict",
+    "verifier": "cvdp"
+  },
+  {
+    "answer": "d5d505d723e12f4a4c6269c345eef0c7f694d0433471dfa26d636f3cae8a21c7",
+    "harness": "aca03de76ca82fa9d341fd738d8d0c2e3d4c2391e380e58102aa08e9f42974c5",
+    "log_hash": "716715554364625fe5b841262d9b4cb4bb6069db235de2e230349165efd0deeb",
+    "passed": false,
+    "source": "cvdp",
+    "status": "verdict",
+    "verifier": "verified"
+  },
+  {
+    "answer": "a6f9d971fca68e50ca6ac04c8461146a4a2e439ce600cc4c889fdd604e8d3519",
+    "harness": "14147e71f705c0e223dbea32d683e372719814ed10c2b895c6d29dc805f34b7b",
+    "log_hash": "680272ca196645da065a1bf89517cd156ca29d39e35b1d59f70e9d1b0f4800ff",
+    "passed": false,
+    "source": "verified",
+    "status": "verdict",
+    "verifier": "cvdp"
+  },
+  {
+    "answer": "a6f9d971fca68e50ca6ac04c8461146a4a2e439ce600cc4c889fdd604e8d3519",
+    "harness": "aca03de76ca82fa9d341fd738d8d0c2e3d4c2391e380e58102aa08e9f42974c5",
+    "log_hash": "5e726a749f1e38cee5fb61b89bc20cec54fa96d265e42afbfb030dd2adda2acc",
+    "passed": true,
+    "source": "verified",
+    "status": "verdict",
+    "verifier": "verified"
+  }
+]

@@ -1,0 +1,358 @@
+{
+  "plan": {
+    "grading_code": {
+      "__init__.py": "256c779f688a146912c66b14df71f5a86fdb7dc7ce8a39a7024b3e007eb6229a",
+      "__main__.py": "98e71eda83bb597f204345dc5c5c779fa35cae22f4aead2d0f266d3c7654215d",
+      "audit.py": "2fb9536cb2178becc50ac3419dd414530d035ac4debc39993c5cb6e38a41f395",
+      "boundary.py": "58eda24fbf5cd87c83dfb45ed00ce4f84d65c0f491e0303aa045a718ef3d5724",
+      "chip.py": "67bd4d33fbf46894b63f1162db5cb8f4611e3cd3fd8c2670c88a98af324f7557",
+      "compare.py": "9f84f8d59090554c035e0bf78f5b7fb632ade1a445eca12da0accad757fd7856",
+      "compat.py": "90004a6bd23d3fdd6c6db795bb2891c85a2b943c8ed029a4c7d95c563c5b00fe",
+      "isolation.py": "486bef1b452d7a47741a52bd509a63602aa45153dade8e02316ab4154c304f80",
+      "mac_build.py": "9a787718e1226e5c6aa43647a567b2faadef00b11e57d8852cd30bae720bf7cf",
+      "native.py": "057d71f87a36ab8ae1a9de3a192ca7811d21cb73ec4d0635add8e78ce38e194b",
+      "panel.py": "1cca17dc37d14e1a84c50cccf28956a55fdccd46b5c6cd427ce3be16f04599ca",
+      "pending.py": "1524cd716427830d06cc73c3c01aaa51a09f4c6e10baa941f989df884e151370",
+      "receipt.py": "ccb577431e2bf94d99377b21ba586b221dcdbb1f60396a06af4294ef7a518d4a",
+      "runner.py": "9aa0ef1ba161eb2e7559ace618b0a36a0c54dd6c4eacceda72ddb658414a23e8",
+      "source.py": "d3ec000e38be7f736891e2a981e4d70938f297026e1b443d61fe508c59c71748",
+      "timing_panel.py": "645df0d554219a3d40fcfa444f433c437ff1d29f6f891b926fe43beb159a72ea",
+      "trace.py": "352a35865b365a1d9b9c19090303993dccb39ccc0546b3840fc486908a7dbb1a",
+      "twins.py": "491f0688d6440770c1065e7fc1c696966517d474f2f503f168404577291d2012"
+    },
+    "instruction": "b942e5648aaeb769d6d02a0179f008c9ce0bd137f9108be546f40462e084e095",
+    "pin": "4da06a8d265af172ca373645540446d3a9cec561982eb3d5e49fdd2a9497252d",
+    "protocol": "ea6f898202a8bf6a0873bdb6cf56b832888a5660f3ec2894f5c331d67e5d648c",
+    "tasks": {
+      "cvdp/cvdp_agentic_async_fifo_compute_ram_application_0001": {
+        "control": "d702bc9cad2e98d95e2285070b00d99f7f0f16358977659a510df71b068e3d74",
+        "harness": "cb4ba2c7cdcbd8416cd1ed301c1e79992b5a7e03e386da8b4dd7066e28f2b984",
+        "input": "ab9f6424d704338fc41e0a6d24fea75cefdba21f724eba6ea7c736a6b49e8be8",
+        "prompt": "d918ffaf84042d140b6e22b0a3f9fa5fb4ec91b2d0fa2ceadd0208601d818b60"
+      },
+      "cvdp/cvdp_agentic_async_fifo_compute_ram_application_0006": {
+        "control": "d3e69ad63a478ebaa13373e52576871b93e837b4fb0671a7f115c1ed1eccece7",
+        "harness": "0848e57bc91d4e4526724af3b9b7774558b8686006f0785a7180cd1a96ace0cf",
+        "input": "64d9bea2a8af9bc8cd492890030f0bf3236ef1b027f22f3dd942ff9fd86d05f6",
+        "prompt": "21c38fe427494a0df2d54e4cad03f003c0a09259a7983db2ca9ffdd931222e5c"
+      },
+      "cvdp/cvdp_agentic_byte_enable_ram_0002": {
+        "control": "8f62607a2a56916e5c9f7b189e793e07ec2f86eb0933b6558d39becf133a2920",
+        "harness": "1e1d64ecb94ff270255f194776fb4f855606579de45e7819e8a33b2e9c6466b5",
+        "input": "53c9cae27861a174cd3bf6fafd2b0aaeac8bde35ae88961c2bd7c00059607f60",
+        "prompt": "7122013f97c706f14f226a427e6f9a037fb50c7ac524b1973cdc10044e751433"
+      },
+      "cvdp/cvdp_agentic_custom_fifo_0004": {
+        "control": "85e5b7ca10be57d640d7f07b9afb9cca1aedcc19e04f540df167e1623aff28ef",
+        "harness": "7cc52d4f9cece71780cb70b93e99c339e486354f0c174f3450f5fa4975491c61",
+        "input": "97bd2ffce8a28c49ef44c24085145d0336b81bb37e371f03388f29acab1938b3",
+        "prompt": "368e7c94d703f6a4411ca255c754dbbf9d70628f4c7daf461513aa253bac5c1f"
+      },
+      "cvdp/cvdp_copilot_fifo_async_0001": {
+        "control": "125a2f508044f0608d89dbba010e4ba99c5f180f5e209b2ffb487e7ab794eae6",
+        "harness": "360f3b3a41a44a7e4151c777919f8559ea40851ae967c9f958c321cff1542610",
+        "input": "687972d32752654da3c8e4b6d1a337b37684cfd02cc8ff53cc6090167a190a01",
+        "prompt": "962bbaff307d50740e077a43bfb6ab50db961d7555e0a70706d2d03bd7602f49"
+      },
+      "cvdp/cvdp_copilot_fifo_to_axis_0001": {
+        "control": "fd121d86f1d47fde9543534a966a51763003dedfd1af75e51bf3ad31cebcd539",
+        "harness": "2279c635ce9aa765c7fb9d71e585ea1b7585e758d9407a4ed583a1ea24d9f580",
+        "input": "b0e62e18a9d8928d878b131647670b9d335791505d4fbde3fc23789b7c6115d3",
+        "prompt": "6d99b2df94fe4a69bb7f0f30a3bf6455f8e6ce2e04a70bf699f147d07579e591"
+      },
+      "cvdp/cvdp_copilot_fifo_to_axis_0005": {
+        "control": "541571176912f7a4f26474962df44e8941cc3851dfb3d17713915746def9672d",
+        "harness": "c91e39a08a76b2524b22eb9c2b9beb90c60511c2bb3e879b6e23ff13af88b770",
+        "input": "12a052daf6d48aa2ef43e031cabc2fdfdef5b290be936849ddabf4271412da5c",
+        "prompt": "1dd3856d9cd2a625a0b1f2ef4dcb2cf65e5a3f3248774448ef9791adcddfd451"
+      },
+      "verified/cvdp_agentic_async_fifo_compute_ram_application_0001": {
+        "control": "84caf5633469d7449b05c3167fcff5753823b655da91f143ac70ceeb07f2591b",
+        "harness": "cb4ba2c7cdcbd8416cd1ed301c1e79992b5a7e03e386da8b4dd7066e28f2b984",
+        "input": "2e8724bef871d173adc702fc2f4048a4819fad3b50aa202775a28a879c53c6f9",
+        "prompt": "1e382933126136b8bb56a1243386aac79a17212f296b4719ab067561c9584a4d"
+      },
+      "verified/cvdp_agentic_async_fifo_compute_ram_application_0006": {
+        "control": "5dee07c34dd6bcf3e5003d2ccdd2485d08b23b259c4494a727b1a7c05c0907c1",
+        "harness": "0848e57bc91d4e4526724af3b9b7774558b8686006f0785a7180cd1a96ace0cf",
+        "input": "64d9bea2a8af9bc8cd492890030f0bf3236ef1b027f22f3dd942ff9fd86d05f6",
+        "prompt": "21c38fe427494a0df2d54e4cad03f003c0a09259a7983db2ca9ffdd931222e5c"
+      },
+      "verified/cvdp_agentic_byte_enable_ram_0002": {
+        "control": "07b9c6d17daf27ef3e14aca668d44387d393372853f497ecff80fbc24f617d83",
+        "harness": "d007c61cb60586316dd07e1086374c8b9132d1ae7cbf60912a0b55b1da33b376",
+        "input": "53c9cae27861a174cd3bf6fafd2b0aaeac8bde35ae88961c2bd7c00059607f60",
+        "prompt": "7122013f97c706f14f226a427e6f9a037fb50c7ac524b1973cdc10044e751433"
+      },
+      "verified/cvdp_agentic_custom_fifo_0004": {
+        "control": "fc72a5dfd3b7531f6e9a3ccda4a36a3d3fa5a9b678235cd7c5017233a9ac769e",
+        "harness": "6936750ad834a8191614db256f30b0e97eb8188d571c75ac30b27d17736709ae",
+        "input": "97bd2ffce8a28c49ef44c24085145d0336b81bb37e371f03388f29acab1938b3",
+        "prompt": "368e7c94d703f6a4411ca255c754dbbf9d70628f4c7daf461513aa253bac5c1f"
+      },
+      "verified/cvdp_copilot_fifo_async_0001": {
+        "control": "cbbdc7f88bc7b1468f43892112c1ae9a8ad888e82a43afbfca67558df73ab4f6",
+        "harness": "360f3b3a41a44a7e4151c777919f8559ea40851ae967c9f958c321cff1542610",
+        "input": "7d2ebd514d2c7ab8a98ea60c72c06e796207049d928617197b49c2e44b47e941",
+        "prompt": "4080a4125f094a623b0f452d36356ef3d999539649c7f23433cc9e456d8622a1"
+      },
+      "verified/cvdp_copilot_fifo_to_axis_0001": {
+        "control": "e01649f6189e39d8378eb45b3e7f29a8b09627595b1f1761768653ad026918fb",
+        "harness": "2279c635ce9aa765c7fb9d71e585ea1b7585e758d9407a4ed583a1ea24d9f580",
+        "input": "a0d44c23a041f8f3d17e7169bd0ef5f8f238ce2b6f6947d5de8da12cecf7fed0",
+        "prompt": "8c21625a7a86b1690a4d02458d0a39c7e721056d9731a8ac948fed581fb11d6a"
+      },
+      "verified/cvdp_copilot_fifo_to_axis_0005": {
+        "control": "7beb3aa5fba66b5bc49a1f133ec310b9700f15310dabf1e72856ea432acdec7f",
+        "harness": "d5258cd68db9754a3931b0ea1fae59ee2bd223a15c49c847ebfac30b57918cd5",
+        "input": "12a052daf6d48aa2ef43e031cabc2fdfdef5b290be936849ddabf4271412da5c",
+        "prompt": "1dd3856d9cd2a625a0b1f2ef4dcb2cf65e5a3f3248774448ef9791adcddfd451"
+      }
+    }
+  },
+  "regraded": {
+    "declared_metadata_only": true,
+    "receipts": [
+      {
+        "answer": "07d9ffcea42a4d8ec4fe5065c81f9acb00ce6862b90fe793a672274a53152378",
+        "id": "cvdp/cvdp_agentic_async_fifo_compute_ram_application_0001",
+        "input": "ab9f6424d704338fc41e0a6d24fea75cefdba21f724eba6ea7c736a6b49e8be8",
+        "log_hash": "6ef59fc3af6c1412245d4c9de63196d7c3b1fa6d5b75671889799d0cdf77215b",
+        "model": "gpt-6.3-astra",
+        "passed": true,
+        "prompt": "d918ffaf84042d140b6e22b0a3f9fa5fb4ec91b2d0fa2ceadd0208601d818b60",
+        "protocol": "ea6f898202a8bf6a0873bdb6cf56b832888a5660f3ec2894f5c331d67e5d648c",
+        "receipt": "1f3ddd1239080469f2540f44ea027381b10ccabd5e1dcbbc28d2fc7d2df42c87",
+        "seconds": 57.45821224991232,
+        "status": "verdict",
+        "submitted": true,
+        "tokens": 23394
+      },
+      {
+        "answer": "00b5afd4eb1a71de416f590c9dfb96897ab881146eab3e64c5ccc401737499a0",
+        "id": "cvdp/cvdp_agentic_async_fifo_compute_ram_application_0006",
+        "input": "64d9bea2a8af9bc8cd492890030f0bf3236ef1b027f22f3dd942ff9fd86d05f6",
+        "log_hash": "514cfa00875b4c5c8bb23c429484c8ae1aa2a0b7796413ba1f95715bdb7cc5e1",
+        "model": "gpt-6.3-astra",
+        "passed": true,
+        "prompt": "21c38fe427494a0df2d54e4cad03f003c0a09259a7983db2ca9ffdd931222e5c",
+        "protocol": "ea6f898202a8bf6a0873bdb6cf56b832888a5660f3ec2894f5c331d67e5d648c",
+        "receipt": "b3636c4bf53a276f67e802b38c2b5e8ab1d15f546593e59447e096db36440403",
+        "seconds": 32.551459625014104,
+        "status": "verdict",
+        "submitted": true,
+        "tokens": 23233
+      },
+      {
+        "answer": "eca9fc9fa6c8d2f35025a91a9203f586545e5da561371111270c2fd248133bff",
+        "id": "cvdp/cvdp_agentic_byte_enable_ram_0002",
+        "input": "53c9cae27861a174cd3bf6fafd2b0aaeac8bde35ae88961c2bd7c00059607f60",
+        "log_hash": "a4f7991fda2e839c4f40851c3656d7956b4801b1a6b2fb3d3111b9cc833e11ad",
+        "model": "gpt-6.3-astra",
+        "passed": true,
+        "prompt": "7122013f97c706f14f226a427e6f9a037fb50c7ac524b1973cdc10044e751433",
+        "protocol": "ea6f898202a8bf6a0873bdb6cf56b832888a5660f3ec2894f5c331d67e5d648c",
+        "receipt": "7fc2925b3e0706d0ae7fe921a0699ac1d383efbf2a430aa462f959ae5f4eed0b",
+        "seconds": 27.16486287501175,
+        "status": "verdict",
+        "submitted": true,
+        "tokens": 20340
+      },
+      {
+        "answer": "ef052dfe3f24da57cb11f39d8a0f4505779f2d46ca916f82b91c455b83c6994f",
+        "id": "cvdp/cvdp_agentic_custom_fifo_0004",
+        "input": "97bd2ffce8a28c49ef44c24085145d0336b81bb37e371f03388f29acab1938b3",
+        "log_hash": "da6bffeecce13d09053db97b5dd9a6a2f60f45a220b8cf5fa92f304a62e9891b",
+        "model": "gpt-6.3-astra",
+        "passed": true,
+        "prompt": "368e7c94d703f6a4411ca255c754dbbf9d70628f4c7daf461513aa253bac5c1f",
+        "protocol": "ea6f898202a8bf6a0873bdb6cf56b832888a5660f3ec2894f5c331d67e5d648c",
+        "receipt": "7fcc021d786866bf0f1a346c31f3918b2b1c8adf6d6b75df4e831c0c460de89b",
+        "seconds": 50.109868875006214,
+        "status": "verdict",
+        "submitted": true,
+        "tokens": 25342
+      },
+      {
+        "answer": "339e1b665e3fac5399d187f3746405da995eb7fba9094faa4a66a4e339e839d9",
+        "id": "cvdp/cvdp_copilot_fifo_async_0001",
+        "input": "687972d32752654da3c8e4b6d1a337b37684cfd02cc8ff53cc6090167a190a01",
+        "log_hash": "e5121eb67d8d03ebb342011de4c79f4ad69fc323eac88d1d5724df91c7c7d0d1",
+        "model": "gpt-6.3-astra",
+        "passed": false,
+        "prompt": "962bbaff307d50740e077a43bfb6ab50db961d7555e0a70706d2d03bd7602f49",
+        "protocol": "ea6f898202a8bf6a0873bdb6cf56b832888a5660f3ec2894f5c331d67e5d648c",
+        "receipt": "37c142f7b2e6d98752d4f73c8524d826db332b4c07cd076107b2b3e183c018b0",
+        "seconds": 31.602735082968138,
+        "status": "verdict",
+        "submitted": true,
+        "tokens": 18311
+      },
+      {
+        "answer": "f7844b55d4d5200ed8ed7086ebdebcb60a16ec538d15d9f61e2b3a62d9ea666d",
+        "id": "cvdp/cvdp_copilot_fifo_to_axis_0001",
+        "input": "b0e62e18a9d8928d878b131647670b9d335791505d4fbde3fc23789b7c6115d3",
+        "log_hash": "d01e998e463760eb3e6730bc47d28bb1b0c9b9ffcacca8b1704b8612d6fa8d97",
+        "model": "gpt-6.3-astra",
+        "passed": false,
+        "prompt": "6d99b2df94fe4a69bb7f0f30a3bf6455f8e6ce2e04a70bf699f147d07579e591",
+        "protocol": "ea6f898202a8bf6a0873bdb6cf56b832888a5660f3ec2894f5c331d67e5d648c",
+        "receipt": "410426bebc949cbc94bb42025301fd8d8db516fceaede960b70db243a65f31a7",
+        "seconds": 28.16044458397664,
+        "status": "verdict",
+        "submitted": true,
+        "tokens": 18567
+      },
+      {
+        "answer": "0e88b2de857ed4ea321818ba300ed8c434a7f7ec8f49b5e9b718fa79c5d0c2ee",
+        "id": "cvdp/cvdp_copilot_fifo_to_axis_0005",
+        "input": "12a052daf6d48aa2ef43e031cabc2fdfdef5b290be936849ddabf4271412da5c",
+        "log_hash": "85c40891086e47dfc5425b932ae77963a20c0f9df2eca5ef85e92fa35732428b",
+        "model": "gpt-6.3-astra",
+        "passed": true,
+        "prompt": "1dd3856d9cd2a625a0b1f2ef4dcb2cf65e5a3f3248774448ef9791adcddfd451",
+        "protocol": "ea6f898202a8bf6a0873bdb6cf56b832888a5660f3ec2894f5c331d67e5d648c",
+        "receipt": "8e26e1ac0bf21c257bf3260c48670e5bdff998166ab0a56f2c80aa44603df3f5",
+        "seconds": 30.683774583041668,
+        "status": "verdict",
+        "submitted": true,
+        "tokens": 19884
+      },
+      {
+        "answer": "7047620d09170642efb96a0e31e1b85cb49694614917bb6ed47024df334aa344",
+        "id": "verified/cvdp_agentic_async_fifo_compute_ram_application_0001",
+        "input": "2e8724bef871d173adc702fc2f4048a4819fad3b50aa202775a28a879c53c6f9",
+        "log_hash": "d8c9a5490355ecc28da29f675de9ac93b322ba3c9e9100384fbc7f3a8c48046f",
+        "model": "gpt-6.3-astra",
+        "passed": true,
+        "prompt": "1e382933126136b8bb56a1243386aac79a17212f296b4719ab067561c9584a4d",
+        "protocol": "ea6f898202a8bf6a0873bdb6cf56b832888a5660f3ec2894f5c331d67e5d648c",
+        "receipt": "24da8956d88d0a85beb797f8fd0a0ec9a031b444a63acef8a43f6225bbfd6f9f",
+        "seconds": 57.44448312500026,
+        "status": "verdict",
+        "submitted": true,
+        "tokens": 23309
+      },
+      {
+        "answer": "9221f25a1ee51000e7c859e06c0c68615db0866ea688078afcdd1a33174dceff",
+        "id": "verified/cvdp_agentic_async_fifo_compute_ram_application_0006",
+        "input": "64d9bea2a8af9bc8cd492890030f0bf3236ef1b027f22f3dd942ff9fd86d05f6",
+        "log_hash": "db85031ced1d076acae9e919c275480685dbaa2d3c2ecde00dcdc792c414e7d7",
+        "model": "gpt-6.3-astra",
+        "passed": true,
+        "prompt": "21c38fe427494a0df2d54e4cad03f003c0a09259a7983db2ca9ffdd931222e5c",
+        "protocol": "ea6f898202a8bf6a0873bdb6cf56b832888a5660f3ec2894f5c331d67e5d648c",
+        "receipt": "199888a03965ff8bf0f9d216a90f2b7134053beb3a88b99c873f26a10e2943c4",
+        "seconds": 28.17541958298534,
+        "status": "verdict",
+        "submitted": true,
+        "tokens": 23220
+      },
+      {
+        "answer": "a3cb53f9f624b9b9c47f28455a4ef8bd500285db275d328d5cc1e6a66532a24a",
+        "id": "verified/cvdp_agentic_byte_enable_ram_0002",
+        "input": "53c9cae27861a174cd3bf6fafd2b0aaeac8bde35ae88961c2bd7c00059607f60",
+        "log_hash": "dacf8bf8ca2e52d603a77ec6ea8d10e0587a621b7e029c039801dbe30c03ed1f",
+        "model": "gpt-6.3-astra",
+        "passed": true,
+        "prompt": "7122013f97c706f14f226a427e6f9a037fb50c7ac524b1973cdc10044e751433",
+        "protocol": "ea6f898202a8bf6a0873bdb6cf56b832888a5660f3ec2894f5c331d67e5d648c",
+        "receipt": "3b057760494b7d185bed94114a9fd61ab0f06539a57f406ca304c59955337be2",
+        "seconds": 31.54251108400058,
+        "status": "verdict",
+        "submitted": true,
+        "tokens": 20329
+      },
+      {
+        "answer": "c6ee1015b36adf3b6da2bf6feab602227d6b2fbd2a6c59c02e1d7a38a9ea7205",
+        "id": "verified/cvdp_agentic_custom_fifo_0004",
+        "input": "97bd2ffce8a28c49ef44c24085145d0336b81bb37e371f03388f29acab1938b3",
+        "log_hash": "cc0c586c0a6ee94c3fe1dcf84b60daaf05e24e84af586fccc558068cdc8a8648",
+        "model": "gpt-6.3-astra",
+        "passed": true,
+        "prompt": "368e7c94d703f6a4411ca255c754dbbf9d70628f4c7daf461513aa253bac5c1f",
+        "protocol": "ea6f898202a8bf6a0873bdb6cf56b832888a5660f3ec2894f5c331d67e5d648c",
+        "receipt": "fcafcc084bebc9b3baa1dd36aa91759a36403eb66f6c923e1f66f80b04962419",
+        "seconds": 50.78084537491668,
+        "status": "verdict",
+        "submitted": true,
+        "tokens": 25361
+      },
+      {
+        "answer": "e1d3100516b56796145327bf1c07c4a47f61b3491129828b5a0574a1367940ae",
+        "id": "verified/cvdp_copilot_fifo_async_0001",
+        "input": "7d2ebd514d2c7ab8a98ea60c72c06e796207049d928617197b49c2e44b47e941",
+        "log_hash": "701ecd06fed4a84d1efc928013d6baad56d4749145a054138cede0a5bb278cdd",
+        "model": "gpt-6.3-astra",
+        "passed": true,
+        "prompt": "4080a4125f094a623b0f452d36356ef3d999539649c7f23433cc9e456d8622a1",
+        "protocol": "ea6f898202a8bf6a0873bdb6cf56b832888a5660f3ec2894f5c331d67e5d648c",
+        "receipt": "38632d61676f0d566957f723aab7bb305dfa47c70cc2bede54bcb2b8b8b7b0cb",
+        "seconds": 30.507078415947035,
+        "status": "verdict",
+        "submitted": true,
+        "tokens": 18092
+      },
+      {
+        "answer": "9f5b654348e14c1a310752d7cf94570fd4df6dda5e7f167dae3e45a96fc19c33",
+        "id": "verified/cvdp_copilot_fifo_to_axis_0001",
+        "input": "a0d44c23a041f8f3d17e7169bd0ef5f8f238ce2b6f6947d5de8da12cecf7fed0",
+        "log_hash": "f1685078a4574da5f8ee14c7fff10a605bc6c7cbb737beb72d5ce0190d8d7397",
+        "model": "gpt-6.3-astra",
+        "passed": true,
+        "prompt": "8c21625a7a86b1690a4d02458d0a39c7e721056d9731a8ac948fed581fb11d6a",
+        "protocol": "ea6f898202a8bf6a0873bdb6cf56b832888a5660f3ec2894f5c331d67e5d648c",
+        "receipt": "29c00ef42826260fab92381f206e7d3ee139a9f75329e27dd2aaf57fd9db6501",
+        "seconds": 23.76068145793397,
+        "status": "verdict",
+        "submitted": true,
+        "tokens": 18196
+      },
+      {
+        "answer": "9ce7bd8ec9cfedf45efffdf340fb8ae1c3a17e5d748caae2a2db7415b1f393db",
+        "id": "verified/cvdp_copilot_fifo_to_axis_0005",
+        "input": "12a052daf6d48aa2ef43e031cabc2fdfdef5b290be936849ddabf4271412da5c",
+        "log_hash": "b83fbdcf695e007599aeba395e6e267bcaee8887c2833c1c34f241fddecd7551",
+        "model": "gpt-6.3-astra",
+        "passed": false,
+        "prompt": "1dd3856d9cd2a625a0b1f2ef4dcb2cf65e5a3f3248774448ef9791adcddfd451",
+        "protocol": "ea6f898202a8bf6a0873bdb6cf56b832888a5660f3ec2894f5c331d67e5d648c",
+        "receipt": "fe848e010bdf12db29342371ac9b63c588246a1366d5841ece40a01c16a14498",
+        "seconds": 32.99601108301431,
+        "status": "verdict",
+        "submitted": true,
+        "tokens": 19990
+      }
+    ],
+    "summary": {
+      "by_model": {
+        "deepseek-v4.1-flash": {
+          "mean_bleu2": null,
+          "passed": null,
+          "planned": 14,
+          "submitted": 0,
+          "valid_binary": 0,
+          "valid_bleu": 0
+        },
+        "gpt-6.3-astra": {
+          "mean_bleu2": null,
+          "passed": 11,
+          "planned": 14,
+          "submitted": 14,
+          "valid_binary": 14,
+          "valid_bleu": 0
+        },
+        "kimi-k3.1-pro": {
+          "mean_bleu2": null,
+          "passed": null,
+          "planned": 14,
+          "submitted": 0,
+          "valid_binary": 0,
+          "valid_bleu": 0
+        }
+      },
+      "matched": [],
+      "rankable": false
+    }
+  }
+}

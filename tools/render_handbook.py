@@ -31,6 +31,7 @@ GROUPS = {
     85: "v0.17 低发生率与实机证据",
     93: "v0.18 等成本复核与提前预警",
     101: "v0.19 独立校准与工程挑战",
+    109: "v0.20 原版复跑与时序诊断",
 }
 CSS = """
 :root{--ink:#162e42;--mid:#476379;--green:#006a62;--warm:#ad521a;--rule:#d5e1e4;--paper:#fff;--bg:#eef3f5;--side:279px}
@@ -253,9 +254,9 @@ def source_finder():
         <td>{pointer}{review}</td></tr>"""
         )
     return f"""<section id="index" hidden>
-    <div class="top"><span>DRAM BENCH　/　来源检索</span><span>v0.19.0</span></div>
+    <div class="top"><span>DRAM BENCH　/　来源检索</span><span>v0.20.0</span></div>
     <h2>按来源和复用方式查找</h2>
-    <p>原报告 B001–B129 与补充索引 X01–X62 分开编号。<a href="../data/v19/review.csv" download>当前用途与可用范围</a>按原任务标注，新版对照另列。<a href="../data/v18/review.csv" download>v18 复核条目</a> · <a href="../data/v17/review.csv" download>v17 复核条目</a> · <a href="../data/v18/device-sources.json" download>v18 器件证据表</a>。<a href="../data/v9/review.csv" download>下载 v0.9 原表</a>。浏览内容已内嵌，打开证据文件需要完整仓库。<a href="../docs/handbook-sources.csv" download>导出完整 CSV</a></p>
+    <p>v0.20 的<a href="../data/v20/catalog.json" download>原题目录</a>与<a href="../results/v20/summary.json" download>复核结果</a>单列。原报告 B001–B129 与补充索引 X01–X62 分开编号。<a href="../data/v19/review.csv" download>当前用途与可用范围</a>按原任务标注，新版对照另列。<a href="../data/v18/review.csv" download>v18 复核条目</a> · <a href="../data/v17/review.csv" download>v17 复核条目</a> · <a href="../data/v18/device-sources.json" download>v18 器件证据表</a>。<a href="../data/v9/review.csv" download>下载 v0.9 原表</a>。浏览内容已内嵌，打开证据文件需要完整仓库。<a href="../docs/handbook-sources.csv" download>导出完整 CSV</a></p>
     <div class="filters">
       <input id="q" type="search" placeholder="搜索名称、编号、版本或能力" aria-label="搜索来源">
       <select id="current" aria-label="当前用途"><option value="">v19 全部用途</option>{current}</select>
@@ -290,13 +291,13 @@ def render():
             "</table>", "</table></div>"
         )
         content.append(f"""<article id="{key}">
-        <div class="top"><span>DRAM BENCH　/　{group}</span><span>评测手册　·　v0.19.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　{group}</span><span>评测手册　·　v0.20.0</span></div>
         <div class="body">{body}</div>
         <div class="bottom"><span>2026-12-20　 · 　历史基线 68a19b6</span><b>{n:02d} / {len(chapters)}</b></div>
         </article>""")
     return f"""<!DOCTYPE html><html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="handbook-input" content="{h.fingerprint()}"><title>DRAM Bench v0.19.0 · 评测操作与判读手册</title>
+<meta name="handbook-input" content="{h.fingerprint()}"><title>DRAM Bench v0.20.0 · 评测操作与判读手册</title>
 <style>{CSS}</style></head><body>
 <aside><div class="logo"><svg viewBox="0 0 40 40" fill="none" stroke="#72d3c3" stroke-width="2" aria-hidden="true">
 <rect x="6" y="6" width="28" height="28" rx="3"/><path d="M1 12h5M1 20h5M1 28h5M34 12h5M34 20h5M34 28h5M12 1v5M20 1v5M28 1v5M12 34v5M20 34v5M28 34v5M12 14h16M12 20h16M12 26h10"/></svg>
@@ -395,6 +396,7 @@ def publish_links(page):
             or "v17" in path.as_posix()
             or "v18" in path.as_posix()
             or "v19" in path.as_posix()
+            or "v20" in path.as_posix()
             or path
             in (
                 h.WEB,

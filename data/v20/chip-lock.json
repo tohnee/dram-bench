@@ -1,0 +1,8 @@
+{
+  "revision":"d9354fb0d73390eeb5c98c3d40056ea8a43d17f7",
+  "url":"https://codeload.github.com/zhongkaiyu/ChipBench/tar.gz/d9354fb0d73390eeb5c98c3d40056ea8a43d17f7",
+  "size":1305532,
+  "sha256":"729a83b8afdad1d050f384ec0c280a99848787b8bebd0796e5fd675563af88ef",
+  "script":"scripts/sv-iv-analyze",
+  "analyzer":"618311b497547b9cb3e65a4ff22da5f9dd4409f096958b0fd00b72de9d9fadac"
+}

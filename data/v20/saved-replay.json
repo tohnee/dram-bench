@@ -1,0 +1,2152 @@
+{
+  "adapter_sha256": "a2980bc74b7480cd000d49c0a982a2c6ab66a84bd008d45fbc6b89f527925103",
+  "records": {
+    "cvdp/cvdp_agentic_async_fifo_compute_ram_application_0001": {
+      "astra": {
+        "answer": "07d9ffcea42a4d8ec4fe5065c81f9acb00ce6862b90fe793a672274a53152378",
+        "response": "ed37de32a74e8a3cc51cc9041d5c4eee7783525cfe868696df4eda159961fbfb",
+        "score": {
+          "log_hash": "133336f111b51d117635fa236687ba18c3368c33b04a7a0222e9904b22984f86",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 57.4582,
+        "state": "ok",
+        "ticket": "233f51786186375a789fff181e050bfa874c0068acf95d4e149a23ca303fe9cf",
+        "tokens": 23394
+      },
+      "deepseek": {
+        "finish": "length",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "df65e1e9d0b148c149641419fbe3ad1d0c8940aead810b97a322c4a9ee1920af",
+        "seconds": 37.932,
+        "state": "incomplete",
+        "ticket": "c365d5391b5172de2907f85e47043e396f788e88d4cb11c9d0f0852037b3e4a3",
+        "tokens": 17135
+      },
+      "kimi": {
+        "answer": "5a2addd7419900b600ca10937586cf3b0073c14f312165d2cd39f02ea2fa2456",
+        "reply_model": "k3.1-pro",
+        "response": "1268b3b9757cee1f2e20103241416a99240e1afd8b111191412aa5fa93c263dd",
+        "score": {
+          "status": "invalid_output"
+        },
+        "seconds": 87.6567,
+        "state": "ok",
+        "ticket": "aef260a69c8b53cb9400a5103dbe8fc774a4196439b87523852f6b0900763a2c",
+        "tokens": 11258
+      }
+    },
+    "cvdp/cvdp_agentic_async_fifo_compute_ram_application_0006": {
+      "astra": {
+        "answer": "00b5afd4eb1a71de416f590c9dfb96897ab881146eab3e64c5ccc401737499a0",
+        "response": "8c685455d782403416e1c51f4a849f31f1543cb5e7eecad55a406600f5e12cf8",
+        "score": {
+          "log_hash": "aca8282068e81b9194f125847d57ab7c23fe600a29ae0738247e22d6942df017",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 32.5515,
+        "state": "ok",
+        "ticket": "738a9e6db0fb990ae5b01d76decc17a3d08ddcd7afbb28bde18c0494c5ab56b9",
+        "tokens": 23233
+      },
+      "deepseek": {
+        "answer": "8e390379a3fa006d4cb9c630d4dc277beb893338d511d228b167989e29ddc764",
+        "finish": "stop",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "4a45e5808d71e60f896c6ad7824d3805e32385ae2dabd1b89cdb430d2562aec5",
+        "score": {
+          "log_hash": "b7f3b1f6fba88df4ad3637233cc2f76b0198d4857abb6821f7f84d52b106e8a4",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 14.8601,
+        "state": "ok",
+        "ticket": "a2045a99e7374de52761e584a6ebec4a4815b9f60d72e3190c0875ae916d2803",
+        "tokens": 11140
+      },
+      "kimi": {
+        "answer": "6fae95171fff3ff5a4c2aa9c8e6a0758aa0bfce4c8bc5f59593c3db1bbb66b51",
+        "reply_model": "k3.1-pro",
+        "response": "d6f08c9a572d185a4eed4ff9478130d6a8b0fbc36bc056c43d0b3441a500cde2",
+        "score": {
+          "log_hash": "498128c7dfbfba9c76ec91de406f068eda18127c24616190e12213f8bdf9e947",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 61.4875,
+        "state": "ok",
+        "ticket": "269603bb262b7fd77e12ce1bce4610f83547b957566aa81839281324fea15338",
+        "tokens": 8701
+      }
+    },
+    "cvdp/cvdp_agentic_byte_enable_ram_0002": {
+      "astra": {
+        "answer": "eca9fc9fa6c8d2f35025a91a9203f586545e5da561371111270c2fd248133bff",
+        "response": "dcd12837e0e994fe53d47dd53b6a90e53f241e0ce6537e1789e8bb7616a3c29f",
+        "score": {
+          "log_hash": "d70cae8e0c57075855931dcf498468f70ff9c1a9a7a4837ae1f529d43af3f967",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 27.1649,
+        "state": "ok",
+        "ticket": "2e8ddda6ae2265c2582c5427d67e45dda879a3484b5a65f874858dd04e91b40b",
+        "tokens": 20340
+      },
+      "deepseek": {
+        "answer": "6240e088539bb01df65e5c22c3d83aeb1df0b77d90cbea29a1f6f06e8a19375e",
+        "finish": "stop",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "1d849a537ee65a8b1a6d3bd52efeabff029d426cf705f008e9b0293c2655d967",
+        "score": {
+          "log_hash": "79288f61e5c62a163c2d2bf78f4a9b8e75be537e6a9b48a6229c4eb053c8051b",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 35.2021,
+        "state": "ok",
+        "ticket": "42f37d0fe834fbbc21483e8952a2cf0eee13bda23619665c75ede9871bac1f3e",
+        "tokens": 12514
+      },
+      "kimi": {
+        "answer": "a08b43cb6792bb0403e2889b77044027ab7215e308f75f6a44e6c91988e97bfb",
+        "reply_model": "k3.1-pro",
+        "response": "a6be44f956cb30c909201e94d8c922bd771ee833a079c3b682657ff3c9a7e8d6",
+        "score": {
+          "status": "invalid_output"
+        },
+        "seconds": 79.7302,
+        "state": "ok",
+        "ticket": "2d61ca68ba5b9e2bb57ecef131add37149f14e5e74bfb438ff6ee4c7e757267b",
+        "tokens": 7848
+      }
+    },
+    "cvdp/cvdp_agentic_custom_fifo_0004": {
+      "astra": {
+        "answer": "ef052dfe3f24da57cb11f39d8a0f4505779f2d46ca916f82b91c455b83c6994f",
+        "response": "242fbe2129593cfe3c0e8652a592ab0445807e9c201850ffaeaf41451f80dbd4",
+        "score": {
+          "log_hash": "ef6dafb1b3ff281d5825a4f14498448785f33af30eb489544b71ab640073cc14",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 50.1099,
+        "state": "ok",
+        "ticket": "5996fc1c6d2b140c5662c107494ae39ce689d605f410cfd1cd823988bf9ea63a",
+        "tokens": 25342
+      },
+      "deepseek": {
+        "finish": "length",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "ca07d13d5bb9471146d76029495a69d1adfe1b61a3ad9b08e2c2d54478b56a37",
+        "seconds": 46.1068,
+        "state": "incomplete",
+        "ticket": "963ae1fb398d0fb36a60f6b8004330bfda59693bc07964ba7be624c2016e1f78",
+        "tokens": 19320
+      },
+      "kimi": {
+        "answer": "8e433c88f8005adbbebc85ad3eb995bd2f9b50314c7e8a1e64e1d31b6fb49225",
+        "reply_model": "k3.1-pro",
+        "response": "1c1dfdea3651f64869bc9c906ffa237235508682ee38938d99fe07dec2eb1cd1",
+        "score": {
+          "log_hash": "593e47c7199a7fa1f29ff8203a685e05e41e17e9558ddbb8d48544beca9d45fb",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 149.3548,
+        "state": "ok",
+        "ticket": "52d1ef426cc4626b40666913dcad0a3609f66847d2ceb956b183d6e737dc4097",
+        "tokens": 14973
+      }
+    },
+    "cvdp/cvdp_copilot_barrel_shifter_0046": {
+      "astra": {
+        "answer": "c36cc1402aa8d10aeba8abad0f8be8dc990c41f9d8c4f7431d0860bfb8bca6bd",
+        "response": "69ea7481cece1379482de88a312c3b512ba3b7334f41a461bc573694ee865723",
+        "score": {
+          "dual_pass": true,
+          "metric": "BLEU-2",
+          "rouge2": 0.5729166666666666,
+          "status": "metric",
+          "value": 0.841303873634377
+        },
+        "seconds": 16.6966,
+        "state": "ok",
+        "ticket": "4e9736148ed42270dac49c9c60f224a0f1e2a590124349820e47c611d053f438",
+        "tokens": 18582
+      },
+      "deepseek": {
+        "answer": "3619ba580721b22f118062183291d315169a41c2d2532c06ab94409d42e2bf9c",
+        "finish": "stop",
+        "output_cap": 4096,
+        "reply_model": "deepseek-flash",
+        "response": "0f4150e87266de045945260c74cb93a3b721abbde72841bb94d68d2cb13ba21d",
+        "score": {
+          "dual_pass": true,
+          "metric": "BLEU-2",
+          "rouge2": 0.5729166666666666,
+          "status": "metric",
+          "value": 0.8874755789461513
+        },
+        "seconds": 2.0586,
+        "state": "ok",
+        "ticket": "89b5a532df2434b9fa79014e2f643c258f451e4100337140327eb1cb715ee51e",
+        "tokens": 2313
+      },
+      "kimi": {
+        "answer": "ccfaaa185c29c284de5e0684a158f0b396c44caec594d79d2417ac7fb24540e9",
+        "reply_model": "k3.1-pro",
+        "response": "5cceb0d750fdfab5f947e9e2e6f59b630361f292f5bda108bd0e6140cd3fd94b",
+        "score": {
+          "dual_pass": true,
+          "metric": "BLEU-2",
+          "rouge2": 0.5729166666666666,
+          "status": "metric",
+          "value": 0.915929552826455
+        },
+        "seconds": 17.9601,
+        "state": "ok",
+        "ticket": "610d9d3636635fdecd07cb6d133bd70f790a0c7bc4f8a1e1f4c9d26de9dc73fb",
+        "tokens": 2779
+      }
+    },
+    "cvdp/cvdp_copilot_car_parking_management_0010": {
+      "astra": {
+        "answer": "373bf668ca3afaa8b947425332c80fcd432c72bfffa8847d8778637aaa38c645",
+        "response": "cb2f8554bbaf8e916cdcba6580ce392db683a727a4dfb28ae23ae1b8d945bed8",
+        "score": {
+          "dual_pass": true,
+          "metric": "BLEU-2",
+          "rouge2": 0.7222222222222222,
+          "status": "metric",
+          "value": 0.981220239382149
+        },
+        "seconds": 15.7168,
+        "state": "ok",
+        "ticket": "85a86ec73b33236ee3c2b2a7ef4b01b1bbbe6447ae4e118164ac9d6ce2ca223a",
+        "tokens": 20054
+      },
+      "deepseek": {
+        "answer": "138795bb96d8a102c0ebb051f9aaff6a55d2cbffe6c77985812d08ef42f014b8",
+        "finish": "stop",
+        "output_cap": 4096,
+        "reply_model": "deepseek-flash",
+        "response": "dfc1721e8b04d1423c0252326c7073229cbce1565dd7ca65767433a1f7110af5",
+        "score": {
+          "dual_pass": true,
+          "metric": "BLEU-2",
+          "rouge2": 0.7222222222222222,
+          "status": "metric",
+          "value": 0.981220239382149
+        },
+        "seconds": 1.403,
+        "state": "ok",
+        "ticket": "22bc3bc733a35358100968648e0254f667afd2ef2addaa3e233b4a76ec3d1cde",
+        "tokens": 4029
+      },
+      "kimi": {
+        "answer": "ab6535a7a5185c696fc1c9cf3a44a95d1e3d8225c7e639da16f732155190d549",
+        "reply_model": "k3.1-pro",
+        "response": "af7d1df998aa0f9ebc5cf9c50e34533de524bf9172f3a11356b9eb903b3f5951",
+        "score": {
+          "dual_pass": true,
+          "metric": "BLEU-2",
+          "rouge2": 0.7222222222222222,
+          "status": "metric",
+          "value": 0.981220239382149
+        },
+        "seconds": 16.5436,
+        "state": "ok",
+        "ticket": "975e33f8c728d4e8afe0a568e5db8fc2e0a7a96ea82ca757782c7502feb6b488",
+        "tokens": 4322
+      }
+    },
+    "cvdp/cvdp_copilot_clock_divider_0021": {
+      "astra": {
+        "answer": "38643304be906f9f8ce07f7997ad237aa798c8d2ed12b947ad3b1806a7d9a3a1",
+        "response": "b2230930016e5dc19ba1336c85e2c5f13605bc004a49d965aaf888978a9582e4",
+        "score": {
+          "dual_pass": false,
+          "metric": "BLEU-2",
+          "rouge2": 0.12,
+          "status": "metric",
+          "value": 0.1874426954930052
+        },
+        "seconds": 10.5736,
+        "state": "ok",
+        "ticket": "ae49027a3ed1bed8f069d1a0413b5bc96db9512335d949cce6dc8cb3094d3c13",
+        "tokens": 17453
+      },
+      "deepseek": {
+        "answer": "530ebcb9b028c437b7d1c0fb5eb80d8152d28c81ad6fa919be60966325c28a5f",
+        "finish": "stop",
+        "output_cap": 4096,
+        "reply_model": "deepseek-flash",
+        "response": "cc946167ec294c2b56c160506d7d6ae1d9a4beaa9f01b1bdd77e7d7f01bafd92",
+        "score": {
+          "dual_pass": false,
+          "metric": "BLEU-2",
+          "rouge2": 0.1,
+          "status": "metric",
+          "value": 0.13867504905630726
+        },
+        "seconds": 2.0295,
+        "state": "ok",
+        "ticket": "fd84bec98feafba604993b5d3fb091d99472bec6338f9a1107ede22e263771bb",
+        "tokens": 1170
+      },
+      "kimi": {
+        "answer": "fa7f1d51e5f3a425a4999f017adcb167d82bed36ab60bb62e61be9a051095f0b",
+        "reply_model": "k3.1-pro",
+        "response": "4957580221cc3899ffbd885c7ec8c22599ea6a47aa07e4f22e9245e54a6c36b4",
+        "score": {
+          "dual_pass": false,
+          "metric": "BLEU-2",
+          "rouge2": 0.1,
+          "status": "metric",
+          "value": 0.1582257031046702
+        },
+        "seconds": 25.6934,
+        "state": "ok",
+        "ticket": "d6060c41adf205b806c55d3a2a668e72003cb42d7381cfa09174a5da74f35c52",
+        "tokens": 2777
+      }
+    },
+    "cvdp/cvdp_copilot_dbi_0012": {
+      "astra": {
+        "answer": "7d3753622ba56e246d57213ba427dac1ff6e837f8d5cf364a6c10a1a23e280b5",
+        "response": "333415553ed2b50491dbb8d71343cd9e771109477c240e255988348b281b8a79",
+        "score": {
+          "dual_pass": true,
+          "metric": "BLEU-2",
+          "rouge2": 0.7021276595744681,
+          "status": "metric",
+          "value": 0.7649654830552322
+        },
+        "seconds": 14.5898,
+        "state": "ok",
+        "ticket": "30065d9278041fa4833617ad705616b028a61ef793a5b547d4035b34d714f67d",
+        "tokens": 18156
+      },
+      "deepseek": {
+        "answer": "443f48d6cfb2528f753b564ca1836b63c3ca072c07c46321f2bf507f1dcd7585",
+        "finish": "stop",
+        "output_cap": 4096,
+        "reply_model": "deepseek-flash",
+        "response": "49668f7139619a915160394bed36ddbbcfaee4823b4184de6ff23549b00edc60",
+        "score": {
+          "dual_pass": true,
+          "metric": "BLEU-2",
+          "rouge2": 0.9148936170212766,
+          "status": "metric",
+          "value": 0.961144149918771
+        },
+        "seconds": 7.8369,
+        "state": "ok",
+        "ticket": "83ae0e5b588da2043cf60a07b9d323c7f1f11fffa46931f8f1ee564150a0fcc6",
+        "tokens": 2479
+      },
+      "kimi": {
+        "answer": "6d3f9d2c5b34a6549285177ef2a0dfba6ec0b1715eef19b421af6357c96fd887",
+        "reply_model": "k3.1-pro",
+        "response": "c34e0ab61e0ac1266a9e474b411e1877eae48128629b46a58a07c1f6bc305bd8",
+        "score": {
+          "dual_pass": true,
+          "metric": "BLEU-2",
+          "rouge2": 0.6808510638297872,
+          "status": "metric",
+          "value": 0.6806750961177591
+        },
+        "seconds": 17.9683,
+        "state": "ok",
+        "ticket": "8035b0f85e49dfc9e2a927c4ad9c1f4ad8edb57783c32643e4fc75bc20e5ae25",
+        "tokens": 2543
+      }
+    },
+    "cvdp/cvdp_copilot_fifo_async_0001": {
+      "astra": {
+        "answer": "339e1b665e3fac5399d187f3746405da995eb7fba9094faa4a66a4e339e839d9",
+        "response": "d52d4567e2251518bca5f937998888f7c93424dd97294cef6680a1145acf3dca",
+        "score": {
+          "log_hash": "00dcb24470bd48fe768a10ac47e79484d9aeb0a72efe715faa5be47e9508fff1",
+          "passed": false,
+          "status": "verdict"
+        },
+        "seconds": 31.6027,
+        "state": "ok",
+        "ticket": "7e20ce46f4cabef52d6914592186d894bdbb5d56f4773d216fc8aa232651a669",
+        "tokens": 18311
+      },
+      "deepseek": {
+        "finish": "length",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "72aa157eba30527c062c3f14f5075710bdf049839b7010e578e03912e82e12f5",
+        "seconds": 48.7275,
+        "state": "incomplete",
+        "ticket": "a29af0c50bbc970bf2c6f4af99ae68fbdd61564ab4dda591e366618b4db58a97",
+        "tokens": 12915
+      },
+      "kimi": {
+        "answer": "d502732f2b40d551516b9c8cf977fd20c4fc20aa3fcb60a4023431887de1932a",
+        "reply_model": "k3.1-pro",
+        "response": "6fa5ca47a55c31cb840e3a700208dce0f7f6560f2c2bbfa710ff44adeee13749",
+        "score": {
+          "log_hash": "41514d0ccd08b246cbedeb11a723a6f8ffbaf3123d46b2647846a9bf65912584",
+          "passed": false,
+          "status": "verdict"
+        },
+        "seconds": 217.4992,
+        "state": "ok",
+        "ticket": "91964f9f0c26ca5b8211ac490d493e484a9b6d1f0717b523858d8bff987250c4",
+        "tokens": 10245
+      }
+    },
+    "cvdp/cvdp_copilot_fifo_to_axis_0001": {
+      "astra": {
+        "answer": "f7844b55d4d5200ed8ed7086ebdebcb60a16ec538d15d9f61e2b3a62d9ea666d",
+        "response": "4334ba6c9e68423d08d3d7bc20e77e1e618d3a6a71dd591097972ab0e2a6c291",
+        "score": {
+          "log_hash": "8cac4343b7a06d974378d1be865e776b778815de2d6488956b6eafbfad28ef41",
+          "passed": false,
+          "status": "verdict"
+        },
+        "seconds": 28.1604,
+        "state": "ok",
+        "ticket": "a42eb1915717911342c9e7081b8d66de3038f967fd31ba3994602d7636164b7b",
+        "tokens": 18567
+      },
+      "deepseek": {
+        "finish": "length",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "3d859b46cb775dafd546473db7020dbbc678deeb3e9dc2442a6966ceebff82fd",
+        "seconds": 54.1035,
+        "state": "incomplete",
+        "ticket": "9097f02127f3926ca8619b7ce43c528faca6ec0a5c1d0ddab072c199a8bd35f5",
+        "tokens": 13662
+      },
+      "kimi": {
+        "response": "0cbd442135a80904cd5ab2c7909c4b2254a18505d56a43cd88377914689f89c1",
+        "seconds": 240.0425,
+        "state": "timeout",
+        "ticket": "b6a316326c992b3de91409c7d3955ef674716b0e015c6fcd861748f6921dc93c",
+        "tokens": null
+      }
+    },
+    "cvdp/cvdp_copilot_fifo_to_axis_0005": {
+      "astra": {
+        "answer": "0e88b2de857ed4ea321818ba300ed8c434a7f7ec8f49b5e9b718fa79c5d0c2ee",
+        "response": "c2c1ad7907ef46ed5e1c48c8cae07407772acb1677a4fe1b85f8f2756c46b923",
+        "score": {
+          "log_hash": "4a780f71582fea3fc9ffc18d1f22ddc945111a6d79d946c7ca37a45c425695ac",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 30.6838,
+        "state": "ok",
+        "ticket": "3b9c12fb957d2e34217df1606fe70efca5c0fd9bc9d0655a55d5758b240d6c04",
+        "tokens": 19884
+      },
+      "deepseek": {
+        "finish": "length",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "0e886ff6a8b9ed5827dc28fb6453167b76e62a437a4acfd84b07b97aee6f4765",
+        "seconds": 53.5331,
+        "state": "incomplete",
+        "ticket": "7017089a908df7066cf09c8ca7888bd7e67fd5aab11dcb98a9120a7eb49135d5",
+        "tokens": 14743
+      },
+      "kimi": {
+        "answer": "4025a6e51220391b027cccc8b454bf3c4f2c63fc8118638203c65164e671f0e9",
+        "reply_model": "k3.1-pro",
+        "response": "f6857ac3233382ad23ba1d09c4bfb51413700f66af0e570a53ef164a5ac357fb",
+        "score": {
+          "log_hash": "e44ca446dec13816d3ba6b4f3746f2a20752f9d48ec586445a72ae3d3bf27e5e",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 236.5994,
+        "state": "ok",
+        "ticket": "1b278833d1ab236c69e7efc4217b6d8a3d9801e2d716eb5c6219390120d8e4de",
+        "tokens": 14229
+      }
+    },
+    "cvdp/cvdp_copilot_generic_nbit_counter_0040": {
+      "astra": {
+        "answer": "7745d9136dd8bf7294c419f6cc65b42283043dc4646b4905df2ccd0497359e00",
+        "response": "25ea8b0ca343623373859ee1a480c4a39c78d1e279e25b4c3a0de785a9d36231",
+        "score": {
+          "dual_pass": false,
+          "metric": "BLEU-2",
+          "rouge2": 0.06521739130434782,
+          "status": "metric",
+          "value": 0.06972103282578837
+        },
+        "seconds": 11.741,
+        "state": "ok",
+        "ticket": "9717e1070e54d896076be0dcea14c3affbf373ebae4e18f000a65a8ed7a34a90",
+        "tokens": 17390
+      },
+      "deepseek": {
+        "answer": "c246a1c693401a302728af07e4f310efc95bcf849ee013b0f420b9131dfcae02",
+        "finish": "stop",
+        "output_cap": 4096,
+        "reply_model": "deepseek-flash",
+        "response": "f612b670ccba4929299999776fe37035884a1672d5082eef6d754111af4cd330",
+        "score": {
+          "dual_pass": false,
+          "metric": "BLEU-2",
+          "rouge2": 0.09782608695652174,
+          "status": "metric",
+          "value": 0.1182073837002082
+        },
+        "seconds": 6.7657,
+        "state": "ok",
+        "ticket": "d12e44845abbd332f7b9603c4d501410e0e4ee8671508801b479453f834a79af",
+        "tokens": 2205
+      },
+      "kimi": {
+        "answer": "32016c681f54474eb30f0e6a4174218c51a28688e7a7375be19aa12642abf278",
+        "reply_model": "k3.1-pro",
+        "response": "b7618003d9bbfd35264f0ef2266a2e90c128045ba277ce92f68395742b0ee156",
+        "score": {
+          "dual_pass": false,
+          "metric": "BLEU-2",
+          "rouge2": 0.021739130434782608,
+          "status": "metric",
+          "value": 4.8540626514460915e-155
+        },
+        "seconds": 33.7606,
+        "state": "ok",
+        "ticket": "91ec90191cc9a8539e079a332f4b36a304a0f1f0c6b83f366fc55d37e2de7cbb",
+        "tokens": 2321
+      }
+    },
+    "cvdp/cvdp_copilot_gf_multiplier_0018": {
+      "astra": {
+        "answer": "398f641bb0c0958da311dab3611a9f01ca6da88b951f3c45b4b211c00615c6fa",
+        "response": "4c21100bf7c32ffd4314727460c041bb39c8485bcbe8ffc3495ca3a5f22d1fcc",
+        "score": {
+          "dual_pass": false,
+          "metric": "BLEU-2",
+          "rouge2": 0.08695652173913043,
+          "status": "metric",
+          "value": 0.11565884925925139
+        },
+        "seconds": 9.9798,
+        "state": "ok",
+        "ticket": "ae93e0a590a5e6fc97fd065b3a23aae0e1336684aa57096f9f7cdc3a792ee51f",
+        "tokens": 17260
+      },
+      "deepseek": {
+        "answer": "ea5e77b463f2cd92ade80b1ebf7cbb6036b62a91cfa91bb121504dab1e3b6442",
+        "finish": "stop",
+        "output_cap": 4096,
+        "reply_model": "deepseek-flash",
+        "response": "1f5300ed8917f4046f5d77e2fca26a0736e6b141482839d227bcb2de71c78ae8",
+        "score": {
+          "dual_pass": false,
+          "metric": "BLEU-2",
+          "rouge2": 0.06521739130434782,
+          "status": "metric",
+          "value": 0.14420213312711358
+        },
+        "seconds": 0.812,
+        "state": "ok",
+        "ticket": "66d466af1f2ac2c3a135b9fd0b5f0b8dac34b69d80b5492166127870a2b95b18",
+        "tokens": 777
+      },
+      "kimi": {
+        "answer": "8f4c2bd4a2e4dbcd51fbda1efd1c96d5a7c413e3c3b38b885e62bb4996407e26",
+        "reply_model": "k3.1-pro",
+        "response": "088b5bec572c7d3c80aa7e1160fea17ec4a1786572ac6c103ceca48e8d0973b9",
+        "score": {
+          "dual_pass": false,
+          "metric": "BLEU-2",
+          "rouge2": 0.08695652173913043,
+          "status": "metric",
+          "value": 0.14893132269037218
+        },
+        "seconds": 11.6301,
+        "state": "ok",
+        "ticket": "46f5a3edf9f4cf162d40740bd876c5a124d42ad05fd0c6e87dace8ee779e72a1",
+        "tokens": 1483
+      }
+    },
+    "cvdp/cvdp_copilot_gf_multiplier_0019": {
+      "astra": {
+        "answer": "afe4b57164d10c9fe23e3fd189cb6234d7d8a0e6b32966aede01486c363e323a",
+        "response": "7d51a7c194704023baf05b79d570c334abd141e8e6e6a53c16767bc774f00b30",
+        "score": {
+          "dual_pass": false,
+          "metric": "BLEU-2",
+          "rouge2": 0.16981132075471697,
+          "status": "metric",
+          "value": 0.251844040206214
+        },
+        "seconds": 15.8149,
+        "state": "ok",
+        "ticket": "196bdbc97a4c997e03e3b6161b67b7126e97af0c3a2bf95c3a0126dd3793d5a7",
+        "tokens": 17940
+      },
+      "deepseek": {
+        "answer": "ad295ab812cd827c41f8ee6e80fdf66fdde397434760d35252dbd3fec369753c",
+        "finish": "stop",
+        "output_cap": 4096,
+        "reply_model": "deepseek-flash",
+        "response": "7cb13ecda6b85580cbdc3299fb1df97d67f3c9316e83b98d3ac5123b77019f80",
+        "score": {
+          "dual_pass": false,
+          "metric": "BLEU-2",
+          "rouge2": 0.09433962264150944,
+          "status": "metric",
+          "value": 0.15765577737773123
+        },
+        "seconds": 1.993,
+        "state": "ok",
+        "ticket": "96d214e5a74417cab99c18977ca05156587d0aa975f2a3c7f9c571d783886589",
+        "tokens": 1662
+      },
+      "kimi": {
+        "answer": "33bfba45a2128016bf219676e15ab058536002d2e7c8b8c9adb5d5e0fecad013",
+        "reply_model": "k3.1-pro",
+        "response": "5173b88115d24e7e98361aa1280f1227adff3e7f93dee359f30c055191ece1b7",
+        "score": {
+          "dual_pass": false,
+          "metric": "BLEU-2",
+          "rouge2": 0.07547169811320754,
+          "status": "metric",
+          "value": 0.14145866200843532
+        },
+        "seconds": 17.0765,
+        "state": "ok",
+        "ticket": "43532863f266f7e3c23ff4f76c6717fd0f53c1c64972cc885ab02333fe4ea325",
+        "tokens": 2059
+      }
+    },
+    "cvdp/cvdp_copilot_load_store_unit_0013": {
+      "astra": {
+        "answer": "40d683889b6537e2dfcaeae34f657b6c3038e1e03bdc5a35f2c1d7c49f78b6a5",
+        "response": "f2ac096bd2bac14e19165dffd79d26d3a4377e4c0886af5fe9875a211e250045",
+        "score": {
+          "dual_pass": true,
+          "metric": "BLEU-2",
+          "rouge2": 0.7441860465116279,
+          "status": "metric",
+          "value": 0.5223225677592974
+        },
+        "seconds": 14.4712,
+        "state": "ok",
+        "ticket": "870fa7341dbff16a6576bb62f8f9456a09ff3e8672eea25b387cc71bc8e961ed",
+        "tokens": 22461
+      },
+      "deepseek": {
+        "finish": "length",
+        "output_cap": 4096,
+        "reply_model": "deepseek-flash",
+        "response": "3476c79289cadf027e7cceafe733a5193e97e36b43698f01f49f1db9270fd252",
+        "seconds": 15.0838,
+        "state": "incomplete",
+        "ticket": "76f3de819ecb480131e839cced2531163c5772904ec7f192ac8bee3c1210d482",
+        "tokens": 9969
+      },
+      "kimi": {
+        "answer": "18620dba71ff737cd53ffa53856ed918dcfd9d531f008496b1a38b84edc89d84",
+        "reply_model": "k3.1-pro",
+        "response": "affabe1ccaa03a9b91f9f2adfb2e10b83a27050988ed949cd0110c8e3f8d9697",
+        "score": {
+          "dual_pass": true,
+          "metric": "BLEU-2",
+          "rouge2": 0.7674418604651163,
+          "status": "metric",
+          "value": 0.5611998101541534
+        },
+        "seconds": 112.018,
+        "state": "ok",
+        "ticket": "5ba17f142dffb67f4c202f246ce42c579a520e5b039498efa976512c63e69149",
+        "tokens": 10236
+      }
+    },
+    "cvdp/cvdp_copilot_radix2_div_0004": {
+      "astra": {
+        "answer": "61cc1b206433086398befaa1ce28653f4d285b3a45cb24137983272a8cadaab4",
+        "response": "f5f305ed4ba47e8ee966b4bd271da2333ef1a6cfb65a78080120c32809c3eab6",
+        "score": {
+          "dual_pass": true,
+          "metric": "BLEU-2",
+          "rouge2": 0.7244897959183674,
+          "status": "metric",
+          "value": 0.5138957601733511
+        },
+        "seconds": 18.1619,
+        "state": "ok",
+        "ticket": "c7951237c67fc2c4c6a372303e1c058cac06b3ed19ced051c9078ae6f326cf26",
+        "tokens": 20801
+      },
+      "deepseek": {
+        "answer": "fbb19c2d369222d018902cc70b4aa4d88fe7cbe005a90ad8bd3b22735379575b",
+        "finish": "stop",
+        "output_cap": 4096,
+        "reply_model": "deepseek-flash",
+        "response": "1dc7a622f79fb375bed03f891ec5f54a4dbe2581b8094dfc215310dea22f6f32",
+        "score": {
+          "dual_pass": true,
+          "metric": "BLEU-2",
+          "rouge2": 0.5102040816326531,
+          "status": "metric",
+          "value": 0.5704495253597208
+        },
+        "seconds": 2.5684,
+        "state": "ok",
+        "ticket": "c9100ef13728175a2a383daf44e3c9e1cfdd9e40852a2e1a181c5ff3c9d2df4f",
+        "tokens": 4682
+      },
+      "kimi": {
+        "answer": "3a00ccf59462b3ae76fe43c736ee3f9182d3a03eecf60895390539d7d8314693",
+        "reply_model": "k3.1-pro",
+        "response": "c093500c9e144403221e643c6019cd3698efedca0ebf35a79132abef558825c6",
+        "score": {
+          "dual_pass": true,
+          "metric": "BLEU-2",
+          "rouge2": 0.7244897959183674,
+          "status": "metric",
+          "value": 0.5307448924342753
+        },
+        "seconds": 28.0188,
+        "state": "ok",
+        "ticket": "59260b7da6ac771262777f8ea9bb4651f97733a28413542c2495c9273d94ece9",
+        "tokens": 5132
+      }
+    },
+    "cvdp/cvdp_copilot_sdram_controller_0001": {
+      "astra": {
+        "answer": "d5d505d723e12f4a4c6269c345eef0c7f694d0433471dfa26d636f3cae8a21c7",
+        "response": "48b3e3114c8e5c832839b59abb7d3523ac76b81247c13e661787148333da13e1",
+        "score": {
+          "log_hash": "db49f5145e8c075f43e99fbf2c68e342663ed5353b7b5700c9e738d837c8dc4a",
+          "passed": false,
+          "status": "verdict"
+        },
+        "seconds": 38.1756,
+        "state": "ok",
+        "ticket": "4de9d9efe0730a1917941a3c488ca248c4c41c8cc6c50fe9d0a7d0322806f8cc",
+        "tokens": 19242
+      },
+      "deepseek": {
+        "finish": "length",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "ee451092572dbe4343d5a1dd6e378db506880a80030f1f627ee3bc3c95a1d251",
+        "seconds": 53.0218,
+        "state": "incomplete",
+        "ticket": "cb5065898200e7d884878ad01797e01afdabb13771125a5b7d5a82d1b0ef4cfb",
+        "tokens": 13775
+      },
+      "kimi": {
+        "answer": "2e2759e2e24d78249eb4c468fe4ca85c1348343d696ca0221772d90c5cae1e64",
+        "reply_model": "k3.1-pro",
+        "response": "e609b5db6434aba57973e179c9c0c23fb9d0eeecef2102ff4cdcc0f1019c89cb",
+        "score": {
+          "log_hash": "e1cc40c7029e18f0ea2783052b1276ad82ab2d324b217b9e5b3cf6c23b860e1b",
+          "passed": false,
+          "status": "verdict"
+        },
+        "seconds": 199.1689,
+        "state": "ok",
+        "ticket": "d792a0f3d0fdc202392922e1f7f40e2d56af98cf62363d0fa2125a4db9aea91f",
+        "tokens": 8771
+      }
+    },
+    "cvdp/cvdp_copilot_sram_fd_0021": {
+      "astra": {
+        "answer": "69c90b6b650b9f3fc00d106e0b3d7601a0bf1c5c5a0e356464a1f98b48eb855c",
+        "response": "532b274611578cc048b15866d74aaf30591277bddda35d7037876e4afd130dd2",
+        "score": {
+          "dual_pass": true,
+          "metric": "BLEU-2",
+          "rouge2": 0.8648648648648649,
+          "status": "metric",
+          "value": 0.9225597451607607
+        },
+        "seconds": 12.9319,
+        "state": "ok",
+        "ticket": "8f63fa61003a61f215fce674cb0dbb3a590355bbcd892e9ff3e9f8fa3aaaadd2",
+        "tokens": 21291
+      },
+      "deepseek": {
+        "answer": "ce645f63325d7d54da040b8dd4b3885e98095eeee5638ad631c25d5b95253164",
+        "finish": "stop",
+        "output_cap": 4096,
+        "reply_model": "deepseek-flash",
+        "response": "4d4ba2f89a347352243c4222322762d905edd996eaff3716449aa4db9a45cf61",
+        "score": {
+          "dual_pass": true,
+          "metric": "BLEU-2",
+          "rouge2": 0.8648648648648649,
+          "status": "metric",
+          "value": 0.9225597451607607
+        },
+        "seconds": 4.1396,
+        "state": "ok",
+        "ticket": "0d8303e02ff89895575a29c2dd57d2ebf5cccb60fb554d95e4be6e4f7f8fd2ff",
+        "tokens": 5917
+      },
+      "kimi": {
+        "answer": "585c7bd752859267cc133fd7c338f57fe938918a4d5e2a28280b726568633116",
+        "reply_model": "k3.1-pro",
+        "response": "b79ee2732759e2330dbae53daf873d51e1c54093c5e71b9cdc412a8f5259477c",
+        "score": {
+          "dual_pass": true,
+          "metric": "BLEU-2",
+          "rouge2": 0.8108108108108109,
+          "status": "metric",
+          "value": 0.8980364634507748
+        },
+        "seconds": 38.1675,
+        "state": "ok",
+        "ticket": "baf8d2594524067f8b5eeae6261c9af746c49ac0e49721abad41b33cc8d913d3",
+        "tokens": 6397
+      }
+    },
+    "silicon/case_0013": {
+      "astra": {
+        "answer": "a489f24f0d1cafe378b45ef5bf5a6d38f82f80598c6d2325ada40ea8f63430b5",
+        "response": "26c144c072f87637d411c2dd93ece778399f10cc24151f613d07ad548406ee93",
+        "score": {
+          "log_hash": "9ba65007eef852aeb1901f95a0ebd931e30e6b8ab23efcd1d72ed5e638348d95",
+          "passed": false,
+          "stage": "behavior",
+          "status": "verdict"
+        },
+        "seconds": 110.6057,
+        "state": "ok",
+        "ticket": "5131b6a8269e38b2519c94d9fddb44f8875e36db49cbe333d501a685a92a1375",
+        "tokens": 26363
+      },
+      "deepseek": {
+        "finish": "length",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "67c504164ded9c7c039ae3c998d97bee6547071f3c50dfe7428308bb8943e2ab",
+        "seconds": 54.387,
+        "state": "incomplete",
+        "ticket": "b90ff704257a39f643877c2a5ba48825931d46a7ab950a541eea7418d4532a46",
+        "tokens": 17491
+      },
+      "kimi": {
+        "response": "10d0b68f8c4959159b638553248f36f8aecf69f009d51c08e618be1ef623d617",
+        "seconds": 240.0491,
+        "state": "timeout",
+        "ticket": "89c23b2203127b90cd89095ca50331fdc404239e424ec303dd7ba18f72935434",
+        "tokens": null
+      }
+    },
+    "verified/chipbench/Prob002_implement_full_subtractor_using_three_to_eight_decoder": {
+      "astra": {
+        "answer": "c60bceeb84a1c39eb0e52ee0b5d08036dce5124801feed6e6c9f58a044d34a23",
+        "response": "32d42cb6e68d547cc3c4b7df972e5b1f2fdc9a90c9db0725d14ad40b90a1a4f6",
+        "score": {
+          "log_hash": "dd0a4af6c6e6b23f71681d0828bcdf66e118ef4680f68716d983826ea728b95d",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 31.9329,
+        "state": "ok",
+        "ticket": "bb52aefd6b403c6ba8a31b0a606827f846f9b02bfcb047b7ceda9f5cac09afe6",
+        "tokens": 19154
+      },
+      "deepseek": {
+        "answer": "5d9deeceb2cef41592c98be6ea8c8b3e3dbc10afceb59d099d4bd827cc398ee2",
+        "finish": "stop",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "6c3a1cd67b88b37371229dd687e1d36d50a0eae34caac812cc63beb3bf052f36",
+        "score": {
+          "log_hash": "dd0a4af6c6e6b23f71681d0828bcdf66e118ef4680f68716d983826ea728b95d",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 7.0571,
+        "state": "ok",
+        "ticket": "a6cffc27d94e40d66294c7fa81cf2372578ce34c7733cbe2ddee8345ab50a1f6",
+        "tokens": 3651
+      },
+      "kimi": {
+        "answer": "7dad462c45b841a86e8bfd963f8c5d3bdca70f6e9490780dd8d8ef31205a5c1d",
+        "reply_model": "k3.1-pro",
+        "response": "28f889c0fd2479792f9fbf20af6947f428539c2546ebc8b5d8e2cb935a2cd2ae",
+        "score": {
+          "log_hash": "dd0a4af6c6e6b23f71681d0828bcdf66e118ef4680f68716d983826ea728b95d",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 25.3734,
+        "state": "ok",
+        "ticket": "77597ff54c90c3e240fd3daf7adb3e6515a4e685994032bc8066dd01dcb084cc",
+        "tokens": 3722
+      }
+    },
+    "verified/chipbench/Prob004_continuous_input_sequence_detect2": {
+      "astra": {
+        "answer": "1730781b94251b12d9027515bca561e958d03723d488952659f44a7615a694fd",
+        "response": "9e99c8a882583f91433ea72c8ca8ec53c85b5f2e7a6c8c20cdf63e36ff951ec1",
+        "score": {
+          "log_hash": "ce5bf37e6d29335ce8950d1cb785dd85385f30f409adb77df77f696c0d6d67d2",
+          "passed": null,
+          "status": "compile_error"
+        },
+        "seconds": 14.0032,
+        "state": "ok",
+        "ticket": "7375ccb14e9a3f53b0b41af3b318bc6a675d905b46883847d455e8251a18d39c",
+        "tokens": 17368
+      },
+      "deepseek": {
+        "answer": "a9066ac4cd02ff917ddc651b1c65e979aea17b08d4ce3fe7676f844801eb96c7",
+        "finish": "stop",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "167001fbffee3d53b870dd77966190ab83bba9ccc5a850bb017c2c5e1e94cf9b",
+        "score": {
+          "log_hash": "f8b04fa71f137e18d5b0b848ba066453541b9cf5b78185b8db4b449c44dd38f2",
+          "passed": false,
+          "status": "verdict"
+        },
+        "seconds": 13.2865,
+        "state": "ok",
+        "ticket": "410a89a4c3bce15466a2cf510f7d924e4f781a433ef8d7986bb4383c9f9dc6ef",
+        "tokens": 3497
+      },
+      "kimi": {
+        "answer": "ab67d9d4d26c4fa48fea2f185c1c7346490b65a6bf70571ffe467392c8c9557a",
+        "reply_model": "k3.1-pro",
+        "response": "563c1d94e79e4ea68afb7483f3ddc135094beeca0dcbe49fccbf6cf313d4c812",
+        "score": {
+          "log_hash": "33d1de921a93c309aae19449c6bff3c35e7fd8ca525019eb47e6ed7c6077bb7b",
+          "passed": null,
+          "status": "compile_error"
+        },
+        "seconds": 78.7817,
+        "state": "ok",
+        "ticket": "564a0129f3717a455164698919d0166250da89829b3e9b3687a62641284acfa2",
+        "tokens": 3877
+      }
+    },
+    "verified/chipbench/Prob015_vending_machine2": {
+      "astra": {
+        "answer": "fc3b8e163266dc7ce48439bbffa3ddab61dfabd613c9fd54b1d2a5af634146f4",
+        "response": "2959a57430d6508d5bba4fc1f524e6c92cf4e5df51c197d6b68dd32d51625466",
+        "score": {
+          "log_hash": "faca7998fbbb39213b424fda8f9a72e0b32e5fac84cb07aad0d0cc4880ebd5ba",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 17.5029,
+        "state": "ok",
+        "ticket": "6c8b56b70851ed0a21ac1821aabefcc9352541d9820e089548b771fae102b685",
+        "tokens": 17620
+      },
+      "deepseek": {
+        "answer": "fec651aa04e15d062be9f0df821aa755b1d11ea6926678a81b6e3d4fcae2cdd9",
+        "finish": "stop",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "4973200f8e3554dde9912fff17443b7732b059c36aa2e9a891a9a7c920215bb0",
+        "score": {
+          "log_hash": "74586eeb077b3d5078e77c24611afb1f69e060768180b92be4f38b5162bf388b",
+          "passed": false,
+          "status": "verdict"
+        },
+        "seconds": 38.982,
+        "state": "ok",
+        "ticket": "357e687b99054bdcfb7f662859d0ca869cdd697118ce089c02ccabdd0db5b6cc",
+        "tokens": 9621
+      },
+      "kimi": {
+        "response": "ff3adaae6d698ef3a54a93430e4177be3bb6058e224b7fdc423ea84a7ff313fc",
+        "seconds": 240.055,
+        "state": "timeout",
+        "ticket": "0c3300d780ea198588a72982d4cf846d37312547ebe27e0b7cc006c98ab55922",
+        "tokens": null
+      }
+    },
+    "verified/chipbench/Prob020_write_state_machine_two_stage": {
+      "astra": {
+        "answer": "9c90d92c84701058f9bffd1099f8c8ace0ab1f17e7281a0dc2e0bf5d9936028c",
+        "response": "846c91a85e5a61ffbc9e67014e8d13438fe4303f4cbae6ccd527043f7fca6e17",
+        "score": {
+          "log_hash": "df3bc76e75c9dd363c006390c9b2b78fca1784ef70453da959c27d3f1303b427",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 16.222,
+        "state": "ok",
+        "ticket": "229606d3f58d080c393196bc78684d8fda5e8e4c4347f4f4dd663e6c10706eb2",
+        "tokens": 17249
+      },
+      "deepseek": {
+        "answer": "52d1f3c9cd9b636106bcd0ed3e990ac6a6e7b79796612ba9f1eae651b6af8d1d",
+        "finish": "stop",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "948644fbe171b50b7d33d1bcbc066dde29a7b7964846c7c796045296ae83a475",
+        "score": {
+          "log_hash": "df3bc76e75c9dd363c006390c9b2b78fca1784ef70453da959c27d3f1303b427",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 21.2613,
+        "state": "ok",
+        "ticket": "f9c39e95c9b4bb3cb4b1ee24918aa1346290afc1636a874085e8ea99fb3c6ef4",
+        "tokens": 5717
+      },
+      "kimi": {
+        "answer": "6db58f5249f680bf389e66328055f254ab8b97155b6844689d297ae20b7eee16",
+        "reply_model": "k3.1-pro",
+        "response": "539fd8805e2be3ccd19d8b5b2655efee3705a74ee4e811541921375376aab9c8",
+        "score": {
+          "log_hash": "df3bc76e75c9dd363c006390c9b2b78fca1784ef70453da959c27d3f1303b427",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 53.6843,
+        "state": "ok",
+        "ticket": "e59672efe849f3b1ebcba7c20803fe3d9140b4e10bb3a1ca7202c01254a28cc2",
+        "tokens": 3692
+      }
+    },
+    "verified/chipbench/Prob030_simple_implementation_RAM": {
+      "astra": {
+        "answer": "b4a71b749da8953667a8842fb5e6f5e8830d275669f9a8c010f9336159d1af44",
+        "response": "7e28b9edc6a75150297e3dff8b38ffe7e1aae9e39a11af2db74f715c4e6300a6",
+        "score": {
+          "log_hash": "4e8fa3ea4c2e8bf10113adece55e16ab5ca62b9d4cefdade86d40ca7de396d6b",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 15.4273,
+        "state": "ok",
+        "ticket": "e191b43d74ab14c09a357e600eb843d6cc59f57a59fec3cb6f33e91fc11962f4",
+        "tokens": 17267
+      },
+      "deepseek": {
+        "answer": "d92b9742bebdfcb194da145c3df74d3d1d22dab7d620e59b675be033f667be26",
+        "finish": "stop",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "006091bbc0391f493c5d1468826d829d7e76e238a3ba8bd89aea34ff0d80aa0a",
+        "score": {
+          "log_hash": "4e8fa3ea4c2e8bf10113adece55e16ab5ca62b9d4cefdade86d40ca7de396d6b",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 6.9176,
+        "state": "ok",
+        "ticket": "7b8888ce16638819b582e81afc4e85f67354f8312629bfc16d6871c5849325b3",
+        "tokens": 2090
+      },
+      "kimi": {
+        "answer": "36550123023c72380aeff4e718e0cd18786e369c629c9f777126b17b50364ef0",
+        "reply_model": "k3.1-pro",
+        "response": "f348dd34d5608fb6934796a8833b9c3d0267388bb0a1385e9474b3844016dc58",
+        "score": {
+          "log_hash": "4e8fa3ea4c2e8bf10113adece55e16ab5ca62b9d4cefdade86d40ca7de396d6b",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 23.3676,
+        "state": "ok",
+        "ticket": "44396a9e25612902ac2c5728d2f030a2ce22e1af3aaf89b5c70925c9a1b1d6b6",
+        "tokens": 2078
+      }
+    },
+    "verified/chipbench/dataset_debug_zero_shot_arithmetic/Prob011_4-bit_carry_look-ahead_adder_circuit": {
+      "astra": {
+        "answer": "40e566d8c7fc417e613d6b88da609faf9d8b4e1940675bda354f56abe9cedbd4",
+        "response": "d2566af0bc8974f1b6dad06cbd72e36628d3397fde5c7ab1f07b658d70ad7663",
+        "score": {
+          "log_hash": "a9d3327e89a00ba26682321815048500702bc6c39caad7334748a866544cd55b",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 20.4427,
+        "state": "ok",
+        "ticket": "e2a411a30d712d85d925a40c088a408d0161816d846b4ce61ea9b45026811fef",
+        "tokens": 17731
+      },
+      "deepseek": {
+        "answer": "bd10e1d4be296d54807f1af97052a05af8a55a38bbccd0ae649ba84dd5b8541d",
+        "finish": "stop",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "36962196afc02424ef08fee2a4ca8cedf61a2e28cfee62a421c5fff88aadcacd",
+        "score": {
+          "log_hash": "a9d3327e89a00ba26682321815048500702bc6c39caad7334748a866544cd55b",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 5.5473,
+        "state": "ok",
+        "ticket": "6570450e5ee0b0e333ae1ad3af601245e335cccf854d8c7baeaa944754ce735c",
+        "tokens": 2094
+      },
+      "kimi": {
+        "answer": "3b214e4c7b4001c2c7ba5ff4a312028643305798bcdd340657ba050c21278ff8",
+        "reply_model": "k3.1-pro",
+        "response": "ce0ed650b81c2d5307e8e9eb2fb085cf6edc25205a09d9ac661d03d2106d8196",
+        "score": {
+          "log_hash": "a9d3327e89a00ba26682321815048500702bc6c39caad7334748a866544cd55b",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 27.2218,
+        "state": "ok",
+        "ticket": "982710e5d645708baa2e12067b00e5816a232874a4e6a4ab44d4bdcdb56ef5a3",
+        "tokens": 2274
+      }
+    },
+    "verified/chipbench/dataset_debug_zero_shot_arithmetic/Prob028_up_and_down_counter": {
+      "astra": {
+        "answer": "e85515bc010565a59b9480b7ac9e8dec0bcfed5c94c89fcd49b42073ee8db528",
+        "response": "61419e1cdd31d8a3e9ef588856ff6bd518a33c9168d26d7ad55781a54c534dba",
+        "score": {
+          "log_hash": "3ed9e33f64313eb2ed238bfee5492a4596d167bf8df895c3c295f37cb43a5b63",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 12.3676,
+        "state": "ok",
+        "ticket": "1c83782b0f94bb7c2b088a879809846a1d35746789f6e9203de921f457e71b90",
+        "tokens": 17539
+      },
+      "deepseek": {
+        "answer": "e971167299c8c880438c96a893fed002dc175475a9902571bb1ab20c4109dec9",
+        "finish": "stop",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "6a05be7ccfc3a47643f00672859383ea892e816b4e6bab620667fcf62bb97863",
+        "score": {
+          "log_hash": "3ed9e33f64313eb2ed238bfee5492a4596d167bf8df895c3c295f37cb43a5b63",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 2.88,
+        "state": "ok",
+        "ticket": "bbf00dbd84c843c629ffbf7613ec4a8cb513fb02a30ab314dba0333e5549cec4",
+        "tokens": 1491
+      },
+      "kimi": {
+        "answer": "2d4022b951f306b13779c1bc6b8256f3dd46810a9d6327662a0c3fa2c7f9c473",
+        "reply_model": "k3.1-pro",
+        "response": "3e278f0a46ef15933330c3acd6c7989e7b8a1a7e8b305b11045fa4c742ec6e82",
+        "score": {
+          "log_hash": "3ed9e33f64313eb2ed238bfee5492a4596d167bf8df895c3c295f37cb43a5b63",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 22.8257,
+        "state": "ok",
+        "ticket": "e002dd350a193092e7784100524d781c97029182e91ddf90a5b76282ec0902ee",
+        "tokens": 2197
+      }
+    },
+    "verified/chipbench/dataset_debug_zero_shot_assignment/Prob003_non-overlapping_sequence_detect": {
+      "astra": {
+        "answer": "064017418bdabfbcdce856fdeae7b527fd1f683d738e66952c06e287ac8507a2",
+        "response": "c6a2c1e136588b8a0bf435a4b7fb7755e6f52dce59f134b1f7a27016b4fc3cb2",
+        "score": {
+          "log_hash": "e8c9665d2e6d187782449945895b1302d68e65f0237a96583422fb9522088523",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 20.1983,
+        "state": "ok",
+        "ticket": "3ecbc3181d1ef7f2062be9963b6d9dc6b68f07de54ff1d31ff54bcbb0ae327a1",
+        "tokens": 18282
+      },
+      "deepseek": {
+        "answer": "5f6bdd76fd7ed682164727ce19a1719a0674b0f316b0946c8fae0e03b56899ce",
+        "finish": "stop",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "3a8a45a6f2803fb416f531b977c430d304742bcda39c10629512e894bd01f334",
+        "score": {
+          "log_hash": "e8c9665d2e6d187782449945895b1302d68e65f0237a96583422fb9522088523",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 11.7233,
+        "state": "ok",
+        "ticket": "0e78a98014f2f986055b99794fba09100950794113363e2c82238419d4eb1ef2",
+        "tokens": 4131
+      },
+      "kimi": {
+        "answer": "f81525b5893b4115c0e02b338cb8890d65e618e0b534d01636f0646bdb21c9df",
+        "reply_model": "k3.1-pro",
+        "response": "65f4f397f1df7befb75e2f5cfa9684789665075c404234596358810a44347c7e",
+        "score": {
+          "log_hash": "e8c9665d2e6d187782449945895b1302d68e65f0237a96583422fb9522088523",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 46.8856,
+        "state": "ok",
+        "ticket": "477e91829913c5f8626ea56c05f7994b518293e374a728fcf6a731e4b15961df",
+        "tokens": 4160
+      }
+    },
+    "verified/chipbench/dataset_debug_zero_shot_assignment/Prob011_4-bit_carry_look-ahead_adder_circuit": {
+      "astra": {
+        "answer": "b931e9673aef81acfe7261f30edbaa4c1a7f0f02b2bc9bd88062a09ac16f90c9",
+        "response": "13912e9bffb3eb767d5f221e53bd508ee9cd6241f2ec0735d00fed2382258465",
+        "score": {
+          "log_hash": "a9d3327e89a00ba26682321815048500702bc6c39caad7334748a866544cd55b",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 20.9617,
+        "state": "ok",
+        "ticket": "c892d247d4b5fefd82c39479ec9596f190d7ca46054e48aa15fdd222c3a07a89",
+        "tokens": 17699
+      },
+      "deepseek": {
+        "answer": "49cfb35d7b328a53d57397ce7c2efe34c5c02ca33410ea31e5ee63fa4f17a24b",
+        "finish": "stop",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "12a56853f0736a6faf2100fa0168c31f76981c11249855273a8751a4149c1a72",
+        "score": {
+          "log_hash": "a9d3327e89a00ba26682321815048500702bc6c39caad7334748a866544cd55b",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 6.0411,
+        "state": "ok",
+        "ticket": "2b19488e09a39350fcaf8f711c184110326e098a8e7022d3f896766b2235a0a2",
+        "tokens": 2262
+      },
+      "kimi": {
+        "answer": "ffb481327515110eed6380e6d6b5892d90a3a6c6c49fafb7a03d3da970b57477",
+        "reply_model": "k3.1-pro",
+        "response": "adbe7e046de0864f188cdb2f7d9f5b143fb78fb12ba4eaf04a48f7fec54823d0",
+        "score": {
+          "log_hash": "a9d3327e89a00ba26682321815048500702bc6c39caad7334748a866544cd55b",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 58.1649,
+        "state": "ok",
+        "ticket": "0dca3c50fe6ff7294d7bd12e2a43f5657b2d094ce09cd75478ff534d42a30501",
+        "tokens": 2856
+      }
+    },
+    "verified/chipbench/dataset_debug_zero_shot_state_machine/Prob003_non-overlapping_sequence_detect": {
+      "astra": {
+        "answer": "c85042b9e24c26d1c872055fd1aa108af83faef02eb683bb32fda54688cc151c",
+        "response": "d0129d6510f102423aeb016882aa8a8ae31622a8a6725931cacb7e504bcbb339",
+        "score": {
+          "log_hash": "e8c9665d2e6d187782449945895b1302d68e65f0237a96583422fb9522088523",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 19.4005,
+        "state": "ok",
+        "ticket": "019e8dc3b58c289592661e594b051db27ae3b2ecd38f2af97ad5ac4b1765fd11",
+        "tokens": 18233
+      },
+      "deepseek": {
+        "answer": "e213421c55206ccf69fc8322a9ce15ead2d2b36cf578c1c74bec29951858b47d",
+        "finish": "stop",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "3f275a0e37056feeaed87d30cbb097f1bb8353ff41fcb098075aafbd682b6de8",
+        "score": {
+          "log_hash": "e8c9665d2e6d187782449945895b1302d68e65f0237a96583422fb9522088523",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 20.3792,
+        "state": "ok",
+        "ticket": "b9d1ec428fc0b4096b1e63751e2d8bc6503548dffae8a0162f3997ccc9e0a45d",
+        "tokens": 3919
+      },
+      "kimi": {
+        "answer": "158a861d5dafbdae2e88ee4458b29bc32c62f8d655d109fb5fe1b388d9b30926",
+        "reply_model": "k3.1-pro",
+        "response": "4c7ccfc444f2b4bea7f9c3cf697191b6e40e9dfc38f5e2b9c4160b8cdeae0b62",
+        "score": {
+          "log_hash": "e8c9665d2e6d187782449945895b1302d68e65f0237a96583422fb9522088523",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 56.7248,
+        "state": "ok",
+        "ticket": "f9942ad47f8c21c0777c1cb295ee96fc3e24f416db5e69670d83ac7bb8e1358d",
+        "tokens": 3684
+      }
+    },
+    "verified/chipbench/dataset_debug_zero_shot_state_machine/Prob004_continuous_input_sequence_detect2": {
+      "astra": {
+        "answer": "551fa8d8c2b8f0b297e07c183a7df5715f447e1d47976de707f6e463974ce91b",
+        "response": "094eecf15fe94b57478bd126e5cdacb74cf75c55d8504d2cf689d587dc15245e",
+        "score": {
+          "log_hash": "415c3e3f9605306c2f66571a0fb9279853be9197c5d128babf612ae4f48d1355",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 16.3346,
+        "state": "ok",
+        "ticket": "8586d46682711ff0915cccd04ff83e6150beaa7864b26d44b38e686ed50e628d",
+        "tokens": 18222
+      },
+      "deepseek": {
+        "answer": "b56e0159d38d8c60e5a7aa25a84dac5171305c3f56daf855bfec42b7fc61c006",
+        "finish": "stop",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "fc2772796b475ebe39e51ba88a5144ac6d7ec2baf2279fac3e082e6d958aedb6",
+        "score": {
+          "log_hash": "c80abf441d150952988f380cb4ac7cd0a3614d2b6f3ca416b8a22045d6ac31bf",
+          "passed": false,
+          "status": "verdict"
+        },
+        "seconds": 6.8098,
+        "state": "ok",
+        "ticket": "e9fdc311e8906aa588c33b57fea315aa7ba06d3b8dd2cdc3b0d371a6733596b6",
+        "tokens": 2907
+      },
+      "kimi": {
+        "answer": "fb376e04aa877673f0ed342d4a37dbdc0272b261d40d79e710d7890f8e885205",
+        "reply_model": "k3.1-pro",
+        "response": "47f369a0a90ee579b9de7cd495f1be82076c7f3efae8ed3920fb18437c5c5863",
+        "score": {
+          "log_hash": "f11481d7ae200c4e91cd9461566f5537f294943827c2f0c3a06667a7dd7a747b",
+          "passed": false,
+          "status": "verdict"
+        },
+        "seconds": 130.4569,
+        "state": "ok",
+        "ticket": "06791cfcc0676178075bdd01aa4f0568b53fb253b680cf551aeda53dca0f6597",
+        "tokens": 7275
+      }
+    },
+    "verified/chipbench/dataset_debug_zero_shot_timing/Prob007_data_accumulation_output": {
+      "astra": {
+        "answer": "0c940acc4302a3ce546bb7010ac35b6c76f8b44f139e7efd78d64e3f1e5bc742",
+        "response": "efee6f10c4eeed45c25c680315307260ce8c78ed53c8969fceed04084d9752c2",
+        "score": {
+          "log_hash": "b72bfedd30b5dd0e1283a4e2ecbd896dbeba12fb3eee10124c6dafbb260696d3",
+          "passed": false,
+          "status": "verdict"
+        },
+        "seconds": 14.011,
+        "state": "ok",
+        "ticket": "eed6bb659028e0f1c8be9ab5abdfda138ab07c6685314c57320d474f0b67fb65",
+        "tokens": 17671
+      },
+      "deepseek": {
+        "answer": "edee4b949707511ad8661b878e2b46e1a65ba39ccbf61c318e8868bceb40c351",
+        "finish": "stop",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "23b5417fb3c22e2c254e273f5246b743aa4bffeeecf0b1e51e06f20094a822a4",
+        "score": {
+          "log_hash": "b72bfedd30b5dd0e1283a4e2ecbd896dbeba12fb3eee10124c6dafbb260696d3",
+          "passed": false,
+          "status": "verdict"
+        },
+        "seconds": 10.2029,
+        "state": "ok",
+        "ticket": "ff276151cdccf60bfaa630ea072a8ab0442936baa751954e2349117a81c4ea2a",
+        "tokens": 3314
+      },
+      "kimi": {
+        "answer": "6c0fdb37567060c5819b4885965f94982a6caad494bc7d3b94eb432373372e38",
+        "reply_model": "k3.1-pro",
+        "response": "aa5e1e62c83f8e2007a46067cf50c420bf48259b586698fba3c44a92b4b308b0",
+        "score": {
+          "log_hash": "b6846aa3b030967278f0144b0ee0b3782181de76c7713c8d73c0983990d72852",
+          "passed": false,
+          "status": "verdict"
+        },
+        "seconds": 64.1212,
+        "state": "ok",
+        "ticket": "bbfd9a3816ebef68bb2d05a9eb89da16bad60f76be173dc10b2fc47af0a1801c",
+        "tokens": 3187
+      }
+    },
+    "verified/chipbench/dataset_debug_zero_shot_timing/Prob022_synchronous_FIFO": {
+      "astra": {
+        "answer": "91ba05bc88a2fa442996555a8961cbb68db9ce2d76fe3ebeb69ede1dafc88588",
+        "response": "57b80ff21c8f7735565339d553492e53dd3dd56c5e3246e8a5d3f8fb477e9ffb",
+        "score": {
+          "log_hash": "dfc7ca0635645d56b178d15e16127fa06ebee8577442a6830f285d43c50daaab",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 18.8951,
+        "state": "ok",
+        "ticket": "ee92198caae8c7c5edc27a98a737d2c037c4884ad3a59893c5911144ecf9fb61",
+        "tokens": 18596
+      },
+      "deepseek": {
+        "answer": "c15c091ebdfa1e29a31b62615d6da9dd4ee4bd30ea990dec8a28fa5fce328669",
+        "finish": "stop",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "72a9bee1217093da58a716a14d02aeb1f850d0a67cb06001332ce94d75e04984",
+        "score": {
+          "log_hash": "dfc7ca0635645d56b178d15e16127fa06ebee8577442a6830f285d43c50daaab",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 20.4559,
+        "state": "ok",
+        "ticket": "e13d8d52b1a72ea75abd5ee7772939540d9c26d6fdba9f99ce8f4b925b743bde",
+        "tokens": 6946
+      },
+      "kimi": {
+        "answer": "7d48e9e1a74bbe64ac514f3ca0ab0ba27d6cc12024bc75548383d78cbec40df0",
+        "reply_model": "k3.1-pro",
+        "response": "53c8e7eeb16d1e8fbd70ea3d9176df9892b33829bcdae5969a6411f440795531",
+        "score": {
+          "log_hash": "dfc7ca0635645d56b178d15e16127fa06ebee8577442a6830f285d43c50daaab",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 49.7442,
+        "state": "ok",
+        "ticket": "d393a2a19522a4d38fe27fdd5ce6d7782ef3b1175c3306c8b884c8e8c05b0053",
+        "tokens": 5277
+      }
+    },
+    "verified/cvdp_agentic_async_fifo_compute_ram_application_0001": {
+      "astra": {
+        "answer": "7047620d09170642efb96a0e31e1b85cb49694614917bb6ed47024df334aa344",
+        "response": "6c448e435baf440a728e34444ab81889562880ff3fc9b13d8fc581a331d49a12",
+        "score": {
+          "log_hash": "d63ecaa759a3bdede25e69bafa6c1417334b9d2837080be3ec8b8064ec277dd3",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 57.4445,
+        "state": "ok",
+        "ticket": "8ef43b9d426d5249454b58e31dfd156e662aa4056ce7a2e16d5b7582cce7a7f1",
+        "tokens": 23309
+      },
+      "deepseek": {
+        "finish": "length",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "df8a1052c31f161b4ba967223373469fcc53c6d841b2e53748f3340545ff0117",
+        "seconds": 40.4406,
+        "state": "incomplete",
+        "ticket": "f3019195067da4526eb8fea0fb6480d0cac6a116527ac154209a73a95dc38979",
+        "tokens": 17150
+      },
+      "kimi": {
+        "answer": "690f999ac0edfc21896ed15467d8b6f66ca9e40efcae71b9a7241d5f2af335eb",
+        "reply_model": "k3.1-pro",
+        "response": "f2dfa8f257f22fbe9319f9ad9761ef9ef91183a0715138ad2da966df10cbd882",
+        "score": {
+          "log_hash": "a45bcc518933dd5b0864c2f5047bf6298ee455d2652ef585477a73c49b770853",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 205.7718,
+        "state": "ok",
+        "ticket": "9d0ccaffa7a88f7eecfad4d9c4807abbf8a52809cfac9a3607a851afa62cd0fb",
+        "tokens": 16424
+      }
+    },
+    "verified/cvdp_agentic_async_fifo_compute_ram_application_0006": {
+      "astra": {
+        "answer": "9221f25a1ee51000e7c859e06c0c68615db0866ea688078afcdd1a33174dceff",
+        "response": "900f8c6dd0e18e3ad36b1ddffbf15f0b7c23f631e0a925b3372805f0b4210384",
+        "score": {
+          "log_hash": "3c14f91f8aeb8232fef44d88952d202b12b22693887945d1f5b194dd5ed516ba",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 28.1754,
+        "state": "ok",
+        "ticket": "bb0028458572fb9b05ad4509956faf5cd3881eb2fca31d9f4ce5710002224755",
+        "tokens": 23220
+      },
+      "deepseek": {
+        "answer": "4390e1bf77c402099ca4fa8c97e53b5caecc82944a2713bc966ef961ac9f2e94",
+        "finish": "stop",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "ff095fd29d72ef931cea2d3a78ceeff6f6021e27ef0b32f720df12dd0d3844be",
+        "score": {
+          "log_hash": "017a3406c98f3e4f1ab222b7ae3302a4044491635f49b0525fac7503d7c96aab",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 14.8248,
+        "state": "ok",
+        "ticket": "402523c8b1cff8a92f71f05ad039eace8f1a1f68ea3a1530f4463ea4f7520593",
+        "tokens": 10899
+      },
+      "kimi": {
+        "answer": "4fb26f7509c3dea19f9bd95428479f4ed99c13a04709dbc8f358659f7bf74cd9",
+        "reply_model": "k3.1-pro",
+        "response": "5fe482a5fa2ec2b4f32fdd0465258b95c82d2a59743707f78af190801ca9e3f9",
+        "score": {
+          "log_hash": "c2dc89103ca2ad75961ae8d127929b53b774b02d63b0b92646d498473db84c05",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 64.0685,
+        "state": "ok",
+        "ticket": "e4871b36aeaecbf5be56f083aa0c1452fb10e8f555ac6d0d983aa7059895ecb7",
+        "tokens": 8636
+      }
+    },
+    "verified/cvdp_agentic_byte_enable_ram_0002": {
+      "astra": {
+        "answer": "a3cb53f9f624b9b9c47f28455a4ef8bd500285db275d328d5cc1e6a66532a24a",
+        "response": "692392071ae78a0cc249b38b4daff3dff9b1c5b4f9b2c2027a54face95eba09d",
+        "score": {
+          "log_hash": "12653eebbcc7227a9dd6b363bc986ef20afd0269c514e68f3dabf88fcae0b8f9",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 31.5425,
+        "state": "ok",
+        "ticket": "35d452ba8377579ad0a7899528ee8f1f4aeecd9abb0d2ed21b7e89064ccad1c5",
+        "tokens": 20329
+      },
+      "deepseek": {
+        "answer": "79c73e7122d559eff9c04fe394d2c47cb69c5908c0089a140b2dd93cee426999",
+        "finish": "stop",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "59ba28d0193a5c1aacfbd6f97396977bae1999983354d7fb2ce012f6c987a9f6",
+        "score": {
+          "status": "invalid_output"
+        },
+        "seconds": 43.0684,
+        "state": "ok",
+        "ticket": "62f12aa158c67633c370fc873ebf28d3774a7ba28cf9bdd1e46a1da541851677",
+        "tokens": 13820
+      },
+      "kimi": {
+        "answer": "6d0424d30e626e0803b4b292e68d33488f7a0ef03e8c20cdf1948cff6f36dcb7",
+        "reply_model": "k3.1-pro",
+        "response": "0ae24851de3e8b6a3a1ef715ccb78326d24e03e140d0fc8e61069477b7e09c22",
+        "score": {
+          "status": "invalid_output"
+        },
+        "seconds": 145.5394,
+        "state": "ok",
+        "ticket": "54d15917be8fedfef0d1c9cf4bffaa0af93fa32ced5c4fce7f30ce18fc0cdb93",
+        "tokens": 9924
+      }
+    },
+    "verified/cvdp_agentic_custom_fifo_0004": {
+      "astra": {
+        "answer": "c6ee1015b36adf3b6da2bf6feab602227d6b2fbd2a6c59c02e1d7a38a9ea7205",
+        "response": "c60c281932b413dfe66f44568c6ab6417b5db87ca76c0db744471841c0cc2d8d",
+        "score": {
+          "log_hash": "2d27ad2d666c34a2eb271e3373fd59e85cfa16ce07b921e2136a5e8f86bacfb2",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 50.7808,
+        "state": "ok",
+        "ticket": "aaf6b4fc892ce7f4dc55c04a3e1d8e2a4f3f8a2cd292c1bb553c0ca5c59604f9",
+        "tokens": 25361
+      },
+      "deepseek": {
+        "finish": "length",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "d6581ec2a0a1a519bf408c0aaf498e2a8315cd39fafd4c15b779bdc8cf405e42",
+        "seconds": 49.1916,
+        "state": "incomplete",
+        "ticket": "a881022c17eb5cbfec5e227dd9f435db10dde1021567c0b30464b6e6769e8d4d",
+        "tokens": 19320
+      },
+      "kimi": {
+        "answer": "1ae97d36d496aea4b70b79ccf6b2be9db0b32cf51bad6da8f6b07dbe89130b20",
+        "reply_model": "k3.1-pro",
+        "response": "e8454b9b5d0faef073655ba6737ebf555c86fe852252dcc396f8de7c3f849a75",
+        "score": {
+          "log_hash": "e252034183c9381968166f60e10bbf3f4d3fb91ab46a45f31ced7a3e7a6c13a6",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 90.2809,
+        "state": "ok",
+        "ticket": "83c90dcf2c55b8e7206f6fff217d084e733e509efc4162b81c404b1c64f7fa24",
+        "tokens": 15564
+      }
+    },
+    "verified/cvdp_copilot_fifo_async_0001": {
+      "astra": {
+        "answer": "e1d3100516b56796145327bf1c07c4a47f61b3491129828b5a0574a1367940ae",
+        "response": "8a65f540f47ae0d2547848427d3dda0802871f4408b0dbdce01ac9f6de2f3c10",
+        "score": {
+          "log_hash": "0dbcbe16e6403ebece0731bdace350d8b1d82626bcbb18d9b2c48d0624aad86f",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 30.5071,
+        "state": "ok",
+        "ticket": "25bd4f75e77f6b419719dca1b0c0f9a0df43f16912399f7406ba93434e5146b6",
+        "tokens": 18092
+      },
+      "deepseek": {
+        "finish": "length",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "07114587a10d999f3202813b22b73dea42f6c2fc07ce5c65ae4df53e32210627",
+        "seconds": 48.7916,
+        "state": "incomplete",
+        "ticket": "fe0c94529a702db78c8c699483ffad6f252b3fc7396539f2009c30eae5ce023e",
+        "tokens": 12797
+      },
+      "kimi": {
+        "answer": "bdd48449bf4fd4604807262a01aaba7572efcb62f793b176235b3578a3247a16",
+        "reply_model": "k3.1-pro",
+        "response": "a1e31aa09faf94fc150c5d9f5d6f0ae5e3b37a00131c7843e08abad3e46a9fe0",
+        "score": {
+          "log_hash": "e60c191afa5defb4b103e0b4ded42acb74cb653b13636c1b4e1dc6e1bf69f453",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 143.5643,
+        "state": "ok",
+        "ticket": "09fe3196952f8a8571e879f0de60935b9246d66e9a088b0bd83a1770c566f935",
+        "tokens": 7518
+      }
+    },
+    "verified/cvdp_copilot_fifo_to_axis_0001": {
+      "astra": {
+        "answer": "9f5b654348e14c1a310752d7cf94570fd4df6dda5e7f167dae3e45a96fc19c33",
+        "response": "ba202aa593dd80148d477cc5d51768bbde47941c9cb0aea1afe1feb796933016",
+        "score": {
+          "log_hash": "68841d0baa11bb841df9bc544ed21c9ed972e5fa45a0ef4b00df166c27b648be",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 23.7607,
+        "state": "ok",
+        "ticket": "ca55010bb8a33623ba7ba39030735d798a095681591fef216c7ff7466f292e73",
+        "tokens": 18196
+      },
+      "deepseek": {
+        "finish": "length",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "717653274efaaa3a32c282daf3ebe28013d2d8212757bb408cd9aa076cba3d95",
+        "seconds": 53.5198,
+        "state": "incomplete",
+        "ticket": "8e376a5e8362b5fdfe98dc190c0498da73f19775c73ce3c934dff6ca12db50a0",
+        "tokens": 13353
+      },
+      "kimi": {
+        "response": "50857b0c1bf6c26f90f300d7b3661bd5cc7b7f35fdbb5f9034492e6f46f12952",
+        "seconds": 240.0425,
+        "state": "timeout",
+        "ticket": "af2f1c863e3669e1e4c8bcb694849c8e586433bad8018625598ec29ab145e40b",
+        "tokens": null
+      }
+    },
+    "verified/cvdp_copilot_fifo_to_axis_0005": {
+      "astra": {
+        "answer": "9ce7bd8ec9cfedf45efffdf340fb8ae1c3a17e5d748caae2a2db7415b1f393db",
+        "response": "1278be9db52d669d48763a6bda0b49b7b200854aea2810f383daa84d3355f75b",
+        "score": {
+          "log_hash": "57f4d898845fd8d2232c23dbc05fde1eac17bb90dfad3ccfe481deff686621c5",
+          "passed": false,
+          "status": "verdict"
+        },
+        "seconds": 32.996,
+        "state": "ok",
+        "ticket": "0f6e9081429d5932cac85fc397997a9e783a81cb50507a5fd6fc1f6907b70a17",
+        "tokens": 19990
+      },
+      "deepseek": {
+        "answer": "86fb9174ef693423e67f538dd9fbc0358e6a7161f11322c60589b8bae44641a0",
+        "finish": "stop",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "72fb9b7513baa4f94e6177c0c22dda663059892d094f8674f7fff42bfe240bc5",
+        "score": {
+          "log_hash": "3459ed64b7712e28c6ab34d2bfde37c5752d240b12fa9fe4dcedbda23df81a5e",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 28.249,
+        "state": "ok",
+        "ticket": "e02be507c0644f09263d14504aae4224dbdeb18976772de35fecdaa464b2df5f",
+        "tokens": 10406
+      },
+      "kimi": {
+        "response": "1166988f1826b994fbb3f77c864176ce9163115c2433d61599fa0ac123d589ed",
+        "seconds": 240.0521,
+        "state": "timeout",
+        "ticket": "0bcb75570002982603fc083e6afa8efc52a653f8a86e0786d0e4f4707835d384",
+        "tokens": null
+      }
+    },
+    "verified/cvdp_copilot_sdram_controller_0001": {
+      "astra": {
+        "answer": "a6f9d971fca68e50ca6ac04c8461146a4a2e439ce600cc4c889fdd604e8d3519",
+        "response": "374b1ab566f62cea29c25d76c8312aa2f1aa37fff38a9262d090fc0a45b5c947",
+        "score": {
+          "log_hash": "c31d09f9eee3c82d6bd31f66c4c55a9744c0ec9ce61ecdef28aa32df431a45ae",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 31.931,
+        "state": "ok",
+        "ticket": "0f9e6770191db24dabf3c39b76ef0c2f34e064ee30747c212ae0cf9a1fd6a6bd",
+        "tokens": 18321
+      },
+      "deepseek": {
+        "finish": "length",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "462755ac18e52e54ec68dac4368f373c3b461100d583bc7f5f4419249636ea0e",
+        "seconds": 49.8376,
+        "state": "incomplete",
+        "ticket": "78eebedb3403bfe7a1bed89eb921739d223adbfbb53de270b38469e34fb97347",
+        "tokens": 13017
+      },
+      "kimi": {
+        "answer": "fc10b85871b98949486e53c0ef30dd30329468d66d360d953822195c603214bc",
+        "reply_model": "k3.1-pro",
+        "response": "bb4725ec6a0aa48b141e7ad28c9906f8cc821ca1bb62425c4d91fc54b4174e62",
+        "score": {
+          "log_hash": "f602a963dbd2fd4760476ef3f93339467e964e232756f365d8f035e7fb78749c",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 194.5108,
+        "state": "ok",
+        "ticket": "d40966cf41cc5886fc9a30d6834b517e564ada475a0509fff42ae61febba3f41",
+        "tokens": 10338
+      }
+    },
+    "verified/rtllm/fixed_point_adder": {
+      "astra": {
+        "answer": "9c83a224c11ff070105c4d9921defd71d922288ee02f7d9ff953cceff31065ad",
+        "response": "514d7ad795ee9a878036ab05012ce315cd856cbc78f2f19c8562d73e593d39b0",
+        "score": {
+          "log_hash": "c8ec7e6b99601f5f5b1cc7bbb1e794f3acba85decd47a9689afbffd9c93ef28c",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 13.8529,
+        "state": "ok",
+        "ticket": "a61ed626bb976cbf0981a639f2dab2004726be3b08969444eae947230b4dd9cf",
+        "tokens": 17412
+      },
+      "deepseek": {
+        "answer": "338fdf42adfd3cb81e4326d4e2abb80a8642452f58953385a52917772193ab7c",
+        "finish": "stop",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "97f09b5e7b28a2d7e123b8df65545152f9377791d0714b609931cc739a6caccf",
+        "score": {
+          "log_hash": "c8ec7e6b99601f5f5b1cc7bbb1e794f3acba85decd47a9689afbffd9c93ef28c",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 19.6998,
+        "state": "ok",
+        "ticket": "0180e9ac7b00a1d1e2f760d2605d0fb7c8c787c642eebe8b418104c59536cd17",
+        "tokens": 5635
+      },
+      "kimi": {
+        "answer": "edbf0a4be0f5d2e317904393792a7f802362484cb05dd8bf31dcd2395842fbbf",
+        "reply_model": "k3.1-pro",
+        "response": "d7b121e67fb2fafa3acf4b6c632ba71528b22124d0c20fdc6b3ce1e16a037dc7",
+        "score": {
+          "log_hash": "c8ec7e6b99601f5f5b1cc7bbb1e794f3acba85decd47a9689afbffd9c93ef28c",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 57.0997,
+        "state": "ok",
+        "ticket": "16f494c82e66180c685886c56c3d99fb4e337e75105a6ce40e1e204bacff7dd1",
+        "tokens": 5703
+      }
+    },
+    "verified/rtllm/serial2parallel": {
+      "astra": {
+        "answer": "f40da1469a2007ebbe548758c620355be4b02ffe11b3678538424aa92bd1d88c",
+        "response": "d2afb3bef88743a30e974943e5e4e4e299469b8403fac876926546bca0792dda",
+        "score": {
+          "log_hash": "605963d1f5ac41781e3ef87b92abd66dc6069efb4c8356eda73e5b0a8cf0a01f",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 13.4743,
+        "state": "ok",
+        "ticket": "65fafe8650fa53596d457d1a27765fc93ab98d29db9ee9cb2db6442f1ccac619",
+        "tokens": 17300
+      },
+      "deepseek": {
+        "finish": "length",
+        "output_cap": 12288,
+        "reply_model": "deepseek-flash",
+        "response": "3486037b10e8e2f59a44fad00fdfaf6c71dee0198ab93c4be34c0a1fe77a9376",
+        "seconds": 50.6229,
+        "state": "incomplete",
+        "ticket": "9ded2600910abc4c32e8850c73ed94db8f38fff97b1bb12fd8866071095c2c09",
+        "tokens": 12811
+      },
+      "kimi": {
+        "answer": "a2994c9afb13f0dd2e0c6be06241a96572fbb928b2689419c0c84e7138840685",
+        "reply_model": "k3.1-pro",
+        "response": "be2ca85225e70b49acf7ddeaa05dc1aca5f0e82010292d15fbe83c08116e3c7b",
+        "score": {
+          "log_hash": "605963d1f5ac41781e3ef87b92abd66dc6069efb4c8356eda73e5b0a8cf0a01f",
+          "passed": true,
+          "status": "verdict"
+        },
+        "seconds": 24.7147,
+        "state": "ok",
+        "ticket": "eea92dcc29ae296ad1a98e69975a99bf2bc7a9d94d293966f9060e60c60b16c0",
+        "tokens": 2636
+      }
+    }
+  },
+  "report": {
+    "astra_changed": [],
+    "equal_output_limits": false,
+    "groups": {
+      "all_code": {
+        "all_attempts": {
+          "astra": {
+            "deliverable": 31,
+            "passed": 25,
+            "statuses": {
+              "compile_error": 1,
+              "verdict": 31
+            }
+          },
+          "deepseek": {
+            "deliverable": 18,
+            "passed": 14,
+            "statuses": {
+              "incomplete": 13,
+              "invalid_output": 1,
+              "verdict": 18
+            }
+          },
+          "kimi": {
+            "deliverable": 23,
+            "passed": 19,
+            "statuses": {
+              "compile_error": 1,
+              "invalid_output": 3,
+              "timeout": 5,
+              "verdict": 23
+            }
+          }
+        },
+        "complete_cases": {
+          "astra": {
+            "deliverable": 14,
+            "passed": 13,
+            "statuses": {
+              "verdict": 14
+            }
+          },
+          "deepseek": {
+            "deliverable": 14,
+            "passed": 12,
+            "statuses": {
+              "verdict": 14
+            }
+          },
+          "kimi": {
+            "deliverable": 14,
+            "passed": 12,
+            "statuses": {
+              "verdict": 14
+            }
+          }
+        },
+        "planned": 32,
+        "three_decisions": 14
+      },
+      "chipbench": {
+        "all_attempts": {
+          "astra": {
+            "deliverable": 12,
+            "passed": 11,
+            "statuses": {
+              "compile_error": 1,
+              "verdict": 12
+            }
+          },
+          "deepseek": {
+            "deliverable": 13,
+            "passed": 9,
+            "statuses": {
+              "verdict": 13
+            }
+          },
+          "kimi": {
+            "deliverable": 11,
+            "passed": 9,
+            "statuses": {
+              "compile_error": 1,
+              "timeout": 1,
+              "verdict": 11
+            }
+          }
+        },
+        "complete_cases": {
+          "astra": {
+            "deliverable": 11,
+            "passed": 10,
+            "statuses": {
+              "verdict": 11
+            }
+          },
+          "deepseek": {
+            "deliverable": 11,
+            "passed": 9,
+            "statuses": {
+              "verdict": 11
+            }
+          },
+          "kimi": {
+            "deliverable": 11,
+            "passed": 9,
+            "statuses": {
+              "verdict": 11
+            }
+          }
+        },
+        "planned": 13,
+        "three_decisions": 11
+      },
+      "code": {
+        "all_attempts": {
+          "astra": {
+            "deliverable": 16,
+            "passed": 12,
+            "statuses": {
+              "verdict": 16
+            }
+          },
+          "deepseek": {
+            "deliverable": 4,
+            "passed": 4,
+            "statuses": {
+              "incomplete": 11,
+              "invalid_output": 1,
+              "verdict": 4
+            }
+          },
+          "kimi": {
+            "deliverable": 10,
+            "passed": 8,
+            "statuses": {
+              "invalid_output": 3,
+              "timeout": 3,
+              "verdict": 10
+            }
+          }
+        },
+        "complete_cases": {
+          "astra": {
+            "deliverable": 2,
+            "passed": 2,
+            "statuses": {
+              "verdict": 2
+            }
+          },
+          "deepseek": {
+            "deliverable": 2,
+            "passed": 2,
+            "statuses": {
+              "verdict": 2
+            }
+          },
+          "kimi": {
+            "deliverable": 2,
+            "passed": 2,
+            "statuses": {
+              "verdict": 2
+            }
+          }
+        },
+        "planned": 16,
+        "three_decisions": 2
+      },
+      "qa": {
+        "all_attempts": {
+          "astra": {
+            "deliverable": 10,
+            "mean_bleu2": 0.517093,
+            "mean_rouge2": 0.477279,
+            "statuses": {
+              "metric": 10
+            }
+          },
+          "deepseek": {
+            "deliverable": 9,
+            "mean_bleu2": 0.542399,
+            "mean_rouge2": 0.438054,
+            "statuses": {
+              "incomplete": 1,
+              "metric": 9
+            }
+          },
+          "kimi": {
+            "deliverable": 10,
+            "mean_bleu2": 0.501642,
+            "mean_rouge2": 0.45629,
+            "statuses": {
+              "metric": 10
+            }
+          }
+        },
+        "complete_cases": {
+          "astra": {
+            "deliverable": 9,
+            "mean_bleu2": 0.516512,
+            "mean_rouge2": 0.447623,
+            "statuses": {
+              "metric": 9
+            }
+          },
+          "deepseek": {
+            "deliverable": 9,
+            "mean_bleu2": 0.542399,
+            "mean_rouge2": 0.438054,
+            "statuses": {
+              "metric": 9
+            }
+          },
+          "kimi": {
+            "deliverable": 9,
+            "mean_bleu2": 0.495025,
+            "mean_rouge2": 0.421718,
+            "statuses": {
+              "metric": 9
+            }
+          }
+        },
+        "planned": 10,
+        "three_decisions": 9
+      },
+      "rtllm": {
+        "all_attempts": {
+          "astra": {
+            "deliverable": 2,
+            "passed": 2,
+            "statuses": {
+              "verdict": 2
+            }
+          },
+          "deepseek": {
+            "deliverable": 1,
+            "passed": 1,
+            "statuses": {
+              "incomplete": 1,
+              "verdict": 1
+            }
+          },
+          "kimi": {
+            "deliverable": 2,
+            "passed": 2,
+            "statuses": {
+              "verdict": 2
+            }
+          }
+        },
+        "complete_cases": {
+          "astra": {
+            "deliverable": 1,
+            "passed": 1,
+            "statuses": {
+              "verdict": 1
+            }
+          },
+          "deepseek": {
+            "deliverable": 1,
+            "passed": 1,
+            "statuses": {
+              "verdict": 1
+            }
+          },
+          "kimi": {
+            "deliverable": 1,
+            "passed": 1,
+            "statuses": {
+              "verdict": 1
+            }
+          }
+        },
+        "planned": 2,
+        "three_decisions": 1
+      },
+      "silicon": {
+        "all_attempts": {
+          "astra": {
+            "deliverable": 1,
+            "passed": 0,
+            "statuses": {
+              "verdict": 1
+            }
+          },
+          "deepseek": {
+            "deliverable": 0,
+            "passed": null,
+            "statuses": {
+              "incomplete": 1
+            }
+          },
+          "kimi": {
+            "deliverable": 0,
+            "passed": null,
+            "statuses": {
+              "timeout": 1
+            }
+          }
+        },
+        "complete_cases": {
+          "astra": {
+            "deliverable": 0,
+            "passed": null,
+            "statuses": {}
+          },
+          "deepseek": {
+            "deliverable": 0,
+            "passed": null,
+            "statuses": {}
+          },
+          "kimi": {
+            "deliverable": 0,
+            "passed": null,
+            "statuses": {}
+          }
+        },
+        "planned": 1,
+        "three_decisions": 0
+      }
+    },
+    "new_model_calls": 0,
+    "rankable": false,
+    "retrospective": true,
+    "subscription_only_proven": false
+  }
+}

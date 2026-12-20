@@ -1,0 +1,62 @@
+[
+  {
+    "answer": "435edf710a161eb61099f69ec1e939f954869fc987e538b0b071495f218f1413",
+    "id": "cvdp/cvdp_copilot_gcd_0023",
+    "input": "d3cc0f143760e3ff3fea759fdf7fa4cfdcaf2d507ee6e2dbb4a395cc74701f3c",
+    "log_hash": "ad033165b7330752ece9730f5dc07bbf5b9ae231b2d431c17f3022c8a0553999",
+    "model": "gpt-6.3-astra",
+    "passed": true,
+    "prompt": "fc4f23f360ccc940ca9e2dd5a7262015c7ceecf4ff9e1081b43b99e58dcd859e",
+    "protocol": "ea6f898202a8bf6a0873bdb6cf56b832888a5660f3ec2894f5c331d67e5d648c",
+    "receipt": "e15659e2f592b1baebffc01350e800c97ff5ae9cf4653627269c548643c70253",
+    "response": "8a8ed36370c596be41a4a6cd18f53df0562757afc952bb3903beea78022f6f53",
+    "seconds": 34.656,
+    "status": "verdict",
+    "submitted": true,
+    "tokens": 21086
+  },
+  {
+    "answer": "32832c6309a2b4568570f403d718ec438df744eb28b58d8c687db95a58ec14de",
+    "id": "cvdp/cvdp_copilot_manchester_enc_0005",
+    "input": "717c1fe2329d9a65174e589998e8eeba579af28de9588318652550260de4f7ed",
+    "model": "gpt-6.3-astra",
+    "prompt": "fbad282e2a8d744ff01ed55682d522c7456866bfd2514d915bcdd2ebfb1efee6",
+    "protocol": "ea6f898202a8bf6a0873bdb6cf56b832888a5660f3ec2894f5c331d67e5d648c",
+    "receipt": "c5ee6222b76ef718ee179e3e75c420f5ba6fb0b02731777bdff4e299e997fe0b",
+    "response": "430a0d3f7305bed3f889f41ac6f85002f7765eb8c9e4f19f99b6768c2a60560f",
+    "seconds": 12.114,
+    "status": "timeout",
+    "submitted": true,
+    "tokens": 19662
+  },
+  {
+    "answer": "8d854faac78b8dc84ab31fb38f56c740f57def89bccb5040c253c3779ac7bf25",
+    "id": "verified/cvdp_copilot_gcd_0023",
+    "input": "d3cc0f143760e3ff3fea759fdf7fa4cfdcaf2d507ee6e2dbb4a395cc74701f3c",
+    "log_hash": "60d55f89859d51cd71eb3b39868e309a41df747c6e5844bd4347c465c533b2df",
+    "model": "gpt-6.3-astra",
+    "passed": true,
+    "prompt": "fc4f23f360ccc940ca9e2dd5a7262015c7ceecf4ff9e1081b43b99e58dcd859e",
+    "protocol": "ea6f898202a8bf6a0873bdb6cf56b832888a5660f3ec2894f5c331d67e5d648c",
+    "receipt": "0041e052b399dc3b63e4346f33efe838433fa50db3d2c4df834ca8a7907ebce7",
+    "response": "840126954ed827e0b34a8e7349c25e054609394543409468cbd816cde0fa8bd5",
+    "seconds": 33.95,
+    "status": "verdict",
+    "submitted": true,
+    "tokens": 21038
+  },
+  {
+    "answer": "32832c6309a2b4568570f403d718ec438df744eb28b58d8c687db95a58ec14de",
+    "id": "verified/cvdp_copilot_manchester_enc_0005",
+    "input": "717c1fe2329d9a65174e589998e8eeba579af28de9588318652550260de4f7ed",
+    "model": "gpt-6.3-astra",
+    "prompt": "fbad282e2a8d744ff01ed55682d522c7456866bfd2514d915bcdd2ebfb1efee6",
+    "protocol": "ea6f898202a8bf6a0873bdb6cf56b832888a5660f3ec2894f5c331d67e5d648c",
+    "receipt": "23c8cb2bc6def6ea0e59865a567a2d2e6f410474c571204f3a1281e4fc74f6ba",
+    "response": "3cdc79085fb99c81e93beeb6a7976f6d5db33cfdc2e5a9b0b783b94ec48b17f8",
+    "seconds": 12.276,
+    "status": "timeout",
+    "submitted": true,
+    "tokens": 19674
+  }
+]

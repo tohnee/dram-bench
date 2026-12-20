@@ -1,6 +1,34 @@
 # DRAM Bench
 
-## 当前版本 v0.19.0　·　2026-12-20
+## 当前版本 v0.20.0　·　2026-12-20
+
+[118 页操作手册](docs/DRAM-Bench-Handbook-v0.20.zh.pdf) · [本轮复验](docs/review-v20.zh.md) · [三层入口](docs/handbook.zh.md#s109) · [离线检索](web/handbook.html) · [原题目录](data/v20/catalog.json) · [判分代码](tools/v20) · [统计结果](results/v20/summary.json)
+
+**公开硬件工程、DRAM 专项与现场验收分别出卷和计分。** 无跨模型总榜。公开样本可以发现具体错误，无法由此估计 DDR5、HBM3、HBM4 的产线误放率。
+
+| 层 | 本轮可复核的范围 | 应当如何使用 |
+|---|---|---|
+| A　上游公开基准 | SiliconBench 94，NVIDIA CVDP 公开候选 517，ChipAgents Verified 653，DRAMBench 原生测试 10 项 | 核对[控制流水](results/v20/controls.jsonl)后逐题重放。394 个同名 CVDP 任务需配对，扩展 355 条仅列目录 |
+| B　DRAM 专项 | 320 条准入记录，34 对理论、115 对工程挑战，100 组最早发令预测 | 先做捷径对照，再按条件对和完整工程结果判分 |
+| C　受控现场 | 跨产品、跨批次、等成本四组评估 | 独立结案、有效阴性、版本条款与签审仍待核 |
+
+本轮另有[42 条三方存量答卷复判](docs/handbook.zh.md#s117)。原始采集的付费方式和输出上限不同，结果单列，严禁并入订阅同预算主表。
+
+本轮对 224 对 CVDP 同输入任务另做[双版本判分实验](docs/handbook.zh.md#s116)。有 207 份代码在两版均获判定，NVIDIA 通过 175 份，Verified 通过 177 份，其中 4 份两版判定不同。每份代码只生成一次。
+
+旧时序预测仅按位置就能通过 100/100。去掉候选刻度后，Astra 单次提交[精确命中 91/100](results/v20/first.json)，其中 7 次提前、2 次滞后。两次复用了相同的公开命令族。ChipBench 的 134 个计划任务中通过 108 个，22 个功能失败、1 个编译失败、3 个会话无效。RTLLM 的 49 个有完整预算回执的任务中通过 48 个，另外 1 个独立会话通过，单列。详见[首答证据](results/v20/models.jsonl)。本轮未通过已核实的订阅独立采集 DeepSeek 与 Kimi，正式配对结果留空。
+
+```bash
+source tools/v7/local.sh
+make verify20 test20
+python -m v20 layers
+python -m v20 shortcuts
+python -m v20 field
+```
+
+离线校验不调用模型。下载上游锁定材料、依赖、复跑原版程序、计分规则和兼容性限制见[操作说明](docs/review-v20.zh.md)。官方容器复现与本机执行分别报告。接入目录、控制结果与有效模型交付是三种不同计数。
+
+## 历史版本 v0.19.0　·　2026-12-20
 
 [108 页手册](docs/DRAM-Bench-Handbook-v0.19.zh.pdf) · [复验报告](docs/review-v19.zh.md) · [使用说明](docs/handbook.zh.md#s101) · [191 条来源与用途](data/v19/review.csv) · [离线检索](web/handbook.html) · [代码](tools/v19) · [结果](results/v19/summary.json)
 

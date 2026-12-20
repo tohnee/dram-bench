@@ -1,0 +1,10 @@
+{
+  "schema":"dram-bench.external.1",
+  "slots":["gpt-6.3-astra","deepseek-v4.1-flash","kimi-k3.1-pro"],
+  "budget":{"turns":1,"tools":0,"seconds":240,"tokens":64000,"extra_spend":0},
+  "comparison":"same task, source revision, public context, runtime and verifier, first answer only, no substitution, missing left null",
+  "scope":"upstream public calibration only, no production acceptance",
+  "pilot":["verified/rtllm/LIFObuffer","cvdp/cvdp_copilot_sdram_controller_0001","verified/cvdp_copilot_sdram_controller_0001","silicon/case_0013","verified/chipbench/Prob030_simple_implementation_RAM"],
+  "pilot_selection":"public named diagnostics of memory and reset, not random, not independent",
+  "rounds":1,"allow_paid_fallback":false,"enterprise":"pending"
+}
