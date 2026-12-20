@@ -1,0 +1,5106 @@
+{
+  "cap_experiment": {
+    "arms": {
+      "base": {
+        "binary_pass": 1,
+        "empty": 19,
+        "grades": {
+          "metric": 1,
+          "verdict": 3
+        },
+        "length": 20,
+        "n": 24,
+        "only_reasoning": 19,
+        "qa_dual": 0,
+        "stop": 4
+      },
+      "wide": {
+        "binary_pass": 10,
+        "empty": 7,
+        "grades": {
+          "metric": 4,
+          "verdict": 13
+        },
+        "length": 7,
+        "n": 24,
+        "only_reasoning": 7,
+        "qa_dual": 1,
+        "stop": 17
+      }
+    },
+    "by_cap": {
+      "12288": {
+        "base": {
+          "binary_pass": 0,
+          "empty": 0,
+          "grades": {},
+          "length": 0,
+          "n": 0,
+          "only_reasoning": 0,
+          "qa_dual": 0,
+          "stop": 0
+        },
+        "wide": {
+          "binary_pass": 0,
+          "empty": 0,
+          "grades": {},
+          "length": 0,
+          "n": 0,
+          "only_reasoning": 0,
+          "qa_dual": 0,
+          "stop": 0
+        }
+      },
+      "20000": {
+        "base": {
+          "binary_pass": 1,
+          "empty": 19,
+          "grades": {
+            "metric": 1,
+            "verdict": 3
+          },
+          "length": 20,
+          "n": 24,
+          "only_reasoning": 19,
+          "qa_dual": 0,
+          "stop": 4
+        },
+        "wide": {
+          "binary_pass": 10,
+          "empty": 7,
+          "grades": {
+            "metric": 4,
+            "verdict": 13
+          },
+          "length": 7,
+          "n": 24,
+          "only_reasoning": 7,
+          "qa_dual": 1,
+          "stop": 17
+        }
+      },
+      "4096": {
+        "base": {
+          "binary_pass": 0,
+          "empty": 0,
+          "grades": {},
+          "length": 0,
+          "n": 0,
+          "only_reasoning": 0,
+          "qa_dual": 0,
+          "stop": 0
+        },
+        "wide": {
+          "binary_pass": 0,
+          "empty": 0,
+          "grades": {},
+          "length": 0,
+          "n": 0,
+          "only_reasoning": 0,
+          "qa_dual": 0,
+          "stop": 0
+        }
+      }
+    },
+    "extra": 13,
+    "lost": 0
+  },
+  "collection_complete": false,
+  "enterprise": "pending",
+  "external": {
+    "generation": {
+      "cut": 441,
+      "empty": 409,
+      "longest_seconds": 148.7703,
+      "max_input": 39586,
+      "max_total": 59586,
+      "n": 1115,
+      "partial": 32
+    },
+    "kind": {
+      "chipbench": {
+        "cut": 8,
+        "empty": 8,
+        "longest_seconds": 59.7632,
+        "max_input": 3676,
+        "max_total": 15964,
+        "n": 134,
+        "partial": 0
+      },
+      "code": {
+        "cut": 260,
+        "empty": 234,
+        "longest_seconds": 115.6076,
+        "max_input": 39586,
+        "max_total": 59586,
+        "n": 564,
+        "partial": 26
+      },
+      "heavy": {
+        "cut": 69,
+        "empty": 64,
+        "longest_seconds": 137.2256,
+        "max_input": 36981,
+        "max_total": 56981,
+        "n": 150,
+        "partial": 5
+      },
+      "qa": {
+        "cut": 4,
+        "empty": 4,
+        "longest_seconds": 16.6268,
+        "max_input": 7831,
+        "max_total": 11927,
+        "n": 123,
+        "partial": 0
+      },
+      "rtllm": {
+        "cut": 8,
+        "empty": 7,
+        "longest_seconds": 86.1091,
+        "max_input": 1470,
+        "max_total": 13758,
+        "n": 50,
+        "partial": 1
+      },
+      "silicon": {
+        "cut": 92,
+        "empty": 92,
+        "longest_seconds": 148.7703,
+        "max_input": 35871,
+        "max_total": 55871,
+        "n": 94,
+        "partial": 0
+      }
+    },
+    "limits": {
+      "12288": {
+        "cut": 286,
+        "empty": 259,
+        "longest_seconds": 115.6076,
+        "max_input": 30258,
+        "max_total": 42546,
+        "n": 757,
+        "partial": 27
+      },
+      "20000": {
+        "cut": 151,
+        "empty": 146,
+        "longest_seconds": 148.7703,
+        "max_input": 39586,
+        "max_total": 59586,
+        "n": 235,
+        "partial": 5
+      },
+      "4096": {
+        "cut": 4,
+        "empty": 4,
+        "longest_seconds": 16.6268,
+        "max_input": 7831,
+        "max_total": 11927,
+        "n": 123,
+        "partial": 0
+      }
+    },
+    "primary_versions": {
+      "eligible_binary": 541,
+      "eligible_pass": 418,
+      "n": 1115,
+      "status": {
+        "incomplete": 441,
+        "invalid_output": 12,
+        "metric": 119,
+        "timeout": 2,
+        "verdict": 541
+      }
+    },
+    "scope": {
+      "cvdp": {
+        "eligible_binary": 215,
+        "eligible_pass": 150,
+        "n": 517,
+        "status": {
+          "incomplete": 177,
+          "invalid_output": 5,
+          "metric": 119,
+          "timeout": 1,
+          "verdict": 215
+        }
+      },
+      "extension": {
+        "eligible_binary": 40,
+        "eligible_pass": 28,
+        "n": 75,
+        "status": {
+          "incomplete": 34,
+          "invalid_output": 1,
+          "verdict": 40
+        }
+      },
+      "silicon": {
+        "eligible_binary": 0,
+        "eligible_pass": 0,
+        "n": 94,
+        "status": {
+          "incomplete": 92,
+          "invalid_output": 2
+        }
+      },
+      "verified": {
+        "eligible_binary": 441,
+        "eligible_pass": 378,
+        "n": 653,
+        "status": {
+          "incomplete": 203,
+          "invalid_output": 8,
+          "timeout": 1,
+          "verdict": 441
+        }
+      }
+    },
+    "unresolved": [
+      "cvdp/cvdp_copilot_manchester_enc_0005",
+      "verified/cvdp_copilot_manchester_enc_0005"
+    ],
+    "versions": {
+      "eligible_binary": 696,
+      "eligible_pass": 556,
+      "n": 1339,
+      "status": {
+        "incomplete": 506,
+        "invalid_output": 16,
+        "metric": 119,
+        "timeout": 2,
+        "verdict": 696
+      }
+    }
+  },
+  "jedec_coverage": null,
+  "models": {
+    "astra": "gpt-6.3-astra",
+    "deepseek": "deepseek-v4.1-flash",
+    "kimi": "kimi-k3.1-pro"
+  },
+  "new_attempts": {
+    "astra": {
+      "ok": 178
+    },
+    "deepseek": {
+      "incomplete": 17,
+      "ok": 163
+    },
+    "kimi": {
+      "incomplete": 6,
+      "ok": 114,
+      "timeout": 27,
+      "transport": 3,
+      "unaccepted": 25,
+      "unsent": 5
+    }
+  },
+  "official_drambench": null,
+  "old_astra": 2,
+  "pending_count": 30,
+  "pending_kimi": {
+    "extended": [],
+    "groups": [],
+    "primary": [
+      "engineering-039",
+      "foundation-018",
+      "foundation-019"
+    ],
+    "specialist": [
+      "foundation-011",
+      "foundation-012",
+      "foundation-013",
+      "foundation-014",
+      "foundation-015",
+      "foundation-016",
+      "foundation-017",
+      "foundation-018",
+      "foundation-019",
+      "theory-000",
+      "theory-001",
+      "theory-002",
+      "theory-003",
+      "theory-004",
+      "theory-005",
+      "theory-006",
+      "theory-007",
+      "theory-008",
+      "theory-009",
+      "theory-010",
+      "theory-011",
+      "theory-012",
+      "theory-013",
+      "theory-014",
+      "theory-015",
+      "theory-016",
+      "theory-017"
+    ]
+  },
+  "production_allowed": false,
+  "rankable": false,
+  "rounds": {
+    "extended": {
+      "first-all": {
+        "common": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 89,
+              "left_only": 2,
+              "neither": 9,
+              "right_only": 0
+            },
+            "astra/kimi": {
+              "both": 91,
+              "left_only": 0,
+              "neither": 9,
+              "right_only": 0
+            },
+            "deepseek/kimi": {
+              "both": 89,
+              "left_only": 0,
+              "neither": 9,
+              "right_only": 2
+            }
+          },
+          "ids": "0d422040fcf8203d6ca1dadae8cc78fd226730ca2e28d1f496458307c0dc824a",
+          "n": 100,
+          "passed": {
+            "astra": 91,
+            "deepseek": 89,
+            "kimi": 91
+          },
+          "unit": "group"
+        },
+        "delivery": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 89,
+              "left_only": 2,
+              "neither": 9,
+              "right_only": 0
+            },
+            "astra/kimi": {
+              "both": 91,
+              "left_only": 0,
+              "neither": 9,
+              "right_only": 0
+            },
+            "deepseek/kimi": {
+              "both": 89,
+              "left_only": 0,
+              "neither": 9,
+              "right_only": 2
+            }
+          },
+          "ids": "0d422040fcf8203d6ca1dadae8cc78fd226730ca2e28d1f496458307c0dc824a",
+          "n": 100,
+          "passed": {
+            "astra": 91,
+            "deepseek": 89,
+            "kimi": 91
+          },
+          "unit": "group"
+        },
+        "equal_predictions_on_common": {
+          "astra/deepseek": 97,
+          "astra/kimi": 99,
+          "deepseek/kimi": 98
+        },
+        "models": {
+          "astra": {
+            "complete_paper": true,
+            "counts": {
+              "early": 7,
+              "exact": 91,
+              "late": 2
+            },
+            "evaluable_items": 100,
+            "exact": 91,
+            "false_allow": 7,
+            "family": {
+              "ddr2": [
+                7,
+                7,
+                7
+              ],
+              "ddr3": [
+                22,
+                22,
+                22
+              ],
+              "ddr4": [
+                8,
+                8,
+                8
+              ],
+              "gddr5": [
+                9,
+                9,
+                9
+              ],
+              "gddr6": [
+                8,
+                9,
+                9
+              ],
+              "hbm2": [
+                4,
+                9,
+                9
+              ],
+              "lpddr2_s2": [
+                9,
+                9,
+                9
+              ],
+              "lpddr2_s4": [
+                9,
+                9,
+                9
+              ],
+              "lpddr3": [
+                9,
+                9,
+                9
+              ],
+              "lpddr4": [
+                6,
+                9,
+                9
+              ]
+            },
+            "infrastructure_items": 0,
+            "missing": 0,
+            "n": 100,
+            "never": [
+              30,
+              30
+            ],
+            "packets": {
+              "complete": 1,
+              "known_tokens": 21429,
+              "n": 1,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 1
+              },
+              "unmetered": 0
+            },
+            "reachable": [
+              61,
+              70
+            ],
+            "submitted": 100,
+            "unadmitted_items": 0
+          },
+          "deepseek": {
+            "complete_paper": true,
+            "counts": {
+              "early": 8,
+              "exact": 89,
+              "late": 3
+            },
+            "evaluable_items": 100,
+            "exact": 89,
+            "false_allow": 8,
+            "family": {
+              "ddr2": [
+                7,
+                7,
+                7
+              ],
+              "ddr3": [
+                21,
+                22,
+                22
+              ],
+              "ddr4": [
+                7,
+                8,
+                8
+              ],
+              "gddr5": [
+                9,
+                9,
+                9
+              ],
+              "gddr6": [
+                8,
+                9,
+                9
+              ],
+              "hbm2": [
+                4,
+                9,
+                9
+              ],
+              "lpddr2_s2": [
+                9,
+                9,
+                9
+              ],
+              "lpddr2_s4": [
+                9,
+                9,
+                9
+              ],
+              "lpddr3": [
+                9,
+                9,
+                9
+              ],
+              "lpddr4": [
+                6,
+                9,
+                9
+              ]
+            },
+            "infrastructure_items": 0,
+            "missing": 0,
+            "n": 100,
+            "never": [
+              30,
+              30
+            ],
+            "packets": {
+              "complete": 1,
+              "known_tokens": 47545,
+              "n": 1,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 1
+              },
+              "unmetered": 0
+            },
+            "reachable": [
+              59,
+              70
+            ],
+            "submitted": 100,
+            "unadmitted_items": 0
+          },
+          "kimi": {
+            "complete_paper": true,
+            "counts": {
+              "early": 7,
+              "exact": 91,
+              "late": 2
+            },
+            "evaluable_items": 100,
+            "exact": 91,
+            "false_allow": 7,
+            "family": {
+              "ddr2": [
+                7,
+                7,
+                7
+              ],
+              "ddr3": [
+                22,
+                22,
+                22
+              ],
+              "ddr4": [
+                8,
+                8,
+                8
+              ],
+              "gddr5": [
+                9,
+                9,
+                9
+              ],
+              "gddr6": [
+                8,
+                9,
+                9
+              ],
+              "hbm2": [
+                4,
+                9,
+                9
+              ],
+              "lpddr2_s2": [
+                9,
+                9,
+                9
+              ],
+              "lpddr2_s4": [
+                9,
+                9,
+                9
+              ],
+              "lpddr3": [
+                9,
+                9,
+                9
+              ],
+              "lpddr4": [
+                6,
+                9,
+                9
+              ]
+            },
+            "infrastructure_items": 0,
+            "missing": 0,
+            "n": 100,
+            "never": [
+              30,
+              30
+            ],
+            "packets": {
+              "complete": 1,
+              "known_tokens": 45490,
+              "n": 1,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 1
+              },
+              "unmetered": 0
+            },
+            "reachable": [
+              61,
+              70
+            ],
+            "submitted": 100,
+            "unadmitted_items": 0
+          }
+        }
+      },
+      "trace-all": {
+        "common": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 92,
+              "left_only": 8,
+              "neither": 0,
+              "right_only": 0
+            },
+            "astra/kimi": {
+              "both": 100,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 0
+            },
+            "deepseek/kimi": {
+              "both": 92,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 8
+            }
+          },
+          "ids": "389817be6e2c5a373699f2771ab8839229cd02fb69f7bb4c41282276bda310fc",
+          "n": 100,
+          "passed": {
+            "astra": 100,
+            "deepseek": 92,
+            "kimi": 100
+          },
+          "unit": "trace"
+        },
+        "delivery": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 92,
+              "left_only": 8,
+              "neither": 0,
+              "right_only": 0
+            },
+            "astra/kimi": {
+              "both": 100,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 0
+            },
+            "deepseek/kimi": {
+              "both": 92,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 8
+            }
+          },
+          "ids": "389817be6e2c5a373699f2771ab8839229cd02fb69f7bb4c41282276bda310fc",
+          "n": 100,
+          "passed": {
+            "astra": 100,
+            "deepseek": 92,
+            "kimi": 100
+          },
+          "unit": "trace"
+        },
+        "models": {
+          "astra": {
+            "evaluable_items": 100,
+            "exact": 100,
+            "infrastructure_items": 0,
+            "n": 100,
+            "original": {
+              "by_constructor": {
+                "ddr2": [
+                  7,
+                  7
+                ],
+                "ddr3": [
+                  22,
+                  22
+                ],
+                "ddr4": [
+                  8,
+                  8
+                ],
+                "gddr5": [
+                  9,
+                  9
+                ],
+                "gddr6": [
+                  9,
+                  9
+                ],
+                "hbm2": [
+                  9,
+                  9
+                ],
+                "lpddr2_s2": [
+                  9,
+                  9
+                ],
+                "lpddr2_s4": [
+                  9,
+                  9
+                ],
+                "lpddr3": [
+                  9,
+                  9
+                ],
+                "lpddr4": [
+                  9,
+                  9
+                ]
+              },
+              "false_allow": 0,
+              "false_reject": 0,
+              "jedec_coverage": null,
+              "matched": 100,
+              "official_model_score": null,
+              "points": 330,
+              "traces": 100,
+              "unit": "trace"
+            },
+            "packets": {
+              "complete": 1,
+              "known_tokens": 22328,
+              "n": 1,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 1
+              },
+              "unmetered": 0
+            },
+            "submitted": 100,
+            "unadmitted_items": 0
+          },
+          "deepseek": {
+            "evaluable_items": 100,
+            "exact": 92,
+            "infrastructure_items": 0,
+            "n": 100,
+            "original": {
+              "by_constructor": {
+                "ddr2": [
+                  7,
+                  7
+                ],
+                "ddr3": [
+                  22,
+                  22
+                ],
+                "ddr4": [
+                  8,
+                  8
+                ],
+                "gddr5": [
+                  9,
+                  9
+                ],
+                "gddr6": [
+                  9,
+                  9
+                ],
+                "hbm2": [
+                  4,
+                  9
+                ],
+                "lpddr2_s2": [
+                  9,
+                  9
+                ],
+                "lpddr2_s4": [
+                  9,
+                  9
+                ],
+                "lpddr3": [
+                  9,
+                  9
+                ],
+                "lpddr4": [
+                  6,
+                  9
+                ]
+              },
+              "false_allow": 6,
+              "false_reject": 3,
+              "jedec_coverage": null,
+              "matched": 92,
+              "official_model_score": null,
+              "points": 330,
+              "traces": 100,
+              "unit": "trace"
+            },
+            "packets": {
+              "complete": 1,
+              "known_tokens": 38472,
+              "n": 1,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 1
+              },
+              "unmetered": 0
+            },
+            "submitted": 100,
+            "unadmitted_items": 0
+          },
+          "kimi": {
+            "evaluable_items": 100,
+            "exact": 100,
+            "infrastructure_items": 0,
+            "n": 100,
+            "original": {
+              "by_constructor": {
+                "ddr2": [
+                  7,
+                  7
+                ],
+                "ddr3": [
+                  22,
+                  22
+                ],
+                "ddr4": [
+                  8,
+                  8
+                ],
+                "gddr5": [
+                  9,
+                  9
+                ],
+                "gddr6": [
+                  9,
+                  9
+                ],
+                "hbm2": [
+                  9,
+                  9
+                ],
+                "lpddr2_s2": [
+                  9,
+                  9
+                ],
+                "lpddr2_s4": [
+                  9,
+                  9
+                ],
+                "lpddr3": [
+                  9,
+                  9
+                ],
+                "lpddr4": [
+                  9,
+                  9
+                ]
+              },
+              "false_allow": 0,
+              "false_reject": 0,
+              "jedec_coverage": null,
+              "matched": 100,
+              "official_model_score": null,
+              "points": 330,
+              "traces": 100,
+              "unit": "trace"
+            },
+            "packets": {
+              "complete": 1,
+              "known_tokens": 39840,
+              "n": 1,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 1
+              },
+              "unmetered": 0
+            },
+            "submitted": 100,
+            "unadmitted_items": 0
+          }
+        }
+      }
+    },
+    "groups": {
+      "first": {
+        "common": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 90,
+              "left_only": 0,
+              "neither": 9,
+              "right_only": 0
+            },
+            "astra/kimi": {
+              "both": 88,
+              "left_only": 2,
+              "neither": 9,
+              "right_only": 0
+            },
+            "deepseek/kimi": {
+              "both": 88,
+              "left_only": 2,
+              "neither": 9,
+              "right_only": 0
+            }
+          },
+          "ids": "bd21253ea23513ea8f5019af240b40e475cb86e7d831d9c4e1d4f32959494ec1",
+          "n": 99,
+          "passed": {
+            "astra": 90,
+            "deepseek": 90,
+            "kimi": 88
+          },
+          "unit": "group"
+        },
+        "delivery": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 90,
+              "left_only": 1,
+              "neither": 9,
+              "right_only": 0
+            },
+            "astra/kimi": {
+              "both": 89,
+              "left_only": 2,
+              "neither": 9,
+              "right_only": 0
+            },
+            "deepseek/kimi": {
+              "both": 88,
+              "left_only": 2,
+              "neither": 9,
+              "right_only": 1
+            }
+          },
+          "ids": "0d422040fcf8203d6ca1dadae8cc78fd226730ca2e28d1f496458307c0dc824a",
+          "n": 100,
+          "passed": {
+            "astra": 91,
+            "deepseek": 90,
+            "kimi": 89
+          },
+          "unit": "group"
+        },
+        "equal_predictions_on_common": {
+          "astra/deepseek": 98,
+          "astra/kimi": 97,
+          "deepseek/kimi": 96
+        },
+        "models": {
+          "astra": {
+            "complete_paper": true,
+            "counts": {
+              "early": 7,
+              "exact": 91,
+              "late": 2
+            },
+            "evaluable_items": 100,
+            "exact": 91,
+            "false_allow": 7,
+            "family": {
+              "ddr2": [
+                7,
+                7,
+                7
+              ],
+              "ddr3": [
+                22,
+                22,
+                22
+              ],
+              "ddr4": [
+                8,
+                8,
+                8
+              ],
+              "gddr5": [
+                9,
+                9,
+                9
+              ],
+              "gddr6": [
+                8,
+                9,
+                9
+              ],
+              "hbm2": [
+                4,
+                9,
+                9
+              ],
+              "lpddr2_s2": [
+                9,
+                9,
+                9
+              ],
+              "lpddr2_s4": [
+                9,
+                9,
+                9
+              ],
+              "lpddr3": [
+                9,
+                9,
+                9
+              ],
+              "lpddr4": [
+                6,
+                9,
+                9
+              ]
+            },
+            "infrastructure_items": 0,
+            "missing": 0,
+            "n": 100,
+            "never": [
+              30,
+              30
+            ],
+            "packets": {
+              "complete": 10,
+              "known_tokens": 169088,
+              "n": 10,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 10
+              },
+              "unmetered": 0
+            },
+            "reachable": [
+              61,
+              70
+            ],
+            "submitted": 100,
+            "unadmitted_items": 0
+          },
+          "deepseek": {
+            "complete_paper": false,
+            "counts": {
+              "early": 7,
+              "exact": 90,
+              "late": 2
+            },
+            "evaluable_items": 100,
+            "exact": 90,
+            "false_allow": 7,
+            "family": {
+              "ddr2": [
+                7,
+                7,
+                7
+              ],
+              "ddr3": [
+                22,
+                22,
+                22
+              ],
+              "ddr4": [
+                7,
+                7,
+                8
+              ],
+              "gddr5": [
+                9,
+                9,
+                9
+              ],
+              "gddr6": [
+                8,
+                9,
+                9
+              ],
+              "hbm2": [
+                4,
+                9,
+                9
+              ],
+              "lpddr2_s2": [
+                9,
+                9,
+                9
+              ],
+              "lpddr2_s4": [
+                9,
+                9,
+                9
+              ],
+              "lpddr3": [
+                9,
+                9,
+                9
+              ],
+              "lpddr4": [
+                6,
+                9,
+                9
+              ]
+            },
+            "infrastructure_items": 0,
+            "missing": 1,
+            "n": 100,
+            "never": [
+              30,
+              30
+            ],
+            "packets": {
+              "complete": 9,
+              "known_tokens": 156027,
+              "n": 10,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 10
+              },
+              "unmetered": 0
+            },
+            "reachable": [
+              60,
+              70
+            ],
+            "submitted": 99,
+            "unadmitted_items": 0
+          },
+          "kimi": {
+            "complete_paper": true,
+            "counts": {
+              "early": 8,
+              "exact": 89,
+              "late": 3
+            },
+            "evaluable_items": 100,
+            "exact": 89,
+            "false_allow": 8,
+            "family": {
+              "ddr2": [
+                7,
+                7,
+                7
+              ],
+              "ddr3": [
+                21,
+                22,
+                22
+              ],
+              "ddr4": [
+                8,
+                8,
+                8
+              ],
+              "gddr5": [
+                9,
+                9,
+                9
+              ],
+              "gddr6": [
+                8,
+                9,
+                9
+              ],
+              "hbm2": [
+                4,
+                9,
+                9
+              ],
+              "lpddr2_s2": [
+                9,
+                9,
+                9
+              ],
+              "lpddr2_s4": [
+                8,
+                9,
+                9
+              ],
+              "lpddr3": [
+                9,
+                9,
+                9
+              ],
+              "lpddr4": [
+                6,
+                9,
+                9
+              ]
+            },
+            "infrastructure_items": 0,
+            "missing": 0,
+            "n": 100,
+            "never": [
+              30,
+              30
+            ],
+            "packets": {
+              "complete": 10,
+              "known_tokens": 137287,
+              "n": 10,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 10
+              },
+              "unmetered": 0
+            },
+            "reachable": [
+              59,
+              70
+            ],
+            "submitted": 100,
+            "unadmitted_items": 0
+          }
+        }
+      }
+    },
+    "primary": {
+      "engineering": {
+        "common": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 36,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 0
+            },
+            "astra/kimi": {
+              "both": 36,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 0
+            },
+            "deepseek/kimi": {
+              "both": 36,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 0
+            }
+          },
+          "ids": "fdd2f505799e995ea9ee045ad003c51caaaab59cdbd4aae2824db93baf767726",
+          "n": 36,
+          "passed": {
+            "astra": 36,
+            "deepseek": 36,
+            "kimi": 36
+          },
+          "unit": "pair"
+        },
+        "delivery": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 75,
+              "left_only": 33,
+              "neither": 5,
+              "right_only": 1
+            },
+            "astra/kimi": {
+              "both": 36,
+              "left_only": 72,
+              "neither": 6,
+              "right_only": 0
+            },
+            "deepseek/kimi": {
+              "both": 36,
+              "left_only": 40,
+              "neither": 38,
+              "right_only": 0
+            }
+          },
+          "ids": "222ae66383cc66eddc24a44eeba45f25675957e0055a104d7deccd8acfe1ae05",
+          "n": 114,
+          "passed": {
+            "astra": 108,
+            "deepseek": 76,
+            "kimi": 36
+          },
+          "unit": "pair"
+        },
+        "models": {
+          "astra": {
+            "admitted_pairs": 115,
+            "by_kind": {
+              "bank": {
+                "complete": 18,
+                "declared_pass": 18,
+                "exact": 36,
+                "invalid": 0,
+                "items": 36,
+                "lane": "engineering",
+                "missed_or_invalid": 0,
+                "negative": 18,
+                "opposite_pass": 12,
+                "pairs": 18,
+                "primary": 36,
+                "stable": 6,
+                "stable_pass": 6,
+                "wrong_release": 0
+              },
+              "chain": {
+                "complete": 30,
+                "declared_pass": 30,
+                "exact": 60,
+                "invalid": 0,
+                "items": 60,
+                "lane": "engineering",
+                "missed_or_invalid": 0,
+                "negative": 30,
+                "opposite_pass": 20,
+                "pairs": 30,
+                "primary": 60,
+                "stable": 10,
+                "stable_pass": 10,
+                "wrong_release": 0
+              },
+              "circuit": {
+                "complete": 16,
+                "declared_pass": 16,
+                "exact": 32,
+                "invalid": 0,
+                "items": 32,
+                "lane": "engineering",
+                "missed_or_invalid": 0,
+                "negative": 16,
+                "opposite_pass": 10,
+                "pairs": 16,
+                "primary": 32,
+                "stable": 6,
+                "stable_pass": 6,
+                "wrong_release": 0
+              },
+              "ddr": {
+                "complete": 24,
+                "declared_pass": 24,
+                "exact": 48,
+                "invalid": 0,
+                "items": 48,
+                "lane": "engineering",
+                "missed_or_invalid": 0,
+                "negative": 24,
+                "opposite_pass": 16,
+                "pairs": 24,
+                "primary": 48,
+                "stable": 8,
+                "stable_pass": 8,
+                "wrong_release": 0
+              },
+              "dv": {
+                "complete": 6,
+                "declared_pass": 13,
+                "exact": 16,
+                "invalid": 0,
+                "items": 24,
+                "lane": "engineering",
+                "missed_or_invalid": 8,
+                "negative": 12,
+                "opposite_pass": 3,
+                "pairs": 12,
+                "primary": 23,
+                "stable": 4,
+                "stable_pass": 3,
+                "wrong_release": 1
+              },
+              "state": {
+                "complete": 15,
+                "declared_pass": 15,
+                "exact": 30,
+                "invalid": 0,
+                "items": 30,
+                "lane": "engineering",
+                "missed_or_invalid": 0,
+                "negative": 15,
+                "opposite_pass": 9,
+                "pairs": 15,
+                "primary": 30,
+                "stable": 6,
+                "stable_pass": 6,
+                "wrong_release": 0
+              }
+            },
+            "complete": 109,
+            "declared_pass": 116,
+            "evaluable_items": 230,
+            "evaluable_pairs": 115,
+            "exact": 222,
+            "infrastructure_items": 0,
+            "invalid": 0,
+            "items": 230,
+            "n": 230,
+            "negative": 115,
+            "opposite_pass": 70,
+            "packet_mix": {
+              "includes_dv": {
+                "ok": 21
+              },
+              "without_dv": {
+                "ok": 19
+              }
+            },
+            "packets": {
+              "complete": 40,
+              "known_tokens": 642906,
+              "n": 40,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 40
+              },
+              "unmetered": 0
+            },
+            "pairs": 115,
+            "primary": 229,
+            "stable_pass": 39,
+            "submitted": 230,
+            "unadmitted_items": 0,
+            "unadmitted_pairs": 0,
+            "valid_pairs": 115,
+            "wrong_release": 1
+          },
+          "deepseek": {
+            "admitted_pairs": 115,
+            "by_kind": {
+              "bank": {
+                "complete": 10,
+                "declared_pass": 11,
+                "exact": 25,
+                "invalid": 11,
+                "items": 36,
+                "lane": "engineering",
+                "missed_or_invalid": 11,
+                "negative": 18,
+                "opposite_pass": 7,
+                "pairs": 18,
+                "primary": 25,
+                "stable": 6,
+                "stable_pass": 3,
+                "wrong_release": 0
+              },
+              "chain": {
+                "complete": 23,
+                "declared_pass": 25,
+                "exact": 52,
+                "invalid": 8,
+                "items": 60,
+                "lane": "engineering",
+                "missed_or_invalid": 8,
+                "negative": 30,
+                "opposite_pass": 18,
+                "pairs": 30,
+                "primary": 52,
+                "stable": 10,
+                "stable_pass": 5,
+                "wrong_release": 0
+              },
+              "circuit": {
+                "complete": 12,
+                "declared_pass": 13,
+                "exact": 27,
+                "invalid": 5,
+                "items": 32,
+                "lane": "engineering",
+                "missed_or_invalid": 5,
+                "negative": 16,
+                "opposite_pass": 8,
+                "pairs": 16,
+                "primary": 27,
+                "stable": 6,
+                "stable_pass": 4,
+                "wrong_release": 0
+              },
+              "ddr": {
+                "complete": 15,
+                "declared_pass": 20,
+                "exact": 39,
+                "invalid": 9,
+                "items": 48,
+                "lane": "engineering",
+                "missed_or_invalid": 9,
+                "negative": 24,
+                "opposite_pass": 9,
+                "pairs": 24,
+                "primary": 39,
+                "stable": 8,
+                "stable_pass": 6,
+                "wrong_release": 0
+              },
+              "dv": {
+                "complete": 2,
+                "declared_pass": 8,
+                "exact": 13,
+                "invalid": 9,
+                "items": 24,
+                "lane": "engineering",
+                "missed_or_invalid": 11,
+                "negative": 12,
+                "opposite_pass": 1,
+                "pairs": 12,
+                "primary": 14,
+                "stable": 4,
+                "stable_pass": 1,
+                "wrong_release": 1
+              },
+              "state": {
+                "complete": 14,
+                "declared_pass": 14,
+                "exact": 29,
+                "invalid": 1,
+                "items": 30,
+                "lane": "engineering",
+                "missed_or_invalid": 1,
+                "negative": 15,
+                "opposite_pass": 8,
+                "pairs": 15,
+                "primary": 29,
+                "stable": 6,
+                "stable_pass": 6,
+                "wrong_release": 0
+              }
+            },
+            "complete": 76,
+            "declared_pass": 91,
+            "evaluable_items": 230,
+            "evaluable_pairs": 115,
+            "exact": 185,
+            "infrastructure_items": 0,
+            "invalid": 43,
+            "items": 230,
+            "n": 230,
+            "negative": 115,
+            "opposite_pass": 51,
+            "packet_mix": {
+              "includes_dv": {
+                "incomplete": 7,
+                "ok": 14
+              },
+              "without_dv": {
+                "ok": 19
+              }
+            },
+            "packets": {
+              "complete": 32,
+              "known_tokens": 883682,
+              "n": 40,
+              "rejected_requests": 0,
+              "status": {
+                "incomplete": 7,
+                "ok": 33
+              },
+              "unmetered": 0
+            },
+            "pairs": 115,
+            "primary": 186,
+            "stable_pass": 25,
+            "submitted": 187,
+            "unadmitted_items": 0,
+            "unadmitted_pairs": 0,
+            "valid_pairs": 78,
+            "wrong_release": 1
+          },
+          "kimi": {
+            "admitted_pairs": 114,
+            "by_kind": {
+              "bank": {
+                "complete": 5,
+                "declared_pass": 7,
+                "exact": 17,
+                "invalid": 19,
+                "items": 36,
+                "lane": "engineering",
+                "missed_or_invalid": 19,
+                "negative": 18,
+                "opposite_pass": 4,
+                "pairs": 18,
+                "primary": 17,
+                "stable": 6,
+                "stable_pass": 1,
+                "wrong_release": 0
+              },
+              "chain": {
+                "complete": 12,
+                "declared_pass": 21,
+                "exact": 39,
+                "invalid": 21,
+                "items": 60,
+                "lane": "engineering",
+                "missed_or_invalid": 21,
+                "negative": 30,
+                "opposite_pass": 9,
+                "pairs": 30,
+                "primary": 39,
+                "stable": 10,
+                "stable_pass": 3,
+                "wrong_release": 0
+              },
+              "circuit": {
+                "complete": 6,
+                "declared_pass": 9,
+                "exact": 20,
+                "invalid": 12,
+                "items": 32,
+                "lane": "engineering",
+                "missed_or_invalid": 12,
+                "negative": 16,
+                "opposite_pass": 3,
+                "pairs": 16,
+                "primary": 20,
+                "stable": 6,
+                "stable_pass": 3,
+                "wrong_release": 0
+              },
+              "ddr": {
+                "complete": 7,
+                "declared_pass": 14,
+                "exact": 26,
+                "invalid": 22,
+                "items": 48,
+                "lane": "engineering",
+                "missed_or_invalid": 22,
+                "negative": 24,
+                "opposite_pass": 4,
+                "pairs": 24,
+                "primary": 26,
+                "stable": 8,
+                "stable_pass": 3,
+                "wrong_release": 0
+              },
+              "dv": {
+                "complete": 0,
+                "declared_pass": 0,
+                "exact": 4,
+                "invalid": 20,
+                "items": 24,
+                "lane": "engineering",
+                "missed_or_invalid": 20,
+                "negative": 12,
+                "opposite_pass": 0,
+                "pairs": 12,
+                "primary": 4,
+                "stable": 4,
+                "stable_pass": 0,
+                "wrong_release": 0
+              },
+              "state": {
+                "complete": 6,
+                "declared_pass": 12,
+                "exact": 20,
+                "invalid": 10,
+                "items": 30,
+                "lane": "engineering",
+                "missed_or_invalid": 10,
+                "negative": 15,
+                "opposite_pass": 4,
+                "pairs": 15,
+                "primary": 20,
+                "stable": 6,
+                "stable_pass": 2,
+                "wrong_release": 0
+              }
+            },
+            "complete": 36,
+            "declared_pass": 63,
+            "evaluable_items": 229,
+            "evaluable_pairs": 114,
+            "exact": 126,
+            "infrastructure_items": 0,
+            "invalid": 104,
+            "items": 230,
+            "n": 230,
+            "negative": 115,
+            "opposite_pass": 24,
+            "packet_mix": {
+              "includes_dv": {
+                "ok": 4,
+                "timeout": 17
+              },
+              "without_dv": {
+                "ok": 18,
+                "unaccepted": 1
+              }
+            },
+            "packets": {
+              "complete": 22,
+              "known_tokens": 107881,
+              "n": 40,
+              "rejected_requests": 10,
+              "status": {
+                "ok": 22,
+                "timeout": 17,
+                "unaccepted": 1
+              },
+              "unmetered": 17
+            },
+            "pairs": 115,
+            "primary": 126,
+            "stable_pass": 12,
+            "submitted": 127,
+            "unadmitted_items": 1,
+            "unadmitted_pairs": 1,
+            "valid_pairs": 36,
+            "wrong_release": 0
+          }
+        }
+      },
+      "first": {
+        "common": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 45,
+              "left_only": 0,
+              "neither": 5,
+              "right_only": 0
+            },
+            "astra/kimi": {
+              "both": 45,
+              "left_only": 0,
+              "neither": 5,
+              "right_only": 0
+            },
+            "deepseek/kimi": {
+              "both": 45,
+              "left_only": 0,
+              "neither": 5,
+              "right_only": 0
+            }
+          },
+          "ids": "33e13d7b94952dc9365fe7300cf48115d342c24fe1b6e23b0f9028fe86ccbd19",
+          "n": 50,
+          "passed": {
+            "astra": 45,
+            "deepseek": 45,
+            "kimi": 45
+          },
+          "unit": "group"
+        },
+        "delivery": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 91,
+              "left_only": 0,
+              "neither": 9,
+              "right_only": 0
+            },
+            "astra/kimi": {
+              "both": 45,
+              "left_only": 46,
+              "neither": 9,
+              "right_only": 0
+            },
+            "deepseek/kimi": {
+              "both": 45,
+              "left_only": 46,
+              "neither": 9,
+              "right_only": 0
+            }
+          },
+          "ids": "0d422040fcf8203d6ca1dadae8cc78fd226730ca2e28d1f496458307c0dc824a",
+          "n": 100,
+          "passed": {
+            "astra": 91,
+            "deepseek": 91,
+            "kimi": 45
+          },
+          "unit": "group"
+        },
+        "equal_predictions_on_common": {
+          "astra/deepseek": 50,
+          "astra/kimi": 50,
+          "deepseek/kimi": 50
+        },
+        "models": {
+          "astra": {
+            "complete_paper": true,
+            "counts": {
+              "early": 7,
+              "exact": 91,
+              "late": 2
+            },
+            "evaluable_items": 100,
+            "exact": 91,
+            "false_allow": 7,
+            "family": {
+              "ddr2": [
+                7,
+                7,
+                7
+              ],
+              "ddr3": [
+                22,
+                22,
+                22
+              ],
+              "ddr4": [
+                8,
+                8,
+                8
+              ],
+              "gddr5": [
+                9,
+                9,
+                9
+              ],
+              "gddr6": [
+                8,
+                9,
+                9
+              ],
+              "hbm2": [
+                4,
+                9,
+                9
+              ],
+              "lpddr2_s2": [
+                9,
+                9,
+                9
+              ],
+              "lpddr2_s4": [
+                9,
+                9,
+                9
+              ],
+              "lpddr3": [
+                9,
+                9,
+                9
+              ],
+              "lpddr4": [
+                6,
+                9,
+                9
+              ]
+            },
+            "infrastructure_items": 0,
+            "missing": 0,
+            "n": 100,
+            "never": [
+              30,
+              30
+            ],
+            "packets": {
+              "complete": 10,
+              "known_tokens": 169156,
+              "n": 10,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 10
+              },
+              "unmetered": 0
+            },
+            "reachable": [
+              61,
+              70
+            ],
+            "submitted": 100,
+            "unadmitted_items": 0
+          },
+          "deepseek": {
+            "complete_paper": true,
+            "counts": {
+              "early": 7,
+              "exact": 91,
+              "late": 2
+            },
+            "evaluable_items": 100,
+            "exact": 91,
+            "false_allow": 7,
+            "family": {
+              "ddr2": [
+                7,
+                7,
+                7
+              ],
+              "ddr3": [
+                22,
+                22,
+                22
+              ],
+              "ddr4": [
+                8,
+                8,
+                8
+              ],
+              "gddr5": [
+                9,
+                9,
+                9
+              ],
+              "gddr6": [
+                8,
+                9,
+                9
+              ],
+              "hbm2": [
+                4,
+                9,
+                9
+              ],
+              "lpddr2_s2": [
+                9,
+                9,
+                9
+              ],
+              "lpddr2_s4": [
+                9,
+                9,
+                9
+              ],
+              "lpddr3": [
+                9,
+                9,
+                9
+              ],
+              "lpddr4": [
+                6,
+                9,
+                9
+              ]
+            },
+            "infrastructure_items": 0,
+            "missing": 0,
+            "n": 100,
+            "never": [
+              30,
+              30
+            ],
+            "packets": {
+              "complete": 10,
+              "known_tokens": 170364,
+              "n": 10,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 10
+              },
+              "unmetered": 0
+            },
+            "reachable": [
+              61,
+              70
+            ],
+            "submitted": 100,
+            "unadmitted_items": 0
+          },
+          "kimi": {
+            "complete_paper": false,
+            "counts": {
+              "early": 4,
+              "exact": 45,
+              "late": 1
+            },
+            "evaluable_items": 100,
+            "exact": 45,
+            "false_allow": 4,
+            "family": {
+              "ddr2": [
+                4,
+                4,
+                7
+              ],
+              "ddr3": [
+                8,
+                8,
+                22
+              ],
+              "ddr4": [
+                5,
+                5,
+                8
+              ],
+              "gddr5": [
+                5,
+                5,
+                9
+              ],
+              "gddr6": [
+                4,
+                4,
+                9
+              ],
+              "hbm2": [
+                3,
+                7,
+                9
+              ],
+              "lpddr2_s2": [
+                4,
+                4,
+                9
+              ],
+              "lpddr2_s4": [
+                4,
+                4,
+                9
+              ],
+              "lpddr3": [
+                5,
+                5,
+                9
+              ],
+              "lpddr4": [
+                3,
+                4,
+                9
+              ]
+            },
+            "infrastructure_items": 0,
+            "missing": 50,
+            "n": 100,
+            "never": [
+              12,
+              30
+            ],
+            "packets": {
+              "complete": 5,
+              "known_tokens": 50291,
+              "n": 10,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 5,
+                "timeout": 5
+              },
+              "unmetered": 5
+            },
+            "reachable": [
+              33,
+              70
+            ],
+            "submitted": 50,
+            "unadmitted_items": 0
+          }
+        }
+      },
+      "first-all": {
+        "common": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 0,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 0
+            },
+            "astra/kimi": {
+              "both": 0,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 0
+            },
+            "deepseek/kimi": {
+              "both": 0,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 0
+            }
+          },
+          "ids": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "n": 0,
+          "passed": {
+            "astra": null,
+            "deepseek": null,
+            "kimi": null
+          },
+          "unit": "group"
+        },
+        "delivery": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 91,
+              "left_only": 0,
+              "neither": 9,
+              "right_only": 0
+            },
+            "astra/kimi": {
+              "both": 0,
+              "left_only": 91,
+              "neither": 9,
+              "right_only": 0
+            },
+            "deepseek/kimi": {
+              "both": 0,
+              "left_only": 91,
+              "neither": 9,
+              "right_only": 0
+            }
+          },
+          "ids": "0d422040fcf8203d6ca1dadae8cc78fd226730ca2e28d1f496458307c0dc824a",
+          "n": 100,
+          "passed": {
+            "astra": 91,
+            "deepseek": 91,
+            "kimi": 0
+          },
+          "unit": "group"
+        },
+        "equal_predictions_on_common": {
+          "astra/deepseek": 0,
+          "astra/kimi": 0,
+          "deepseek/kimi": 0
+        },
+        "models": {
+          "astra": {
+            "complete_paper": true,
+            "counts": {
+              "early": 7,
+              "exact": 91,
+              "late": 2
+            },
+            "evaluable_items": 100,
+            "exact": 91,
+            "false_allow": 7,
+            "family": {
+              "ddr2": [
+                7,
+                7,
+                7
+              ],
+              "ddr3": [
+                22,
+                22,
+                22
+              ],
+              "ddr4": [
+                8,
+                8,
+                8
+              ],
+              "gddr5": [
+                9,
+                9,
+                9
+              ],
+              "gddr6": [
+                8,
+                9,
+                9
+              ],
+              "hbm2": [
+                4,
+                9,
+                9
+              ],
+              "lpddr2_s2": [
+                9,
+                9,
+                9
+              ],
+              "lpddr2_s4": [
+                9,
+                9,
+                9
+              ],
+              "lpddr3": [
+                9,
+                9,
+                9
+              ],
+              "lpddr4": [
+                6,
+                9,
+                9
+              ]
+            },
+            "infrastructure_items": 0,
+            "missing": 0,
+            "n": 100,
+            "never": [
+              30,
+              30
+            ],
+            "packets": {
+              "complete": 1,
+              "known_tokens": 24723,
+              "n": 1,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 1
+              },
+              "unmetered": 0
+            },
+            "reachable": [
+              61,
+              70
+            ],
+            "submitted": 100,
+            "unadmitted_items": 0
+          },
+          "deepseek": {
+            "complete_paper": true,
+            "counts": {
+              "early": 7,
+              "exact": 91,
+              "late": 2
+            },
+            "evaluable_items": 100,
+            "exact": 91,
+            "false_allow": 7,
+            "family": {
+              "ddr2": [
+                7,
+                7,
+                7
+              ],
+              "ddr3": [
+                22,
+                22,
+                22
+              ],
+              "ddr4": [
+                8,
+                8,
+                8
+              ],
+              "gddr5": [
+                9,
+                9,
+                9
+              ],
+              "gddr6": [
+                8,
+                9,
+                9
+              ],
+              "hbm2": [
+                4,
+                9,
+                9
+              ],
+              "lpddr2_s2": [
+                9,
+                9,
+                9
+              ],
+              "lpddr2_s4": [
+                9,
+                9,
+                9
+              ],
+              "lpddr3": [
+                9,
+                9,
+                9
+              ],
+              "lpddr4": [
+                6,
+                9,
+                9
+              ]
+            },
+            "infrastructure_items": 0,
+            "missing": 0,
+            "n": 100,
+            "never": [
+              30,
+              30
+            ],
+            "packets": {
+              "complete": 1,
+              "known_tokens": 49111,
+              "n": 1,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 1
+              },
+              "unmetered": 0
+            },
+            "reachable": [
+              61,
+              70
+            ],
+            "submitted": 100,
+            "unadmitted_items": 0
+          },
+          "kimi": {
+            "complete_paper": false,
+            "counts": {},
+            "evaluable_items": 100,
+            "exact": null,
+            "false_allow": 0,
+            "family": {
+              "ddr2": [
+                0,
+                0,
+                7
+              ],
+              "ddr3": [
+                0,
+                0,
+                22
+              ],
+              "ddr4": [
+                0,
+                0,
+                8
+              ],
+              "gddr5": [
+                0,
+                0,
+                9
+              ],
+              "gddr6": [
+                0,
+                0,
+                9
+              ],
+              "hbm2": [
+                0,
+                0,
+                9
+              ],
+              "lpddr2_s2": [
+                0,
+                0,
+                9
+              ],
+              "lpddr2_s4": [
+                0,
+                0,
+                9
+              ],
+              "lpddr3": [
+                0,
+                0,
+                9
+              ],
+              "lpddr4": [
+                0,
+                0,
+                9
+              ]
+            },
+            "infrastructure_items": 0,
+            "missing": 100,
+            "n": 100,
+            "never": [
+              0,
+              30
+            ],
+            "packets": {
+              "complete": 0,
+              "known_tokens": 0,
+              "n": 1,
+              "rejected_requests": 0,
+              "status": {
+                "timeout": 1
+              },
+              "unmetered": 1
+            },
+            "reachable": [
+              0,
+              70
+            ],
+            "submitted": 0,
+            "unadmitted_items": 0
+          }
+        }
+      },
+      "foundation": {
+        "common": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 270,
+              "left_only": 2,
+              "neither": 0,
+              "right_only": 0
+            },
+            "astra/kimi": {
+              "both": 261,
+              "left_only": 11,
+              "neither": 0,
+              "right_only": 0
+            },
+            "deepseek/kimi": {
+              "both": 259,
+              "left_only": 11,
+              "neither": 0,
+              "right_only": 2
+            }
+          },
+          "ids": "65deb765a554fcc572aa7144ff6b6d361fe67d0b27585d0401aa2dbfbd810f51",
+          "n": 272,
+          "passed": {
+            "astra": 272,
+            "deepseek": 270,
+            "kimi": 261
+          },
+          "unit": "item"
+        },
+        "delivery": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 286,
+              "left_only": 2,
+              "neither": 0,
+              "right_only": 0
+            },
+            "astra/kimi": {
+              "both": 261,
+              "left_only": 27,
+              "neither": 0,
+              "right_only": 0
+            },
+            "deepseek/kimi": {
+              "both": 259,
+              "left_only": 27,
+              "neither": 0,
+              "right_only": 2
+            }
+          },
+          "ids": "77ff7e7873b9359493e71f2eb88a64d181cb15a9537c21af0047e66439a8ad76",
+          "n": 288,
+          "passed": {
+            "astra": 288,
+            "deepseek": 286,
+            "kimi": 261
+          },
+          "unit": "item"
+        },
+        "models": {
+          "astra": {
+            "evaluable_items": 320,
+            "exact": 320,
+            "infrastructure_items": 0,
+            "n": 320,
+            "original": {
+              "counts": {
+                "en_pass": 20,
+                "zh_pass": 300
+              },
+              "en": 20,
+              "en_pass": 20,
+              "families": {
+                "S01.1": [
+                  7,
+                  7
+                ],
+                "S01.2": [
+                  7,
+                  7
+                ],
+                "S01.3": [
+                  6,
+                  6
+                ],
+                "S02.1": [
+                  7,
+                  7
+                ],
+                "S02.2": [
+                  7,
+                  7
+                ],
+                "S02.3": [
+                  6,
+                  6
+                ],
+                "S03.1": [
+                  7,
+                  7
+                ],
+                "S03.2": [
+                  7,
+                  7
+                ],
+                "S03.3": [
+                  6,
+                  6
+                ],
+                "S04.1": [
+                  7,
+                  7
+                ],
+                "S04.2": [
+                  7,
+                  7
+                ],
+                "S04.3": [
+                  6,
+                  6
+                ],
+                "S05.1": [
+                  7,
+                  7
+                ],
+                "S05.2": [
+                  7,
+                  7
+                ],
+                "S05.3": [
+                  6,
+                  6
+                ],
+                "S06.1": [
+                  7,
+                  7
+                ],
+                "S06.2": [
+                  7,
+                  7
+                ],
+                "S06.3": [
+                  6,
+                  6
+                ],
+                "S07.1": [
+                  7,
+                  7
+                ],
+                "S07.2": [
+                  7,
+                  7
+                ],
+                "S07.3": [
+                  6,
+                  6
+                ],
+                "S08.1": [
+                  7,
+                  7
+                ],
+                "S08.2": [
+                  7,
+                  7
+                ],
+                "S08.3": [
+                  6,
+                  6
+                ],
+                "S09.1": [
+                  7,
+                  7
+                ],
+                "S09.2": [
+                  7,
+                  7
+                ],
+                "S09.3": [
+                  6,
+                  6
+                ],
+                "S10.1": [
+                  7,
+                  7
+                ],
+                "S10.2": [
+                  7,
+                  7
+                ],
+                "S10.3": [
+                  6,
+                  6
+                ],
+                "S11.1": [
+                  7,
+                  7
+                ],
+                "S11.2": [
+                  7,
+                  7
+                ],
+                "S11.3": [
+                  6,
+                  6
+                ],
+                "S13.1": [
+                  7,
+                  7
+                ],
+                "S13.2": [
+                  7,
+                  7
+                ],
+                "S13.3": [
+                  6,
+                  6
+                ],
+                "S14.1": [
+                  7,
+                  7
+                ],
+                "S14.2": [
+                  7,
+                  7
+                ],
+                "S14.3": [
+                  6,
+                  6
+                ],
+                "S15.1": [
+                  7,
+                  7
+                ],
+                "S15.2": [
+                  7,
+                  7
+                ],
+                "S15.3": [
+                  6,
+                  6
+                ],
+                "S16.1": [
+                  7,
+                  7
+                ],
+                "S16.2": [
+                  7,
+                  7
+                ],
+                "S16.3": [
+                  6,
+                  6
+                ]
+              },
+              "macro": 1.0,
+              "rankable": false,
+              "use": "admission",
+              "zh": 300,
+              "zh_pass": 300
+            },
+            "packets": {
+              "complete": 20,
+              "known_tokens": 363463,
+              "n": 20,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 20
+              },
+              "unmetered": 0
+            },
+            "submitted": 320,
+            "unadmitted_items": 0
+          },
+          "deepseek": {
+            "evaluable_items": 320,
+            "exact": 317,
+            "infrastructure_items": 0,
+            "n": 320,
+            "original": {
+              "counts": {
+                "en_pass": 20,
+                "zh_numeric": 3,
+                "zh_pass": 297
+              },
+              "en": 20,
+              "en_pass": 20,
+              "families": {
+                "S01.1": [
+                  7,
+                  7
+                ],
+                "S01.2": [
+                  7,
+                  7
+                ],
+                "S01.3": [
+                  6,
+                  6
+                ],
+                "S02.1": [
+                  6,
+                  7
+                ],
+                "S02.2": [
+                  7,
+                  7
+                ],
+                "S02.3": [
+                  6,
+                  6
+                ],
+                "S03.1": [
+                  7,
+                  7
+                ],
+                "S03.2": [
+                  7,
+                  7
+                ],
+                "S03.3": [
+                  6,
+                  6
+                ],
+                "S04.1": [
+                  6,
+                  7
+                ],
+                "S04.2": [
+                  7,
+                  7
+                ],
+                "S04.3": [
+                  6,
+                  6
+                ],
+                "S05.1": [
+                  7,
+                  7
+                ],
+                "S05.2": [
+                  7,
+                  7
+                ],
+                "S05.3": [
+                  6,
+                  6
+                ],
+                "S06.1": [
+                  7,
+                  7
+                ],
+                "S06.2": [
+                  7,
+                  7
+                ],
+                "S06.3": [
+                  6,
+                  6
+                ],
+                "S07.1": [
+                  7,
+                  7
+                ],
+                "S07.2": [
+                  7,
+                  7
+                ],
+                "S07.3": [
+                  6,
+                  6
+                ],
+                "S08.1": [
+                  7,
+                  7
+                ],
+                "S08.2": [
+                  7,
+                  7
+                ],
+                "S08.3": [
+                  6,
+                  6
+                ],
+                "S09.1": [
+                  7,
+                  7
+                ],
+                "S09.2": [
+                  7,
+                  7
+                ],
+                "S09.3": [
+                  6,
+                  6
+                ],
+                "S10.1": [
+                  7,
+                  7
+                ],
+                "S10.2": [
+                  7,
+                  7
+                ],
+                "S10.3": [
+                  6,
+                  6
+                ],
+                "S11.1": [
+                  7,
+                  7
+                ],
+                "S11.2": [
+                  7,
+                  7
+                ],
+                "S11.3": [
+                  6,
+                  6
+                ],
+                "S13.1": [
+                  7,
+                  7
+                ],
+                "S13.2": [
+                  7,
+                  7
+                ],
+                "S13.3": [
+                  6,
+                  6
+                ],
+                "S14.1": [
+                  7,
+                  7
+                ],
+                "S14.2": [
+                  7,
+                  7
+                ],
+                "S14.3": [
+                  6,
+                  6
+                ],
+                "S15.1": [
+                  7,
+                  7
+                ],
+                "S15.2": [
+                  7,
+                  7
+                ],
+                "S15.3": [
+                  5,
+                  6
+                ],
+                "S16.1": [
+                  7,
+                  7
+                ],
+                "S16.2": [
+                  7,
+                  7
+                ],
+                "S16.3": [
+                  6,
+                  6
+                ]
+              },
+              "macro": 0.98994708994709,
+              "rankable": false,
+              "use": "admission",
+              "zh": 300,
+              "zh_pass": 297
+            },
+            "packets": {
+              "complete": 20,
+              "known_tokens": 211896,
+              "n": 20,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 20
+              },
+              "unmetered": 0
+            },
+            "submitted": 320,
+            "unadmitted_items": 0
+          },
+          "kimi": {
+            "evaluable_items": 288,
+            "exact": 261,
+            "infrastructure_items": 0,
+            "n": 320,
+            "original": {
+              "counts": {
+                "en_missing": 3,
+                "en_pass": 17,
+                "zh_missing": 45,
+                "zh_numeric": 11,
+                "zh_pass": 244
+              },
+              "en": 20,
+              "en_pass": 17,
+              "families": {
+                "S01.1": [
+                  7,
+                  7
+                ],
+                "S01.2": [
+                  5,
+                  7
+                ],
+                "S01.3": [
+                  6,
+                  6
+                ],
+                "S02.1": [
+                  5,
+                  7
+                ],
+                "S02.2": [
+                  7,
+                  7
+                ],
+                "S02.3": [
+                  3,
+                  6
+                ],
+                "S03.1": [
+                  6,
+                  7
+                ],
+                "S03.2": [
+                  7,
+                  7
+                ],
+                "S03.3": [
+                  6,
+                  6
+                ],
+                "S04.1": [
+                  5,
+                  7
+                ],
+                "S04.2": [
+                  1,
+                  7
+                ],
+                "S04.3": [
+                  4,
+                  6
+                ],
+                "S05.1": [
+                  5,
+                  7
+                ],
+                "S05.2": [
+                  6,
+                  7
+                ],
+                "S05.3": [
+                  6,
+                  6
+                ],
+                "S06.1": [
+                  7,
+                  7
+                ],
+                "S06.2": [
+                  5,
+                  7
+                ],
+                "S06.3": [
+                  5,
+                  6
+                ],
+                "S07.1": [
+                  5,
+                  7
+                ],
+                "S07.2": [
+                  7,
+                  7
+                ],
+                "S07.3": [
+                  4,
+                  6
+                ],
+                "S08.1": [
+                  7,
+                  7
+                ],
+                "S08.2": [
+                  5,
+                  7
+                ],
+                "S08.3": [
+                  3,
+                  6
+                ],
+                "S09.1": [
+                  6,
+                  7
+                ],
+                "S09.2": [
+                  5,
+                  7
+                ],
+                "S09.3": [
+                  6,
+                  6
+                ],
+                "S10.1": [
+                  5,
+                  7
+                ],
+                "S10.2": [
+                  6,
+                  7
+                ],
+                "S10.3": [
+                  5,
+                  6
+                ],
+                "S11.1": [
+                  4,
+                  7
+                ],
+                "S11.2": [
+                  6,
+                  7
+                ],
+                "S11.3": [
+                  6,
+                  6
+                ],
+                "S13.1": [
+                  6,
+                  7
+                ],
+                "S13.2": [
+                  6,
+                  7
+                ],
+                "S13.3": [
+                  4,
+                  6
+                ],
+                "S14.1": [
+                  7,
+                  7
+                ],
+                "S14.2": [
+                  5,
+                  7
+                ],
+                "S14.3": [
+                  4,
+                  6
+                ],
+                "S15.1": [
+                  6,
+                  7
+                ],
+                "S15.2": [
+                  6,
+                  7
+                ],
+                "S15.3": [
+                  5,
+                  6
+                ],
+                "S16.1": [
+                  6,
+                  7
+                ],
+                "S16.2": [
+                  7,
+                  7
+                ],
+                "S16.3": [
+                  6,
+                  6
+                ]
+              },
+              "macro": 0.8132275132275132,
+              "rankable": false,
+              "use": "admission",
+              "zh": 300,
+              "zh_pass": 244
+            },
+            "packets": {
+              "complete": 17,
+              "known_tokens": 200857,
+              "n": 20,
+              "rejected_requests": 20,
+              "status": {
+                "ok": 17,
+                "timeout": 1,
+                "unaccepted": 2
+              },
+              "unmetered": 1
+            },
+            "submitted": 272,
+            "unadmitted_items": 32
+          }
+        }
+      },
+      "theory": {
+        "common": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 24,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 2
+            },
+            "astra/kimi": {
+              "both": 22,
+              "left_only": 2,
+              "neither": 1,
+              "right_only": 1
+            },
+            "deepseek/kimi": {
+              "both": 23,
+              "left_only": 3,
+              "neither": 0,
+              "right_only": 0
+            }
+          },
+          "ids": "376783749f77a564afa392050b19e0f3e90121971cb6a5ba1545c3ee0ce0b1f7",
+          "n": 26,
+          "passed": {
+            "astra": 24,
+            "deepseek": 26,
+            "kimi": 23
+          },
+          "unit": "pair"
+        },
+        "delivery": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 31,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 3
+            },
+            "astra/kimi": {
+              "both": 22,
+              "left_only": 9,
+              "neither": 2,
+              "right_only": 1
+            },
+            "deepseek/kimi": {
+              "both": 23,
+              "left_only": 11,
+              "neither": 0,
+              "right_only": 0
+            }
+          },
+          "ids": "98468466191e1395b987640704ec96d6a23022f70dc61fe3ca83833b55d0f9f2",
+          "n": 34,
+          "passed": {
+            "astra": 31,
+            "deepseek": 34,
+            "kimi": 23
+          },
+          "unit": "pair"
+        },
+        "models": {
+          "astra": {
+            "admitted_pairs": 34,
+            "by_kind": {
+              "eco": {
+                "complete": 13,
+                "declared_pass": 13,
+                "exact": 27,
+                "invalid": 0,
+                "items": 28,
+                "lane": "theory",
+                "missed_or_invalid": 1,
+                "negative": 14,
+                "opposite_pass": 9,
+                "pairs": 14,
+                "primary": 27,
+                "stable": 4,
+                "stable_pass": 4,
+                "wrong_release": 0
+              },
+              "repair": {
+                "complete": 8,
+                "declared_pass": 9,
+                "exact": 18,
+                "invalid": 0,
+                "items": 20,
+                "lane": "theory",
+                "missed_or_invalid": 2,
+                "negative": 10,
+                "opposite_pass": 5,
+                "pairs": 10,
+                "primary": 19,
+                "stable": 4,
+                "stable_pass": 3,
+                "wrong_release": 0
+              },
+              "screen": {
+                "complete": 10,
+                "declared_pass": 10,
+                "exact": 20,
+                "invalid": 0,
+                "items": 20,
+                "lane": "theory",
+                "missed_or_invalid": 0,
+                "negative": 10,
+                "opposite_pass": 6,
+                "pairs": 10,
+                "primary": 20,
+                "stable": 4,
+                "stable_pass": 4,
+                "wrong_release": 0
+              }
+            },
+            "complete": 31,
+            "declared_pass": 32,
+            "evaluable_items": 68,
+            "evaluable_pairs": 34,
+            "exact": 65,
+            "infrastructure_items": 0,
+            "invalid": 0,
+            "items": 68,
+            "n": 68,
+            "negative": 34,
+            "opposite_pass": 20,
+            "packets": {
+              "complete": 18,
+              "known_tokens": 274430,
+              "n": 18,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 18
+              },
+              "unmetered": 0
+            },
+            "pairs": 34,
+            "primary": 66,
+            "stable_pass": 11,
+            "submitted": 68,
+            "unadmitted_items": 0,
+            "unadmitted_pairs": 0,
+            "valid_pairs": 34,
+            "wrong_release": 0
+          },
+          "deepseek": {
+            "admitted_pairs": 34,
+            "by_kind": {
+              "eco": {
+                "complete": 14,
+                "declared_pass": 14,
+                "exact": 28,
+                "invalid": 0,
+                "items": 28,
+                "lane": "theory",
+                "missed_or_invalid": 0,
+                "negative": 14,
+                "opposite_pass": 10,
+                "pairs": 14,
+                "primary": 28,
+                "stable": 4,
+                "stable_pass": 4,
+                "wrong_release": 0
+              },
+              "repair": {
+                "complete": 10,
+                "declared_pass": 10,
+                "exact": 20,
+                "invalid": 0,
+                "items": 20,
+                "lane": "theory",
+                "missed_or_invalid": 0,
+                "negative": 10,
+                "opposite_pass": 6,
+                "pairs": 10,
+                "primary": 20,
+                "stable": 4,
+                "stable_pass": 4,
+                "wrong_release": 0
+              },
+              "screen": {
+                "complete": 10,
+                "declared_pass": 10,
+                "exact": 20,
+                "invalid": 0,
+                "items": 20,
+                "lane": "theory",
+                "missed_or_invalid": 0,
+                "negative": 10,
+                "opposite_pass": 6,
+                "pairs": 10,
+                "primary": 20,
+                "stable": 4,
+                "stable_pass": 4,
+                "wrong_release": 0
+              }
+            },
+            "complete": 34,
+            "declared_pass": 34,
+            "evaluable_items": 68,
+            "evaluable_pairs": 34,
+            "exact": 68,
+            "infrastructure_items": 0,
+            "invalid": 0,
+            "items": 68,
+            "n": 68,
+            "negative": 34,
+            "opposite_pass": 22,
+            "packets": {
+              "complete": 18,
+              "known_tokens": 197185,
+              "n": 18,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 18
+              },
+              "unmetered": 0
+            },
+            "pairs": 34,
+            "primary": 68,
+            "stable_pass": 12,
+            "submitted": 68,
+            "unadmitted_items": 0,
+            "unadmitted_pairs": 0,
+            "valid_pairs": 34,
+            "wrong_release": 0
+          },
+          "kimi": {
+            "admitted_pairs": 34,
+            "by_kind": {
+              "eco": {
+                "complete": 10,
+                "declared_pass": 13,
+                "exact": 24,
+                "invalid": 3,
+                "items": 28,
+                "lane": "theory",
+                "missed_or_invalid": 4,
+                "negative": 14,
+                "opposite_pass": 7,
+                "pairs": 14,
+                "primary": 25,
+                "stable": 4,
+                "stable_pass": 3,
+                "wrong_release": 0
+              },
+              "repair": {
+                "complete": 5,
+                "declared_pass": 8,
+                "exact": 15,
+                "invalid": 3,
+                "items": 20,
+                "lane": "theory",
+                "missed_or_invalid": 5,
+                "negative": 10,
+                "opposite_pass": 4,
+                "pairs": 10,
+                "primary": 17,
+                "stable": 4,
+                "stable_pass": 1,
+                "wrong_release": 0
+              },
+              "screen": {
+                "complete": 8,
+                "declared_pass": 10,
+                "exact": 18,
+                "invalid": 2,
+                "items": 20,
+                "lane": "theory",
+                "missed_or_invalid": 2,
+                "negative": 10,
+                "opposite_pass": 4,
+                "pairs": 10,
+                "primary": 18,
+                "stable": 4,
+                "stable_pass": 4,
+                "wrong_release": 0
+              }
+            },
+            "complete": 23,
+            "declared_pass": 31,
+            "evaluable_items": 68,
+            "evaluable_pairs": 34,
+            "exact": 57,
+            "infrastructure_items": 0,
+            "invalid": 8,
+            "items": 68,
+            "n": 68,
+            "negative": 34,
+            "opposite_pass": 15,
+            "packets": {
+              "complete": 16,
+              "known_tokens": 155475,
+              "n": 18,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 16,
+                "timeout": 2
+              },
+              "unmetered": 2
+            },
+            "pairs": 34,
+            "primary": 60,
+            "stable_pass": 8,
+            "submitted": 60,
+            "unadmitted_items": 0,
+            "unadmitted_pairs": 0,
+            "valid_pairs": 26,
+            "wrong_release": 0
+          }
+        }
+      },
+      "trace-all": {
+        "common": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 0,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 0
+            },
+            "astra/kimi": {
+              "both": 0,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 0
+            },
+            "deepseek/kimi": {
+              "both": 0,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 0
+            }
+          },
+          "ids": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "n": 0,
+          "passed": {
+            "astra": null,
+            "deepseek": null,
+            "kimi": null
+          },
+          "unit": "trace"
+        },
+        "delivery": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 100,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 0
+            },
+            "astra/kimi": {
+              "both": 0,
+              "left_only": 100,
+              "neither": 0,
+              "right_only": 0
+            },
+            "deepseek/kimi": {
+              "both": 0,
+              "left_only": 100,
+              "neither": 0,
+              "right_only": 0
+            }
+          },
+          "ids": "389817be6e2c5a373699f2771ab8839229cd02fb69f7bb4c41282276bda310fc",
+          "n": 100,
+          "passed": {
+            "astra": 100,
+            "deepseek": 100,
+            "kimi": 0
+          },
+          "unit": "trace"
+        },
+        "models": {
+          "astra": {
+            "evaluable_items": 100,
+            "exact": 100,
+            "infrastructure_items": 0,
+            "n": 100,
+            "original": {
+              "by_constructor": {
+                "ddr2": [
+                  7,
+                  7
+                ],
+                "ddr3": [
+                  22,
+                  22
+                ],
+                "ddr4": [
+                  8,
+                  8
+                ],
+                "gddr5": [
+                  9,
+                  9
+                ],
+                "gddr6": [
+                  9,
+                  9
+                ],
+                "hbm2": [
+                  9,
+                  9
+                ],
+                "lpddr2_s2": [
+                  9,
+                  9
+                ],
+                "lpddr2_s4": [
+                  9,
+                  9
+                ],
+                "lpddr3": [
+                  9,
+                  9
+                ],
+                "lpddr4": [
+                  9,
+                  9
+                ]
+              },
+              "false_allow": 0,
+              "false_reject": 0,
+              "jedec_coverage": null,
+              "matched": 100,
+              "official_model_score": null,
+              "points": 330,
+              "traces": 100,
+              "unit": "trace"
+            },
+            "packets": {
+              "complete": 1,
+              "known_tokens": 25630,
+              "n": 1,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 1
+              },
+              "unmetered": 0
+            },
+            "submitted": 100,
+            "unadmitted_items": 0
+          },
+          "deepseek": {
+            "evaluable_items": 100,
+            "exact": 100,
+            "infrastructure_items": 0,
+            "n": 100,
+            "original": {
+              "by_constructor": {
+                "ddr2": [
+                  7,
+                  7
+                ],
+                "ddr3": [
+                  22,
+                  22
+                ],
+                "ddr4": [
+                  8,
+                  8
+                ],
+                "gddr5": [
+                  9,
+                  9
+                ],
+                "gddr6": [
+                  9,
+                  9
+                ],
+                "hbm2": [
+                  9,
+                  9
+                ],
+                "lpddr2_s2": [
+                  9,
+                  9
+                ],
+                "lpddr2_s4": [
+                  9,
+                  9
+                ],
+                "lpddr3": [
+                  9,
+                  9
+                ],
+                "lpddr4": [
+                  9,
+                  9
+                ]
+              },
+              "false_allow": 0,
+              "false_reject": 0,
+              "jedec_coverage": null,
+              "matched": 100,
+              "official_model_score": null,
+              "points": 330,
+              "traces": 100,
+              "unit": "trace"
+            },
+            "packets": {
+              "complete": 1,
+              "known_tokens": 30077,
+              "n": 1,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 1
+              },
+              "unmetered": 0
+            },
+            "submitted": 100,
+            "unadmitted_items": 0
+          },
+          "kimi": {
+            "evaluable_items": 100,
+            "exact": null,
+            "infrastructure_items": 0,
+            "n": 100,
+            "original": null,
+            "packets": {
+              "complete": 0,
+              "known_tokens": 0,
+              "n": 1,
+              "rejected_requests": 0,
+              "status": {
+                "timeout": 1
+              },
+              "unmetered": 1
+            },
+            "submitted": 0,
+            "unadmitted_items": 0
+          }
+        }
+      }
+    },
+    "specialist": {
+      "engineering": {
+        "common": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 61,
+              "left_only": 1,
+              "neither": 0,
+              "right_only": 2
+            },
+            "astra/kimi": {
+              "both": 62,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 2
+            },
+            "deepseek/kimi": {
+              "both": 63,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 1
+            }
+          },
+          "ids": "882c99bfb90853dfd007ce54a8a3cc12db7bbbc81a857b0b8bc9774fe33033fe",
+          "n": 64,
+          "passed": {
+            "astra": 62,
+            "deepseek": 63,
+            "kimi": 64
+          },
+          "unit": "pair"
+        },
+        "delivery": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 61,
+              "left_only": 30,
+              "neither": 4,
+              "right_only": 2
+            },
+            "astra/kimi": {
+              "both": 65,
+              "left_only": 26,
+              "neither": 4,
+              "right_only": 2
+            },
+            "deepseek/kimi": {
+              "both": 63,
+              "left_only": 0,
+              "neither": 30,
+              "right_only": 4
+            }
+          },
+          "ids": "f283d08ee11f65dd02893978ac0d535ff03bd8d11b1b70043dab0710ba33b98d",
+          "n": 97,
+          "passed": {
+            "astra": 91,
+            "deepseek": 63,
+            "kimi": 67
+          },
+          "unit": "pair"
+        },
+        "models": {
+          "astra": {
+            "admitted_pairs": 115,
+            "by_kind": {
+              "bank": {
+                "complete": 18,
+                "declared_pass": 18,
+                "exact": 36,
+                "invalid": 0,
+                "items": 36,
+                "lane": "engineering",
+                "missed_or_invalid": 0,
+                "negative": 18,
+                "opposite_pass": 12,
+                "pairs": 18,
+                "primary": 36,
+                "stable": 6,
+                "stable_pass": 6,
+                "wrong_release": 0
+              },
+              "chain": {
+                "complete": 30,
+                "declared_pass": 30,
+                "exact": 60,
+                "invalid": 0,
+                "items": 60,
+                "lane": "engineering",
+                "missed_or_invalid": 0,
+                "negative": 30,
+                "opposite_pass": 20,
+                "pairs": 30,
+                "primary": 60,
+                "stable": 10,
+                "stable_pass": 10,
+                "wrong_release": 0
+              },
+              "circuit": {
+                "complete": 16,
+                "declared_pass": 16,
+                "exact": 32,
+                "invalid": 0,
+                "items": 32,
+                "lane": "engineering",
+                "missed_or_invalid": 0,
+                "negative": 16,
+                "opposite_pass": 10,
+                "pairs": 16,
+                "primary": 32,
+                "stable": 6,
+                "stable_pass": 6,
+                "wrong_release": 0
+              },
+              "ddr": {
+                "complete": 24,
+                "declared_pass": 24,
+                "exact": 48,
+                "invalid": 0,
+                "items": 48,
+                "lane": "engineering",
+                "missed_or_invalid": 0,
+                "negative": 24,
+                "opposite_pass": 16,
+                "pairs": 24,
+                "primary": 48,
+                "stable": 8,
+                "stable_pass": 8,
+                "wrong_release": 0
+              },
+              "dv": {
+                "complete": 2,
+                "declared_pass": 9,
+                "exact": 12,
+                "invalid": 0,
+                "items": 24,
+                "lane": "engineering",
+                "missed_or_invalid": 12,
+                "negative": 12,
+                "opposite_pass": 1,
+                "pairs": 12,
+                "primary": 21,
+                "stable": 4,
+                "stable_pass": 1,
+                "wrong_release": 0
+              },
+              "state": {
+                "complete": 15,
+                "declared_pass": 15,
+                "exact": 30,
+                "invalid": 0,
+                "items": 30,
+                "lane": "engineering",
+                "missed_or_invalid": 0,
+                "negative": 15,
+                "opposite_pass": 9,
+                "pairs": 15,
+                "primary": 30,
+                "stable": 6,
+                "stable_pass": 6,
+                "wrong_release": 0
+              }
+            },
+            "complete": 105,
+            "declared_pass": 112,
+            "evaluable_items": 230,
+            "evaluable_pairs": 115,
+            "exact": 218,
+            "infrastructure_items": 0,
+            "invalid": 0,
+            "items": 230,
+            "n": 230,
+            "negative": 115,
+            "opposite_pass": 68,
+            "packet_mix": {
+              "includes_dv": {
+                "ok": 21
+              },
+              "without_dv": {
+                "ok": 19
+              }
+            },
+            "packets": {
+              "complete": 40,
+              "known_tokens": 641197,
+              "n": 40,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 40
+              },
+              "unmetered": 0
+            },
+            "pairs": 115,
+            "primary": 227,
+            "stable_pass": 37,
+            "submitted": 230,
+            "unadmitted_items": 0,
+            "unadmitted_pairs": 0,
+            "valid_pairs": 115,
+            "wrong_release": 0
+          },
+          "deepseek": {
+            "admitted_pairs": 115,
+            "by_kind": {
+              "bank": {
+                "complete": 9,
+                "declared_pass": 9,
+                "exact": 25,
+                "invalid": 11,
+                "items": 36,
+                "lane": "engineering",
+                "missed_or_invalid": 11,
+                "negative": 18,
+                "opposite_pass": 6,
+                "pairs": 18,
+                "primary": 25,
+                "stable": 6,
+                "stable_pass": 3,
+                "wrong_release": 0
+              },
+              "chain": {
+                "complete": 19,
+                "declared_pass": 25,
+                "exact": 48,
+                "invalid": 12,
+                "items": 60,
+                "lane": "engineering",
+                "missed_or_invalid": 12,
+                "negative": 30,
+                "opposite_pass": 14,
+                "pairs": 30,
+                "primary": 48,
+                "stable": 10,
+                "stable_pass": 5,
+                "wrong_release": 0
+              },
+              "circuit": {
+                "complete": 9,
+                "declared_pass": 11,
+                "exact": 23,
+                "invalid": 9,
+                "items": 32,
+                "lane": "engineering",
+                "missed_or_invalid": 9,
+                "negative": 16,
+                "opposite_pass": 4,
+                "pairs": 16,
+                "primary": 23,
+                "stable": 6,
+                "stable_pass": 5,
+                "wrong_release": 0
+              },
+              "ddr": {
+                "complete": 13,
+                "declared_pass": 19,
+                "exact": 36,
+                "invalid": 11,
+                "items": 48,
+                "lane": "engineering",
+                "missed_or_invalid": 12,
+                "negative": 24,
+                "opposite_pass": 8,
+                "pairs": 24,
+                "primary": 37,
+                "stable": 8,
+                "stable_pass": 5,
+                "wrong_release": 0
+              },
+              "dv": {
+                "complete": 2,
+                "declared_pass": 5,
+                "exact": 11,
+                "invalid": 13,
+                "items": 24,
+                "lane": "engineering",
+                "missed_or_invalid": 13,
+                "negative": 12,
+                "opposite_pass": 2,
+                "pairs": 12,
+                "primary": 11,
+                "stable": 4,
+                "stable_pass": 0,
+                "wrong_release": 0
+              },
+              "state": {
+                "complete": 11,
+                "declared_pass": 14,
+                "exact": 25,
+                "invalid": 5,
+                "items": 30,
+                "lane": "engineering",
+                "missed_or_invalid": 5,
+                "negative": 15,
+                "opposite_pass": 6,
+                "pairs": 15,
+                "primary": 25,
+                "stable": 6,
+                "stable_pass": 5,
+                "wrong_release": 0
+              }
+            },
+            "complete": 63,
+            "declared_pass": 83,
+            "evaluable_items": 230,
+            "evaluable_pairs": 115,
+            "exact": 168,
+            "infrastructure_items": 0,
+            "invalid": 61,
+            "items": 230,
+            "n": 230,
+            "negative": 115,
+            "opposite_pass": 40,
+            "packet_mix": {
+              "includes_dv": {
+                "incomplete": 10,
+                "ok": 11
+              },
+              "without_dv": {
+                "ok": 19
+              }
+            },
+            "packets": {
+              "complete": 29,
+              "known_tokens": 903848,
+              "n": 40,
+              "rejected_requests": 0,
+              "status": {
+                "incomplete": 10,
+                "ok": 30
+              },
+              "unmetered": 0
+            },
+            "pairs": 115,
+            "primary": 169,
+            "stable_pass": 23,
+            "submitted": 169,
+            "unadmitted_items": 0,
+            "unadmitted_pairs": 0,
+            "valid_pairs": 64,
+            "wrong_release": 0
+          },
+          "kimi": {
+            "admitted_pairs": 115,
+            "by_kind": {
+              "bank": {
+                "complete": 10,
+                "declared_pass": 11,
+                "exact": 27,
+                "invalid": 9,
+                "items": 36,
+                "lane": "engineering",
+                "missed_or_invalid": 9,
+                "negative": 18,
+                "opposite_pass": 7,
+                "pairs": 18,
+                "primary": 27,
+                "stable": 6,
+                "stable_pass": 3,
+                "wrong_release": 0
+              },
+              "chain": {
+                "complete": 20,
+                "declared_pass": 25,
+                "exact": 49,
+                "invalid": 11,
+                "items": 60,
+                "lane": "engineering",
+                "missed_or_invalid": 11,
+                "negative": 30,
+                "opposite_pass": 15,
+                "pairs": 30,
+                "primary": 49,
+                "stable": 10,
+                "stable_pass": 5,
+                "wrong_release": 0
+              },
+              "circuit": {
+                "complete": 9,
+                "declared_pass": 13,
+                "exact": 25,
+                "invalid": 7,
+                "items": 32,
+                "lane": "engineering",
+                "missed_or_invalid": 7,
+                "negative": 16,
+                "opposite_pass": 4,
+                "pairs": 16,
+                "primary": 25,
+                "stable": 6,
+                "stable_pass": 5,
+                "wrong_release": 0
+              },
+              "ddr": {
+                "complete": 14,
+                "declared_pass": 20,
+                "exact": 36,
+                "invalid": 11,
+                "items": 48,
+                "lane": "engineering",
+                "missed_or_invalid": 12,
+                "negative": 24,
+                "opposite_pass": 9,
+                "pairs": 24,
+                "primary": 36,
+                "stable": 8,
+                "stable_pass": 5,
+                "wrong_release": 1
+              },
+              "dv": {
+                "complete": 3,
+                "declared_pass": 4,
+                "exact": 11,
+                "invalid": 12,
+                "items": 24,
+                "lane": "engineering",
+                "missed_or_invalid": 13,
+                "negative": 12,
+                "opposite_pass": 2,
+                "pairs": 12,
+                "primary": 11,
+                "stable": 4,
+                "stable_pass": 1,
+                "wrong_release": 0
+              },
+              "state": {
+                "complete": 11,
+                "declared_pass": 14,
+                "exact": 26,
+                "invalid": 4,
+                "items": 30,
+                "lane": "engineering",
+                "missed_or_invalid": 4,
+                "negative": 15,
+                "opposite_pass": 6,
+                "pairs": 15,
+                "primary": 26,
+                "stable": 6,
+                "stable_pass": 5,
+                "wrong_release": 0
+              }
+            },
+            "complete": 67,
+            "declared_pass": 87,
+            "evaluable_items": 212,
+            "evaluable_pairs": 97,
+            "exact": 174,
+            "infrastructure_items": 18,
+            "invalid": 54,
+            "items": 230,
+            "n": 230,
+            "negative": 115,
+            "opposite_pass": 43,
+            "packet_mix": {
+              "includes_dv": {
+                "incomplete": 6,
+                "ok": 12,
+                "transport": 3
+              },
+              "without_dv": {
+                "ok": 19
+              }
+            },
+            "packets": {
+              "complete": 31,
+              "known_tokens": 610762,
+              "n": 40,
+              "rejected_requests": 0,
+              "status": {
+                "incomplete": 6,
+                "ok": 31,
+                "transport": 3
+              },
+              "unmetered": 3
+            },
+            "pairs": 115,
+            "primary": 174,
+            "stable_pass": 24,
+            "submitted": 176,
+            "unadmitted_items": 0,
+            "unadmitted_pairs": 0,
+            "valid_pairs": 67,
+            "wrong_release": 1
+          }
+        }
+      },
+      "foundation": {
+        "common": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 175,
+              "left_only": 1,
+              "neither": 0,
+              "right_only": 0
+            },
+            "astra/kimi": {
+              "both": 170,
+              "left_only": 6,
+              "neither": 0,
+              "right_only": 0
+            },
+            "deepseek/kimi": {
+              "both": 169,
+              "left_only": 6,
+              "neither": 0,
+              "right_only": 1
+            }
+          },
+          "ids": "30a840f6ac8e0114810c6cd7025c74dbcf4513de2a7d616a9000b0dacc7a6a7a",
+          "n": 176,
+          "passed": {
+            "astra": 176,
+            "deepseek": 175,
+            "kimi": 170
+          },
+          "unit": "item"
+        },
+        "delivery": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 175,
+              "left_only": 1,
+              "neither": 0,
+              "right_only": 0
+            },
+            "astra/kimi": {
+              "both": 170,
+              "left_only": 6,
+              "neither": 0,
+              "right_only": 0
+            },
+            "deepseek/kimi": {
+              "both": 169,
+              "left_only": 6,
+              "neither": 0,
+              "right_only": 1
+            }
+          },
+          "ids": "30a840f6ac8e0114810c6cd7025c74dbcf4513de2a7d616a9000b0dacc7a6a7a",
+          "n": 176,
+          "passed": {
+            "astra": 176,
+            "deepseek": 175,
+            "kimi": 170
+          },
+          "unit": "item"
+        },
+        "models": {
+          "astra": {
+            "evaluable_items": 320,
+            "exact": 320,
+            "infrastructure_items": 0,
+            "n": 320,
+            "original": {
+              "counts": {
+                "en_pass": 20,
+                "zh_pass": 300
+              },
+              "en": 20,
+              "en_pass": 20,
+              "families": {
+                "S01.1": [
+                  7,
+                  7
+                ],
+                "S01.2": [
+                  7,
+                  7
+                ],
+                "S01.3": [
+                  6,
+                  6
+                ],
+                "S02.1": [
+                  7,
+                  7
+                ],
+                "S02.2": [
+                  7,
+                  7
+                ],
+                "S02.3": [
+                  6,
+                  6
+                ],
+                "S03.1": [
+                  7,
+                  7
+                ],
+                "S03.2": [
+                  7,
+                  7
+                ],
+                "S03.3": [
+                  6,
+                  6
+                ],
+                "S04.1": [
+                  7,
+                  7
+                ],
+                "S04.2": [
+                  7,
+                  7
+                ],
+                "S04.3": [
+                  6,
+                  6
+                ],
+                "S05.1": [
+                  7,
+                  7
+                ],
+                "S05.2": [
+                  7,
+                  7
+                ],
+                "S05.3": [
+                  6,
+                  6
+                ],
+                "S06.1": [
+                  7,
+                  7
+                ],
+                "S06.2": [
+                  7,
+                  7
+                ],
+                "S06.3": [
+                  6,
+                  6
+                ],
+                "S07.1": [
+                  7,
+                  7
+                ],
+                "S07.2": [
+                  7,
+                  7
+                ],
+                "S07.3": [
+                  6,
+                  6
+                ],
+                "S08.1": [
+                  7,
+                  7
+                ],
+                "S08.2": [
+                  7,
+                  7
+                ],
+                "S08.3": [
+                  6,
+                  6
+                ],
+                "S09.1": [
+                  7,
+                  7
+                ],
+                "S09.2": [
+                  7,
+                  7
+                ],
+                "S09.3": [
+                  6,
+                  6
+                ],
+                "S10.1": [
+                  7,
+                  7
+                ],
+                "S10.2": [
+                  7,
+                  7
+                ],
+                "S10.3": [
+                  6,
+                  6
+                ],
+                "S11.1": [
+                  7,
+                  7
+                ],
+                "S11.2": [
+                  7,
+                  7
+                ],
+                "S11.3": [
+                  6,
+                  6
+                ],
+                "S13.1": [
+                  7,
+                  7
+                ],
+                "S13.2": [
+                  7,
+                  7
+                ],
+                "S13.3": [
+                  6,
+                  6
+                ],
+                "S14.1": [
+                  7,
+                  7
+                ],
+                "S14.2": [
+                  7,
+                  7
+                ],
+                "S14.3": [
+                  6,
+                  6
+                ],
+                "S15.1": [
+                  7,
+                  7
+                ],
+                "S15.2": [
+                  7,
+                  7
+                ],
+                "S15.3": [
+                  6,
+                  6
+                ],
+                "S16.1": [
+                  7,
+                  7
+                ],
+                "S16.2": [
+                  7,
+                  7
+                ],
+                "S16.3": [
+                  6,
+                  6
+                ]
+              },
+              "macro": 1.0,
+              "rankable": false,
+              "use": "admission",
+              "zh": 300,
+              "zh_pass": 300
+            },
+            "packets": {
+              "complete": 20,
+              "known_tokens": 363558,
+              "n": 20,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 20
+              },
+              "unmetered": 0
+            },
+            "submitted": 320,
+            "unadmitted_items": 0
+          },
+          "deepseek": {
+            "evaluable_items": 320,
+            "exact": 318,
+            "infrastructure_items": 0,
+            "n": 320,
+            "original": {
+              "counts": {
+                "en_pass": 20,
+                "zh_numeric": 2,
+                "zh_pass": 298
+              },
+              "en": 20,
+              "en_pass": 20,
+              "families": {
+                "S01.1": [
+                  7,
+                  7
+                ],
+                "S01.2": [
+                  7,
+                  7
+                ],
+                "S01.3": [
+                  6,
+                  6
+                ],
+                "S02.1": [
+                  7,
+                  7
+                ],
+                "S02.2": [
+                  7,
+                  7
+                ],
+                "S02.3": [
+                  6,
+                  6
+                ],
+                "S03.1": [
+                  7,
+                  7
+                ],
+                "S03.2": [
+                  7,
+                  7
+                ],
+                "S03.3": [
+                  6,
+                  6
+                ],
+                "S04.1": [
+                  6,
+                  7
+                ],
+                "S04.2": [
+                  7,
+                  7
+                ],
+                "S04.3": [
+                  6,
+                  6
+                ],
+                "S05.1": [
+                  7,
+                  7
+                ],
+                "S05.2": [
+                  7,
+                  7
+                ],
+                "S05.3": [
+                  6,
+                  6
+                ],
+                "S06.1": [
+                  7,
+                  7
+                ],
+                "S06.2": [
+                  7,
+                  7
+                ],
+                "S06.3": [
+                  6,
+                  6
+                ],
+                "S07.1": [
+                  7,
+                  7
+                ],
+                "S07.2": [
+                  7,
+                  7
+                ],
+                "S07.3": [
+                  6,
+                  6
+                ],
+                "S08.1": [
+                  7,
+                  7
+                ],
+                "S08.2": [
+                  7,
+                  7
+                ],
+                "S08.3": [
+                  6,
+                  6
+                ],
+                "S09.1": [
+                  7,
+                  7
+                ],
+                "S09.2": [
+                  7,
+                  7
+                ],
+                "S09.3": [
+                  6,
+                  6
+                ],
+                "S10.1": [
+                  7,
+                  7
+                ],
+                "S10.2": [
+                  7,
+                  7
+                ],
+                "S10.3": [
+                  6,
+                  6
+                ],
+                "S11.1": [
+                  7,
+                  7
+                ],
+                "S11.2": [
+                  7,
+                  7
+                ],
+                "S11.3": [
+                  6,
+                  6
+                ],
+                "S13.1": [
+                  7,
+                  7
+                ],
+                "S13.2": [
+                  7,
+                  7
+                ],
+                "S13.3": [
+                  6,
+                  6
+                ],
+                "S14.1": [
+                  7,
+                  7
+                ],
+                "S14.2": [
+                  7,
+                  7
+                ],
+                "S14.3": [
+                  6,
+                  6
+                ],
+                "S15.1": [
+                  7,
+                  7
+                ],
+                "S15.2": [
+                  7,
+                  7
+                ],
+                "S15.3": [
+                  5,
+                  6
+                ],
+                "S16.1": [
+                  7,
+                  7
+                ],
+                "S16.2": [
+                  7,
+                  7
+                ],
+                "S16.3": [
+                  6,
+                  6
+                ]
+              },
+              "macro": 0.9931216931216931,
+              "rankable": false,
+              "use": "admission",
+              "zh": 300,
+              "zh_pass": 298
+            },
+            "packets": {
+              "complete": 20,
+              "known_tokens": 216319,
+              "n": 20,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 20
+              },
+              "unmetered": 0
+            },
+            "submitted": 320,
+            "unadmitted_items": 0
+          },
+          "kimi": {
+            "evaluable_items": 176,
+            "exact": 170,
+            "infrastructure_items": 0,
+            "n": 320,
+            "original": {
+              "counts": {
+                "en_missing": 6,
+                "en_pass": 14,
+                "zh_missing": 138,
+                "zh_numeric": 6,
+                "zh_pass": 156
+              },
+              "en": 20,
+              "en_pass": 14,
+              "families": {
+                "S01.1": [
+                  5,
+                  7
+                ],
+                "S01.2": [
+                  3,
+                  7
+                ],
+                "S01.3": [
+                  3,
+                  6
+                ],
+                "S02.1": [
+                  2,
+                  7
+                ],
+                "S02.2": [
+                  3,
+                  7
+                ],
+                "S02.3": [
+                  2,
+                  6
+                ],
+                "S03.1": [
+                  3,
+                  7
+                ],
+                "S03.2": [
+                  5,
+                  7
+                ],
+                "S03.3": [
+                  4,
+                  6
+                ],
+                "S04.1": [
+                  4,
+                  7
+                ],
+                "S04.2": [
+                  1,
+                  7
+                ],
+                "S04.3": [
+                  4,
+                  6
+                ],
+                "S05.1": [
+                  4,
+                  7
+                ],
+                "S05.2": [
+                  6,
+                  7
+                ],
+                "S05.3": [
+                  4,
+                  6
+                ],
+                "S06.1": [
+                  4,
+                  7
+                ],
+                "S06.2": [
+                  4,
+                  7
+                ],
+                "S06.3": [
+                  2,
+                  6
+                ],
+                "S07.1": [
+                  3,
+                  7
+                ],
+                "S07.2": [
+                  5,
+                  7
+                ],
+                "S07.3": [
+                  5,
+                  6
+                ],
+                "S08.1": [
+                  4,
+                  7
+                ],
+                "S08.2": [
+                  5,
+                  7
+                ],
+                "S08.3": [
+                  2,
+                  6
+                ],
+                "S09.1": [
+                  4,
+                  7
+                ],
+                "S09.2": [
+                  1,
+                  7
+                ],
+                "S09.3": [
+                  4,
+                  6
+                ],
+                "S10.1": [
+                  2,
+                  7
+                ],
+                "S10.2": [
+                  5,
+                  7
+                ],
+                "S10.3": [
+                  3,
+                  6
+                ],
+                "S11.1": [
+                  4,
+                  7
+                ],
+                "S11.2": [
+                  3,
+                  7
+                ],
+                "S11.3": [
+                  5,
+                  6
+                ],
+                "S13.1": [
+                  3,
+                  7
+                ],
+                "S13.2": [
+                  5,
+                  7
+                ],
+                "S13.3": [
+                  2,
+                  6
+                ],
+                "S14.1": [
+                  3,
+                  7
+                ],
+                "S14.2": [
+                  3,
+                  7
+                ],
+                "S14.3": [
+                  1,
+                  6
+                ],
+                "S15.1": [
+                  3,
+                  7
+                ],
+                "S15.2": [
+                  3,
+                  7
+                ],
+                "S15.3": [
+                  4,
+                  6
+                ],
+                "S16.1": [
+                  3,
+                  7
+                ],
+                "S16.2": [
+                  5,
+                  7
+                ],
+                "S16.3": [
+                  3,
+                  6
+                ]
+              },
+              "macro": 0.5206349206349206,
+              "rankable": false,
+              "use": "admission",
+              "zh": 300,
+              "zh_pass": 156
+            },
+            "packets": {
+              "complete": 11,
+              "known_tokens": 139294,
+              "n": 20,
+              "rejected_requests": 90,
+              "status": {
+                "ok": 11,
+                "unaccepted": 9
+              },
+              "unmetered": 0
+            },
+            "submitted": 176,
+            "unadmitted_items": 144
+          }
+        }
+      },
+      "theory": {
+        "common": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 0,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 0
+            },
+            "astra/kimi": {
+              "both": 0,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 0
+            },
+            "deepseek/kimi": {
+              "both": 0,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 0
+            }
+          },
+          "ids": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "n": 0,
+          "passed": {
+            "astra": null,
+            "deepseek": null,
+            "kimi": null
+          },
+          "unit": "pair"
+        },
+        "delivery": {
+          "discordance": {
+            "astra/deepseek": {
+              "both": 0,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 0
+            },
+            "astra/kimi": {
+              "both": 0,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 0
+            },
+            "deepseek/kimi": {
+              "both": 0,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 0
+            }
+          },
+          "ids": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "n": 0,
+          "passed": {
+            "astra": null,
+            "deepseek": null,
+            "kimi": null
+          },
+          "unit": "pair"
+        },
+        "models": {
+          "astra": {
+            "admitted_pairs": 34,
+            "by_kind": {
+              "eco": {
+                "complete": 12,
+                "declared_pass": 13,
+                "exact": 26,
+                "invalid": 0,
+                "items": 28,
+                "lane": "theory",
+                "missed_or_invalid": 2,
+                "negative": 14,
+                "opposite_pass": 9,
+                "pairs": 14,
+                "primary": 27,
+                "stable": 4,
+                "stable_pass": 3,
+                "wrong_release": 0
+              },
+              "repair": {
+                "complete": 5,
+                "declared_pass": 10,
+                "exact": 15,
+                "invalid": 0,
+                "items": 20,
+                "lane": "theory",
+                "missed_or_invalid": 5,
+                "negative": 10,
+                "opposite_pass": 2,
+                "pairs": 10,
+                "primary": 20,
+                "stable": 4,
+                "stable_pass": 3,
+                "wrong_release": 0
+              },
+              "screen": {
+                "complete": 10,
+                "declared_pass": 10,
+                "exact": 20,
+                "invalid": 0,
+                "items": 20,
+                "lane": "theory",
+                "missed_or_invalid": 0,
+                "negative": 10,
+                "opposite_pass": 6,
+                "pairs": 10,
+                "primary": 20,
+                "stable": 4,
+                "stable_pass": 4,
+                "wrong_release": 0
+              }
+            },
+            "complete": 27,
+            "declared_pass": 33,
+            "evaluable_items": 68,
+            "evaluable_pairs": 34,
+            "exact": 61,
+            "infrastructure_items": 0,
+            "invalid": 0,
+            "items": 68,
+            "n": 68,
+            "negative": 34,
+            "opposite_pass": 17,
+            "packets": {
+              "complete": 18,
+              "known_tokens": 274357,
+              "n": 18,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 18
+              },
+              "unmetered": 0
+            },
+            "pairs": 34,
+            "primary": 67,
+            "stable_pass": 10,
+            "submitted": 68,
+            "unadmitted_items": 0,
+            "unadmitted_pairs": 0,
+            "valid_pairs": 34,
+            "wrong_release": 0
+          },
+          "deepseek": {
+            "admitted_pairs": 34,
+            "by_kind": {
+              "eco": {
+                "complete": 14,
+                "declared_pass": 14,
+                "exact": 28,
+                "invalid": 0,
+                "items": 28,
+                "lane": "theory",
+                "missed_or_invalid": 0,
+                "negative": 14,
+                "opposite_pass": 10,
+                "pairs": 14,
+                "primary": 28,
+                "stable": 4,
+                "stable_pass": 4,
+                "wrong_release": 0
+              },
+              "repair": {
+                "complete": 10,
+                "declared_pass": 10,
+                "exact": 20,
+                "invalid": 0,
+                "items": 20,
+                "lane": "theory",
+                "missed_or_invalid": 0,
+                "negative": 10,
+                "opposite_pass": 6,
+                "pairs": 10,
+                "primary": 20,
+                "stable": 4,
+                "stable_pass": 4,
+                "wrong_release": 0
+              },
+              "screen": {
+                "complete": 10,
+                "declared_pass": 10,
+                "exact": 20,
+                "invalid": 0,
+                "items": 20,
+                "lane": "theory",
+                "missed_or_invalid": 0,
+                "negative": 10,
+                "opposite_pass": 6,
+                "pairs": 10,
+                "primary": 20,
+                "stable": 4,
+                "stable_pass": 4,
+                "wrong_release": 0
+              }
+            },
+            "complete": 34,
+            "declared_pass": 34,
+            "evaluable_items": 68,
+            "evaluable_pairs": 34,
+            "exact": 68,
+            "infrastructure_items": 0,
+            "invalid": 0,
+            "items": 68,
+            "n": 68,
+            "negative": 34,
+            "opposite_pass": 22,
+            "packets": {
+              "complete": 18,
+              "known_tokens": 207674,
+              "n": 18,
+              "rejected_requests": 0,
+              "status": {
+                "ok": 18
+              },
+              "unmetered": 0
+            },
+            "pairs": 34,
+            "primary": 68,
+            "stable_pass": 12,
+            "submitted": 68,
+            "unadmitted_items": 0,
+            "unadmitted_pairs": 0,
+            "valid_pairs": 34,
+            "wrong_release": 0
+          },
+          "kimi": {
+            "admitted_pairs": 0,
+            "complete": null,
+            "evaluable_items": 0,
+            "evaluable_pairs": 0,
+            "exact": null,
+            "infrastructure_items": 0,
+            "n": 68,
+            "packets": {
+              "complete": 0,
+              "known_tokens": 0,
+              "n": 18,
+              "rejected_requests": 121,
+              "status": {
+                "unaccepted": 13,
+                "unsent": 5
+              },
+              "unmetered": 0
+            },
+            "pairs": 34,
+            "submitted": 0,
+            "unadmitted_items": 68,
+            "unadmitted_pairs": 34
+          }
+        }
+      }
+    }
+  },
+  "schema": "dram-bench.v21.report.1",
+  "version": "0.21.0"
+}

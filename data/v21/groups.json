@@ -1,0 +1,38 @@
+{
+  "api_max_tokens": 48000,
+  "budget": {
+    "seconds": 1200,
+    "tokens": 64000,
+    "tools": 0,
+    "turns": 1
+  },
+  "enterprise": "pending",
+  "jobs": {
+    "first-000": "95dd3178af090835353d1332fdc8438d765f3291fe81f6aeecb27526ecd0173f",
+    "first-001": "5858abb8233dbea2001f893fe88bbeee5d2dcaacf90be429e2bba6902dadba39",
+    "first-002": "e80868f0d098db15b2a9ab3650a7b494205e7e7d3d4836c9c443575b4ba4794d",
+    "first-003": "0806297228117ecffbf8a86d2dae4eb7eb95e9e37925635842ebb5cec7340c4f",
+    "first-004": "25c2998fff4d8b2a86a3b6a6c68448a4213622cbe1d3756c7291f174c84e7e0b",
+    "first-005": "bf9fe13d4cc7a384c9fe4546f079f8405c29ba9873fd2173caf3dd7b9e689e5e",
+    "first-006": "6902f8d0fe7e09adeed150c8fc053ab8f7fc11fc2d7a13bbc920b1939316f0c8",
+    "first-007": "4dfbba13d2d22fca46c811c5459c047355d02ff05e1c524bd3051c7568f18c37",
+    "first-008": "bf5d9cd3a837b752df176011c86ddb96a23963813b9c8c5266f71f1efb939edb",
+    "first-009": "6d874914297fb3cbea97528e78bf850cf4fea9860162651070ed3dbfab426b18"
+  },
+  "primary": "fresh equal 1200 second groups of ten for all three models; no replacements",
+  "protocols": {
+    "astra": "Codex subscription/medium",
+    "deepseek": "deepseek-flash/high",
+    "kimi": "kimi-k3.1-pro/default"
+  },
+  "rankable": false,
+  "retry": "only confirmed rejection before generation; no answer retries",
+  "schema": "dram-bench.21.groups.1",
+  "secondary": null,
+  "slots": {
+    "astra": "gpt-6.3-astra",
+    "deepseek": "deepseek-v4.1-flash",
+    "kimi": "kimi-k3.1-pro"
+  },
+  "system": "b942e5648aaeb769d6d02a0179f008c9ce0bd137f9108be546f40462e084e095"
+}

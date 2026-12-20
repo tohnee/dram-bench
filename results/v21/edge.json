@@ -1,0 +1,25 @@
+{
+  "cycles": 32,
+  "official_score": null,
+  "probe": "6bab81f39a6408554e5ff0bfe76fb9c812adf14a708f2a461ec4d12550d0743c",
+  "rows": [
+    {
+      "answer": "f00bdb58e6b451ad0e392023d6f142acfe041ce9f709d651c96a049b0a5e043f",
+      "before_wait": 1,
+      "during_wait": 0,
+      "final_valid": 0,
+      "id": "cvdp/cvdp_copilot_manchester_enc_0005",
+      "log_hash": "bae4984957f0a7d6564dc7802985f3be7bd43bb0c39304e04eaad07078bd69e0"
+    },
+    {
+      "answer": "c2101078733471c45a6132c542616222d1510433927339e8771f7b72911b4d7a",
+      "before_wait": 1,
+      "during_wait": 0,
+      "final_valid": 0,
+      "id": "verified/cvdp_copilot_manchester_enc_0005",
+      "log_hash": "bae4984957f0a7d6564dc7802985f3be7bd43bb0c39304e04eaad07078bd69e0"
+    }
+  ],
+  "unit": "bounded auxiliary waveform",
+  "width": 6
+}

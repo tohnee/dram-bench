@@ -1,0 +1,30 @@
+{
+  "api_max_tokens": 48000,
+  "budget": {
+    "seconds": 1200,
+    "tokens": 64000,
+    "tools": 0,
+    "turns": 1
+  },
+  "enterprise": "pending",
+  "jobs": {
+    "first-all": "9f60aa421cc7247667b3c33eb4d42d4c88a827e352d3a7807b27007ed0446f4b",
+    "trace-all": "d05723350b782ba4b09e69f9e160e60e2200e15ad9b18d4d9cd5939e85d2e36f"
+  },
+  "primary": "standalone sensitivity run; one fresh whole packet per model per task",
+  "protocols": {
+    "astra": "Codex subscription/medium",
+    "deepseek": "deepseek-flash/high",
+    "kimi": "kimi-k3.1-pro/default"
+  },
+  "rankable": false,
+  "retry": "only confirmed rejection before generation; no answer retries",
+  "schema": "dram-bench.21.extended.1",
+  "secondary": null,
+  "slots": {
+    "astra": "gpt-6.3-astra",
+    "deepseek": "deepseek-v4.1-flash",
+    "kimi": "kimi-k3.1-pro"
+  },
+  "system": "b942e5648aaeb769d6d02a0179f008c9ce0bd137f9108be546f40462e084e095"
+}

@@ -1,0 +1,159 @@
+{
+  "budget": {
+    "seconds": 240,
+    "tokens": 64000,
+    "tools": 0,
+    "turns": 1
+  },
+  "estimand": "stop with nonempty final, no correctness or leaderboard credit",
+  "model": "deepseek-flash",
+  "reasoning_effort": "high",
+  "rows": [
+    {
+      "base": 4096,
+      "id": "cvdp/cvdp_copilot_fsm_seq_detector_0027",
+      "prompt": "28ac995217ed8f620a8d416c182ce2b643cd779554311034512ea5c13f462a59",
+      "wide": 48000
+    },
+    {
+      "base": 4096,
+      "id": "cvdp/cvdp_copilot_axi_tap_0007",
+      "prompt": "1f9567ec1f8bcf94dc183ee6546d60a774fbb0d4f5aea56f26f86d37275730c4",
+      "wide": 48000
+    },
+    {
+      "base": 4096,
+      "id": "cvdp/cvdp_copilot_load_store_unit_0013",
+      "prompt": "74277b9f17686cd81c82273db7dd8b3c703f78a3ad6d08885c85010a80553ea2",
+      "wide": 48000
+    },
+    {
+      "base": 4096,
+      "id": "cvdp/cvdp_copilot_fsm_seq_detector_0022",
+      "prompt": "ead6e6ba8429ee5f470b86c4dec841c679534332a59db6996cced2875d1d8e09",
+      "wide": 48000
+    },
+    {
+      "base": 12288,
+      "id": "cvdp/cvdp_copilot_gcd_0001",
+      "prompt": "07a433efdacf978c4b930bffd02357f67f91137d84c12cf197398560f49eb214",
+      "wide": 48000
+    },
+    {
+      "base": 12288,
+      "id": "verified/cvdp_copilot_ping_pong_buffer_0001",
+      "prompt": "c16c1fa4a772ed77e4e3453b5b80942bb2f98387b43e4c1332ecb12ad3ad7d5a",
+      "wide": 48000
+    },
+    {
+      "base": 12288,
+      "id": "verified/cvdp_copilot_one_hot_address_0001",
+      "prompt": "3e5bf1d4a990a2dbaf210be30e4c024324125c7c6033ab0fd1c7f245937fb01c",
+      "wide": 48000
+    },
+    {
+      "base": 12288,
+      "id": "verified/chipbench/Prob005_signal_generator",
+      "prompt": "b34c68a9e2b0c9d9f59a09ee6671876b32ecdabb167be35b3e69af00f3d32f50",
+      "wide": 48000
+    },
+    {
+      "base": 12288,
+      "id": "cvdp/cvdp_agentic_sorter_0016",
+      "prompt": "4bab35dc43841fb7d98b31e8a254ed0ed90c4dd4c568649553c3444a1032962c",
+      "wide": 48000
+    },
+    {
+      "base": 12288,
+      "id": "verified/cvdp_agentic_binary_search_tree_algorithms_0014",
+      "prompt": "bacca3631b003582d0b17c1f97aff3771cbaa5b4ec0070b0ffb4ec112034036e",
+      "wide": 48000
+    },
+    {
+      "base": 12288,
+      "id": "cvdp/cvdp_copilot_vga_controller_0006",
+      "prompt": "ebe02397dcebf7a7387cd1ccfe32127782e72f5d13eece26fd8319d3a34d5f2c",
+      "wide": 48000
+    },
+    {
+      "base": 12288,
+      "id": "cvdp/cvdp_copilot_sorter_0059",
+      "prompt": "ee7d85f36ef4bf76a22148c31f5b09982b3a28565623df7bf9f47304e16a263d",
+      "wide": 48000
+    },
+    {
+      "base": 12288,
+      "id": "verified/cvdp_copilot_cont_adder_0042",
+      "prompt": "0da109a41bae33a8a9a2158690daccc7bd07af730d803a8e22e3c855e1142a6d",
+      "wide": 48000
+    },
+    {
+      "base": 12288,
+      "id": "verified/cvdp_copilot_gaussian_rounding_div_0023",
+      "prompt": "2beb8fc0b1f8635be3261abb95a1084d0412b2e13be4cb2447e3206f8ef1301b",
+      "wide": 48000
+    },
+    {
+      "base": 20000,
+      "id": "verified/cvdp_agentic_heavy_i2c_0046",
+      "prompt": "f20426789917e66ac6e821080f2e35c072ad73afe39af6028e36b4bdbe40dfd7",
+      "wide": 35915
+    },
+    {
+      "base": 20000,
+      "id": "silicon/case_21015",
+      "prompt": "82e758ae4f7e540c753f8113aaf64bfadee34ea4cbd7e8a736b1ac599d05ce41",
+      "wide": 37853
+    },
+    {
+      "base": 20000,
+      "id": "silicon/case_24005",
+      "prompt": "9cbda4b6b9db2a6e69627cc21988bc55ba52e53a5ebe94086e219419f8c779b5",
+      "wide": 47288
+    },
+    {
+      "base": 20000,
+      "id": "silicon/case_0011",
+      "prompt": "34c61c24995082c249dd41209697164af43a94d07bb66173326d97587a5d7a84",
+      "wide": 48000
+    },
+    {
+      "base": 20000,
+      "id": "verified/cvdp_agentic_heavy_RISC-V_0002",
+      "prompt": "becfd221880c48c84721af250749f93c9fe0988527ed8f533857058973fe63cd",
+      "wide": 36562
+    },
+    {
+      "base": 20000,
+      "id": "silicon/case_1013",
+      "prompt": "0a798e3bc56a2f67036a01c067a31801fe89499f0cf2d181f09261d88aac980f",
+      "wide": 31980
+    },
+    {
+      "base": 20000,
+      "id": "silicon/case_22016",
+      "prompt": "d61aa7a1e85893d3ae0f772a457f03f71be346efacfba8f77ec30d0a42c872a6",
+      "wide": 35033
+    },
+    {
+      "base": 20000,
+      "id": "silicon/case_7001",
+      "prompt": "431247e7f8d506aac98adbab8cdd0a13731e657bb5e9af2d4922a87691fd2dc6",
+      "wide": 29761
+    },
+    {
+      "base": 20000,
+      "id": "verified/cvdp_agentic_heavy_verilog_ethernet_0035",
+      "prompt": "d2945448be6df526b172352970fd01089488d9de232bd91b55a0f50eeea67872",
+      "wide": 30963
+    },
+    {
+      "base": 20000,
+      "id": "extension/cvdp_agentic_heavy_usb_cdc_0013",
+      "prompt": "c0c2ba034c86aaa63b8fea41d7784847b279419f6c89f2b014cbbad87fd52650",
+      "wide": 32274
+    }
+  ],
+  "selection": "First 10 hashed IDs per length cap, excluding password tasks. Conditioned on past length.",
+  "system": "b942e5648aaeb769d6d02a0179f008c9ce0bd137f9108be546f40462e084e095"
+}
