@@ -30,6 +30,7 @@ GROUPS = {
     77: "v0.16 独立性、重验与盲测",
     85: "v0.17 低发生率与实机证据",
     93: "v0.18 等成本复核与提前预警",
+    101: "v0.19 独立校准与工程挑战",
 }
 CSS = """
 :root{--ink:#162e42;--mid:#476379;--green:#006a62;--warm:#ad521a;--rule:#d5e1e4;--paper:#fff;--bg:#eef3f5;--side:279px}
@@ -137,7 +138,7 @@ const $ = s => document.querySelector(s), all = s => [...document.querySelectorA
 let articles=all('article'), links=all('nav a'), sources=all('#index tbody tr');
 all('article table').forEach(t=>{
   const labels=[...t.tHead.rows[0].cells].map(c=>c.textContent);
-  if(labels.length>4&&!t.closest('#s27,#s41,#s58,#s61,#s62,#s63,#s64,#s65,#s66,#s67,#s68,#s69,#s70,#s71,#s72,#s73,#s74,#s75,#s76,#s77,#s78,#s79,#s80,#s81,#s82,#s83,#s84,#s85,#s86,#s87,#s88,#s89,#s90,#s91,#s92,#s93,#s94,#s95,#s96,#s97,#s98,#s99,#s100')){ t.classList.add('matrix'); return; }
+  if(labels.length>4&&!t.closest('#s27,#s41,#s58,#s61,#s62,#s63,#s64,#s65,#s66,#s67,#s68,#s69,#s70,#s71,#s72,#s73,#s74,#s75,#s76,#s77,#s78,#s79,#s80,#s81,#s82,#s83,#s84,#s85,#s86,#s87,#s88,#s89,#s90,#s91,#s92,#s93,#s94,#s95,#s96,#s97,#s98,#s99,#s100,#s107')){ t.classList.add('matrix'); return; }
   for(const row of t.tBodies[0].rows) for(const c of row.cells){
     c.dataset.label=labels[c.cellIndex];
     let value=document.createElement('span'); value.append(...c.childNodes); c.append(value);
@@ -178,13 +179,13 @@ function filter(){
   let n=0;
   sources.forEach(r=>{
     const matches=/^(b[0-9]{3}|x[0-9]{2})$/.test(query) ? r.dataset.code===query : r.textContent.toLowerCase().includes(query);
-    r.hidden=!matches||(mode&&r.dataset.mode!==mode)||(pool&&r.dataset.pool!==pool)||($('#priority').value&&r.dataset.priority!==$('#priority').value)||($('#role').value&&r.dataset.role!==$('#role').value);
+    r.hidden=!matches||($('#current').value&&r.dataset.current!==$('#current').value)||($('#ready').value&&r.dataset.ready!==$('#ready').value)||(mode&&r.dataset.mode!==mode)||(pool&&r.dataset.pool!==pool)||($('#priority').value&&r.dataset.priority!==$('#priority').value)||($('#role').value&&r.dataset.role!==$('#role').value);
     if (!r.hidden)n++;
   });
   $('#count').textContent=n+' / '+sources.length+' 条';
 }
-['#q','#mode','#pool','#priority','#role'].forEach(k=>$(k).oninput=filter);
-$('#clear').onclick=()=>{['#q','#mode','#pool','#priority','#role'].forEach(k=>$(k).value='');filter()};
+['#q','#mode','#pool','#priority','#role','#ready','#current'].forEach(k=>$(k).oninput=filter);
+$('#clear').onclick=()=>{['#q','#mode','#pool','#priority','#role','#ready','#current'].forEach(k=>$(k).value='');filter()};
 filter(); if(location.hash)gotoHash(); current();
 function fitPaper(){
   return articles.map(a=>{
@@ -212,6 +213,8 @@ def source_finder():
         f"<option>{esc(k)}</option>"
         for k in sorted({r.get("mode15", r["mode"]) for r in data})
     )
+    current = "".join(f"<option>{esc(v)}</option>" for v in sorted({r["use19"] for r in data}))
+    ready = "".join(f"<option>{esc(v)}</option>" for v in sorted({r["ready19"] for r in data}))
     lines = []
     for r in data:
         ref, url = r["id"][0], r.get("url", "")
@@ -237,23 +240,27 @@ def source_finder():
         if r.get("evidence18"):
             pointer += f'<a href="../{esc(r["evidence18"])}">v18</a>'
             changed = f'<b>v18 · {esc(r["update18"])}</b>' + changed
+        pointer += f'<a href="../{esc(r["evidence19"])}">核查</a>'
+        changed = f'<b>{esc(r["use19"])}</b>{esc(r["update19"])}<small>产品实测前需补　{esc(r["boundary19"])}</small>' + changed
         label = (
             r["id"] + (" · p." + r["page"] if ref == "B" else "") + " · " + r["type"]
         )
         lines.append(
-            f"""<tr data-code="{r['id'].lower()}" data-role="{esc(r['role16'])}" data-pool="{ref}" data-mode="{esc(mode)}" data-priority="{level}">
+            f"""<tr data-code="{r['id'].lower()}" data-role="{esc(r['role16'])}" data-current="{esc(r['use19'])}" data-ready="{esc(r['ready19'])}" data-pool="{ref}" data-mode="{esc(mode)}" data-priority="{level}">
         <td><small>{esc(label)}</small><b>{esc(r["name"])}</b></td>
-        <td><b>{esc(r["role16"])}</b><br>{esc(mode)}<small>{esc(detail)}</small></td>
+        <td><b>{esc(r["ready19"])}</b><small>v16 · {esc(r["role16"])}</small>{esc(mode)}<small>{esc(detail)}</small></td>
         <td>{changed}{esc(r.get("value15", r["execution"]))}<div class="limit">{esc(r.get("limit15", r["boundary"]))}</div><small>按{esc(r["group16"])}审查 · {esc(r["note16"])}</small></td>
         <td>{pointer}{review}</td></tr>"""
         )
     return f"""<section id="index" hidden>
-    <div class="top"><span>DRAM BENCH　/　来源检索</span><span>v0.18.0</span></div>
+    <div class="top"><span>DRAM BENCH　/　来源检索</span><span>v0.19.0</span></div>
     <h2>按来源和复用方式查找</h2>
-    <p>原报告 B001–B129 与补充索引 X01–X62 分开编号。用途针对审查时的原任务，新对照单列。<a href="../data/v18/review.csv" download>v18 复核条目</a> · <a href="../data/v17/review.csv" download>v17 复核条目</a> · <a href="../data/v18/device-sources.json" download>本轮器件证据表</a>。<a href="../data/v9/review.csv" download>下载 v0.9 原表</a>。浏览内容已内嵌，打开证据文件需要完整仓库。<a href="../docs/handbook-sources.csv" download>导出完整 CSV</a></p>
+    <p>原报告 B001–B129 与补充索引 X01–X62 分开编号。<a href="../data/v19/review.csv" download>当前用途与可用范围</a>按原任务标注，新版对照另列。<a href="../data/v18/review.csv" download>v18 复核条目</a> · <a href="../data/v17/review.csv" download>v17 复核条目</a> · <a href="../data/v18/device-sources.json" download>v18 器件证据表</a>。<a href="../data/v9/review.csv" download>下载 v0.9 原表</a>。浏览内容已内嵌，打开证据文件需要完整仓库。<a href="../docs/handbook-sources.csv" download>导出完整 CSV</a></p>
     <div class="filters">
       <input id="q" type="search" placeholder="搜索名称、编号、版本或能力" aria-label="搜索来源">
-      <select id="role" aria-label="审查用途"><option value="">全部用途</option><option>优先重验</option><option>专项诊断</option><option>基础准入</option><option>暂停计分</option><option>证据与资源</option><option>原版未接入</option></select>
+      <select id="current" aria-label="当前用途"><option value="">v19 全部用途</option>{current}</select>
+      <select id="ready" aria-label="候选就绪状态"><option value="">候选就绪状态</option>{ready}</select>
+      <select id="role" aria-label="历史用途"><option value="">v16 历史用途</option><option>优先重验</option><option>专项诊断</option><option>基础准入</option><option>暂停计分</option><option>证据与资源</option><option>原版未接入</option></select>
       <select id="pool" aria-label="范围"><option value="">全部范围</option><option value="B">原报告</option><option value="X">补充索引</option></select>
       <select id="mode" aria-label="复用方式"><option value="">全部方式</option>{options}</select>
       <select id="priority" aria-label="本次复审优先级"><option value="">全部优先级</option><option>P0</option><option>P1</option><option>P2</option><option>P3</option></select>
@@ -283,13 +290,13 @@ def render():
             "</table>", "</table></div>"
         )
         content.append(f"""<article id="{key}">
-        <div class="top"><span>DRAM BENCH　/　{group}</span><span>评测手册　·　v0.18.0</span></div>
+        <div class="top"><span>DRAM BENCH　/　{group}</span><span>评测手册　·　v0.19.0</span></div>
         <div class="body">{body}</div>
         <div class="bottom"><span>2026-12-20　 · 　历史基线 68a19b6</span><b>{n:02d} / {len(chapters)}</b></div>
         </article>""")
     return f"""<!DOCTYPE html><html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="handbook-input" content="{h.fingerprint()}"><title>DRAM Bench v0.18.0 · 评测操作与判读手册</title>
+<meta name="handbook-input" content="{h.fingerprint()}"><title>DRAM Bench v0.19.0 · 评测操作与判读手册</title>
 <style>{CSS}</style></head><body>
 <aside><div class="logo"><svg viewBox="0 0 40 40" fill="none" stroke="#72d3c3" stroke-width="2" aria-hidden="true">
 <rect x="6" y="6" width="28" height="28" rx="3"/><path d="M1 12h5M1 20h5M1 28h5M34 12h5M34 20h5M34 28h5M12 1v5M20 1v5M28 1v5M12 34v5M20 34v5M28 34v5M12 14h16M12 20h16M12 26h10"/></svg>
@@ -318,6 +325,12 @@ def test_web(page):
     assert page.locator("nav a:visible").count() >= 1
     page.locator("#find").fill("")
     page.locator("#toIndex").click()
+    page.locator("#ready").select_option("原分隔离")
+    assert page.locator("#index tbody tr:visible").count() == 12
+    page.locator("#clear").click()
+    page.locator("#current").select_option("A 封闭题可直接校准")
+    assert page.locator("#index tbody tr:visible").count() == 7
+    page.locator("#clear").click()
     page.locator("#q").fill("B060")
     assert "作者包部分接入" in page.locator("#index tbody tr:visible").inner_text()
     assert "5/22 编译" in page.locator("#index tbody tr:visible").inner_text()
@@ -381,6 +394,7 @@ def publish_links(page):
             or "v16" in path.as_posix()
             or "v17" in path.as_posix()
             or "v18" in path.as_posix()
+            or "v19" in path.as_posix()
             or path
             in (
                 h.WEB,

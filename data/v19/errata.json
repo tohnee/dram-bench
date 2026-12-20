@@ -1,0 +1,118 @@
+{
+  "source": "aa2054487208a54e44cebc0bf723b5d6b8257ea98495c4f194929bf533c21713",
+  "before": {
+    "dpb-d00-q-791181e5e19b": {
+      "gold": 92.16,
+      "check": {
+        "abs_tol": 0.0001,
+        "kind": "numeric",
+        "rel_tol": 1e-06,
+        "unit": "GB/s"
+      }
+    },
+    "dpb-d01-q-ebcb901d9430": {
+      "gold": 2097152,
+      "check": {
+        "abs_tol": 0,
+        "kind": "numeric",
+        "rel_tol": 1e-06,
+        "unit": "bytes"
+      }
+    },
+    "dpb-d02-q-d281247dc62c": {
+      "gold": 0.55262,
+      "check": {
+        "abs_tol": 1e-06,
+        "kind": "numeric",
+        "rel_tol": 1e-06,
+        "unit": "ns"
+      }
+    },
+    "dpb-d03-q-cad8050a70b3": {
+      "gold": 8,
+      "check": {
+        "abs_tol": 0,
+        "kind": "numeric",
+        "rel_tol": 1e-06,
+        "unit": "bits"
+      }
+    },
+    "dpb-d04-q-f74b121384da": {
+      "gold": -0.6055,
+      "check": {
+        "abs_tol": 0.0001,
+        "kind": "numeric",
+        "rel_tol": 1e-06,
+        "unit": "ns"
+      }
+    },
+    "dpb-d05-q-bd16bf7343e8": {
+      "gold": 0.8101,
+      "check": {
+        "abs_tol": 0.0001,
+        "kind": "numeric",
+        "rel_tol": 1e-06,
+        "unit": "dimensionless"
+      }
+    },
+    "dpb-d06-q-68660e6dd7da": {
+      "gold": 89.3855,
+      "check": {
+        "abs_tol": 0.0001,
+        "kind": "numeric",
+        "rel_tol": 1e-06,
+        "unit": "percent"
+      }
+    },
+    "dpb-d07-q-0fdb35b529d2": {
+      "gold": 73.671876,
+      "check": {
+        "abs_tol": 1e-06,
+        "kind": "numeric",
+        "rel_tol": 1e-06,
+        "unit": "percent"
+      }
+    },
+    "dpb-d08-q-58bed6f088d1": {
+      "gold": 8.861477,
+      "check": {
+        "abs_tol": 1e-06,
+        "kind": "numeric",
+        "rel_tol": 1e-06,
+        "unit": "percent_per_second"
+      }
+    },
+    "dpb-d09-q-3227a0034d13": {
+      "gold": 131072,
+      "check": {
+        "abs_tol": 0,
+        "kind": "numeric",
+        "rel_tol": 1e-06,
+        "unit": "bits"
+      }
+    },
+    "dpb-d10-q-13b6b9b52901": {
+      "gold": 34,
+      "check": {
+        "abs_tol": 0,
+        "kind": "numeric",
+        "rel_tol": 1e-06,
+        "unit": "cycle"
+      }
+    },
+    "dpb-d11-q-3821a609a338": {
+      "gold": 56.5,
+      "check": {
+        "abs_tol": 0.0001,
+        "kind": "numeric",
+        "rel_tol": 1e-06,
+        "unit": "tap"
+      }
+    }
+  },
+  "old_pins": {
+    "results/v3/checksums.json": "c61add41671c3664f5917d9d3f77b40102b585551a7457219e62a3b5d2d01e48",
+    "results/v4/checksums.json": "63b9c41341691422a0cf4025a3178f4cc5f770128ca04cf176332e9349a83c64",
+    "results/v5/checksums.json": "abfb2dece9da3cfe390cbbb99a63fac0619ba2b3a13c74416d6437f834203d71"
+  }
+}

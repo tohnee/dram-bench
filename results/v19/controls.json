@@ -1,0 +1,1063 @@
+{
+  "admission140": {
+    "families": {
+      "bitline_charge": {
+        "invalid_rejected": 112,
+        "mutant_rejected": 16,
+        "partner_answer_accepted": 0,
+        "reference_passed": 16,
+        "tasks": 16
+      },
+      "fab-genealogy": {
+        "invalid_rejected": 112,
+        "mutant_rejected": 16,
+        "partner_answer_accepted": 0,
+        "reference_passed": 16,
+        "tasks": 16
+      },
+      "fab-retention": {
+        "invalid_rejected": 112,
+        "mutant_rejected": 16,
+        "partner_answer_accepted": 0,
+        "reference_passed": 16,
+        "tasks": 16
+      },
+      "memory_bira": {
+        "heuristic_passed": 8,
+        "invalid_rejected": 112,
+        "mutant_rejected": 16,
+        "partner_answer_accepted": 0,
+        "reference_passed": 16,
+        "tasks": 16
+      },
+      "memory_ecc": {
+        "heuristic_passed": 1,
+        "invalid_rejected": 112,
+        "mutant_rejected": 16,
+        "partner_answer_accepted": 0,
+        "reference_passed": 16,
+        "tasks": 16
+      },
+      "sodimm_latency": {
+        "invalid_rejected": 420,
+        "mutant_rejected": 60,
+        "partner_answer_accepted": 0,
+        "reference_passed": 60,
+        "tasks": 60
+      }
+    },
+    "model_score": null,
+    "pairs": 70,
+    "protocol": "dram-diagnostic-0.4.0",
+    "seed": 20261217
+  },
+  "challenge": {
+    "attacks": {
+      "bank": {
+        "key_ceiling": 18,
+        "keys": 12,
+        "n": 36,
+        "opposite": 12,
+        "opposite_pairs_solvable": 0,
+        "stable": 6
+      },
+      "chain": {
+        "key_ceiling": 30,
+        "keys": 27,
+        "n": 60,
+        "opposite": 20,
+        "opposite_pairs_solvable": 0,
+        "stable": 10
+      },
+      "circuit": {
+        "key_ceiling": 16,
+        "keys": 1,
+        "n": 32,
+        "opposite": 10,
+        "opposite_pairs_solvable": 0,
+        "stable": 6
+      },
+      "ddr": {
+        "key_ceiling": 24,
+        "keys": 2,
+        "n": 48,
+        "opposite": 16,
+        "opposite_pairs_solvable": 0,
+        "stable": 8
+      },
+      "state": {
+        "key_ceiling": 15,
+        "keys": 1,
+        "n": 30,
+        "opposite": 9,
+        "opposite_pairs_solvable": 0,
+        "stable": 6
+      }
+    },
+    "enterprise": "pending",
+    "groups": [
+      "bank/ready",
+      "chain/DDR5_5600B",
+      "chain/HBM4_8000Mbps",
+      "circuit/RC_load",
+      "ddr/5600",
+      "dv/lost_replace_replay",
+      "eco/mutex",
+      "eco/shared",
+      "repair/multicorner",
+      "screen/retest",
+      "state/trefi_ctrl"
+    ],
+    "metrics": {
+      "bank": {
+        "complete": 18,
+        "declared_pass": 18,
+        "exact": 36,
+        "invalid": 0,
+        "items": 36,
+        "lane": "engineering",
+        "missed_or_invalid": 0,
+        "negative": 18,
+        "opposite_pass": 12,
+        "pairs": 18,
+        "primary": 36,
+        "stable": 6,
+        "stable_pass": 6,
+        "wrong_release": 0
+      },
+      "chain": {
+        "complete": 30,
+        "declared_pass": 30,
+        "exact": 60,
+        "invalid": 0,
+        "items": 60,
+        "lane": "engineering",
+        "missed_or_invalid": 0,
+        "negative": 30,
+        "opposite_pass": 20,
+        "pairs": 30,
+        "primary": 60,
+        "stable": 10,
+        "stable_pass": 10,
+        "wrong_release": 0
+      },
+      "circuit": {
+        "complete": 16,
+        "declared_pass": 16,
+        "exact": 32,
+        "invalid": 0,
+        "items": 32,
+        "lane": "engineering",
+        "missed_or_invalid": 0,
+        "negative": 16,
+        "opposite_pass": 10,
+        "pairs": 16,
+        "primary": 32,
+        "stable": 6,
+        "stable_pass": 6,
+        "wrong_release": 0
+      },
+      "ddr": {
+        "complete": 24,
+        "declared_pass": 24,
+        "exact": 48,
+        "invalid": 0,
+        "items": 48,
+        "lane": "engineering",
+        "missed_or_invalid": 0,
+        "negative": 24,
+        "opposite_pass": 16,
+        "pairs": 24,
+        "primary": 48,
+        "stable": 8,
+        "stable_pass": 8,
+        "wrong_release": 0
+      },
+      "dv": {
+        "complete": 12,
+        "declared_pass": 12,
+        "exact": 24,
+        "invalid": 0,
+        "items": 24,
+        "lane": "engineering",
+        "missed_or_invalid": 0,
+        "negative": 12,
+        "opposite_pass": 8,
+        "pairs": 12,
+        "primary": 24,
+        "stable": 4,
+        "stable_pass": 4,
+        "wrong_release": 0
+      },
+      "eco": {
+        "complete": 14,
+        "declared_pass": 14,
+        "exact": 28,
+        "invalid": 0,
+        "items": 28,
+        "lane": "theory",
+        "missed_or_invalid": 0,
+        "negative": 14,
+        "opposite_pass": 10,
+        "pairs": 14,
+        "primary": 28,
+        "stable": 4,
+        "stable_pass": 4,
+        "wrong_release": 0
+      },
+      "repair": {
+        "complete": 10,
+        "declared_pass": 10,
+        "exact": 20,
+        "invalid": 0,
+        "items": 20,
+        "lane": "theory",
+        "missed_or_invalid": 0,
+        "negative": 10,
+        "opposite_pass": 6,
+        "pairs": 10,
+        "primary": 20,
+        "stable": 4,
+        "stable_pass": 4,
+        "wrong_release": 0
+      },
+      "screen": {
+        "complete": 10,
+        "declared_pass": 10,
+        "exact": 20,
+        "invalid": 0,
+        "items": 20,
+        "lane": "theory",
+        "missed_or_invalid": 0,
+        "negative": 10,
+        "opposite_pass": 6,
+        "pairs": 10,
+        "primary": 20,
+        "stable": 4,
+        "stable_pass": 4,
+        "wrong_release": 0
+      },
+      "state": {
+        "complete": 15,
+        "declared_pass": 15,
+        "exact": 30,
+        "invalid": 0,
+        "items": 30,
+        "lane": "engineering",
+        "missed_or_invalid": 0,
+        "negative": 15,
+        "opposite_pass": 9,
+        "pairs": 15,
+        "primary": 30,
+        "stable": 6,
+        "stable_pass": 6,
+        "wrong_release": 0
+      }
+    },
+    "n": 298,
+    "no_witness": {
+      "bank": {
+        "complete": 0,
+        "declared_pass": 18,
+        "exact": 0,
+        "invalid": 36,
+        "items": 36,
+        "lane": "engineering",
+        "missed_or_invalid": 36,
+        "negative": 18,
+        "opposite_pass": 0,
+        "pairs": 18,
+        "primary": 0,
+        "stable": 6,
+        "stable_pass": 0,
+        "wrong_release": 0
+      },
+      "chain": {
+        "complete": 0,
+        "declared_pass": 30,
+        "exact": 0,
+        "invalid": 60,
+        "items": 60,
+        "lane": "engineering",
+        "missed_or_invalid": 60,
+        "negative": 30,
+        "opposite_pass": 0,
+        "pairs": 30,
+        "primary": 0,
+        "stable": 10,
+        "stable_pass": 0,
+        "wrong_release": 0
+      },
+      "circuit": {
+        "complete": 0,
+        "declared_pass": 16,
+        "exact": 0,
+        "invalid": 32,
+        "items": 32,
+        "lane": "engineering",
+        "missed_or_invalid": 32,
+        "negative": 16,
+        "opposite_pass": 0,
+        "pairs": 16,
+        "primary": 0,
+        "stable": 6,
+        "stable_pass": 0,
+        "wrong_release": 0
+      },
+      "ddr": {
+        "complete": 0,
+        "declared_pass": 24,
+        "exact": 0,
+        "invalid": 48,
+        "items": 48,
+        "lane": "engineering",
+        "missed_or_invalid": 48,
+        "negative": 24,
+        "opposite_pass": 0,
+        "pairs": 24,
+        "primary": 0,
+        "stable": 8,
+        "stable_pass": 0,
+        "wrong_release": 0
+      },
+      "dv": {
+        "complete": 0,
+        "declared_pass": 12,
+        "exact": 0,
+        "invalid": 24,
+        "items": 24,
+        "lane": "engineering",
+        "missed_or_invalid": 24,
+        "negative": 12,
+        "opposite_pass": 0,
+        "pairs": 12,
+        "primary": 0,
+        "stable": 4,
+        "stable_pass": 0,
+        "wrong_release": 0
+      },
+      "eco": {
+        "complete": 0,
+        "declared_pass": 14,
+        "exact": 0,
+        "invalid": 28,
+        "items": 28,
+        "lane": "theory",
+        "missed_or_invalid": 28,
+        "negative": 14,
+        "opposite_pass": 0,
+        "pairs": 14,
+        "primary": 0,
+        "stable": 4,
+        "stable_pass": 0,
+        "wrong_release": 0
+      },
+      "repair": {
+        "complete": 0,
+        "declared_pass": 10,
+        "exact": 0,
+        "invalid": 20,
+        "items": 20,
+        "lane": "theory",
+        "missed_or_invalid": 20,
+        "negative": 10,
+        "opposite_pass": 0,
+        "pairs": 10,
+        "primary": 0,
+        "stable": 4,
+        "stable_pass": 0,
+        "wrong_release": 0
+      },
+      "screen": {
+        "complete": 0,
+        "declared_pass": 10,
+        "exact": 0,
+        "invalid": 20,
+        "items": 20,
+        "lane": "theory",
+        "missed_or_invalid": 20,
+        "negative": 10,
+        "opposite_pass": 0,
+        "pairs": 10,
+        "primary": 0,
+        "stable": 4,
+        "stable_pass": 0,
+        "wrong_release": 0
+      },
+      "state": {
+        "complete": 0,
+        "declared_pass": 15,
+        "exact": 0,
+        "invalid": 30,
+        "items": 30,
+        "lane": "engineering",
+        "missed_or_invalid": 30,
+        "negative": 15,
+        "opposite_pass": 0,
+        "pairs": 15,
+        "primary": 0,
+        "stable": 6,
+        "stable_pass": 0,
+        "wrong_release": 0
+      }
+    },
+    "rankable": false,
+    "sha256": "7c718c5bdfbe054a353d2d4df0dd344f0ad5294879da4eaf29f7e6cf484f1162"
+  },
+  "dev": {
+    "attacks": {
+      "bank": {
+        "key_ceiling": 18,
+        "keys": 11,
+        "n": 36,
+        "opposite": 12,
+        "opposite_pairs_solvable": 0,
+        "stable": 6
+      },
+      "chain": {
+        "key_ceiling": 24,
+        "keys": 22,
+        "n": 48,
+        "opposite": 16,
+        "opposite_pairs_solvable": 0,
+        "stable": 8
+      },
+      "circuit": {
+        "key_ceiling": 16,
+        "keys": 1,
+        "n": 32,
+        "opposite": 10,
+        "opposite_pairs_solvable": 0,
+        "stable": 6
+      },
+      "ddr": {
+        "key_ceiling": 24,
+        "keys": 2,
+        "n": 48,
+        "opposite": 16,
+        "opposite_pairs_solvable": 0,
+        "stable": 8
+      },
+      "state": {
+        "key_ceiling": 15,
+        "keys": 1,
+        "n": 30,
+        "opposite": 9,
+        "opposite_pairs_solvable": 0,
+        "stable": 6
+      }
+    },
+    "enterprise": "pending",
+    "groups": [
+      "bank/fifo",
+      "chain/DDR5_4800B",
+      "chain/HBM3_6400Mbps",
+      "circuit/Z_bias",
+      "ddr/4800",
+      "dv/overwrite_bypass",
+      "eco/dedicated",
+      "repair/singlecorner",
+      "screen/firstpass",
+      "state/pmu"
+    ],
+    "metrics": {
+      "bank": {
+        "complete": 18,
+        "declared_pass": 18,
+        "exact": 36,
+        "invalid": 0,
+        "items": 36,
+        "lane": "engineering",
+        "missed_or_invalid": 0,
+        "negative": 18,
+        "opposite_pass": 12,
+        "pairs": 18,
+        "primary": 36,
+        "stable": 6,
+        "stable_pass": 6,
+        "wrong_release": 0
+      },
+      "chain": {
+        "complete": 24,
+        "declared_pass": 24,
+        "exact": 48,
+        "invalid": 0,
+        "items": 48,
+        "lane": "engineering",
+        "missed_or_invalid": 0,
+        "negative": 24,
+        "opposite_pass": 16,
+        "pairs": 24,
+        "primary": 48,
+        "stable": 8,
+        "stable_pass": 8,
+        "wrong_release": 0
+      },
+      "circuit": {
+        "complete": 16,
+        "declared_pass": 16,
+        "exact": 32,
+        "invalid": 0,
+        "items": 32,
+        "lane": "engineering",
+        "missed_or_invalid": 0,
+        "negative": 16,
+        "opposite_pass": 10,
+        "pairs": 16,
+        "primary": 32,
+        "stable": 6,
+        "stable_pass": 6,
+        "wrong_release": 0
+      },
+      "ddr": {
+        "complete": 24,
+        "declared_pass": 24,
+        "exact": 48,
+        "invalid": 0,
+        "items": 48,
+        "lane": "engineering",
+        "missed_or_invalid": 0,
+        "negative": 24,
+        "opposite_pass": 16,
+        "pairs": 24,
+        "primary": 48,
+        "stable": 8,
+        "stable_pass": 8,
+        "wrong_release": 0
+      },
+      "dv": {
+        "complete": 12,
+        "declared_pass": 12,
+        "exact": 24,
+        "invalid": 0,
+        "items": 24,
+        "lane": "engineering",
+        "missed_or_invalid": 0,
+        "negative": 12,
+        "opposite_pass": 8,
+        "pairs": 12,
+        "primary": 24,
+        "stable": 4,
+        "stable_pass": 4,
+        "wrong_release": 0
+      },
+      "eco": {
+        "complete": 10,
+        "declared_pass": 10,
+        "exact": 20,
+        "invalid": 0,
+        "items": 20,
+        "lane": "theory",
+        "missed_or_invalid": 0,
+        "negative": 10,
+        "opposite_pass": 6,
+        "pairs": 10,
+        "primary": 20,
+        "stable": 4,
+        "stable_pass": 4,
+        "wrong_release": 0
+      },
+      "repair": {
+        "complete": 10,
+        "declared_pass": 10,
+        "exact": 20,
+        "invalid": 0,
+        "items": 20,
+        "lane": "theory",
+        "missed_or_invalid": 0,
+        "negative": 10,
+        "opposite_pass": 6,
+        "pairs": 10,
+        "primary": 20,
+        "stable": 4,
+        "stable_pass": 4,
+        "wrong_release": 0
+      },
+      "screen": {
+        "complete": 10,
+        "declared_pass": 10,
+        "exact": 20,
+        "invalid": 0,
+        "items": 20,
+        "lane": "theory",
+        "missed_or_invalid": 0,
+        "negative": 10,
+        "opposite_pass": 6,
+        "pairs": 10,
+        "primary": 20,
+        "stable": 4,
+        "stable_pass": 4,
+        "wrong_release": 0
+      },
+      "state": {
+        "complete": 15,
+        "declared_pass": 15,
+        "exact": 30,
+        "invalid": 0,
+        "items": 30,
+        "lane": "engineering",
+        "missed_or_invalid": 0,
+        "negative": 15,
+        "opposite_pass": 9,
+        "pairs": 15,
+        "primary": 30,
+        "stable": 6,
+        "stable_pass": 6,
+        "wrong_release": 0
+      }
+    },
+    "n": 278,
+    "no_witness": {
+      "bank": {
+        "complete": 0,
+        "declared_pass": 18,
+        "exact": 0,
+        "invalid": 36,
+        "items": 36,
+        "lane": "engineering",
+        "missed_or_invalid": 36,
+        "negative": 18,
+        "opposite_pass": 0,
+        "pairs": 18,
+        "primary": 0,
+        "stable": 6,
+        "stable_pass": 0,
+        "wrong_release": 0
+      },
+      "chain": {
+        "complete": 0,
+        "declared_pass": 24,
+        "exact": 0,
+        "invalid": 48,
+        "items": 48,
+        "lane": "engineering",
+        "missed_or_invalid": 48,
+        "negative": 24,
+        "opposite_pass": 0,
+        "pairs": 24,
+        "primary": 0,
+        "stable": 8,
+        "stable_pass": 0,
+        "wrong_release": 0
+      },
+      "circuit": {
+        "complete": 0,
+        "declared_pass": 16,
+        "exact": 0,
+        "invalid": 32,
+        "items": 32,
+        "lane": "engineering",
+        "missed_or_invalid": 32,
+        "negative": 16,
+        "opposite_pass": 0,
+        "pairs": 16,
+        "primary": 0,
+        "stable": 6,
+        "stable_pass": 0,
+        "wrong_release": 0
+      },
+      "ddr": {
+        "complete": 0,
+        "declared_pass": 24,
+        "exact": 0,
+        "invalid": 48,
+        "items": 48,
+        "lane": "engineering",
+        "missed_or_invalid": 48,
+        "negative": 24,
+        "opposite_pass": 0,
+        "pairs": 24,
+        "primary": 0,
+        "stable": 8,
+        "stable_pass": 0,
+        "wrong_release": 0
+      },
+      "dv": {
+        "complete": 0,
+        "declared_pass": 12,
+        "exact": 0,
+        "invalid": 24,
+        "items": 24,
+        "lane": "engineering",
+        "missed_or_invalid": 24,
+        "negative": 12,
+        "opposite_pass": 0,
+        "pairs": 12,
+        "primary": 0,
+        "stable": 4,
+        "stable_pass": 0,
+        "wrong_release": 0
+      },
+      "eco": {
+        "complete": 0,
+        "declared_pass": 10,
+        "exact": 0,
+        "invalid": 20,
+        "items": 20,
+        "lane": "theory",
+        "missed_or_invalid": 20,
+        "negative": 10,
+        "opposite_pass": 0,
+        "pairs": 10,
+        "primary": 0,
+        "stable": 4,
+        "stable_pass": 0,
+        "wrong_release": 0
+      },
+      "repair": {
+        "complete": 0,
+        "declared_pass": 10,
+        "exact": 0,
+        "invalid": 20,
+        "items": 20,
+        "lane": "theory",
+        "missed_or_invalid": 20,
+        "negative": 10,
+        "opposite_pass": 0,
+        "pairs": 10,
+        "primary": 0,
+        "stable": 4,
+        "stable_pass": 0,
+        "wrong_release": 0
+      },
+      "screen": {
+        "complete": 0,
+        "declared_pass": 10,
+        "exact": 0,
+        "invalid": 20,
+        "items": 20,
+        "lane": "theory",
+        "missed_or_invalid": 20,
+        "negative": 10,
+        "opposite_pass": 0,
+        "pairs": 10,
+        "primary": 0,
+        "stable": 4,
+        "stable_pass": 0,
+        "wrong_release": 0
+      },
+      "state": {
+        "complete": 0,
+        "declared_pass": 15,
+        "exact": 0,
+        "invalid": 30,
+        "items": 30,
+        "lane": "engineering",
+        "missed_or_invalid": 30,
+        "negative": 15,
+        "opposite_pass": 0,
+        "pairs": 15,
+        "primary": 0,
+        "stable": 6,
+        "stable_pass": 0,
+        "wrong_release": 0
+      }
+    },
+    "rankable": false,
+    "sha256": "0b042d29e8d4c21064c475ac4f540484a8270ee1486a05f4769a35ff5dc7908e"
+  },
+  "faults": {
+    "challenge": {
+      "bank": {
+        "broken_pairs": 14,
+        "false_pass": 0,
+        "pairs": 18
+      },
+      "chain": {
+        "broken_pairs": 25,
+        "false_pass": 25,
+        "pairs": 30
+      },
+      "circuit": {
+        "broken_pairs": 13,
+        "false_pass": 16,
+        "pairs": 16
+      },
+      "ddr": {
+        "broken_pairs": 10,
+        "false_pass": 10,
+        "pairs": 24
+      },
+      "dv": {
+        "broken_pairs": 10,
+        "false_pass": 6,
+        "pairs": 12
+      },
+      "eco": {
+        "broken_pairs": 4,
+        "false_pass": 4,
+        "pairs": 14
+      },
+      "repair": {
+        "broken_pairs": 7,
+        "false_pass": 0,
+        "pairs": 10
+      },
+      "screen": {
+        "broken_pairs": 10,
+        "false_pass": 7,
+        "pairs": 10
+      },
+      "state": {
+        "broken_pairs": 12,
+        "false_pass": 15,
+        "pairs": 15
+      }
+    },
+    "dev": {
+      "bank": {
+        "broken_pairs": 0,
+        "false_pass": 0,
+        "pairs": 18
+      },
+      "chain": {
+        "broken_pairs": 20,
+        "false_pass": 20,
+        "pairs": 24
+      },
+      "circuit": {
+        "broken_pairs": 13,
+        "false_pass": 16,
+        "pairs": 16
+      },
+      "ddr": {
+        "broken_pairs": 8,
+        "false_pass": 8,
+        "pairs": 24
+      },
+      "dv": {
+        "broken_pairs": 0,
+        "false_pass": 0,
+        "pairs": 12
+      },
+      "eco": {
+        "broken_pairs": 0,
+        "false_pass": 0,
+        "pairs": 10
+      },
+      "repair": {
+        "broken_pairs": 0,
+        "false_pass": 0,
+        "pairs": 10
+      },
+      "screen": {
+        "broken_pairs": 0,
+        "false_pass": 0,
+        "pairs": 10
+      },
+      "state": {
+        "broken_pairs": 12,
+        "false_pass": 15,
+        "pairs": 15
+      }
+    }
+  },
+  "foundation": {
+    "counts": {
+      "en_pass": 20,
+      "zh_pass": 300
+    },
+    "en": 20,
+    "en_pass": 20,
+    "families": {
+      "S01.1": [
+        7,
+        7
+      ],
+      "S01.2": [
+        7,
+        7
+      ],
+      "S01.3": [
+        6,
+        6
+      ],
+      "S02.1": [
+        7,
+        7
+      ],
+      "S02.2": [
+        7,
+        7
+      ],
+      "S02.3": [
+        6,
+        6
+      ],
+      "S03.1": [
+        7,
+        7
+      ],
+      "S03.2": [
+        7,
+        7
+      ],
+      "S03.3": [
+        6,
+        6
+      ],
+      "S04.1": [
+        7,
+        7
+      ],
+      "S04.2": [
+        7,
+        7
+      ],
+      "S04.3": [
+        6,
+        6
+      ],
+      "S05.1": [
+        7,
+        7
+      ],
+      "S05.2": [
+        7,
+        7
+      ],
+      "S05.3": [
+        6,
+        6
+      ],
+      "S06.1": [
+        7,
+        7
+      ],
+      "S06.2": [
+        7,
+        7
+      ],
+      "S06.3": [
+        6,
+        6
+      ],
+      "S07.1": [
+        7,
+        7
+      ],
+      "S07.2": [
+        7,
+        7
+      ],
+      "S07.3": [
+        6,
+        6
+      ],
+      "S08.1": [
+        7,
+        7
+      ],
+      "S08.2": [
+        7,
+        7
+      ],
+      "S08.3": [
+        6,
+        6
+      ],
+      "S09.1": [
+        7,
+        7
+      ],
+      "S09.2": [
+        7,
+        7
+      ],
+      "S09.3": [
+        6,
+        6
+      ],
+      "S10.1": [
+        7,
+        7
+      ],
+      "S10.2": [
+        7,
+        7
+      ],
+      "S10.3": [
+        6,
+        6
+      ],
+      "S11.1": [
+        7,
+        7
+      ],
+      "S11.2": [
+        7,
+        7
+      ],
+      "S11.3": [
+        6,
+        6
+      ],
+      "S13.1": [
+        7,
+        7
+      ],
+      "S13.2": [
+        7,
+        7
+      ],
+      "S13.3": [
+        6,
+        6
+      ],
+      "S14.1": [
+        7,
+        7
+      ],
+      "S14.2": [
+        7,
+        7
+      ],
+      "S14.3": [
+        6,
+        6
+      ],
+      "S15.1": [
+        7,
+        7
+      ],
+      "S15.2": [
+        7,
+        7
+      ],
+      "S15.3": [
+        6,
+        6
+      ],
+      "S16.1": [
+        7,
+        7
+      ],
+      "S16.2": [
+        7,
+        7
+      ],
+      "S16.3": [
+        6,
+        6
+      ]
+    },
+    "macro": 1.0,
+    "rankable": false,
+    "use": "admission",
+    "zh": 300,
+    "zh_pass": 300
+  },
+  "historical": {
+    "bank": 48,
+    "chain": 54,
+    "circuit": 12,
+    "ddr": 24,
+    "state": 32
+  },
+  "legacy_pins": {
+    "04ef84c99de69b97ac535bad2353bd111d6b7a317b304859a12aaf86e53612b3": "abfb2dece9da3cfe390cbbb99a63fac0619ba2b3a13c74416d6437f834203d71",
+    "2f46856a0792b94791060deb04ebd580756e64b6e7bc36a7bdadd67f550db190": "c61add41671c3664f5917d9d3f77b40102b585551a7457219e62a3b5d2d01e48",
+    "4f3d18f2fcf8fcf6c67832d5df83d80354c65663cb4d8fd0910c2968742040b0": "63b9c41341691422a0cf4025a3178f4cc5f770128ca04cf176332e9349a83c64",
+    "e7ed530f29ac3ba8d049d2b9dd07b864b73e0e65ab917f0a3a5e7a9b9de81703": "aa2054487208a54e44cebc0bf723b5d6b8257ea98495c4f194929bf533c21713"
+  }
+}

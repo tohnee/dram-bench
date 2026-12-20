@@ -1,0 +1,94 @@
+{
+  "posthoc": true,
+  "rankable": false,
+  "records": {
+    "qwen2.5-0.5b-instruct-q4_k_m.gguf": [
+      {
+        "a": 80,
+        "both": 2,
+        "directed": 20,
+        "max": 2.524734,
+        "min": 0.541048,
+        "ordered": 10,
+        "ties": 0
+      },
+      {
+        "a": 80,
+        "both": 2,
+        "directed": 19,
+        "max": 2.678928,
+        "min": 0.53133,
+        "ordered": 12,
+        "ties": 0
+      },
+      {
+        "a": 80,
+        "both": 3,
+        "directed": 21,
+        "max": 2.724699,
+        "min": 0.601664,
+        "ordered": 10,
+        "ties": 0
+      }
+    ],
+    "qwen2.5-coder-0.5b-instruct-q4_k_m.gguf": [
+      {
+        "a": 80,
+        "both": 0,
+        "directed": 20,
+        "max": 0.863173,
+        "min": 0.453554,
+        "ordered": 9,
+        "ties": 0
+      },
+      {
+        "a": 80,
+        "both": 0,
+        "directed": 20,
+        "max": 0.884872,
+        "min": 0.439648,
+        "ordered": 12,
+        "ties": 0
+      },
+      {
+        "a": 80,
+        "both": 0,
+        "directed": 19,
+        "max": 0.877981,
+        "min": 0.389803,
+        "ordered": 16,
+        "ties": 0
+      }
+    ],
+    "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf": [
+      {
+        "a": 80,
+        "both": 1,
+        "directed": 20,
+        "max": 0.757149,
+        "min": 0.101885,
+        "ordered": 14,
+        "ties": 0
+      },
+      {
+        "a": 80,
+        "both": 0,
+        "directed": 20,
+        "max": 0.817225,
+        "min": 0.106585,
+        "ordered": 10,
+        "ties": 0
+      },
+      {
+        "a": 80,
+        "both": 0,
+        "directed": 18,
+        "max": 0.81115,
+        "min": 0.128641,
+        "ordered": 9,
+        "ties": 0
+      }
+    ]
+  },
+  "source": "366073fb32771b1abe787038da66058e9b91855a5020c84bac149dab11704ff5"
+}

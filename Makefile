@@ -206,3 +206,13 @@ circuits18:
 	diff -q runs/v18/wafer.json results/v18/wafer.json
 	PYTHONPATH=tools $(PYTHON) -m v18.eda native > runs/v18/eda.json
 	diff -q runs/v18/eda.json results/v18/eda.json
+
+.PHONY: verify19 test19 replay19 program19
+verify19:
+	PYTHONPATH=tools $(PYTHON) -m v19 verify
+test19:
+	PYTHONPATH=tools $(PYTHON) -m unittest discover -s tests -p 'test_v19*.py' -v
+replay19: verify19
+	PYTHONPATH=tools $(PYTHON) -m v19 replay
+program19: verify19
+	PYTHONPATH=tools $(PYTHON) -m v19 program-control

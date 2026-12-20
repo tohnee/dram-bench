@@ -1,0 +1,37 @@
+{
+  "arms": {
+    "assisted": null,
+    "current_rule": null,
+    "model": null,
+    "senior": null
+  },
+  "denominators": {
+    "DDR5": null,
+    "HBM3": null,
+    "HBM4": null
+  },
+  "enterprise": "pending",
+  "external_chronology_verified": false,
+  "independence_verified": false,
+  "matrix": {
+    "held-product": {
+      "DDR5": null,
+      "HBM3": null,
+      "HBM4": null
+    },
+    "new-site": {
+      "DDR5": null,
+      "HBM3": null,
+      "HBM4": null
+    },
+    "same-site": {
+      "DDR5": null,
+      "HBM3": null,
+      "HBM4": null
+    }
+  },
+  "production_authority": false,
+  "rankable": false,
+  "scores": null,
+  "tail": null
+}

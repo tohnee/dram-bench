@@ -1,6 +1,7 @@
 """Deterministic diagnostic judges. No exec, eval, model-authored netlist, shell, or arbitrary RTL."""
 
 import ast
+from decimal import Decimal, InvalidOperation
 import functools
 import json
 import math
@@ -296,6 +297,15 @@ def matches(t, x):
             and math.isclose(rise(x, s["cap_pf"]), s["target_ns"], rel_tol=0.02)
         )
     if k == "numeric":
+        # Explicitly rounded or discrete tasks are not measurement tolerances.
+        if s.get("representation") == "integer":
+            return type(x) is int and x == g
+        if s.get("representation") == "decimal":
+            return (
+                type(x) in (int, float, Decimal)
+                and Decimal(str(x)).is_finite()
+                and Decimal(str(x)) == Decimal(str(g))
+            )
         return (
             type(x) in (int, float)
             and math.isfinite(x)
@@ -341,12 +351,13 @@ def grade(t, r):
     try:
         v = json.loads(
             r["output"],
+            parse_float=Decimal if t.get("check", {}).get("representation") else float,
             object_pairs_hook=unique,
             parse_constant=lambda _: (_ for _ in ()).throw(ValueError()),
         )
         if type(v) != dict or set(v.keys()) != {"answer"}:
             return "format"
-    except (TypeError, ValueError, RecursionError):
+    except (TypeError, ValueError, RecursionError, InvalidOperation):
         return "format"
     try:
         return "pass" if matches(t, v["answer"]) else "wrong"

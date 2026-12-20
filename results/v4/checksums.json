@@ -1,9 +1,9 @@
 {
- "data/dram72.jsonl": "aa2054487208a54e44cebc0bf723b5d6b8257ea98495c4f194929bf533c21713",
+ "data/dram72.jsonl": "e7ed530f29ac3ba8d049d2b9dd07b864b73e0e65ab917f0a3a5e7a9b9de81703",
  "data/v4/LICENSE-latency": "9089dbd7e570d68f409ba2a64cfa3446d86e767d4a5045e430fd6b1008c44dbb",
  "data/v4/latency.json": "a9b8035f1893c7951083e4643afac1f08c2cb54c624303fd6211f359f4649695",
  "data/v4/transfer.json": "a1024391e6301da5970f2d4a93ca4024c144809c67632f5459ed93bbcecc7071",
- "results/v3/checksums.json": "c61add41671c3664f5917d9d3f77b40102b585551a7457219e62a3b5d2d01e48",
+ "results/v3/checksums.json": "2f46856a0792b94791060deb04ebd580756e64b6e7bc36a7bdadd67f550db190",
  "results/v4/answers/deviceA.json": "aece1a692d5345cd67c6003aa848de2625e4210efbe4ac2ef673a80018fbdba6",
  "results/v4/answers/deviceB.json": "5d58f40cd9b1ff611a35b196123e34212968d87a480fc07fc2e10a69cd584adc",
  "results/v4/answers/fabA.json": "649e6a7dccc46e507126d75416b18e6da787ff252a02b3965152e8380b60ea82",

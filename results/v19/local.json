@@ -1,0 +1,708 @@
+{
+  "decisions": 720,
+  "frontier": {
+    "Anthropic": null,
+    "DeepSeek": null,
+    "GLM": null,
+    "Google": null,
+    "Kimi": null,
+    "OpenAI": null
+  },
+  "pin": "349ec439a56d284ba583a9364b5282f5a6c4106d48b8394a3f7d559d9c0542b7",
+  "plan": {
+    "extra_spend": 0,
+    "frozen_ns": 1797728398626989000,
+    "mode": "local next-token diagnostic only",
+    "packets": [
+      [
+        "8c1e7f6fc862cd8b8361202019438cb4166aa2a080e1d4ea2bea134c679e6e32",
+        "5a66ce07d9807e0e6b03e572096436a39a12870473073bd75e3f10e821caf346"
+      ],
+      [
+        "a1c77cdd9896953ed8a14db8dc3116d09629592303c960a2b203283d6695aebe",
+        "7d68a5f907b90734271ccde7e15f8971c8687f92ea20ec3c80e375dc06f048eb"
+      ],
+      [
+        "6871c9e94b1af90d26e911afb4deada05a893381969bb4b8837198135c99449d",
+        "4e8452ea6fcbb6380455de13e41e128fd5ae5c5fe92abacadb52d0f40c08e5e9"
+      ]
+    ],
+    "quota": "one token AB, both polarities, 512 context per invocation, fresh engine per round",
+    "rankable": false,
+    "rounds": 3,
+    "sources": {
+      "v12/panel.py": "79367450e737ffba3cb990772b1f8005638ce71d678e1033507147b8e9609409",
+      "v12/timing.py": "79c4976127a65af4b0c892c6f765e82bce962a42151306007af5845ebd3102ba",
+      "v15/state.py": "841e622b2f717030cc7528b7762c10f1dca08ada3d38e1b14c446e33eec7b0b6",
+      "v15/timing.py": "d78cb8730db0b6519598271fde2a32c1dd481c2a6501139d5a412b3ffba83b35",
+      "v16/eng_state.py": "8f1f9f752fd9ca32c022b963df418bd6ab30b30f885750a855c7597c44d7b50d",
+      "v19/dv.py": "20fa78d03729df18c3798e10eb711e97f14596b9010622222d5b3636561a5f44",
+      "v19/offline.py": "11bd1f97878821117d8f54105f415929088aec46f42e95f9b4418ef0e85bcbab",
+      "v19/panel.py": "f108afa04af43a75ad5f8e5eb07d5e56815182de43dc105044cc6982c7a9edd5",
+      "v19/score.py": "f25127708b08f7bae582202b92e4115909a7133ef119307f397bbc0d06b64101",
+      "v19/tasks.py": "fd8e8f49331b24437ab3e09c7ebe776f5de6e80ca970a1cff41c42ed9d4e4dcb",
+      "v19/theory.py": "4bb768fd6c50f7f649bf211bbd7eb2e0ed6e37ef477633abb9d92a50f3b7716d",
+      "v6/ddr.py": "04d1fcf9aca8cb92372bb1b81c29d3f28774794c0a9d2c43dbd573beb2108b67",
+      "v6/infer.py": "c9f9c78e8a354d68e242b15b076a703cbddbf2c9b905e4d5000c67a52674e4c3",
+      "v6/seal.py": "6f2a1f7f7b7279ae0c2573646ef2b64b073e052b568436634721007ed7c1502d",
+      "v7/protocol.py": "fc53ba53896f22cf2d6a453650870f21305476635e9e2d8ce2a4b99857e61b99",
+      "v8/blind.py": "4e2da53fab62431e8dcc652ebbd685707ff66e5e8d6a0525dd5f617bb1120f4f",
+      "v8/worker.py": "fadaf03018149824f36ee4738f7c72d52cf5fc57eb9ba75d2f0515cd88096837"
+    },
+    "weights": {
+      "qwen2.5-0.5b-instruct-q4_k_m.gguf": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "qwen2.5-coder-0.5b-instruct-q4_k_m.gguf": "1d9614638d18024d0fbb36575a15f1302a3adf044df10345688ec4f6e1c4ff32",
+      "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046"
+    }
+  },
+  "receipts": {
+    "0/qwen2.5-0.5b-instruct-q4_k_m.jsonl": "7c8dfb6c28662714777b52efa350c5e6f341caae6de3af2b805457a9a460c174",
+    "0/qwen2.5-coder-0.5b-instruct-q4_k_m.jsonl": "cc717e7cb206a79437a88ddd93f1a9f7a7bbeec46ec14a0acb6639d3a6fbcd0b",
+    "0/qwen2.5-coder-1.5b-instruct-q4_k_m.jsonl": "9d2e383ae7028743db2706eae1e16a44f50fe4389c30b85ecfde9ce545ab73c7",
+    "1/qwen2.5-0.5b-instruct-q4_k_m.jsonl": "9313fc58d86b2826e38f71a0554ca27e1bdb5aa991a8d605682c18d87281a475",
+    "1/qwen2.5-coder-0.5b-instruct-q4_k_m.jsonl": "6c5d9310b587f93a4595c65159f8197e5eb811f96211af29224e91cf57875f1f",
+    "1/qwen2.5-coder-1.5b-instruct-q4_k_m.jsonl": "354795ffdd00b421f19b1c537bfa04214644dc0ca8d4301674e1918e903c558a",
+    "2/qwen2.5-0.5b-instruct-q4_k_m.jsonl": "10b294d62bac7bb5201c1b77f7f1970eaeb85be24a2a9a8b864707ec17d1c9dd",
+    "2/qwen2.5-coder-0.5b-instruct-q4_k_m.jsonl": "428ca1f7f623f3970b8d6092f69fb780014927084de14811f35647b13174bf7a",
+    "2/qwen2.5-coder-1.5b-instruct-q4_k_m.jsonl": "046f6554e62f2c754e004521a8b32dbb9e56673f73b83d9e73bc0f7581b79263"
+  },
+  "rounds": [
+    {
+      "qwen2.5-0.5b-instruct-q4_k_m.gguf": {
+        "engine": "0.3.38",
+        "metrics": {
+          "bank": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "chain": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "circuit": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "ddr": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "state": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          }
+        }
+      },
+      "qwen2.5-coder-0.5b-instruct-q4_k_m.gguf": {
+        "engine": "0.3.38",
+        "metrics": {
+          "bank": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "chain": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "circuit": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "ddr": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "state": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          }
+        }
+      },
+      "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf": {
+        "engine": "0.3.38",
+        "metrics": {
+          "bank": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "chain": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "circuit": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "ddr": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "state": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          }
+        }
+      }
+    },
+    {
+      "qwen2.5-0.5b-instruct-q4_k_m.gguf": {
+        "engine": "0.3.38",
+        "metrics": {
+          "bank": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "chain": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "circuit": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "ddr": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "state": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          }
+        }
+      },
+      "qwen2.5-coder-0.5b-instruct-q4_k_m.gguf": {
+        "engine": "0.3.38",
+        "metrics": {
+          "bank": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "chain": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "circuit": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "ddr": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "state": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          }
+        }
+      },
+      "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf": {
+        "engine": "0.3.38",
+        "metrics": {
+          "bank": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "chain": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "circuit": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "ddr": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "state": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          }
+        }
+      }
+    },
+    {
+      "qwen2.5-0.5b-instruct-q4_k_m.gguf": {
+        "engine": "0.3.38",
+        "metrics": {
+          "bank": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "chain": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "circuit": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "ddr": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "state": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          }
+        }
+      },
+      "qwen2.5-coder-0.5b-instruct-q4_k_m.gguf": {
+        "engine": "0.3.38",
+        "metrics": {
+          "bank": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "chain": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "circuit": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "ddr": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "state": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          }
+        }
+      },
+      "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf": {
+        "engine": "0.3.38",
+        "metrics": {
+          "bank": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "chain": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "circuit": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "ddr": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          },
+          "state": {
+            "all_four": 0,
+            "both_orders": 0,
+            "correct": 8,
+            "hit_groups": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "n": 16,
+            "pairs": 4
+          }
+        }
+      }
+    }
+  ],
+  "unique_inputs": 120
+}

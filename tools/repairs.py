@@ -98,9 +98,15 @@ def apply(src, diff):
 
 def test(case, vault, mode="candidate", answer=None, verbose=False):
     with tempfile.TemporaryDirectory() as d:
-        src = unpack(case, vault, d)
-        fp = src / case["source"]
-        if fp.resolve() != fp or not fp.is_file():
+        # Resolve only the trusted temporary parent (macOS /var -> /private/var).
+        parent = Path(d).resolve(strict=True)
+        src = unpack(case, vault, parent)
+        target = Path(case["source"])
+        fp = src / target
+        if (
+            src.parent != parent or target.is_absolute() or ".." in target.parts
+            or fp.resolve() != fp or not fp.is_file()
+        ):
             raise ValueError("invalid target")
         base = fp.read_text()
         if mode == "prompt":

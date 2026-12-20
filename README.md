@@ -1,6 +1,31 @@
 # DRAM Bench
 
-## 当前版本 v0.18.0　·　2026-12-20
+## 当前版本 v0.19.0　·　2026-12-20
+
+[108 页手册](docs/DRAM-Bench-Handbook-v0.19.zh.pdf) · [复验报告](docs/review-v19.zh.md) · [使用说明](docs/handbook.zh.md#s101) · [191 条来源与用途](data/v19/review.csv) · [离线检索](web/handbook.html) · [代码](tools/v19) · [结果](results/v19/summary.json)
+
+**按用途出卷，分开解释结果。** 公开卷用于校准和工程诊断。企业队列只在受控环境结案。当前没有足够证据发布顶尖模型排名、JEDEC 符合性或量产验收结论。
+
+| 入口 | 当前可做的工作 | 计分单位 |
+|---|---|---|
+| foundation 基础准入 | [45 族](data/v19/formulas-45.csv)的 300 道中文无选项数值题与 20 道英译复核 | 中文按公式族等权，英译单列 |
+| theory 理论求解 | 跨角冗余修复与 ECC、逐颗复测校准、离散 ECO | 公开挑战 34 对，决策和证明都正确 |
+| engineering 工程挑战 | 时序、控制器、约束绑定、瞬态和主动实验 | 公开挑战 115 对，完整输出整对通过 |
+| field 企业现场 | 按产品和时间冻结，等成本对比现行规则、资深工程师、模型和人机协作 | 在险、阴性、未知及误放分列，均待核 |
+
+[五组旧捷径](docs/handbook.zh.md#s103)在新版主判定中最多答对一半，67 对相反条件无一能两侧全对。九类预设错误均可被挑战卷检出。独立 JavaScript 参考实现通过 149 对，属于判分器校验。三套本地小模型共 720 次 A/B 判定均选 A，交换映射后全数失效。[六家旗舰成绩留空](results/v19/local.json)。已在仓库外预留三轮输入，只公开[冻结摘要](results/v19/reserve.json)。
+
+```bash
+make verify19 test19
+export PYTHONPATH=tools
+python3 -m v19 export theory --split challenge > theory.json
+python3 -m v19 export engineering --split challenge > engineering.json
+python3 -m v19 field
+```
+
+[第 102 章](docs/handbook.zh.md#s102)说明 JSON 交卷格式和校验，[第 105 章](docs/handbook.zh.md#s105)说明新程序的冻结、重放与三轮比较。原生工具复验运行 make replay19，隔离正对照运行 make program19，均需先准备本机依赖。标准入口不会发模型请求。
+
+## 历史版本 v0.18.0　·　2026-12-20
 
 [100 页评测手册](docs/DRAM-Bench-Handbook-v0.18.zh.pdf) · [完整复验报告](docs/review-v18.zh.md) · [预警与成本离线对照表](web/review-v18.html) · [191 条来源](docs/handbook-sources.csv) · [手册检索](web/handbook.html) · [四组受控试验](docs/arms-v18.zh.md) · [代码](tools/v18) · [成绩与空缺](results/v18/summary.json)
 

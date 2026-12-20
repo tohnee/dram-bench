@@ -1,0 +1,446 @@
+{
+  "challenge": 298,
+  "contrasts": [
+    {
+      "diagnostics": {
+        "bank": {
+          "delta": [
+            0,
+            0,
+            0
+          ],
+          "pairs_per_wave": 4,
+          "rankable": false,
+          "use": "floor"
+        },
+        "chain": {
+          "delta": [
+            0,
+            0,
+            0
+          ],
+          "pairs_per_wave": 4,
+          "rankable": false,
+          "use": "floor"
+        },
+        "circuit": {
+          "delta": [
+            0,
+            0,
+            0
+          ],
+          "pairs_per_wave": 4,
+          "rankable": false,
+          "use": "floor"
+        },
+        "ddr": {
+          "delta": [
+            0,
+            0,
+            0
+          ],
+          "pairs_per_wave": 4,
+          "rankable": false,
+          "use": "floor"
+        },
+        "state": {
+          "delta": [
+            0,
+            0,
+            0
+          ],
+          "pairs_per_wave": 4,
+          "rankable": false,
+          "use": "floor"
+        }
+      },
+      "slots": [
+        "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+        "qwen2.5-coder-0.5b-instruct-q4_k_m.gguf"
+      ]
+    },
+    {
+      "diagnostics": {
+        "bank": {
+          "delta": [
+            0,
+            0,
+            0
+          ],
+          "pairs_per_wave": 4,
+          "rankable": false,
+          "use": "floor"
+        },
+        "chain": {
+          "delta": [
+            0,
+            0,
+            0
+          ],
+          "pairs_per_wave": 4,
+          "rankable": false,
+          "use": "floor"
+        },
+        "circuit": {
+          "delta": [
+            0,
+            0,
+            0
+          ],
+          "pairs_per_wave": 4,
+          "rankable": false,
+          "use": "floor"
+        },
+        "ddr": {
+          "delta": [
+            0,
+            0,
+            0
+          ],
+          "pairs_per_wave": 4,
+          "rankable": false,
+          "use": "floor"
+        },
+        "state": {
+          "delta": [
+            0,
+            0,
+            0
+          ],
+          "pairs_per_wave": 4,
+          "rankable": false,
+          "use": "floor"
+        }
+      },
+      "slots": [
+        "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+        "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf"
+      ]
+    },
+    {
+      "diagnostics": {
+        "bank": {
+          "delta": [
+            0,
+            0,
+            0
+          ],
+          "pairs_per_wave": 4,
+          "rankable": false,
+          "use": "floor"
+        },
+        "chain": {
+          "delta": [
+            0,
+            0,
+            0
+          ],
+          "pairs_per_wave": 4,
+          "rankable": false,
+          "use": "floor"
+        },
+        "circuit": {
+          "delta": [
+            0,
+            0,
+            0
+          ],
+          "pairs_per_wave": 4,
+          "rankable": false,
+          "use": "floor"
+        },
+        "ddr": {
+          "delta": [
+            0,
+            0,
+            0
+          ],
+          "pairs_per_wave": 4,
+          "rankable": false,
+          "use": "floor"
+        },
+        "state": {
+          "delta": [
+            0,
+            0,
+            0
+          ],
+          "pairs_per_wave": 4,
+          "rankable": false,
+          "use": "floor"
+        }
+      },
+      "slots": [
+        "qwen2.5-coder-0.5b-instruct-q4_k_m.gguf",
+        "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf"
+      ]
+    }
+  ],
+  "current_suites": {
+    "engineering": "diagnostic",
+    "field": "controlled_pending",
+    "foundation": "admission",
+    "theory": "diagnostic"
+  },
+  "dev": 278,
+  "enterprise": "pending",
+  "first_cut_missed": [
+    "eco"
+  ],
+  "jedec_coverage": null,
+  "local": {
+    "decisions": 720,
+    "frontier": {
+      "Anthropic": null,
+      "DeepSeek": null,
+      "GLM": null,
+      "Google": null,
+      "Kimi": null,
+      "OpenAI": null
+    },
+    "independent_providers": 0,
+    "models": {
+      "qwen2.5-0.5b-instruct-q4_k_m.gguf": {
+        "all_four": 0,
+        "answers": 120,
+        "both": 0,
+        "by_kind": {
+          "bank": [
+            0,
+            0,
+            0
+          ],
+          "chain": [
+            0,
+            0,
+            0
+          ],
+          "circuit": [
+            0,
+            0,
+            0
+          ],
+          "ddr": [
+            0,
+            0,
+            0
+          ],
+          "state": [
+            0,
+            0,
+            0
+          ]
+        },
+        "rounds": [
+          [
+            40,
+            0,
+            0
+          ],
+          [
+            40,
+            0,
+            0
+          ],
+          [
+            40,
+            0,
+            0
+          ]
+        ]
+      },
+      "qwen2.5-coder-0.5b-instruct-q4_k_m.gguf": {
+        "all_four": 0,
+        "answers": 120,
+        "both": 0,
+        "by_kind": {
+          "bank": [
+            0,
+            0,
+            0
+          ],
+          "chain": [
+            0,
+            0,
+            0
+          ],
+          "circuit": [
+            0,
+            0,
+            0
+          ],
+          "ddr": [
+            0,
+            0,
+            0
+          ],
+          "state": [
+            0,
+            0,
+            0
+          ]
+        },
+        "rounds": [
+          [
+            40,
+            0,
+            0
+          ],
+          [
+            40,
+            0,
+            0
+          ],
+          [
+            40,
+            0,
+            0
+          ]
+        ]
+      },
+      "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf": {
+        "all_four": 0,
+        "answers": 120,
+        "both": 0,
+        "by_kind": {
+          "bank": [
+            0,
+            0,
+            0
+          ],
+          "chain": [
+            0,
+            0,
+            0
+          ],
+          "circuit": [
+            0,
+            0,
+            0
+          ],
+          "ddr": [
+            0,
+            0,
+            0
+          ],
+          "state": [
+            0,
+            0,
+            0
+          ]
+        },
+        "rounds": [
+          [
+            40,
+            0,
+            0
+          ],
+          [
+            40,
+            0,
+            0
+          ],
+          [
+            40,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "rankable": false,
+    "unique_inputs": 120
+  },
+  "local_first_option_count": 720,
+  "native": {
+    "analog": {
+      "checked": 138,
+      "imposed": [
+        "z",
+        "supply"
+      ],
+      "loads": 46
+    },
+    "ram": {
+      "atomic": 156,
+      "chain": 540,
+      "ddr": 288,
+      "ramulator": "13085ead38025b0045572d9dca05ea4168f1edfb175d2438f294691f82fc33b1",
+      "trace": "738e0a0e1753a786cdc77fa64d91498b9123e3976062814d6bd618033f8be09d"
+    },
+    "rtl": {
+      "bank": 72,
+      "cycles": 13248,
+      "distinct_traces": 1080,
+      "dv": 48,
+      "trace": "96b4c922631d53768158128d31d3d60e4cc3a04bea0a32bccc30601294a54685"
+    },
+    "scope": "Generated contracts only. No JEDEC or device validation.",
+    "sta": {
+      "changed": 30,
+      "seen": 60,
+      "slack_changed": 30
+    },
+    "theory": {
+      "eco": 48,
+      "repair": 40,
+      "screen": 40
+    }
+  },
+  "origins": {
+    "A": 7,
+    "B": 8,
+    "C": 54,
+    "D": 27,
+    "E": 12,
+    "F": 16,
+    "U": 67
+  },
+  "production_authority": false,
+  "rankable": false,
+  "reference_pairs": 149,
+  "repair14": "14 prompt exports only; isolated Linux candidate tests not verified",
+  "shortcut_ceiling": {
+    "bank": {
+      "key_ceiling": 18,
+      "keys": 12,
+      "n": 36,
+      "opposite": 12,
+      "opposite_pairs_solvable": 0,
+      "stable": 6
+    },
+    "chain": {
+      "key_ceiling": 30,
+      "keys": 27,
+      "n": 60,
+      "opposite": 20,
+      "opposite_pairs_solvable": 0,
+      "stable": 10
+    },
+    "circuit": {
+      "key_ceiling": 16,
+      "keys": 1,
+      "n": 32,
+      "opposite": 10,
+      "opposite_pairs_solvable": 0,
+      "stable": 6
+    },
+    "ddr": {
+      "key_ceiling": 24,
+      "keys": 2,
+      "n": 48,
+      "opposite": 16,
+      "opposite_pairs_solvable": 0,
+      "stable": 8
+    },
+    "state": {
+      "key_ceiling": 15,
+      "keys": 1,
+      "n": 30,
+      "opposite": 9,
+      "opposite_pairs_solvable": 0,
+      "stable": 6
+    }
+  },
+  "version": "0.19.0"
+}

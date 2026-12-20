@@ -1,0 +1,35 @@
+{
+  "draws": [
+    1,
+    1,
+    1
+  ],
+  "external_custody": false,
+  "n": 870,
+  "overlap": 0,
+  "plans": [
+    {
+      "attempt": 1,
+      "contract": "6a644828387a954f10ed1e239e2b94b708dc8007f68562288413c375dd52b55e",
+      "plan": "e5f52d6160fa94e55a8fbc2a6c7cfd89a3f6257d0494fa5fb230e6c529485827",
+      "rankable": false,
+      "verifier": "48db1ca9ebb29c97fe20a80938f3da9328aa7190406e41cc1843e63e37e4f29a"
+    },
+    {
+      "attempt": 2,
+      "contract": "6a644828387a954f10ed1e239e2b94b708dc8007f68562288413c375dd52b55e",
+      "plan": "5282b988d886f0d01187c6e6d18a4180cfb59470f79c2a86ecc6897852eccd9b",
+      "rankable": false,
+      "verifier": "48db1ca9ebb29c97fe20a80938f3da9328aa7190406e41cc1843e63e37e4f29a"
+    },
+    {
+      "attempt": 1,
+      "contract": "6a644828387a954f10ed1e239e2b94b708dc8007f68562288413c375dd52b55e",
+      "plan": "724c1fdcbddd0272c332ae812fb614a5321a271280cca02e8607fd7a3804c0d3",
+      "rankable": false,
+      "verifier": "48db1ca9ebb29c97fe20a80938f3da9328aa7190406e41cc1843e63e37e4f29a"
+    }
+  ],
+  "rankable": false,
+  "scope": "No exact input overlap across public v19, offline A/B packets and three sealed rounds; related mechanisms persist."
+}
