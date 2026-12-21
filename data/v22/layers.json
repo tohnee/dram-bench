@@ -1,0 +1,37 @@
+{
+  "L1": {
+    "name": "通用芯片工程",
+    "kinds": ["dv", "eco", "state", "circuit"],
+    "sources": [
+      {"ids": ["B001"], "mode": "外部参照", "note": "GDPx by SemiAnalysis。仅对照方法和外部汇总，未取得官方执行包。本地未跑。", "evidence": "docs/review-v22.zh.md"},
+      {"ids": ["B002", "B014", "B015", "B013"], "mode": "公开工程对照", "note": "按 v0.20 版本、切分与原始判决复核。参考解和模型首答分列。", "evidence": "docs/review-v20.zh.md"},
+      {"ids": ["B006", "B060", "B061"], "mode": "局部工程复验", "note": "总线故障或约束判读。未跑全套上游题。", "evidence": "docs/eda-v18.zh.md"},
+      {"ids": ["X15"], "mode": "本地物理流程", "note": "仲裁器的 RTL 到版图控制，不折算第三方得分。", "evidence": "docs/chip-v5.zh.md"}
+    ]
+  },
+  "L2": {
+    "name": "存储系统与控制器",
+    "kinds": ["ddr", "chain", "bank"],
+    "sources": [
+      {"ids": ["B065", "B070"], "mode": "共用时序实现", "note": "同一 DRAMpyML 实现，原生构造器与本库首拍预测分开。", "evidence": "docs/review-v21.zh.md"},
+      {"ids": ["B071", "X35", "X36"], "mode": "时序与协议对照", "note": "配置、时序边界与控制器局部行为，按实现解释。", "evidence": "docs/timing-v12.zh.md"},
+      {"ids": ["X56", "X61"], "mode": "控制器回归", "note": "OpenHBM 的控制器场景及约束，未取得实物失效证据。", "evidence": "docs/review-v15.zh.md"}
+    ]
+  },
+  "L3": {
+    "name": "DRAM 器件与测试",
+    "kinds": ["repair", "screen"],
+    "sources": [
+      {"ids": ["X13"], "mode": "器件与测试代理", "note": "阵列修复与测量筛选等机制的历史对照，不能代替产品标定。", "evidence": "docs/review-v4.zh.md"},
+      {"ids": ["X23"], "mode": "公开低电压测量", "note": "来源按实际模组留出，禁止当作新产品工艺参数。", "evidence": "docs/review-v16.zh.md"},
+      {"ids": ["X47"], "mode": "公开保持性测量", "note": "DDR4 弱行的相对预测，仅适用于原始样本及实验条件。", "evidence": "docs/review-v14.zh.md"}
+    ]
+  },
+  "L4": {
+    "name": "产业现场验收",
+    "kinds": [],
+    "sources": [
+      {"ids": ["X22", "X58"], "mode": "受控验收待核", "note": "需要授权、跨批次血缘、随访、独立结案和四组证据。无公开生产分数。", "evidence": "results/v19/field.json"}
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "data/v22/example.json": "b75229f8b14041adacffe4dbf22a36c85e569a8150e5d4431072cd4aefdd4052",
+  "data/v22/gdpx.json": "ec35e8247cdce68e2d9e390f18ad790fd69b9f62b5cf40722f42f0ac6aa29871",
+  "data/v22/layers.json": "1706954a08609ea7b715910b10a118bcb0b4feb60f81626932c6747773e13b84",
+  "results/v19/manifest.json": "81e4d86b8b571afa261d5fafb471c2182040052acb464a435c0212be328e6ca4",
+  "results/v20/manifest.json": "c2abee4b15df3080218798ecc7f335d6a7d5b874adb162deb9378c1eb4c55431",
+  "results/v21/manifest.json": "fbc32db4bb1ab295c5dbf5b83c96cd1dedf539054c2ee3b59d8171e377f24f35",
+  "results/v22/controls.json": "82f66c352774a1c9e92dbde94614a88da5ceafc7f2e7c992706b5161a564845d",
+  "results/v22/summary.json": "cf7405bfa01c94c344e9b773965a6541f921f7889a951b4d8f4c56ecef7ab1b5",
+  "tests/test_v22.py": "2f0f358fb96ed68310e9a69df15147e9eaff11aff2d75ccc9859ab047f53c3c4",
+  "tools/v22/__init__.py": "903bfd6a00e84fc6b9da4b591809ab2ced67d14d32d10b0cfc913a9716409ce2",
+  "tools/v22/__main__.py": "af1b1f1e0ded5be52b1d071f8479deefe4f92dc54c94d83e0f83f3ff5a89540b",
+  "tools/v22/assessment.py": "6430b10bda41cc7713b45976839436627ad008a3188a17b3d9defe5a154e34c4",
+  "tools/v22/gdpx.py": "00a012e14b240e13b81f1f969f4d4ecdb5cea45c1a14ea776a351f985eba7dd5",
+  "tools/v22/report.py": "292f6de35afc3605e907fc3ed9cda4a1edf7f7ae7e49bb8d19c1be5212a535a6"
+}

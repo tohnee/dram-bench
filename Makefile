@@ -230,3 +230,19 @@ audit20:
 replay20: verify20
 	PYTHONPATH=tools $(PYTHON) -m v20 replay-dram
 	PYTHONPATH=tools $(PYTHON) -m v20 replay-boundaries
+
+.PHONY: verify22 test22 replay22 layers22 gdpx22 native22
+verify22:
+	PYTHONPATH=tools $(PYTHON) -m v22 verify
+test22:
+	PYTHONPATH=tools $(PYTHON) -m unittest discover -s tests -p 'test_v22.py' -v
+layers22:
+	PYTHONPATH=tools $(PYTHON) -m v22 layers
+gdpx22:
+	PYTHONPATH=tools $(PYTHON) -m v22 reference
+	PYTHONPATH=tools $(PYTHON) -m v22 gdpx data/v22/example.json
+# Offline. Historical submissions and local controls only.
+replay22: verify22 test22 handbook-check
+	PYTHONPATH=tools $(PYTHON) -m v22 controls
+# Requires the pinned v19 hardware tools and assets, never calls a model.
+native22: replay19

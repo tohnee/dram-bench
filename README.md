@@ -1,6 +1,29 @@
 # DRAM Bench
 
-## 当前版本 v0.21.0　·　2026-12-20
+## 当前版本 v0.22.0　·　2026-12-21
+
+[130 页测试手册](docs/DRAM-Bench-Handbook-v0.22.zh.pdf) · [GDPx 芯片设计研究](docs/review-v22.zh.md) · [四层实操](docs/handbook.zh.md#s125) · [出卷与判分](tools/v22/README.md) · [复算结果](results/v22/summary.json) · [离线检索](web/handbook.html)
+
+**GDPx by SemiAnalysis 已列入 L1 外部参照。** 官方提供[三道芯片样题与轨迹入口](https://gdpx.semianalysis.com/rollouts)。截至本版，未取得可独立复跑的 34 题环境、私测集和官方判分器。本库执行原版 0 题，原版成绩缺测。外部核算与本地判分分开，使用前请核对[上游条款](https://gdpx.semianalysis.com/terms)。
+
+| 层 | 检验内容 | 本版可以复核的证据 |
+|---|---|---|
+| L1 通用芯片工程 | 设计验证、ECO、时序约束、电路测量 | GDPx 方法与分项核算单列。[公开工程对照](docs/review-v20.zh.md)另列。本地挑战 57 对 |
+| L2 存储系统与控制器 | DDR5 激活、DDR5/HBM 时序链、队列 | 本地挑战 72 对，历史三家共同可评 71 对。[100 组发令](results/v21/first.csv)单列 |
+| L3 DRAM 器件与测试 | 冗余修复、测量筛选、低电压和保持性 | 20 对合成挑战与历史器件测量分开。缺量产校准 |
+| L4 产业现场验收 | 跨产品、批次与现场的风险和成本 | [四组对照](results/v19/field.json)待核。无公开生产分数 |
+
+149 对公开挑战来自 v0.19，复判使用 v0.21 已保存的首答，三家共同可评 148 对。新 A/B 卷已按条件拆分。没有新增模型调用、跨层总分或生产授权。可在[来源表](docs/handbook-sources.csv)按 `layer22` 筛选本轮选用的 21 个来源。
+
+```bash
+source tools/v7/local.sh
+make replay22
+make gdpx22
+```
+
+Python 3.12 可离线执行。第二条复验已有记录与手册，第三条输出来源信息并核算一组虚构数据。正式外部记录不随包分发。
+
+## 历史版本 v0.21.0　·　2026-12-20
 
 [124 页操作手册](docs/DRAM-Bench-Handbook-v0.21.zh.pdf) · [评测报告](docs/review-v21.zh.md) · [逐题发令表](results/v21/first.csv) · [结果与待补清单](results/v21/summary.json) · [复验代码](tools/v21) · [离线检索](web/handbook.html)
 

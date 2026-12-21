@@ -1,6 +1,14 @@
 # Materials and permissions
 
-The root MIT license applies to original DRAM-Bench tools, documentation and original diagnostic prompts. The collection has no blanket data license.
+The [root license](LICENSE) (LicenseRef-MITNC-1.0) applies to original DRAM-Bench material. There is no blanket data license. Third-party rights remain separate.
+
+## v0.22 · GDPx by SemiAnalysis
+
+This repository cites [GDPx by SemiAnalysis](https://gdpx.semianalysis.com/domains/chip-design) for non-commercial research. Its [terms of use](https://gdpx.semianalysis.com/terms) (effective 2026-11-11, checked 2026-12-21) cover results, tasks, rubrics, transcripts and derived materials. Commercial use requires separate written authorization from SemiAnalysis. No such rights are granted by this repository. Check current terms before use.
+
+Only bibliographic pointers and limited research references are included here. No official task bundle, grader, transcript, model score dataset or restricted design asset is distributed. The example values are fictional. The separate paired exercises are existing DRAM Bench v0.19 diagnostics. The reference calculator does not authenticate scores or run upstream models. No affiliation or endorsement is implied.
+
+## Original materials and third-party sources
 
 * `vendor/ve.tar.gz` is the unmodified NVlabs/verilog-eval GitHub snapshot with its MIT license. `vendor/rtl.tar.gz` is the unmodified hkust-zhiyao/RTLLM snapshot with its MIT license. `vendor/he.tar.gz` is the unmodified openai/human-eval snapshot with its MIT license. See the licenses inside each archive and the commits in `data/sources.lock.json`. Additional rights in underlying source materials are not granted here.
 * `vendor/secom.zip` is UCI SECOM, Michael McCann and Adrian Johnston (2008), [DOI 10.24432/C54305](https://doi.org/10.24432/C54305), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Two pilot questions sample rows and labels. No claim of modern production representativeness is made.

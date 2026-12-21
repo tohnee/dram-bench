@@ -1,0 +1,14 @@
+{
+  "origin": "synthetic_example",
+  "version": "1.0",
+  "domain": "chip-design",
+  "metric": "score",
+  "unit": "percent",
+  "updatedAt": "2026-12-21",
+  "model": {"id": "fictional-01", "harness": "demo", "reasoning": "demo"},
+  "results": [
+    {"modelId": "fictional-01", "partnerId": "aria", "tasks": 10, "tasksScored": 10, "score": 90},
+    {"modelId": "fictional-01", "partnerId": "arcverex", "tasks": 10, "tasksScored": 10, "score": 0},
+    {"modelId": "fictional-01", "partnerId": "ergodex", "tasks": 14, "tasksScored": 14, "score": 60}
+  ]
+}

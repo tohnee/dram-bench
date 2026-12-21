@@ -1,0 +1,29 @@
+{
+  "id": "B001",
+  "attribution": "GDPx by SemiAnalysis",
+  "version": "1.0",
+  "domain": "chip-design",
+  "checked": "2026-12-21",
+  "terms_effective": "2026-11-11",
+  "terms": "https://gdpx.semianalysis.com/terms",
+  "sources": {
+    "domain": "https://gdpx.semianalysis.com/domains/chip-design",
+    "leaderboard": "https://gdpx.semianalysis.com/?domain=chip-design",
+    "method": "https://newsletter.semianalysis.com/p/gdpx-measuring-frontier-model-capabilities",
+    "availability": "https://gdpx.semianalysis.com/rollouts",
+    "aria": "https://ariadata.ai/gdpx",
+    "release": "https://openai.com/index/voyager/"
+  },
+  "partners": {
+    "aria": {"tasks": 10, "example": "https://gdpx.semianalysis.com/rollouts/tensor-graph-machine"},
+    "arcverex": {"tasks": 10, "example": "https://gdpx.semianalysis.com/rollouts/xh-coherence-writeback"},
+    "ergodex": {"tasks": 14, "example": "https://gdpx.semianalysis.com/rollouts/vt01-ibex-eco"}
+  },
+  "available_locally": {
+    "authorized_task_bundle": false,
+    "frozen_environment": false,
+    "hidden_tests": false,
+    "official_grader": false,
+    "official_execution_receipts": false
+  }
+}

@@ -12175,6 +12175,445 @@
     "schema": "dram-bench.v21.report.1",
     "version": "0.21.0"
   },
+  "v22": {
+    "aggregate_score": null,
+    "historical_models": {
+      "astra": "gpt-6.3-astra",
+      "deepseek": "deepseek-v4.1-flash",
+      "kimi": "kimi-k3.1-pro"
+    },
+    "jedec_coverage": null,
+    "layers": {
+      "L1": {
+        "forms": {
+          "A": "5afc448b7074424e3972e2f31ca11903340b562ebb482d2c591418e3202353f0",
+          "B": "fd1e47c2ac932d0e8b72feff8820eb7cce1f7d2e00a6f4bc08bd9c977725f04e"
+        },
+        "gdpx": {
+          "attribution": "GDPx by SemiAnalysis",
+          "available_locally": {
+            "authorized_task_bundle": false,
+            "frozen_environment": false,
+            "hidden_tests": false,
+            "official_execution_receipts": false,
+            "official_grader": false
+          },
+          "checked": "2026-12-21",
+          "domain": "chip-design",
+          "id": "B001",
+          "listed_tasks": 34,
+          "local_runs": 0,
+          "local_score": null,
+          "mode": "external_reference",
+          "native_available": false,
+          "partners": {
+            "arcverex": {
+              "example": "https://gdpx.semianalysis.com/rollouts/xh-coherence-writeback",
+              "tasks": 10
+            },
+            "aria": {
+              "example": "https://gdpx.semianalysis.com/rollouts/tensor-graph-machine",
+              "tasks": 10
+            },
+            "ergodex": {
+              "example": "https://gdpx.semianalysis.com/rollouts/vt01-ibex-eco",
+              "tasks": 14
+            }
+          },
+          "public_examples": 3,
+          "sources": {
+            "aria": "https://ariadata.ai/gdpx",
+            "availability": "https://gdpx.semianalysis.com/rollouts",
+            "domain": "https://gdpx.semianalysis.com/domains/chip-design",
+            "leaderboard": "https://gdpx.semianalysis.com/?domain=chip-design",
+            "method": "https://newsletter.semianalysis.com/p/gdpx-measuring-frontier-model-capabilities",
+            "release": "https://openai.com/index/voyager/"
+          },
+          "terms": "https://gdpx.semianalysis.com/terms",
+          "terms_effective": "2026-11-11",
+          "version": "1.0"
+        },
+        "historical_primary": {
+          "circuit": {
+            "complete": {
+              "astra": 16,
+              "deepseek": 12,
+              "kimi": 6
+            },
+            "complete_on_valid_all": {
+              "astra": 6,
+              "deepseek": 6,
+              "kimi": 6
+            },
+            "evaluable": 16,
+            "evaluable_sha256": "19ca136c69ec11f58f6c3a875579b024147af84764bcfd425f67d292d9cf08bb",
+            "lane": "engineering",
+            "planned": 16,
+            "valid_all": 6
+          },
+          "dv": {
+            "complete": {
+              "astra": 6,
+              "deepseek": 2,
+              "kimi": 0
+            },
+            "complete_on_valid_all": {
+              "astra": null,
+              "deepseek": null,
+              "kimi": null
+            },
+            "evaluable": 12,
+            "evaluable_sha256": "0e67ba7c22f74ee0934758e8aeb5d50d72b9cea2931427d0271cf71edc89c487",
+            "lane": "engineering",
+            "planned": 12,
+            "valid_all": 0
+          },
+          "eco": {
+            "complete": {
+              "astra": 13,
+              "deepseek": 14,
+              "kimi": 10
+            },
+            "complete_on_valid_all": {
+              "astra": 11,
+              "deepseek": 11,
+              "kimi": 10
+            },
+            "evaluable": 14,
+            "evaluable_sha256": "8ac7501ff36e1c5b73fd79fd265071ddefb2a02b08afb52f8a7d7fe57f9db5c2",
+            "lane": "theory",
+            "planned": 14,
+            "valid_all": 11
+          },
+          "state": {
+            "complete": {
+              "astra": 15,
+              "deepseek": 14,
+              "kimi": 6
+            },
+            "complete_on_valid_all": {
+              "astra": 6,
+              "deepseek": 6,
+              "kimi": 6
+            },
+            "evaluable": 15,
+            "evaluable_sha256": "6ed280baf77a6e3b3424bf9de5481e33725f1cf004d4a337965c60f676eb3fc8",
+            "lane": "engineering",
+            "planned": 15,
+            "valid_all": 6
+          }
+        },
+        "kinds": [
+          "dv",
+          "eco",
+          "state",
+          "circuit"
+        ],
+        "local_pairs": 57,
+        "name": "通用芯片工程",
+        "public_controls": {
+          "chipagents_verified": 653,
+          "cvdp_candidate": 517,
+          "overlapping_cvdp_ids": 394,
+          "primary_records": 1264,
+          "silicon": 94,
+          "silicon_paired": 90
+        },
+        "sources": [
+          {
+            "evidence": "docs/review-v22.zh.md",
+            "ids": [
+              "B001"
+            ],
+            "mode": "外部参照",
+            "note": "GDPx by SemiAnalysis。仅对照方法和外部汇总，未取得官方执行包。本地未跑。"
+          },
+          {
+            "evidence": "docs/review-v20.zh.md",
+            "ids": [
+              "B002",
+              "B014",
+              "B015",
+              "B013"
+            ],
+            "mode": "公开工程对照",
+            "note": "按 v0.20 版本、切分与原始判决复核。参考解和模型首答分列。"
+          },
+          {
+            "evidence": "docs/eda-v18.zh.md",
+            "ids": [
+              "B006",
+              "B060",
+              "B061"
+            ],
+            "mode": "局部工程复验",
+            "note": "总线故障或约束判读。未跑全套上游题。"
+          },
+          {
+            "evidence": "docs/chip-v5.zh.md",
+            "ids": [
+              "X15"
+            ],
+            "mode": "本地物理流程",
+            "note": "仲裁器的 RTL 到版图控制，不折算第三方得分。"
+          }
+        ]
+      },
+      "L2": {
+        "constructors": {
+          "constructors": 10,
+          "families": 9,
+          "model_tasks": null
+        },
+        "forms": {
+          "A": "06ef3b61146b132dbf39420d31c7fe30b4d0880f50784f740dfcda30ed9dcea9",
+          "B": "1cac410f63996740aaaa1ed2c2703230689d98179b602cdbd2d7ecc8c1536e25"
+        },
+        "historical_extended_first": {
+          "astra": {
+            "exact": 91,
+            "false_allow": 7,
+            "n": 100,
+            "submitted": 100
+          },
+          "deepseek": {
+            "exact": 89,
+            "false_allow": 8,
+            "n": 100,
+            "submitted": 100
+          },
+          "kimi": {
+            "exact": 91,
+            "false_allow": 7,
+            "n": 100,
+            "submitted": 100
+          }
+        },
+        "historical_primary": {
+          "bank": {
+            "complete": {
+              "astra": 18,
+              "deepseek": 10,
+              "kimi": 5
+            },
+            "complete_on_valid_all": {
+              "astra": 5,
+              "deepseek": 5,
+              "kimi": 5
+            },
+            "evaluable": 18,
+            "evaluable_sha256": "d7d95ea5d89c3e83f1ddb086bca1abe069d934d20a0740e1d338f52ac95abbe3",
+            "lane": "engineering",
+            "planned": 18,
+            "valid_all": 5
+          },
+          "chain": {
+            "complete": {
+              "astra": 29,
+              "deepseek": 23,
+              "kimi": 12
+            },
+            "complete_on_valid_all": {
+              "astra": 12,
+              "deepseek": 12,
+              "kimi": 12
+            },
+            "evaluable": 29,
+            "evaluable_sha256": "3d6f88924b3e543f1ad9ca7c067f6f51524c62349d4064647fafd07cb2cea54a",
+            "lane": "engineering",
+            "planned": 30,
+            "valid_all": 12
+          },
+          "ddr": {
+            "complete": {
+              "astra": 24,
+              "deepseek": 15,
+              "kimi": 7
+            },
+            "complete_on_valid_all": {
+              "astra": 7,
+              "deepseek": 7,
+              "kimi": 7
+            },
+            "evaluable": 24,
+            "evaluable_sha256": "7afafa5483228663042eb8a8ed2dcd8e66b6ee3badf2cd3fd906414bbb445baf",
+            "lane": "engineering",
+            "planned": 24,
+            "valid_all": 7
+          }
+        },
+        "kinds": [
+          "ddr",
+          "chain",
+          "bank"
+        ],
+        "local_pairs": 72,
+        "name": "存储系统与控制器",
+        "sources": [
+          {
+            "evidence": "docs/review-v21.zh.md",
+            "ids": [
+              "B065",
+              "B070"
+            ],
+            "mode": "共用时序实现",
+            "note": "同一 DRAMpyML 实现，原生构造器与本库首拍预测分开。"
+          },
+          {
+            "evidence": "docs/timing-v12.zh.md",
+            "ids": [
+              "B071",
+              "X35",
+              "X36"
+            ],
+            "mode": "时序与协议对照",
+            "note": "配置、时序边界与控制器局部行为，按实现解释。"
+          },
+          {
+            "evidence": "docs/review-v15.zh.md",
+            "ids": [
+              "X56",
+              "X61"
+            ],
+            "mode": "控制器回归",
+            "note": "OpenHBM 的控制器场景及约束，未取得实物失效证据。"
+          }
+        ]
+      },
+      "L3": {
+        "forms": {
+          "A": "8eccdfd2d9182367c2730e32665f7989c0a2d06cfe6f6f18f9885e346dadb9cd",
+          "B": "02272b2b1b715364f597d182dfa4ace64a6a3035375b5d54ace7d8c7bb711ad4"
+        },
+        "historical_primary": {
+          "repair": {
+            "complete": {
+              "astra": 8,
+              "deepseek": 10,
+              "kimi": 5
+            },
+            "complete_on_valid_all": {
+              "astra": 5,
+              "deepseek": 7,
+              "kimi": 5
+            },
+            "evaluable": 10,
+            "evaluable_sha256": "4847f9f78e4a9669700c55595b7d75e775c2af098eb2a42afcc05823d8cbbd41",
+            "lane": "theory",
+            "planned": 10,
+            "valid_all": 7
+          },
+          "screen": {
+            "complete": {
+              "astra": 10,
+              "deepseek": 10,
+              "kimi": 8
+            },
+            "complete_on_valid_all": {
+              "astra": 8,
+              "deepseek": 8,
+              "kimi": 8
+            },
+            "evaluable": 10,
+            "evaluable_sha256": "d3272cfc78d03133526ca14483b101ee8fc63c626dbcccaea6a9d595a07c425b",
+            "lane": "theory",
+            "planned": 10,
+            "valid_all": 8
+          }
+        },
+        "kinds": [
+          "repair",
+          "screen"
+        ],
+        "local_pairs": 20,
+        "name": "DRAM 器件与测试",
+        "product_calibrated": false,
+        "sources": [
+          {
+            "evidence": "docs/review-v4.zh.md",
+            "ids": [
+              "X13"
+            ],
+            "mode": "器件与测试代理",
+            "note": "阵列修复与测量筛选等机制的历史对照，不能代替产品标定。"
+          },
+          {
+            "evidence": "docs/review-v16.zh.md",
+            "ids": [
+              "X23"
+            ],
+            "mode": "公开低电压测量",
+            "note": "来源按实际模组留出，禁止当作新产品工艺参数。"
+          },
+          {
+            "evidence": "docs/review-v14.zh.md",
+            "ids": [
+              "X47"
+            ],
+            "mode": "公开保持性测量",
+            "note": "DDR4 弱行的相对预测，仅适用于原始样本及实验条件。"
+          }
+        ]
+      },
+      "L4": {
+        "field": {
+          "arms": {
+            "assisted": null,
+            "current_rule": null,
+            "model": null,
+            "senior": null
+          },
+          "denominators": {
+            "DDR5": null,
+            "HBM3": null,
+            "HBM4": null
+          },
+          "enterprise": "pending",
+          "external_chronology_verified": false,
+          "independence_verified": false,
+          "matrix": {
+            "held-product": {
+              "DDR5": null,
+              "HBM3": null,
+              "HBM4": null
+            },
+            "new-site": {
+              "DDR5": null,
+              "HBM3": null,
+              "HBM4": null
+            },
+            "same-site": {
+              "DDR5": null,
+              "HBM3": null,
+              "HBM4": null
+            }
+          },
+          "production_authority": false,
+          "rankable": false,
+          "scores": null,
+          "tail": null
+        },
+        "kinds": [],
+        "name": "产业现场验收",
+        "sources": [
+          {
+            "evidence": "results/v19/field.json",
+            "ids": [
+              "X22",
+              "X58"
+            ],
+            "mode": "受控验收待核",
+            "note": "需要授权、跨批次血缘、随访、独立结案和四组证据。无公开生产分数。"
+          }
+        ]
+      }
+    },
+    "new_model_calls": 0,
+    "production_allowed": false,
+    "rankable": false,
+    "source_rows": 21,
+    "version": "0.22.0"
+  },
   "v7_updates": [
     "B014",
     "B024",
